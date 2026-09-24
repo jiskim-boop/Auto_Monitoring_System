@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.24.0"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.24.1"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -362,13 +362,37 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
        "vix":vix,"vix_chg1":g("^VIX","chg"),"vix_band":_band(vix,20,26),"vixts":round(vix/v3,2) if vix and v3 else None,
        "move":g("^MOVE"),"move_chg1":g("^MOVE","chg"),"move_band":_band(g("^MOVE"),100,125),
        "tnx":tnx,"curve":curve,"curve_band":_band(curve,0.5,0,False),
-       "netliq_chg4w":(Fd.get("netliq") or {}).get("chg4w") if isinstance(Fd.get("netliq"),dict) else None,
+       "netliq_bn":(Fd.get("netliq") or {}).get("value") if isinstance(Fd.get("netliq"),dict) else None,
+       "netliq_chg4w_bn":(Fd.get("netliq") or {}).get("chg4w") if isinstance(Fd.get("netliq"),dict) else None,
        "spy":spy,"spy_chg1":g("SPY","chg"),"spy_chg5":g("SPY","chg5"),"spy_chg20":g("SPY","chg20"),
        "spy_vs50":round((spy/s50-1)*100,1) if spy and s50 else None,"qqq_chg1":g("QQQ","chg"),
        "gpu_excluded":bool((gpu or {}).get("excluded")),"gpu_median":(gpu or {}).get("median"),
        "obs_hits":list((obs or {}).get("hits") or [])}
-    f["netliq_band"]=_band(f["netliq_chg4w"],-1.2,-3.0,False)
-    f["broad_band"]=None if f["spy_vs50"] is None else ("주의" if f["spy_vs50"]<0 else "정상")
+    # 순유동성: JS netLiqAxis 미러 — chg4w는 $bn 절대값, 판정은 chg4w/value*100(%) 기준 −1.2/−3
+    #   [v2.24.1 정정] v2.24.0은 bn을 %로 오독해 −9.3bn(−0.16%)을 '위험'으로 판정 → 요약이 거시 카드(안정)와 모순
+    f["netliq_chg4w_pct"]=round(f["netliq_chg4w_bn"]/f["netliq_bn"]*100,2) if (f["netliq_chg4w_bn"] is not None and f["netliq_bn"]) else None
+    f["netliq_band"]=_band(f["netliq_chg4w_pct"],-1.2,-3.0,False)
+    # 광범위: JS basket(SPY·QQQ)+pStatus 미러 — chg≤−5 또는 20·50일선 동시 하회=위험 · 한 선 하회=주의 · 과반 규칙
+    def _pst(sym):
+        q=p.get(sym)
+        if not (q and q.get("ok")): return None
+        if q.get("chg") is not None and q["chg"]<=-5: return "r"
+        b20=bool(q.get("sma20") and q["price"]<q["sma20"]); b50=bool(q.get("sma50") and q["price"]<q["sma50"])
+        return "r" if (b20 and b50) else "a" if (b20 or b50) else "g"
+    _sts=[x for x in (_pst("SPY"),_pst("QQQ")) if x]
+    if _sts:
+        _r=_sts.count("r"); _n=len(_sts)
+        f["broad_band"]="위험" if _r>_n/2 else "주의" if (_r+_sts.count("a"))>_n/2 else "정상"
+    else: f["broad_band"]=None
+    # VIX: JS vixAxis 미러 — 기간구조(VIX/VIX3M) ≥1.02면 한 단계 격상
+    if f["vix_band"] and f["vixts"] is not None and f["vixts"]>=1.02:
+        f["vix_band"]={"정상":"주의","주의":"위험","위험":"위험"}[f["vix_band"]]
+    # CCC-BB: JS refTrend 미러 — 레벨 12/15 + 최근 6포인트 확대 추세면 최소 주의
+    _cv=[x for x in (ch.get("ccc_bb") or []) if x is not None]
+    if len(_cv)>=2 and f["cccbb_band"]=="정상":
+        _w=_cv[-6:]; _eps=abs(_cv[-1])*0.003 or 1e-6
+        if (_w[-1]-_w[0])>_eps: f["cccbb_band"]="주의"; f["cccbb_trend"]="확대"
+    f["_fv"]=2   # 팩트 스키마 버전 — 밴드 정의 변경 시 증가(구버전 기준일과의 밴드 비교 생략)
     ents=[e for e in ((klr or {}).get("entries") or []) if e.get("status") in ("추적중","60미적중·90추적")]
     if ents:
         e=ents[-1]; f["klr"]={"entry":e.get("entry_date"),"td":e.get("td"),"min_spx":e.get("min_spx_pct"),"max_hy_bp":e.get("max_hy_bp"),"left":max(0,60-(e.get("td") or 0)),"status":e.get("status")}
@@ -447,6 +471,8 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
     if tod and tod.get("d")!=today: base=tod          # 날짜 바뀜 → 어제 마지막 팩트가 오늘의 비교 기준
     if not base: base={"d":today,"f":f}                # 첫 가동: 오늘 첫 팩트 기준(전일 비교는 내일부터)
     tod={"d":today,"f":f}
+    if (base.get("f") or {}).get("_fv")!=f.get("_fv"):   # 밴드 정의가 다른 구버전 기준일 → 밴드 전환 비교 생략(가짜 '변화' 방지)
+        base={"d":base.get("d"),"f":{**(base.get("f") or {}),**{k:None for k in ("netliq_band","broad_band","vix_band","cccbb_band")}}}
     deltas=facts_delta(base.get("f"),f)
     facts_txt=json.dumps(f,ensure_ascii=False)
     val_txt=facts_txt+" "+" ".join(deltas)+" "+str(base.get("d"))+" "+today   # 인용 허용 숫자 풀 = 실측 + 변화목록(차이값 포함) + 기준일

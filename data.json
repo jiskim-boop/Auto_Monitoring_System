@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:03:03+00:00",
+ "updated": "2026-11-28T19:12:18+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 59448.68,
-   "chg": -0.7,
-   "chg5": -2.88,
-   "chg20": -20.29,
-   "sma20": 64388.68,
-   "sma50": 73780.39,
-   "sma200": 71248.15,
+   "price": 59248.0,
+   "chg": -1.03,
+   "chg5": -3.21,
+   "chg20": -20.56,
+   "sma20": 64378.65,
+   "sma50": 73776.38,
+   "sma200": 71247.06,
    "high3m": 86480.3,
-   "reg": 59448.68,
+   "reg": 59248.0,
    "pre": null,
    "post": null,
-   "regClose": 59448.68,
+   "regClose": 59248.0,
    "sess": "reg",
-   "mt": 1795892545,
+   "mt": 1795893102,
    "ok": true
   },
   "USO": {
@@ -1247,10 +1247,26 @@
  "news": {
   "credit": [
    {
+    "title": "CoreWeave's revenue surges 168% but net losses widen amid heavy debt and rising demand for AI cloud services. - Pluang",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkQtSVhZV2QxZDhyNHM5UEpVcTR5RUg4SkdYcUtQT2J1S2VhODJaSHN5X0pxX2JhUjQ0SzRKM29CcVVrdDNkWDNnMzZBdS0zeUJsMUI1QVV6Ukg3X05iVl9UVnZoekRXT21UY1ZmZVpyRDJ3eTNPX0daS3hqSW5zbw?oc=5",
+    "pub": "Sat, 28 Nov 2026 18:17:48 GMT",
+    "src": "Pluang",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity? - The Globe and Mail",
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSjFPT2VqNEdxbDNJeVZueEllTW1PNzJXVEFJbmgxdGtSYVpKVjd4eFVvekJISG9zN2hBM0ZieF9fYkNCemN3el94NnhjaVkxelo0VlNjSmJVV3E5d1J3ejc2ZkpPbTlzanVFOTU3Y2JWWW0ybjZkWnpqQk5mcHR1YWxycDhjOFZnbEQxaFl0QmszWEh0RnRsaXJrRFNxeFIyQ3lGV1RtYWd6QXplMm5COGg0RFMwNXV5S3BmQm8zU2xBNmJDSWF1VjBEbXBYd1MzVUZtMHMxNWdsZWNHY0w3R0t3THdqT19EVEppQ2VmSjZZX05ybXp1Vw?oc=5",
     "pub": "Sat, 28 Nov 2026 17:58:01 GMT",
     "src": "The Globe and Mail",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave ends November worth $24.6 billion, about half its $46.9 billion debt - Techi",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWtxaWMzOE1qb3NCWmFjYmZSeDczZlRRaUhFb0hBRDFfOEJ4alNqV2gwVURtbWJFZEo1OU1GOFdhc19PZVY5eDJjSU1mMzJmSTJNN0YweFo2SmNnMFhuNkpCWU5YME5iZFFyQ2pKbFBudHBCLVZqcXZ6TTVvUW1XRTZZNFV5Zw?oc=5",
+    "pub": "Sat, 28 Nov 2026 17:41:20 GMT",
+    "src": "Techi",
     "trig": false,
     "geo": false
    },
@@ -1277,25 +1293,33 @@
     "src": "Seeking Alpha",
     "trig": true,
     "geo": false
-   },
+   }
+  ],
+  "fundamental": [
    {
-    "title": "CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNsVU1kTHVDQkJTaGZNTnJfek5wN3dRNFVSMTlSZjFjZVhyWGhXYl9wTEJDV2h0NVUtOEFUUzlGSE9BX2hMTk9lY1JxLVRtVXFBWnZ2TFZKSW9BakQ4TGdWeEp1LWV2YTVDcUdfc1NSbzY2TDlMMkQ2QjNNYmJidml0VjViQ0J4TXRPX2p6MWIyTWc?oc=5",
-    "pub": "Fri, 27 Nov 2026 18:30:08 GMT",
-    "src": "Yahoo Finance",
+    "title": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets - Brave New Coin",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWp6SnNKSHJoVjZ5ZDdVWWFZcFBEMVpCRmRDLWVxbzUwelhmYl9fMTc4cWNTaUNveG4tRkJLSEdybEdPRV9WaXhWQW5ESXlfXy1laUtVLVFad195S2ZCcEtYMXdEVXpRMTU5aC1nSWZrd3FJNElqbDdHNC1LT0lBd0hTeEhSLWV5al8wZl8yS05XTExKWjJlNi0za1ptZmxLakVxMjVwcERIWFBFLXZmMXdBeUxScDlnZ2c?oc=5",
+    "pub": "Sat, 28 Nov 2026 19:05:15 GMT",
+    "src": "Brave New Coin",
     "trig": false,
     "geo": false
    },
    {
-    "title": "CoreWeave Default Insurance Costs Hit Record 15.34% Amid AI Debt Fears - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbWl6aGF3d0hHZHVYU1pFaUdUOE1KWTdwY2xHaDdLNm5EWEg0TXV5Tl94X1Vjc0c0Vk9XeHdSZmxPbmhJWDdweDR6aFRrSXRpNkdrempPeERYZGh1bTVwbGRNZ2JXRjRkR1ZTblVGUk51bXhCWlJlRUtOWEJVdEhZNl9NdkVzdVRGMjhXdHBqeUxvc2VhSldFYXJuUEVnOUphb0VLemVpb1VaMjVnekY3T1dtckw5US1sVmFwcnNmUE1hSzNPRGQ3aA?oc=5",
-    "pub": "Fri, 27 Nov 2026 17:10:55 GMT",
-    "src": "TradingView",
+    "title": "OpenAI counter-sues Apple, alleging unfair competition and theft of intellectual property - Mashable SEA",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXBPZjZfZnZSYTY0ei1tSjFBZ3dudGhFMmUwVXA3R0J3Z1pCRk84cU44bWI2eFlhSEYtZ2R2RFJFSzRmY3RLZkU2bDRkUGE5OFRxM1FnRlhDTGxDYnZjeDJIdHFfOUhUUlNPUUVmdkc0NGxqNE5hVW53QnRtc2lnZDlGSGVSS0Rad2d4VjViRnA4bS1JOXg4MVE1Y1phZGQ1UFJCZ0stemkzYXZ2SDlxay01cUFvY0dDbUt1YVdrUGFXQQ?oc=5",
+    "pub": "Sat, 28 Nov 2026 17:03:22 GMT",
+    "src": "Mashable SEA",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "OpenAI hits back at Apple with trade secret theft claims in lawsuit - Newswav",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUxSNzBhenktelBKRzdIU2ljZ1JNWS11ZmIza2wtRUJkQmRPbDZMNXJqRXNyYnV1MFlrQjVJUGtFc1ctaUJRUmRncmRVWjNPYmY5WXZveTZmaXVuckV0X2Z6Ql9STzRyVkxiZHdiaGhvc2tHVGpNMVUxRkdDUHVTMHRZYWRMQW9LY1c5OXFCUFRNTXBEbVNCOVVzMzd5N1BuRzU0YXFORXFpZGhN?oc=5",
+    "pub": "Sat, 28 Nov 2026 16:51:45 GMT",
+    "src": "Newswav",
     "trig": true,
     "geo": false
-   }
-  ],
-  "fundamental": [
+   },
    {
     "title": "TSMC's 2027 Capacity Bet Meets a Texas Decision Still on Paper - ad-hoc-news.de",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1B3LTE1eElRM0EwTHU4ck1DQXNVVUl3OERXVW16MC1SNnB2S1hucnQ1UjU2V3YwQkIzWG1DVTc2TEFWTDg3WkJDdndPRkwzVkRXbXluT3hGOTFpUDdZRDFtNENacDZFRGhVcDg0Y01QTVM5YzFQYVhwUnNHazc2Q2VmQmVZenVfOUFkNEtOR293RjlrM01rcmVNZlVGQWUtNmNJZ0dFVGNidnA2dnV0OTdZRUpsTFhDeDZKNENncWhNdGZNRXh6MkVkVkdRZ0E?oc=5",
@@ -1319,33 +1343,17 @@
     "src": "Quiver Quantitative",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Nvidia H100 rental prices could soar with AI advancements, predicts investor - Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUtmQ2pTRnZsTmNlYWRCMW90WG5vNkY0NHVTbXdhVmNaVVRzY0VQc2JHVk5fdnpHWXhCTGhsY3pxcXBtcnlYREVzSW1EQTlvVXpIeWpuTFZWVkNXSjZoQU8ybV9iWUYtR08xN040d3NJSWVxcXE3YVc4a3lnYmFGRW5JZndKeW0wRE5ZaldZNXItRHMtSU05WUM4R1RuQjRxX0twZHVR?oc=5",
-    "pub": "Sat, 28 Nov 2026 15:33:32 GMT",
-    "src": "Crypto Briefing",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "How to track SpaceX's next rocket launch today at Vandenberg - Merced Sun-Star",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wQ3hfSVUyTzk1SVlSS2l5ZllSWHlJQktqbVhrd0ZueHRmQWg3dm5oRThQVEQzbGFRTWNlTUo2MFdRRXlmS2oxV1JFcjFZb0ctdUg0RUpPc0ZIekFvWldqMjRyajQ3bWtnSUNpeFRmZkZQMVZOQVE?oc=5",
-    "pub": "Sat, 28 Nov 2026 14:00:00 GMT",
-    "src": "Merced Sun-Star",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Elon Musk Brands Rival Cloud Giants “Slowpokes” and “Hyposcalers” While Saying Google Could Join Anthropic in Renting More Compute from SpaceX - Wccftech",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc2V2dGhHbjVUOTRqLS1za0hKTGpXREJkZVg4akNHUjhSVXg0Q2FWakZYVFRmQlBiWlJBcG4xdTJqaFR0U3l2TlgwcEJodmZyOUhpb0xrQWtBaW51ekxYcWllUHVoczl6NXd3azVUdHBJSG1seWxXY1FlekxKN29vR0pqbEFCODBZcnk1WWJEWlBpWHYyblpPdm1CMHMtUmhGNUsyLTJfN3JyTExNcmwyZVduQXp3TndxZDZjRk9wcHhmSmdXdzZWTEFtMVpaOWRvVnpZTVZrSzZvdFRKV1dMNW1ZYnFQajlGUndFWG5COWNwSm5PMUZz0gH3AUFVX3lxTFBzZXZ0aEduNVQ5NGotLXNrSEpMaldEQmRlWDhqQ0dSOFJVeDRDYVZqRlhUVGZCUGJaUkFwbjF1MmpoVHRTeXZOWDBwQmh2ZnI5SGlvTGtBa0FpbnV6TFhxaWVQdWhzOXo1d3drNVR0cElIbWx5bFdjUWV6TEo3b29HSmpsQUI4MFlyeTVZYkRaUGlYdjJuWk92bUIwcy1SaEY1SzItMl83cnJMTE1ybDJlV25BendOd3FkNmNGT3BweGZKZ1d3NlZMQW0xWlo5ZG9WellNVmtLNm90VEpXV0w1bVlicVBqOUZSd0VYbkI5Y3BKbk8xRnM?oc=5",
-    "pub": "Sat, 28 Nov 2026 13:23:00 GMT",
-    "src": "Wccftech",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "The Russian Ministry of Defense announces targeting a ship carrying a military cargo in the Black Sea - صوت الإمارات",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYkdMbUt6eE9CdFYya3puajlBSE1hZDItZVNWby1MNTQyeUVtcGw3NU5YdXZqWWx1VzQwbW0tQ3YwVmF4bzMxaS1xRkdITU9IajVEWTd2UlZYWGhKOGM0MmpLMmZCNFdwZG9tdWdiN0l3Rm5samY5MDNMTFNsTVV6TUVTcnNud2wyYy1DN2VoYldOcTlNMjJkN3QtWHdxel9pUWJKYWZuOVhsN3E5aEVsRi1Xb1E2UXE4X3NTci05ZmZCa2FRdXdIdGNEZ21GSEl3WkRoWHZjdFNrRGxZUE9mZHM3WnZJR3RH?oc=5",
+    "pub": "Sat, 28 Nov 2026 18:51:13 GMT",
+    "src": "صوت الإمارات",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Brent crude tops $96 as Middle East risks rise ahead of OPEC+ quota decision - VT Markets",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMjRqaEJRSEFJR0pCX0pBVkFHNVNtajlldkNKbE5yU1R3TlI5SkhYcER6TGJ6ZFBNS3gzbVNZaHM1ZzdTcXFrNU5QSExMd2wtWjdXZGF4eVRBaTNzMWwwcHFYeGJIa3BOeWVyWUE1anB4RWdGLVEtSzdicDhsa2d1MGxrVGVnOFdhREkwY3ZKdHhJcExoRTZ2VE8tYTlXbEpETk9YZ3NoQ0cwQzVmd1l5TU15dk5sS1luMFJ3Rg?oc=5",
@@ -1363,12 +1371,12 @@
     "geo": false
    },
    {
-    "title": "Ukraine, a 2022 report signed by Vannacci emerges: before the invasion, it excluded a Russian attack - jiji press",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWFV4SFVZVGMtSkd2RktCdHE0SlRtTjRSck9UUjhFQVgyUkpiU0k2QlR5cVhRNGRITmZydmJkeE1qb2o1eVY4NGNjdG4tTnZiVmxJYUJqVHBBR1F4UWJwV2thQlRKVHJJNzVnb19CdExpRkVpNS1tWFpjd1ViUFBzc0pMaE4?oc=5",
-    "pub": "Sat, 28 Nov 2026 17:18:11 GMT",
-    "src": "jiji press",
+    "title": "Myanmar Military Air Strikes Kill Dozens Across Three Regions - Dosya Haber",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWZVVVB4UlptdS1hek10b0xXSXZ3QUFWNUlTbWNJR2ZwamhnTXU0VWFYUWs5YzY5TjU1TXJmbl9leHFwSmZ4UHRzZmNkbGNYcnNSSDVRT3NUTWpFcDlkU3ZmbFFPcElKdlMyaVdwWHp2TVJLckd1N05FVU5CQ09lNk5MbUlIVE1KdzNoUkROVGRlOG9WX25ZeXNNTUY1Mm5OTWJhSGVpWQ?oc=5",
+    "pub": "Sat, 28 Nov 2026 17:15:54 GMT",
+    "src": "Dosya Haber",
     "trig": false,
-    "geo": true
+    "geo": false
    },
    {
     "title": "Forced liquidations in Nvidia unwind pressure p... - Pluang",
@@ -1383,14 +1391,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnNMN3lTTERQbWNLZmR6LVA5YmhMelYwY2xiVldQT29LcHpLYm1IV250YUVFVkVRMXFGSGRwMnowMk1oSk1uS3RHRzd2ZXVUcE8yUGZWN1E5Yk9jUE5Sbkt6akttMEZXMXUxUkdRTTNCT3h6OTJjZW44UG9DTWV2dlI1bzRyQm5zR3F6enlESW5meUZ4djJyOE1QZTB3ZjdVb2FvN2hhVGRRQdIBugFBVV95cUxOd2xNbl9Iajd4OWJoZWtQUXhETkdLb3hZRW9xUkZQemdxTVJTbFZKNmsxM0xRVzhlUmJEVTc0WEhCSV8tYWhTY0dhSzhBcGhDd1VvSHlrUjVfNVJENmxEZGRsM1FYX3E0RjBSMGc3dWlZaEJfaXBROE9yNzFqdUYyT2xMUWlxdWdKd0pxalhMTmtmWHJzbkMyVV9PY0ZHQ21YcmxkSkJBRUwxWW5KVjVmUFYxV1BHUGdXdFE?oc=5",
     "pub": "Sat, 28 Nov 2026 15:10:21 GMT",
     "src": "Gulf News",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Oil surplus forecasts face renewed threat from Iran war disruptions - Rich Picks Daily",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUxtaEQ3VEpROEVqc3V5TGZFbTBiQkZzQW1DNVZPY0NUeUtqUFpua1kteUpNQUlHbjhPRTA0Z0dXNTN5YUlFMmQ3dFVQVU9kWFJnY0ZlUHJYM21NR2ZNVWJ6emlzZEY1ZEhXQXhnVWVDNWpDUzVFcmtqSndFcHR5d1FOdFpnTGdET1BRMlQzNWg0Z20z?oc=5",
-    "pub": "Sat, 28 Nov 2026 15:00:00 GMT",
-    "src": "Rich Picks Daily",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    77434.75,
    75747.58,
    64128.05,
-   59448.56
+   59255.54
   ],
   "vixts": [
    0.83,
@@ -2813,7 +2813,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-11-28T19:02:46+00:00",
+  "checked": "2026-11-28T19:12:05+00:00",
   "openai": {
    "found": false
   },

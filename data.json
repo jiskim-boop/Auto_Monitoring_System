@@ -1,130 +1,533 @@
 {
- "updated": "2026-11-29T03:02:53+00:00",
+ "updated": "2026-11-29T03:12:14+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 150.49,
+   "chg": 0.8,
+   "chg5": 3.09,
+   "chg20": -29.57,
+   "sma20": 169.32,
+   "sma50": 202.28,
+   "sma200": 207.51,
+   "high3m": 239.24,
+   "reg": 150.49,
+   "pre": null,
+   "post": null,
+   "regClose": 150.49,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "AVGO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 312.34,
+   "chg": 3.82,
+   "chg5": -9.9,
+   "chg20": -9.47,
+   "sma20": 325.36,
+   "sma50": 339.85,
+   "sma200": 368.26,
+   "high3m": 376.51,
+   "reg": 312.34,
+   "pre": null,
+   "post": null,
+   "regClose": 312.34,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "AMD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 424.54,
+   "chg": 4.56,
+   "chg5": -13.22,
+   "chg20": -25.05,
+   "sma20": 482.13,
+   "sma50": 545.94,
+   "sma200": 520.37,
+   "high3m": 649.42,
+   "reg": 424.54,
+   "pre": null,
+   "post": null,
+   "regClose": 424.54,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "TSM": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 353.34,
+   "chg": 3.21,
+   "chg5": 0.36,
+   "chg20": -18.17,
+   "sma20": 375.58,
+   "sma50": 416.72,
+   "sma200": 421.44,
+   "high3m": 485.8,
+   "reg": 353.34,
+   "pre": null,
+   "post": null,
+   "regClose": 353.34,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "ASML": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 1325.82,
+   "chg": 1.75,
+   "chg5": -2.24,
+   "chg20": -20.88,
+   "sma20": 1431.3,
+   "sma50": 1603.75,
+   "sma200": 1691.78,
+   "high3m": 1867.31,
+   "reg": 1325.82,
+   "pre": null,
+   "post": null,
+   "regClose": 1325.82,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "MRVL": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 140.54,
+   "chg": 7.34,
+   "chg5": 1.49,
+   "chg20": -35.63,
+   "sma20": 151.07,
+   "sma50": 213.01,
+   "sma200": 226.73,
+   "high3m": 287.01,
+   "reg": 140.54,
+   "pre": null,
+   "post": null,
+   "regClose": 140.54,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "MU": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 646.95,
+   "chg": 7.6,
+   "chg5": -6.3,
+   "chg20": -30.75,
+   "sma20": 728.44,
+   "sma50": 888.86,
+   "sma200": 934.32,
+   "high3m": 1097.39,
+   "reg": 646.95,
+   "pre": null,
+   "post": null,
+   "regClose": 646.95,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "SNDK": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 85.36,
+   "chg": -12.02,
+   "chg5": -27.16,
+   "chg20": -45.84,
+   "sma20": 126.56,
+   "sma50": 170.69,
+   "sma200": 191.53,
+   "high3m": 235.88,
+   "reg": 85.36,
+   "pre": null,
+   "post": null,
+   "regClose": 94.39,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "STX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 509.66,
+   "chg": 7.9,
+   "chg5": -2.25,
+   "chg20": -27.24,
+   "sma20": 522.22,
+   "sma50": 680.34,
+   "sma200": 799.51,
+   "high3m": 945.57,
+   "reg": 509.66,
+   "pre": null,
+   "post": null,
+   "regClose": 509.66,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "WDC": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 292.11,
+   "chg": 7.22,
+   "chg5": -1.57,
+   "chg20": -26.12,
+   "sma20": 297.63,
+   "sma50": 362.34,
+   "sma200": 461.01,
+   "high3m": 482.28,
+   "reg": 292.11,
+   "pre": null,
+   "post": null,
+   "regClose": 292.11,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "005930.KS": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 179100.0,
+   "chg": 4.55,
+   "chg5": -2.18,
+   "chg20": -20.4,
+   "sma20": 195765.0,
+   "sma50": 225786.0,
+   "sma200": 260180.95,
+   "high3m": 285500.0,
+   "reg": 179100.0,
+   "pre": null,
+   "post": null,
+   "regClose": 179100.0,
+   "sess": "reg",
+   "mt": 1795761004,
+   "ok": true
   },
   "000660.KS": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 1110000.0,
+   "chg": 5.41,
+   "chg5": -0.27,
+   "chg20": -21.72,
+   "sma20": 1192550.0,
+   "sma50": 1419480.0,
+   "sma200": 1754357.14,
+   "high3m": 1868000.0,
+   "reg": 1110000.0,
+   "pre": null,
+   "post": null,
+   "regClose": 1110000.0,
+   "sess": "reg",
+   "mt": 1795761019,
+   "ok": true
   },
   "ANET": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 174.73,
+   "chg": 6.55,
+   "chg5": -7.84,
+   "chg20": -5.15,
+   "sma20": 179.67,
+   "sma50": 190.17,
+   "sma200": 183.44,
+   "high3m": 216.74,
+   "reg": 174.73,
+   "pre": null,
+   "post": null,
+   "regClose": 174.73,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "ALAB": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 206.84,
+   "chg": 8.67,
+   "chg5": -2.25,
+   "chg20": -28.78,
+   "sma20": 213.11,
+   "sma50": 279.97,
+   "sma200": 313.25,
+   "high3m": 389.8,
+   "reg": 206.84,
+   "pre": null,
+   "post": null,
+   "regClose": 206.84,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "CRDO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 115.57,
+   "chg": 8.22,
+   "chg5": -1.86,
+   "chg20": -30.08,
+   "sma20": 126.16,
+   "sma50": 163.82,
+   "sma200": 202.22,
+   "high3m": 226.19,
+   "reg": 115.57,
+   "pre": null,
+   "post": null,
+   "regClose": 115.57,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "VRT": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 178.71,
+   "chg": 3.08,
+   "chg5": -3.39,
+   "chg20": -27.33,
+   "sma20": 195.39,
+   "sma50": 218.2,
+   "sma200": 260.57,
+   "high3m": 290.83,
+   "reg": 178.71,
+   "pre": null,
+   "post": null,
+   "regClose": 178.71,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "CIEN": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 256.58,
+   "chg": 5.68,
+   "chg5": -2.3,
+   "chg20": -26.58,
+   "sma20": 267.64,
+   "sma50": 328.58,
+   "sma200": 384.52,
+   "high3m": 449.77,
+   "reg": 256.58,
+   "pre": null,
+   "post": null,
+   "regClose": 256.58,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "COHR": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 223.79,
+   "chg": 14.07,
+   "chg5": 4.12,
+   "chg20": -5.66,
+   "sma20": 208.07,
+   "sma50": 250.3,
+   "sma200": 296.69,
+   "high3m": 338.36,
+   "reg": 223.79,
+   "pre": null,
+   "post": null,
+   "regClose": 223.79,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "VST": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 122.65,
+   "chg": 1.1,
+   "chg5": -1.21,
+   "chg20": -12.98,
+   "sma20": 127.37,
+   "sma50": 139.16,
+   "sma200": 146.21,
+   "high3m": 166.72,
+   "reg": 122.65,
+   "pre": null,
+   "post": null,
+   "regClose": 122.65,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "CEG": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 238.1,
+   "chg": 1.2,
+   "chg5": -5.53,
+   "chg20": -10.01,
+   "sma20": 258.38,
+   "sma50": 264.68,
+   "sma200": 266.12,
+   "high3m": 300.4,
+   "reg": 238.1,
+   "pre": null,
+   "post": null,
+   "regClose": 238.1,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "NRG": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 93.83,
+   "chg": 2.06,
+   "chg5": -0.02,
+   "chg20": -3.8,
+   "sma20": 93.08,
+   "sma50": 97.27,
+   "sma200": 115.47,
+   "high3m": 119.64,
+   "reg": 93.83,
+   "pre": null,
+   "post": null,
+   "regClose": 93.83,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "TLN": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 359.64,
+   "chg": 2.28,
+   "chg5": 1.05,
+   "chg20": 3.09,
+   "sma20": 353.4,
+   "sma50": 343.68,
+   "sma200": 349.32,
+   "high3m": 386.68,
+   "reg": 359.64,
+   "pre": null,
+   "post": null,
+   "regClose": 359.64,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "GEV": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 735.31,
+   "chg": 2.84,
+   "chg5": -2.77,
+   "chg20": -17.18,
+   "sma20": 788.55,
+   "sma50": 880.1,
+   "sma200": 952.51,
+   "high3m": 1029.21,
+   "reg": 735.31,
+   "pre": null,
+   "post": null,
+   "regClose": 735.31,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "PWR": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 580.6,
+   "chg": 2.68,
+   "chg5": -1.16,
+   "chg20": -8.59,
+   "sma20": 589.91,
+   "sma50": 620.77,
+   "sma200": 646.64,
+   "high3m": 719.56,
+   "reg": 580.6,
+   "pre": null,
+   "post": null,
+   "regClose": 580.6,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "FCX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 50.77,
+   "chg": 4.57,
+   "chg5": 3.36,
+   "chg20": -23.24,
+   "sma20": 56.27,
+   "sma50": 64.65,
+   "sma200": 66.12,
+   "high3m": 76.62,
+   "reg": 50.77,
+   "pre": null,
+   "post": null,
+   "regClose": 50.77,
+   "sess": "reg",
+   "mt": 1795802493,
+   "ok": true
   },
   "SCCO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 146.99,
+   "chg": 4.26,
+   "chg5": 3.91,
+   "chg20": -22.58,
+   "sma20": 159.34,
+   "sma50": 182.42,
+   "sma200": 184.26,
+   "high3m": 207.19,
+   "reg": 146.99,
+   "pre": null,
+   "post": null,
+   "regClose": 146.99,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "CPER": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 33.26,
+   "chg": 2.31,
+   "chg5": -1.48,
+   "chg20": -16.28,
+   "sma20": 36.15,
+   "sma50": 38.41,
+   "sma200": 38.78,
+   "high3m": 41.43,
+   "reg": 33.26,
+   "pre": null,
+   "post": null,
+   "regClose": 33.26,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "CCJ": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 63.97,
+   "chg": 3.93,
+   "chg5": 4.15,
+   "chg20": -23.38,
+   "sma20": 67.92,
+   "sma50": 78.58,
+   "sma200": 90.69,
+   "high3m": 101.97,
+   "reg": 63.97,
+   "pre": null,
+   "post": null,
+   "regClose": 63.97,
+   "sess": "reg",
+   "mt": 1795802402,
+   "ok": true
   },
   "URA": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 29.17,
+   "chg": 5.27,
+   "chg5": 1.74,
+   "chg20": -18.34,
+   "sma20": 30.96,
+   "sma50": 35.38,
+   "sma200": 40.77,
+   "high3m": 47.5,
+   "reg": 29.17,
+   "pre": null,
+   "post": null,
+   "regClose": 29.17,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "UEC": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 5.98,
+   "chg": 5.1,
+   "chg5": 3.82,
+   "chg20": -26.63,
+   "sma20": 6.56,
+   "sma50": 7.91,
+   "sma200": 9.88,
+   "high3m": 12.24,
+   "reg": 5.98,
+   "pre": null,
+   "post": null,
+   "regClose": 5.98,
+   "sess": "reg",
+   "mt": 1795802400,
+   "ok": true
   },
   "MSFT": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 492.85,
+   "chg": 0.6,
+   "chg5": -1.09,
+   "chg20": -7.03,
+   "sma20": 515.27,
+   "sma50": 519.45,
+   "sma200": 470.33,
+   "high3m": 555.8,
+   "reg": 492.85,
+   "pre": null,
+   "post": null,
+   "regClose": 492.85,
+   "sess": "reg",
+   "mt": 1795802401,
+   "ok": true
   },
   "GOOGL": {
    "price": 274.96,
@@ -603,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 59335.46,
-   "chg": -0.89,
-   "chg5": -3.06,
-   "chg20": -20.45,
-   "sma20": 64383.02,
-   "sma50": 73778.13,
-   "sma200": 71235.09,
+   "price": 59314.15,
+   "chg": -0.92,
+   "chg5": -3.1,
+   "chg20": -20.47,
+   "sma20": 64381.96,
+   "sma50": 73777.7,
+   "sma200": 71234.98,
    "high3m": 86480.3,
-   "reg": 59335.46,
+   "reg": 59314.15,
    "pre": null,
    "post": null,
-   "regClose": 59335.46,
+   "regClose": 59314.15,
    "sess": "reg",
-   "mt": 1795921336,
+   "mt": 1795921898,
    "ok": true
   },
   "USO": {
@@ -852,6 +1255,22 @@
     "geo": false
    },
    {
+    "title": "CoreWeave's revenue surges 168% but net losses widen amid heavy debt and rising demand for AI cloud services. - Pluang",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkQtSVhZV2QxZDhyNHM5UEpVcTR5RUg4SkdYcUtQT2J1S2VhODJaSHN5X0pxX2JhUjQ0SzRKM29CcVVrdDNkWDNnMzZBdS0zeUJsMUI1QVV6Ukg3X05iVl9UVnZoekRXT21UY1ZmZVpyRDJ3eTNPX0daS3hqSW5zbw?oc=5",
+    "pub": "Sat, 28 Nov 2026 18:17:48 GMT",
+    "src": "Pluang",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave ends November worth $24.6 billion, about half its $46.9 billion debt - Techi",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWtxaWMzOE1qb3NCWmFjYmZSeDczZlRRaUhFb0hBRDFfOEJ4alNqV2gwVURtbWJFZEo1OU1GOFdhc19PZVY5eDJjSU1mMzJmSTJNN0YweFo2SmNnMFhuNkpCWU5YME5iZFFyQ2pKbFBudHBCLVZqcXZ6TTVvUW1XRTZZNFV5Zw?oc=5",
+    "pub": "Sat, 28 Nov 2026 17:41:20 GMT",
+    "src": "Techi",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity? - The Motley Fool",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTUzVzZCN1V6UDVnU3ZfX1IxMUEyaExad1dUY3ZVaFVaa0JhU1kxaUpqSHRFdjFTX0JCb3ltaGtjbHBJUWpPTkFXNzk0OU1mZkdIVTJzcFdZeElrVm9NLTR4RmVXSUlzNW1YbTV3UGd1Y1NhaW5KQjhjSllwczhUcXo2NE9hQzU3NUZIYUV1bUVVQkNTWUNVYkN4RVAxVlJjc2VLN1FzaHIwSHJ6Nk84RHZEYlFrQ3gzVTVRWkxB?oc=5",
     "pub": "Sat, 28 Nov 2026 17:30:02 GMT",
@@ -874,25 +1293,17 @@
     "src": "Pluang",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "BDC Weekly Review: JPMorgan Is Worried About Defaults - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjg2eWNvWG5OWlFsZ184TkNVOXkzWFlUSUJnQ04wSFIxN2YyMmlhalBLeWhLYlNleW00cHl3RzlvYzVOdlUtMFJDZWptVWlvOHB0bmctbDVhalJNTFp6MnRqdmJvMWFYMHhyUWxvSUg2U1VfUkhKUmd1T2JXQWZlOU9xaGhORUY3UFJrajJBZHY1NUpS?oc=5",
-    "pub": "Sat, 28 Nov 2026 13:26:20 GMT",
-    "src": "Seeking Alpha",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Norton Rose Fulbright advises Truleum Venture Partners on launch of tokenized private credit fund - Norton Rose Fulbright",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT0Zfbk5GN2tqMC1iMmNJOE1jZmhRSXNsLWxCQUx2SEhwMEs0ZkZXanFJbV9CS1NiTS10aTN3a3VaNmtEa0s3SlN1dmlweVFRTEFjZFBTNDRtZFJPclhYQk5qMXktRTEyWkUwTGZkLUI2NkM4ZFpMUnRhbnZXYUoxYjE5NS11aktGajh0SmtOQWtVbG11c1VMWldhN09RMmNSaXJEYjNEaDVOSmFaVFlLQ1ctRVd6eDBSLUVGWmxGYVR1SGxfcFRjTzhUVHB3WHFiUFpwOXBlSlVNMnp5cUpCUi1aajdPYVNtWG0weHpwU1duaEdpekRB?oc=5",
-    "pub": "Fri, 27 Nov 2026 23:08:38 GMT",
-    "src": "Norton Rose Fulbright",
-    "trig": false,
-    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "HSBC's Three Peaks: The Case for Rummaging Through the AI Wreckage - The Dark Side Of The Boom",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ1NZbEhFVkQ3VlFTbXVxcG95c0xXS2M1czNIYTVVczNVaGp1TWlub2dlMUNZcDJfQkRKZ1dKbGNTeFVnVDd0ZGxXS3E2YUxxcFBlX3c0cU9YM04xYzVUTlI4N285eFZWSXJXU1Bzd05SRm9LNkdqMGVNbTJqNEMwMzNRbXJZZlRVTzM4bA?oc=5",
+    "pub": "Sun, 29 Nov 2026 02:30:53 GMT",
+    "src": "The Dark Side Of The Boom",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion - Forbes",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmZyRHN4OGd2MXRVQnh6cVFwOFdaTzU0aG5PdXhzY1k3bVJQT0NGbTVQYkhJb08zUW5IRXgtSnhSUTBGdVFJYkM3ZEdxcnUzNlRDZ2N5SkR6b3BMT0dZLVA5am4xMjFOUmVaYlhvbjIxSFlxZkNFVlkwQTZCcTdFek1JcFBVd0hVTWx3OUlpc28wd2Zac2x6OC0xNi01TmFQdEJLbHpwZzlIX2g3aGVpZWlTNU41YjExWlZyaERrc2FWQ2RhVWJyTUx1bEFYQWJiTDdUTU1OYk1ndEQxRVE?oc=5",
@@ -910,35 +1321,27 @@
     "geo": false
    },
    {
+    "title": "OpenAI Countersues Apple in Trade Secret Dispute - Barron's",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Xa1djQThQanFGdjZOcDZmbW9YTzRsNjlQRU5hMjlBWUJwWWxqTURNWm91bXlUcWhoMHV6STZhWUhaOERGN2tWLWE0dV8zc05TcGhXcHFiZnZrODNUQ0ZrMjFUZ0YySzVwT0tjMHpUbw?oc=5",
+    "pub": "Sat, 28 Nov 2026 21:20:00 GMT",
+    "src": "Barron's",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "OpenAI Countersues Apple Over Supplier Threats & Secrets - theoptimist.news",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWM5SmJNbFJ4X19ZX3BJSEpDbmdnM2Vickc2ekl4WEl3YTFfbmtXcUkxY21XMFRRZ3BmMW5zVEZrVE5fZkZIYldhTTlKMjdxNFM2cGZzWXh2RGR6MGRKSk1SelQ2V3RJcnNHS3R3VVB0bUpZOU1uenNSN1ByUmhOTw?oc=5",
+    "pub": "Sat, 28 Nov 2026 21:03:36 GMT",
+    "src": "theoptimist.news",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
     "pub": "Sat, 28 Nov 2026 20:45:00 GMT",
     "src": "TechCrunch",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX Is Already Thinking About The Next Generation Of Starship - Jalopnik",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kZTlCQzFZZWp6bC1OcG9abmJxdlRCeENWVVJXakloc2pPbGs5V1RacG45SXJEUjMtZlhUeWpxVDRWbjNNWElXcWMzOXpxWldla2pjS0wzYTNYYmhrYUZBeVhvU0ZpemtiWWZzOWliSWtUSnhfWHdEQWJTWXQ?oc=5",
-    "pub": "Sat, 28 Nov 2026 20:05:00 GMT",
-    "src": "Jalopnik",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "DePIN vs Big Tech: Where Compute and Storage Costs Really Differ - Cryptonews.net",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wUWx0ZldvbWM2ajU0SF9SbUJBVVBrNEcybFlDU2tFZ053blBhQTJzWEJBRUFJcnJSZmV0aWZkUUR2d0ZKOGI2b2t2VklvWDVNSUZISW1R?oc=5",
-    "pub": "Sat, 28 Nov 2026 19:31:53 GMT",
-    "src": "Cryptonews.net",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OpenAI files lawsuit against Apple - A News",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ2FtM3hGaWVRdEpZd0N6ZVFzb0NoVTJQbS1aYkVOWERxaGRGZ3ExX21idzNOVV9hT3ZsdHBLQnJHbm1EelhYai1sTS1iZTA4WV8xT21IdHE0NEJuQ0NtVjNjdXRQcEhydV84N2lpM2o4OUpITXpsb1pOaUVrR0J6WQ?oc=5",
-    "pub": "Sat, 28 Nov 2026 19:28:44 GMT",
-    "src": "A News",
-    "trig": true,
     "geo": false
    }
   ],
@@ -984,10 +1387,10 @@
     "geo": true
    },
    {
-    "title": "Forced liquidations in Nvidia unwind pressure p... - Pluang",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUXM2R0VRakpURW9KYjZRQWNUR0tXNjZvZFNwMDVCVE5JdHN2Uzgzc1N5Z01mOEN6V3ZpeHV4RW1CUTlwSkp3MTB0bmR2N010TmpWT1EyRkVwSFpIN2I1UVBLX0YyQnBWRlctVVlDT1lLU29LZzZPSDhpZm9XdHprS3NYMnM2QnVoYXdzWUhiYVBQMENOT0xKbHJwQU1LMWVOV2pN?oc=5",
-    "pub": "Sat, 28 Nov 2026 15:45:25 GMT",
-    "src": "Pluang",
+    "title": "Myanmar Military Air Strikes Kill Dozens Across Three Regions - Dosya Haber",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWZVVVB4UlptdS1hek10b0xXSXZ3QUFWNUlTbWNJR2ZwamhnTXU0VWFYUWs5YzY5TjU1TXJmbl9leHFwSmZ4UHRzZmNkbGNYcnNSSDVRT3NUTWpFcDlkU3ZmbFFPcElKdlMyaVdwWHp2TVJLckd1N05FVU5CQ09lNk5MbUlIVE1KdzNoUkROVGRlOG9WX25ZeXNNTUY1Mm5OTWJhSGVpWQ?oc=5",
+    "pub": "Sat, 28 Nov 2026 17:15:54 GMT",
+    "src": "Dosya Haber",
     "trig": false,
     "geo": false
    }
@@ -1026,19 +1429,19 @@
     "geo": false
    },
    {
-    "title": "Antofagasta (LSE:ANTO) Could Be 28% Undervalued As Guidance Holds Firm - Simply Wall St",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeF9mR0NjaWM3QmxvamZEMnVSYk50S3V4RUE5ekk2cUY4LUt4REdyTkVrQVVIWmJXcS1abUJ2R0pUSHRYVXI5amFjM0xIeXNqUm5oOG5tek1TRWlqVXh6a0FDVVNyRHBjYnRYTWY4ckM3X1lQbGJsWjQtckk3X1g1UnlYMnBxMEFmdkpWS0lSdm9JbndUYVk4cDh2VWVoVVhEazAwRTltcElrelZqVFN0QnljRjB6cVU5VU9JdTZCb3JGUlYtcVJSeHVyN3Iwcm9V0gHWAUFVX3lxTE5VV1I1NElsWDNfRFRmb3JrajNzYzhDYjJ0YmN2Mnc2YmNpZmFNMHI4bXVaSXZ4a1NQQWpPYnFjYmF6RmlnRWl4UUQxNXVoVFlDbzVjTVp6NjAtWWx6dU5uWXl2Tml5VGhFclYxNTMxR0l2VGR6X3FzMkE1eEpPY05WS29lNEx3WjF2cWdEUWtMWlI0WUs5OFFiMWZpTnlSRloxM0R3RUlQR2ZwY1JDTFRtR2ppM0NONl8tR0ZrVDdEaGFDc3d1MmI1UjEtQVpMeVNXaGl6WlE?oc=5",
-    "pub": "Sat, 28 Nov 2026 07:11:18 GMT",
-    "src": "Simply Wall St",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "SMM: Global Copper and Aluminum Industry Chain Supply-Demand Pattern and Price Outlook [Motor Annual Conference] - Shanghai Metals Market",
     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZFB0cE4zSmQ4bVFzaENTTWlIbW9NX2dCOG9hMGUtdDB0MzZNcW0xSjVOZ3pUQjV6VUJ2d3ktNDZCMTVhMlVwdENUeXBxYmE3MnY4ZWloMkxzeHJBVU1OQ3FwX0FYRVZfbVpWbm5CQ3pfNmJfR05EbFdIdVgwYkliTWt5bmJjZmV6WTZIRHhOQUJGLTJEUm1KWDNoT1FvNHBETXZ0RnZ6ODREWExUVGYwMGhOWUNiZThnOWllUFlwaGdQMGxfMjZQSGlNSUE1WUhiM0ZBOHFMWm42V2w1b0M1eWpuTU5tXy1Bd2pkeC1hd1BUbE9QWG5BQ3AtT0JYT0dPNlN6RUF4MU5QeEZDY1ByN253?oc=5",
     "pub": "Sat, 28 Nov 2026 07:01:00 GMT",
     "src": "Shanghai Metals Market",
     "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Codelco Copper Output Falls as Accounting Scandal and Asset Write-Downs Deepen Crisis - Latin Times",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0ZQMzRER1l2OTdnUXFvcmVNekNsZ2Z4VzJHSzItNVRKeHhQdmg5N2IyMlhlVTJ6SU5QNXZwa2NVV1FrQmpaVFQ0N0Jlb1JuLWdTWEdxVERSVG8yQ2p4bnpicUo3dkJMRFBTbkVfaDdQR2VpeHZwa0U3MDVvMlBwQTNJc0xxd2x1?oc=5",
+    "pub": "Sat, 28 Nov 2026 05:08:48 GMT",
+    "src": "Latin Times",
+    "trig": true,
     "geo": false
    }
   ]
@@ -1333,7 +1736,7 @@
    77434.75,
    75747.58,
    64128.05,
-   59359.14
+   59319.4
   ],
   "vixts": [
    0.83,
@@ -2401,29 +2804,16 @@
   28
  ],
  "feed": {
-  "fail": 31,
-  "failed": [
-   "NVDA",
-   "AVGO",
-   "AMD",
-   "TSM",
-   "ASML",
-   "MRVL",
-   "MU",
-   "SNDK",
-   "STX",
-   "WDC",
-   "005930.KS",
-   "000660.KS"
-  ],
+  "fail": 0,
+  "failed": [],
   "core_dead": []
  },
  "breadth": {
-  "pct50": 0,
-  "n": 4
+  "pct50": 3,
+  "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-11-29T03:02:40+00:00",
+  "checked": "2026-11-29T03:12:01+00:00",
   "openai": {
    "found": false
   },

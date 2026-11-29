@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:12:15+00:00",
+ "updated": "2026-11-29T21:22:21+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 59935.12,
-   "chg": 1.03,
-   "chg5": 0.31,
-   "chg20": -20.32,
-   "sma20": 63617.92,
-   "sma50": 73318.31,
-   "sma200": 71173.94,
+   "price": 59796.6,
+   "chg": 0.8,
+   "chg5": 0.08,
+   "chg20": -20.51,
+   "sma20": 63610.99,
+   "sma50": 73315.54,
+   "sma200": 71173.19,
    "high3m": 86480.3,
-   "reg": 59935.12,
+   "reg": 59796.6,
    "pre": null,
    "post": null,
-   "regClose": 59935.12,
+   "regClose": 59796.6,
    "sess": "reg",
-   "mt": 1795986702,
+   "mt": 1795987308,
    "ok": true
   },
   "USO": {
@@ -1053,7 +1053,7 @@
    "post": null,
    "regClose": 159.46,
    "sess": "reg",
-   "mt": 1795986691,
+   "mt": 1795987291,
    "ok": true
   },
   "KRW=X": {
@@ -1297,22 +1297,6 @@
   ],
   "fundamental": [
    {
-    "title": "Nebius, CoreWeave Sit Below Nasdaq-100’s $27.5B Cut Line - FourWeekMBA",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWh1a3QtdUxTUDQwZ2tDOG1OWjNSQkprZHRmUzFHb296N2pDZjkxaEUzM1JhbkpMR0M2ZkVWMkxpajNTamJWOTlYUVJFRjktU1hVa0dpdWFiQTN3ejZQc2pyaFhIR2RVelQ4VkNrcjFmQ0dRdGdCc3IxdlJjUk1YNHJpWmNYelBf?oc=5",
-    "pub": "Sun, 29 Nov 2026 20:56:51 GMT",
-    "src": "FourWeekMBA",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
-    "pub": "Sun, 29 Nov 2026 19:57:26 GMT",
-    "src": "Mashable",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Launch Report: SpaceX Launch Northrop Grumman Cygnus to ISS - TalkOfTitusville.com",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMTFidlVsSXhDNGtDcno3a01NWFVtMUhheURVdnZDaFVlWTFoTmUtYW56a3ZhZU8tMHZBYUxBUi1HREV0dVJuc0FubDEwRXN3QnRMdGE4OFNXWktZa24wVlQzd0MxNEFFeGVNZlN1SXpCTE1KYUFzN2plaWNlMXIwZnFjc0t1M2ctUS1lZUJkcEh2VUdBdUpBN2VMQXdMLVBE?oc=5",
     "pub": "Sun, 29 Nov 2026 19:18:16 GMT",
@@ -1343,14 +1327,30 @@
     "src": "Yahoo",
     "trig": true,
     "geo": false
+   },
+   {
+    "title": "US export limits on Nvidia chips challenge Chinese AI developers - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0I1Z0tiMEJJdUxqQ0ZCY2hSR2YxRkZYUU9wem81dVJkcGpIcWwzd0xDbzJUMVppTGFEWVRwazNFMFlBSzdoUWRHaUdjSFcxMzNRVzhqTjZXMkRoZkw0TWRWY19mbUhGOG1YcEZFOEI0aV94T08yUDZ0NmdMbVZrejNKV01KOWpMQlVBNHFSSzNhcjNUWHpn?oc=5",
+    "pub": "Sun, 29 Nov 2026 17:34:04 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Watch the launch and landing of NASA's SpaceX NG-25 cargo mission - Florida Today",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOGNfSkdTWlBjWFhVOTZkbmQ4VWtySG5oRmJxOXZaZF9pd0Z4OXpzWmxZM2J1UWQyUzV3ZktQM3pKZERLQ0l6SGhpSDNzcV94NDRtblppbVpYMlRVTGo2YnJOcHhRQkJEN3BtaUdDd044TlBHYk1RdmxWRWRvand2d25SWG1VcE9GNXJILVFnbHd4bndZSEJvUnRGaUl5YVNOVGcxQ1l6ODJvb1Y5dWtpelkyS1drS2w2S3AxSnB1YTkyVDA?oc=5",
+    "pub": "Sun, 29 Nov 2026 17:30:19 GMT",
+    "src": "Florida Today",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "US jobs report, Fed rate outlook and Nvidia hearing to test Wall Street after volatile week | Hindustan Times - Hindustan Times",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUkZzUGVxLVNNYUdDZk9kRExzUWh2Q0JrNFNoQUlwSy1TQTVrdi1yVDd1S0ZHRUNSSlVEYmU0cUVkNUo2UWRmcXhuUENjeTZvamtpY1JUVkZkaE5nbkVDN1ozRHdaQ2FlTkxROHhzMmZwWmZkZUpBbml3WlFwWGRZdHRmcV94Y0NtOE5XLVVjeURQWEotUHlSTnpXaXJ2S0ZUOWl3STRyeTA5UWM4SHZPUnhDMHFhbG5pQ0V0b1VHam5zMGQ2NjNMRVJYMlpXMFJITzVzeHdhVkRiMjkyQ2dsV2lraUlWcndqUzMtYUZ1RWdXVVnSAfgBQVVfeXFMTmtQSDktaDB6ZTN0ZV9tU21LSDFOV2RtMEd2M0piZGFQN1FfWTRsVkVYVkxSUXVCMGdzLXNFSmsxeXBKYkk0N2lrZGVnQWw2X2FzeHBPQWZjLV81dkd0S3VQb2w0bEFjNkpNaVJhcUdpWmFrVDFOdnh5TkFibmp2NFlGVnd4dmFTWTgtWWNpZzE2LWljdnM3M0ZLajJjR0IzVF8wTWxYeEJFeVlqNVJrcE9tSnpKZDM2R293ekdRNVBDak9SRHRqTHFDQ1pCTlpLd1N2YW5VTHpvdGliMlVNNzF3aWw5UWFOcm53T3FCLXJ3LUZfeGthZ1o?oc=5",
-    "pub": "Sun, 29 Nov 2026 19:05:14 GMT",
-    "src": "Hindustan Times",
+    "title": "Myanmar Military Airstrikes Kill 49 in Rakhine and Kayah, Residents Say: 9 outlets compared - NewsCord",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdHJEeTNubUpWWjFTb2M1WlZnbW5CUVktd3pXLUdwc1I2YWY1ZjN4MFJTc2VaSkJid1FMTlJvR1hwNEVNNE9VQmRqb0FlX3NFcFNhNFdKTFMyMlJoZHVFd3BzYlpZNW9UQWZWTzdIcVR1UFhRRTlEVlBoN01uckVqckhQZGNjUUxITUh6OGdxcks5U2d6VkFkMF9XeFlDQUNGemU3ZExJUG5jWlA1LXBRZF9qRVF0ZW9WVXVzNi10aHhSSkJKdHZ0empEUWZZRGd2c283bTljWm42dXh0?oc=5",
+    "pub": "Sun, 29 Nov 2026 18:37:50 GMT",
+    "src": "NewsCord",
     "trig": false,
     "geo": false
    },
@@ -1387,31 +1387,15 @@
     "geo": false
    },
    {
-    "title": "DOJ arrests soldier who made $400,000 betting on Maduro's removal - ABC News - Breaking News, Latest News and Videos",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTk1fM2t3N3M2NmpDZmtRejI3RDBmcThDenVjOVRDUGkwa0pRUkVTclB2SnZlYnZoME0xTzl0R1RHZTdKRWNWNHBRdWx0UzFSU0RSeEFuUnlfUnRDQzdQQ0I3ZGFfLUhkTmpTU1NjdXIwbkV5Q01wWHF5WEptTGcxMm1WZVNsUDZaSExuZGt0aWV0b0U0RkZDcVdPUlV2QdIBowFBVV95cUxNLTRlOV9KZDBhY0xsLXJCdm1tMFRfY3VFamhWSUdRbjlNTGpaTUJWZFI4WS03NUh4VE1TY2F2dkUtV2FiS2RTXzdkczM1amcxSGFHSk9JQnF3V3doR05IRkEtX2ZyN20wbC1oQi1uYmYtRFFfcUNxVGxmdWJyR3FiR3VKaG8wQllIYVRlbUNGTURfQlZQZEdSdl9QYjkxa1pGM2Vj?oc=5",
-    "pub": "Sun, 29 Nov 2026 16:11:22 GMT",
-    "src": "ABC News - Breaking News, Latest News and Videos",
+    "title": "How the Fed Sets Rates: EFFR, IORB, ON RRP and SOFR - MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWV8zYXM2TE1EMzRlUk5DNkZfekFPbU5BdGoyUnhFZWRQUy1rYzk4NDFyQV85Si1uYzFtekxFX3lObDh5RVpfT3Z5STZ0ZGZmWU5ma0JFMmM2aFVMOTczY1RRcTdKM1JqOEdtRG5VTTN5UlpCTmp2d2pYUWxqWTBqaVNFTFVCMU5hTUhEM2g5bjRrTGc?oc=5",
+    "pub": "Sun, 29 Nov 2026 15:48:29 GMT",
+    "src": "MLQ.ai",
     "trig": false,
     "geo": false
    }
   ],
   "flow": [
-   {
-    "title": "JP Morgan Cuts 2027 Copper Forecast Sharply - Wisevoter",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKb3I3V2xBYnJDSDhJTFF4eVgzSThSUDdPQzV6cC13SnhfWUsxa3p2dFd6NXdMTnNrelZpTnhOYmNIbFhFdlllUm5GdDhnaVJIM3hZYUNFN1FjMDQxWkxPNjdnSjB5X0JUZkJKS3Y3SDBCOUpJOEZUNVI2eW9ZeVU?oc=5",
-    "pub": "Sun, 29 Nov 2026 15:33:07 GMT",
-    "src": "Wisevoter",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Kantra Copper (ASX:KAN) Shares Look Reasonable On A 78% One Year Run - Simply Wall St",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeXVOUTFKTWhZTy1aZ0pTcEJCOFF6WGlIU2dLZlZId2pvbVJRSmVFRzZ4bWJobjZTODZnYVFEeF9KZmw0RGRaUHRUdEZoalBOQThZWWVySFFkX1JaZ19QcFBXZmZhOVV3QVV1S0llc3h2OHVqdnRNTlRYMFJYc0xYYmI4QTdaRkt3dmJ1RXlKbzE1OEhEelV0ZnpseUlVNzM4RXRlRjFhdndacjlEN24zdl9SbjZoRWx4b1Q4QUluVk9kLWJGNjhEWmxmbUM1VDNVZHfSAdcBQVVfeXFMTm1KcGpwdmxycXpWZGNwaWxneHZXZ2RPdWFCcWpuTnFacDhja2g5aEF2R1EtSXZkV0oxMVpneFNjNWtaZnJxYzV6R2tucTZNbUZmSzJoLWNlazlBWmtKYTJ6a3hiMk1qdW9JVHNBSHBNRmJKZTFVOWJpeEtpX2g4djJ2QXU1TVVYRFpVdFNGZEpHSU9Jc2hET09pS0RiUEFtdzFmSUVycHN4WW44em5ZNGxHU3J5SEZJZktJd1BCN2VVb0RRTVpnTXdLR0M4RnRlQTlzcmxUSDg?oc=5",
-    "pub": "Sun, 29 Nov 2026 15:12:29 GMT",
-    "src": "Simply Wall St",
-    "trig": false,
-    "geo": false
-   },
    {
     "title": "Deutsche Bank Expects Brent Crude to Fall as Global Oil Supply Surplus Returns in 2027 - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZk1WTmlHR0h6VG1XTzYzRUFrTjZiZGt2WnNWWDA3NndtbUEtWU53d0o5Ml8zVllUSlptOVdJQ0ZPaHNnZFBWUzVJZnpoUVlwc1Q5MHY0X191ak5NdXJqVHhiWXh6cl9hOU5FQ2Nya194LXpJbGx0ZDUyNjVUU055eVpOYWpjLXhxNEw5TDRvbkFGTlg5?oc=5",
@@ -1437,10 +1421,26 @@
     "geo": false
    },
    {
+    "title": "Why gold prices are plunging amid the Iran war, despite being a supposedly safe asset - ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWtMTnVJTkNTczRrcS1UbEJXamtuaUZfTTR4c1hxUnMyNHBITXgxZkJQd0p3MURWUDNQMEU1TVNuM3BKS0VIamNtejRFMmhXMTlvZzhIYU9vLUVtTnNVNUZaeERKVlREN1FKX1dtSGJRWGRQYXhrLXJhR2g5MGt0Q2JPTFkyb0ZPQmtaeGhVTEE1MVg0eDJIQVE5UTQtcTZlcTNJ0gGoAUFVX3lxTE82UTlMeHVybWpIMy0tM2dHNFJXNklZTTR0cjlaSTUyZmNMTTgzNDVRTG5nVTQwbXhxZEI4TUhwRFBaOHk5LUM4cF9IZ05hUFV2TTFWeWphbEcxUzRsRGhJRllxSFg2VUg3TE9HU1Bja2dmUDBmY0pvZTRwY3dtZUg5b0V4M3NwaGlMbV9jbm9EZllBN2w2VlhsTGZ6UGIzRkF1RUczd0VVag?oc=5",
+    "pub": "Sun, 29 Nov 2026 10:36:21 GMT",
+    "src": "ABC News - Breaking News, Latest News and Videos",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Gold price prediction: Another crash ahead? What investors should expect ahead of US Fed meeting | Experts' views - Livemint",
     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUGF3WDh1dXZ5ck0xX2lXYnR1ZVNRR1dMOXhGTnR1eHZHRXJxejJSOC1sVmJOdm1VeDQzUHhGTXp3T1drUmlqbXlYNzEyOERIWXFSMkdLR0JBSmVTLW9mYmxoU2lOYzEzVWNKMlI5NUpjeTliZEZyc2pUemY0TXhhdWxpcnFNRHNoUkYtRG5vS2FyZ1BNdnFkMFJObWRXR0I1ZUtmbmNvQl9WQXpjaE55NHBOc0NFbm5WRjk5c0EyTzVfRWpfeHZKUDJ5SkJxdWFINXFZTHNES2NsR213VElRMzVlUHhZNVdONllJb1BTSGVyWVh1WEhDZkM5aVZOYjdES2fSAYcCQVVfeXFMTnpDZFpFcER1cklwcF96QXQ1Tm1LYzRBZ3hlOG5KV2cwaDEyWG15R1FCSzNqMG1QMjA4LW5TanRKM1JURnNORkY5V3cyNVR4NDlOenJDb2JxcmZ2UUxYQnRVV2g3YUFiYXlmOGZyZ1lGTmFxY2t1cXB3UW8yUkI4UktyUDgtajFiYUxJYzhLYURvb1RaWU1GZFNTeE9MZ3ZPYzZ6VDBSMXpkR0daV3N6bWR2RXNtaVpUOWRpa1pJb250Q0luZlA4MVFuVnJpMEx3SVd5T3c2enlxczZHME9oSnJjNWttbF9uSGx4cjNHN015Q1ZHRHNBejYwWEFvU0NPSkNtSDFUVTg?oc=5",
     "pub": "Sun, 29 Nov 2026 07:31:19 GMT",
     "src": "Livemint",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Bitcoin Eyes Upside Breakout Ahead of US July Nonfarm Payrolls? - TradingKey",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0lUdjM3ZVFjOHY3QVdZUUZLTTRmMGZlS3NZcUpzYURLcUJ6MWJINlVCNHQtNi1xVXBLc2VSNEV0RHFwTEItNTZjd29hOUd1Wm9xR3hSclUyS3Z2c2c5NFFxOEZtRW94MlVNekRRZ3VHakVBS1A4VnhoZFpQcjQzRHBoMk5tMVRFYXVZdWJfUnRPbm9RNmRtRmpSTUxwemJDS21IVkpkQzc0dnFOM19Pb2NqcFZCQQ?oc=5",
+    "pub": "Sat, 28 Nov 2026 21:54:18 GMT",
+    "src": "TradingKey",
     "trig": false,
     "geo": false
    }
@@ -1736,7 +1736,7 @@
    78248.45,
    74584.65,
    65305.06,
-   59911.97
+   59750.39
   ],
   "vixts": [
    0.83,
@@ -2813,7 +2813,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-11-29T21:12:01+00:00",
+  "checked": "2026-11-29T21:22:07+00:00",
   "openai": {
    "found": false
   },

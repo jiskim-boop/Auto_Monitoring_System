@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:22:14+00:00",
+ "updated": "2026-11-29T09:32:40+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -122,21 +122,8 @@
    "ok": true
   },
   "SNDK": {
-   "price": 85.36,
-   "chg": -12.02,
-   "chg5": -27.16,
-   "chg20": -45.84,
-   "sma20": 126.56,
-   "sma50": 170.69,
-   "sma200": 191.53,
-   "high3m": 235.88,
-   "reg": 85.36,
-   "pre": null,
-   "post": null,
-   "regClose": 94.39,
-   "sess": "reg",
-   "mt": 1795802400,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 500: INKApi Error"
   },
   "STX": {
    "price": 509.66,
@@ -1006,20 +993,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 58755.64,
-   "chg": -0.95,
-   "chg5": -1.66,
-   "chg20": -21.89,
-   "sma20": 63558.94,
-   "sma50": 73294.72,
-   "sma200": 71167.56,
+   "price": 58646.49,
+   "chg": -1.14,
+   "chg5": -1.84,
+   "chg20": -22.04,
+   "sma20": 63553.49,
+   "sma50": 73292.53,
+   "sma200": 71166.97,
    "high3m": 86480.3,
-   "reg": 58755.64,
+   "reg": 58646.49,
    "pre": null,
    "post": null,
-   "regClose": 58755.64,
+   "regClose": 58646.49,
    "sess": "reg",
-   "mt": 1795944095,
+   "mt": 1795944726,
    "ok": true
   },
   "USO": {
@@ -1297,6 +1284,14 @@
   ],
   "fundamental": [
    {
+    "title": "Subsidy Surge May Force Centre to Cut Capex, NIPFP Warns - Industry Odisha",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa1kwWHN1Z1NRaVFRNFYzcVlDTGJ0a2dhbU5hc2xTcm9lT29LZ1V3RHZuWkxOSlU4WWFYN21fQUljR09acU9aZzc1a3RyYmw5NTRnZzVHaWV0MlZDSTEzSjhBMHJhMzhoNGcwdzFVMDN4WmI4ZnQ4aFJxQzJEVWR6NVg4ZjhZVWlYOWkzZ0hpLWpfeGM1VHJxQ0M0VQ?oc=5",
+    "pub": "Sun, 29 Nov 2026 07:57:33 GMT",
+    "src": "Industry Odisha",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "OpenAI Apple lawsuit — AI Hardware Rivalry Sparks Legal Battle - The Korea Daily",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyOHVPU1RyNDJmYl9zMks5aDlBSHNETnJPVVFTWUhvNmNKTllsNlV6V0lFUzQ0YWlFeWRFQ3FUX2hkdDBKTXlIZkxKLXo0dzhqbFAxV2tjUWtWN0ZWSlh4cC1JY0xhWUZnbmVN?oc=5",
     "pub": "Sun, 29 Nov 2026 07:12:15 GMT",
@@ -1313,26 +1308,18 @@
     "geo": false
    },
    {
-    "title": "Apple, OpenAI Countersue Over Trade Secrets and Supplier Interference - 조선일보",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT2tjd3VvdlNiRTc1XzVGTWx3QzI4Z3c5ZkNuamJlYmJEZnZmUUk4Q2RtTS03ZVJEWEh1clRNVzNvSFJWUS1kUlVfX3RnQXVaZy0tSURiY2ZGLXptR2hTUUZCenAzQnFrc0ZPUXZHQVVTckVMalFjVWplajNSaDROYVdJa0RUamxl?oc=5",
-    "pub": "Sun, 29 Nov 2026 06:10:14 GMT",
-    "src": "조선일보",
+    "title": "SpaceX set to launch final ISS cargo mission of 2026 on November 29; here’s where to watch live - Starlust.org",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0ItbWZtUXBuMTBfSklpeFlySVFJWld2dHdrQ3ZZdFljMV9UMzN3aHhMNWVpSWFEWmktWkRQYTFVZnRCY1FpWHFxWHhtaVJ3cGVsX2J2UU1aVWtUZ2diekFnOHF5N1lkbkt0dW9UdnQ3ekY3MGNtc2FpRWtVUnNNVDcweVlZZEI5U1I3NGF2OG12b1hncmZfQWdPTUgtRy0xMVRCeGNGWXoxYzc2SDdzVWZBVlEyUQ?oc=5",
+    "pub": "Sun, 29 Nov 2026 03:41:54 GMT",
+    "src": "Starlust.org",
     "trig": false,
     "geo": false
    },
    {
-    "title": "OpenAI Fires Back with Apple Trade-Secret Lawsuit - Digital Pakistan",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTWVsWWVtZ3Y4Q0pXeHFxTTkzVVZSQUNTd1JsTjlDSkpyNFNhclI1d2M1MXo1enByckl1NzlyZDRLejU2ZnNoSGF0ODk1eWpOLWFtZU1GWjRVOHZsNmFXRHVfOEVRSERnV2ltTGZ3WVF5NmhuTTRqNkUxUU9qeEVBUTA1cw?oc=5",
-    "pub": "Sun, 29 Nov 2026 06:00:08 GMT",
-    "src": "Digital Pakistan",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "AMD vs Nvidia Racks: Helios vs NVL72, 72 GPUs Each - shattered.io",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYk80NGw5eXJ0Z3A5TWhxTS03NV9SZXpRTzQxZUtRYWtNSGNMQXVwQnhHdmQ5TG9CMV82MXQzeEcwVzFMVTdNcGZTYkU3eWF0ZkNiYm1YdkRkRkhpMERNTXFyTS1FSmpjWHlRWVA0amQxUnNiNnMxZEdCeWVUM0Q3eXR6MDktTHpfSmVrb2U2dw?oc=5",
-    "pub": "Sun, 29 Nov 2026 02:50:09 GMT",
-    "src": "shattered.io",
+    "title": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmZyRHN4OGd2MXRVQnh6cVFwOFdaTzU0aG5PdXhzY1k3bVJQT0NGbTVQYkhJb08zUW5IRXgtSnhSUTBGdVFJYkM3ZEdxcnUzNlRDZ2N5SkR6b3BMT0dZLVA5am4xMjFOUmVaYlhvbjIxSFlxZkNFVlkwQTZCcTdFek1JcFBVd0hVTWx3OUlpc28wd2Zac2x6OC0xNi01TmFQdEJLbHpwZzlIX2g3aGVpZWlTNU41YjExWlZyaERrc2FWQ2RhVWJyTUx1bEFYQWJiTDdUTU1OYk1ndEQxRVE?oc=5",
+    "pub": "Sat, 28 Nov 2026 23:44:20 GMT",
+    "src": "Forbes",
     "trig": false,
     "geo": false
    },
@@ -1405,6 +1392,14 @@
     "geo": false
    },
    {
+    "title": "Why Gasoline Prices Are Falling So Fast - Forbes",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSjladHZOTUN0UGxkUG4zdEJ6ZWo3TktXamFpQUYwclhJcGhIRTBIN0E2XzRfV3lWbDJmWEg0M0tuRklKV0FoT2JFalRXZ3Q2WkdES0N3d1B4eThTbUZpRmxPY0dEdmZJMVZEMEV6NXJzU0tKLTVmYTM5LVBrbWF5LVBCTnNMNXRXVjdwZ2FySnZQQQ?oc=5",
+    "pub": "Sat, 28 Nov 2026 15:47:20 GMT",
+    "src": "Forbes",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
     "pub": "Sat, 28 Nov 2026 13:50:51 GMT",
@@ -1413,34 +1408,26 @@
     "geo": false
    },
    {
-    "title": "Crude Oil, DXY Outlook: Geopolitical Risks Halt Sell-Offs in the Dollar and Oil - StoneX",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaldmSG51WTJ4ei13UHVMV2YwTkVxV0JDanJ5MkJ0RlBPN083dWp3ODJwdEd3eFZDdDdOMzFiMy1UMkwzbmVoWnIwR3dUZlJIX3M0OTBpM183RW9ySmhwdlpXY1hRc0FBRWNuREdST3Q0MXJtMFpPOWF1WFgxNXZwaGEtOEVXY0d2Wk9kQ19McFoxZGJxdE9uQTNoWHBxc2RHSXNRRmJ1bWZJdTByRUlnaEswTF9FbzVBblk0MWgyZUVidnc?oc=5",
-    "pub": "Sat, 28 Nov 2026 11:56:27 GMT",
-    "src": "StoneX",
-    "trig": true,
-    "geo": false
+    "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+    "pub": "Sat, 28 Nov 2026 12:44:19 GMT",
+    "src": "EnergyNow.com",
+    "trig": false,
+    "geo": true
    },
    {
-    "title": "Copper is flashing an AI warning sign, but China's supply crunch may be telling a different story - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVQwS3FVYk5SUWF5R1kxWFV5MVlKT29aOUtkYnJTRXlQYXVPdDdQZzRmbkpkeXhTZXJ2bWJnc3p6b2E2Vi1qWDhrRXlmbElMY0lHUnZSbDFiMnBpSng1ZklzVnhnNTh4a0I4dXQ1Z0xuY0lJSlBfcGZMT0ZwMldmVWh3VmZ1TlE?oc=5",
-    "pub": "Sat, 28 Nov 2026 10:50:00 GMT",
-    "src": "Business Insider",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Gold price prediction 2027: Should investors buy yellow metal after the recent correction? Experts' views - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNM3NIaHpiRWRNNmxVQi1rWUxoMk9iRnZXRVV6c1ZRRU45djQwZWgzVjlLanNEdDJ2cWYxSWF0NWsyM1ZIdldnX1hfdGNuQ3hTYldIS0hQS0dLNFBCUFROcVhuQmRnSjlyeFdXMG1rXzl6cE5DU0FiLV9HX0tfODRBb3QtTjlRTnVJUEU0aDI5TVNzOC1aMkxIRUdVeUtMcWRrcDhSLVoxeDU3X0hPeVlHbkZvOV9qVENYeVB3WFk1OTBrem9NWjdNNDBpaUV4ODljcThsd0pyMmpiT0Z4VmhOZEg3MFNnSnA4eDZEUTlCc2Iwby11TGxUUzJR0gH_AUFVX3lxTE9ud2dwS1RhS3ZYY2RpRXcxNHJ3cGlxSk9IVklSNXlVNlpYaUtmN3pjbGlhSDh5d2U2cFMwdU1GNk9sbTlGWlpkRXczUUhWSEc0Tm1sVU1sdk40RFR1Ujk1cTY4TkVtNW5sRmxoeGJrUlRDd3puUV9Tdi0yWFJWUnRiQTN4ZE5HODVEUDFEWUZYbkdrXzhNa1JlakVKSzkzRDFXcFZCbERyX29tcDZlTG0yRUtLQ2F3ZkN5RFhfV1RreS1xdlFBQ3JFcHo4dEJxdE5IcV9GdEFMdklIbWNBN0NOb0wweDhfRzJCQzA2RWo2bWVaTXVOOG9YNXdfN1BtRQ?oc=5",
-    "pub": "Sat, 28 Nov 2026 07:30:47 GMT",
-    "src": "Livemint",
+    "title": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5",
+    "pub": "Sat, 28 Nov 2026 12:05:27 GMT",
+    "src": "EnergyNow.com",
     "trig": false,
     "geo": false
    },
    {
-    "title": "SMM: Global Copper and Aluminum Industry Chain Supply-Demand Pattern and Price Outlook [Motor Annual Conference] - Shanghai Metals Market",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZFB0cE4zSmQ4bVFzaENTTWlIbW9NX2dCOG9hMGUtdDB0MzZNcW0xSjVOZ3pUQjV6VUJ2d3ktNDZCMTVhMlVwdENUeXBxYmE3MnY4ZWloMkxzeHJBVU1OQ3FwX0FYRVZfbVpWbm5CQ3pfNmJfR05EbFdIdVgwYkliTWt5bmJjZmV6WTZIRHhOQUJGLTJEUm1KWDNoT1FvNHBETXZ0RnZ6ODREWExUVGYwMGhOWUNiZThnOWllUFlwaGdQMGxfMjZQSGlNSUE1WUhiM0ZBOHFMWm42V2w1b0M1eWpuTU5tXy1Bd2pkeC1hd1BUbE9QWG5BQ3AtT0JYT0dPNlN6RUF4MU5QeEZDY1ByN253?oc=5",
-    "pub": "Sat, 28 Nov 2026 07:01:00 GMT",
-    "src": "Shanghai Metals Market",
+    "title": "North Dakota Crude Output to Rise as Operators Eye High Oil Prices - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXhlR1lCODJSZXp5bl80MUVkaTFjNFpkb3E2U1dzREhnZUdnQmVTOUFxTERNY0hsWUI4U2tDWV9fdURBOUM5Q2xsX1M0eHBzM2s2NHZQZFJLTE00ZWxab1V6VFp1NmhDMmhvV1FuRUxUZkktdzlxSV8wR0ZycEl2T1Z5VzRTM3JkVlFyY3hJV2FHX0p6X2dFTk9iZ3JrUQ?oc=5",
+    "pub": "Sat, 28 Nov 2026 12:02:04 GMT",
+    "src": "EnergyNow.com",
     "trig": false,
     "geo": false
    }
@@ -1736,7 +1723,7 @@
    78248.45,
    74584.65,
    65305.06,
-   58738.11
+   58639.04
   ],
   "vixts": [
    0.83,
@@ -2804,16 +2791,18 @@
   28
  ],
  "feed": {
-  "fail": 0,
-  "failed": [],
+  "fail": 1,
+  "failed": [
+   "SNDK"
+  ],
   "core_dead": []
  },
  "breadth": {
   "pct50": 3,
-  "n": 35
+  "n": 34
  },
  "ipo_watch": {
-  "checked": "2026-11-29T09:21:57+00:00",
+  "checked": "2026-11-29T09:32:25+00:00",
   "openai": {
    "found": false
   },

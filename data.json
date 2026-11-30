@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:32:48+00:00",
+ "updated": "2026-11-30T22:42:17+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -853,20 +853,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.44,
-   "chg": 0.42,
-   "chg5": 0.61,
-   "chg20": 2.52,
+   "price": 104.42,
+   "chg": 0.4,
+   "chg5": 0.59,
+   "chg20": 2.5,
    "sma20": 103.06,
    "sma50": 102.29,
    "sma200": 100.98,
-   "high3m": 104.44,
-   "reg": 104.44,
+   "high3m": 104.42,
+   "reg": 104.42,
    "pre": null,
    "post": null,
-   "regClose": 104.44,
+   "regClose": 104.42,
    "sess": "reg",
-   "mt": 1796077317,
+   "mt": 1796077898,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 58740.99,
-   "chg": -2.03,
-   "chg5": -2.71,
-   "chg20": -20.32,
-   "sma20": 62870.18,
-   "sma50": 72820.03,
-   "sma200": 71094.98,
+   "price": 58887.12,
+   "chg": -1.79,
+   "chg5": -2.47,
+   "chg20": -20.12,
+   "sma20": 62877.49,
+   "sma50": 72822.95,
+   "sma200": 71095.77,
    "high3m": 86480.3,
-   "reg": 58740.99,
+   "reg": 58887.12,
    "pre": null,
    "post": null,
-   "regClose": 58740.99,
+   "regClose": 58887.12,
    "sess": "reg",
-   "mt": 1796077922,
+   "mt": 1796078500,
    "ok": true
   },
   "USO": {
@@ -1040,37 +1040,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 159.55,
-   "chg": 0.17,
-   "chg5": 0.39,
-   "chg20": 1.19,
+   "price": 159.57,
+   "chg": 0.18,
+   "chg5": 0.41,
+   "chg20": 1.2,
    "sma20": 159.0,
-   "sma50": 158.31,
+   "sma50": 158.32,
    "sma200": 159.25,
    "high3m": 159.88,
-   "reg": 159.55,
+   "reg": 159.57,
    "pre": null,
    "post": null,
-   "regClose": 159.55,
+   "regClose": 159.57,
    "sess": "reg",
-   "mt": 1796077924,
+   "mt": 1796078506,
    "ok": true
   },
   "KRW=X": {
-   "price": 1325.97,
-   "chg": -1.31,
-   "chg5": -1.36,
-   "chg20": 0.03,
-   "sma20": 1340.51,
-   "sma50": 1341.32,
-   "sma200": 1411.27,
+   "price": 1325.11,
+   "chg": -1.37,
+   "chg5": -1.43,
+   "chg20": -0.03,
+   "sma20": 1340.47,
+   "sma50": 1341.3,
+   "sma200": 1411.26,
    "high3m": 1384.86,
-   "reg": 1325.97,
+   "reg": 1325.11,
    "pre": null,
    "post": null,
-   "regClose": 1325.97,
+   "regClose": 1325.11,
    "sess": "reg",
-   "mt": 1796076689,
+   "mt": 1796078508,
    "ok": true
   },
   "^OVX": {
@@ -1247,6 +1247,22 @@
  "news": {
   "credit": [
    {
+    "title": "CoreWeave’s $4.3 billion loan sends a warning to AI stock investors - TheStreet",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeWd5WWdFb014QUhwMEg0RU9yOWhTdUotQ2g5WWYwaTdXNXVVTjVYUVBWbXduVjdraXFBWEV2Tkx6WDJJeFdLb25ldDFjWGViZmZvVFJDZF9FdWtqcDlqZlZhaUpaa3B1MkFiYUl4aWdrLWZVYXpWbzdXV2pWajRpdA?oc=5",
+    "pub": "Mon, 30 Nov 2026 22:37:00 GMT",
+    "src": "TheStreet",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "WESCO declares $0.50 dividend - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEI0Z0tJMXhSOGduNHN6RnNtT2tsNlB2Yi1SOGtSYTk3RkU0Vm9ITHpDSnY4VWRIUHpuQXUxZ284Z0gwdEsteWNxcWFjakMwU1cwbUs1RlBQamNzdEZ1d2llcDdkcXA4YjA0ZVJ6a0duLXl5NUw5QUplbnAxalpFQjRXWWlXbk9vSjZsUVVUWm9XelZwU3c?oc=5",
+    "pub": "Mon, 30 Nov 2026 21:49:46 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Cloudastructure Received Notice of Noncompliance - TradingView",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOFR2WTN4VTlabWNTSC1yU1JIT21MY21odllyc3ZsTl9ZS1hvWTdzQlpLX2RtSXhjMjY2QWVLazJySWpJYTQ5dkc0eG9pWWJvTXlrY2wzLTNZMVNCN3h2cWhhbXR4cXhEbU9DWjlXWElaQ0hwcHUxQUlPT3RlNHFTWTdNOGpTOGdfeDNENzY5MXBNMmlPZGFtdEhlWDcta1Q0dTlqRkx3ek9OaUV6Nl84?oc=5",
     "pub": "Mon, 30 Nov 2026 21:33:02 GMT",
@@ -1277,25 +1293,25 @@
     "src": "Yahoo Finance",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Reservoir Media jumps on report it's near sale to top holders - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFI5Z0pRY09lZjY0OXlvVmtyR3B2YnV2c0R6blVEbC16ZmREbEtDbjV6V3JsUjI2LXFhalNiUDljc3FZU2oxbFVtMHlmS25yMlRrU3l2T0Vud0NfWFVvZkNOUlRPMEZ5S21NSTZOLW1DOWxEOVczQzFHX01ZYmczTGd6STJfRXJQMWVVM0EzN0NBd3JnNng0YVY0RzZZUzVtM280SkdaWjJacnNKamJQOHFZbWNoLUtoZlM0QXRtaXNsdw?oc=5",
-    "pub": "Mon, 30 Nov 2026 20:58:37 GMT",
-    "src": "TradingView",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Fidelity Private Credit Fund's NAV/Share: Class I $24.47, Class S $24.44, Class D $24.46 - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQclRCM3BlUlNQRm9FUE1WOGFyOEJ1Zm5tUXlVaTFZQnlmTFRPZnZMZi1qUW0xQV9VaGExYUVIMFlHN0ctUWRhYlJQck1NWGwtX1hzaUFYam82ZUw0MXNsNmFLaGFRbFBBZEh2LUN2eFBRZFJPU2dsdFh0ODlKeUhZMVlIWjBjd29OQWNyUTF6MXVBdmRsV0NFM3hkdTU0RTlQa2VVN0VvaGl2YzRuc2V4cHo0MFZqZ2VpeXhUclVpQ2twUUw3ZDJpd0I3a1RCMjdVUEtzajliSmFpM05FQ1VCZTQ3QVFUT0E?oc=5",
-    "pub": "Mon, 30 Nov 2026 20:05:23 GMT",
-    "src": "TradingView",
-    "trig": false,
-    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "Nvidia demands neocloud providers disclose GPU customers: report - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcEI4Q1Jab3ZzaGE2dTR6Q3JjRkRuQmU4RGs1VVZNWTZUVktVOHpRZHpGMlp4OWdvS1pQMFE4OF9WWmNTRl90RC1aU0QyOUZuSlVHTGFFQjRYRHQ2dmg0NjNteTJUVXd3S2Q5SlBrek5YMG1lS09TeS14ZGVacnhYblhaY2N2cDNWNEwybGRZZlRSa0puWkE?oc=5",
+    "pub": "Mon, 30 Nov 2026 22:28:53 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Cracks Reportedly Appear In Nvidia Chip Sales As Unsold Servers Pile Up And Rental Rates Drop - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRGFYX1lRX1dIeVNxcFpZVVZVc0dLekZaWnItRm5ldWs2N0UzVjkzWktKV0Qyb1Frb3pDTlJtZDhMMEtkWF94Q1JFcjNjOTdZMzNHNG9mSnI4ZXcwVTYweHl0akhzTDg4T3BRUldlbHpyWkN4T2JzdG03OW9IOG1rMDlhSTRfdHdBeUlKSlI2UE9xcDdnRUFPMGV4OXNYbDhJM1B5XzBHSEFVNno5VFhfNmVYYkk2VXZwOTBhbzQ3SkgxSnNoNkFtdHUtNFFtbUltSG4zSGczX0dCYkM2UzBmMnZQT1QwX01hWXc?oc=5",
+    "pub": "Mon, 30 Nov 2026 22:27:15 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
@@ -1321,26 +1337,10 @@
     "geo": false
    },
    {
-    "title": "An AI fast track to IPO - Axios",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd0RaZUdtLUlfdk1ILTFjSmxRNXBfMG5QSmlVcjBGcllBUEJTSm9SUUZKWlItNXR0MTQtcHpBcmN6VS0yRS1WRWNKaHVXVEw2NEFWSmFiRHhFVW5uOWlrOW02cjcwam0taE40dzF4bzF2ZHQ1YVk5Z3VrcHc5c1V6M044SG1xamhkRWMxYnBSUzhFaVowdFRRc003cw?oc=5",
-    "pub": "Mon, 30 Nov 2026 21:44:35 GMT",
-    "src": "Axios",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "When is the next Florida rocket launch? Liftoff coming this week - Florida Today",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNkE2RmMtSllvbjY5VTZ4WUpMRmhic0RiMzNlcmpCM1FJXzdGbnF4WEhLazVGZGJEWXgyR2QwUUZ6eGJfWmpaTjAxT0hndDZLYm13dnlOWWFCbk0xOVNoZktkTVZaZEtSbXNmMGlUUGNKUE9VS1RrcWpVSEhlb2V0dkdmMUtzSlo3SUg5LVVWRHlHWGJEZF9nRmFpb0gyQ2pFS3poWXJUODdDOXU0dVoyajVuSDNWcmFKUXVMTXRIY3pub2NLdG00eUhVSER4SFNkdVNkQjhoX2M0Sm80eG9QdUF3dzlzVDJjTTVseVhPQkpPUEF1SGZkOUpWMVhRVGhIZWJnWlJZM0Jpdw?oc=5",
-    "pub": "Mon, 30 Nov 2026 21:39:00 GMT",
-    "src": "Florida Today",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Anthropic’s Stock Soars 16% In Tech Rally - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbm9VRERVZjRtbHYwUTVIVU4yazZvOGF6bktQMjNRdG9xUHAwSjh0NnRHUVpOVE94bzVoQmxNVlI3ZC1naDhzMzVrV3BfQldhdk1qUmJHMlUxMXZaSEwzalRzbk5ldXNlTGpvcC0wMm5ZOUtwV3I4T2F1a21TVHZmOFBJdVBsSlkwYlFBUDF2alVvMXh1YllqZDFYN0hVYTUzc1Rsd1JMTWpzaUxI?oc=5",
-    "pub": "Mon, 30 Nov 2026 21:12:29 GMT",
-    "src": "Forbes",
+    "title": "Rumors of a SpaceX-Tesla merger grow as Musk's firms deepen collaboration - FlipItMoney",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbV9JZmV0b2tjSjVUTXRHeWhiXzFtTTZUREJPRDhCX0piejlBVm4wT1pLeHlkN3RzWFRvbkVkN05hcC1mcFJCTklPYlltVzREYkltLTJRU1VNSHZvdm8xS1o4SmdMMXk0MjdVODN0TjNJamxEbHE2SVJiRDJsSHRsZzJ5TjlpWTUxVWlDR19aZDM5ejZoUzhWdGZfYnJvOGRj?oc=5",
+    "pub": "Mon, 30 Nov 2026 21:52:42 GMT",
+    "src": "FlipItMoney",
     "trig": false,
     "geo": false
    }
@@ -1371,14 +1371,6 @@
     "geo": false
    },
    {
-    "title": "Oil Hits 3-Week High on Middle East Supply Concerns Amid War Impasse - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYTFXbkM2MEJYQ09JbnhqREVzSlR1WEZ1M2pEYmxQWUprU2xSdm1ONXFOY1pYV3gzOU9pRk9URm1UOW9URTdHOHhGTEU4UVY4WGdKeGNzc1N6Z21LRkx2WU1DT0pDUkhIZ2xGUS13X3ZDb2xhZXlNT292TDBwbFY5OWlkek9lUHo2NG1mN1AwSnl1T1dHOE9tbUpKc2Fvakhj?oc=5",
-    "pub": "Mon, 30 Nov 2026 20:36:10 GMT",
-    "src": "EnergyNow.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "FX Market Summary: 3.3% Core PCE, Fed Hike Bets Lift Dollar - FinanceFeeds",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGVzZzVfQjFGdU9DdzNYYl9CTmZyMmd1Q0M3U0RIS2xGdGxwV0FNUmtKcHFDOVlRRkxTRE00WTI5LXZzWlEya2Rvd3JJZ2dJdmQtWFBObDJWTGtKcDVrY3pxOWR1VG5pMWJLSXZ4OTd2a2lJcWdWTkZPaEladC1wN3hFcXFLRE1aSThYZXJMR1F5OVNMenFrdUxmSXYxT0tqTWtDdml2QzBORkV6SFhOUnd0d3VSLXE2MFlzZw?oc=5",
     "pub": "Mon, 30 Nov 2026 20:13:15 GMT",
@@ -1391,6 +1383,14 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYUtSenEtWHJDS3ZtMVVpdHVQZzNXVjlvU1hacHBfeHRuZjlfQTQtb1ZWZW1rQmZNZVlrRnZyNWFheGsxdERqSUl5OTgwSDFENGl4LWF6Mzl1cUI3RjdhWGU5VVE2aW1HRnpyenlBcHpjbXRPX1FYeElDaU5RWkdESFZpbTBLb3Vacnc?oc=5",
     "pub": "Mon, 30 Nov 2026 19:44:00 GMT",
     "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Equity rally faces a credit market test as AI spreads widen - Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmV0cFV0RjREa1dtbVFRemU4ekJjUl9YRHRaelZEdzhJb1hpSWFhMEV6c0M3QmNsU01qZ19hY2lwaUdEQTlNcUhHRzZheHVUR3hwa0xycmtzVWdfLTFhNXd2ekxGOEFFTXdLYV9iRmFYQXRXbkJuZ2U1UGVBZ1BYU2lHSWVkVE5NTE1ZaDFTYW9hNFhiM1A5U2I1Q1V6czFMSGxOYjdZNl9nR09SYzZoUzRSQzEzS2gzUWF4dFZB?oc=5",
+    "pub": "Mon, 30 Nov 2026 19:42:28 GMT",
+    "src": "Investing.com",
     "trig": false,
     "geo": false
    }
@@ -1413,6 +1413,14 @@
     "geo": false
    },
    {
+    "title": "Copper Futures (MAR7) Price Trend Today | Quotes & News - Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxORHRKMFNtSWg0Q0ZCRmQ5Tng1UTFQZEl4WVI0MFdNRlJmTGRLS3NPYmxuTWxGMWhzZm1IaUdXVEFKYld3RU5BTnFNNWlKa2U3QlVXdWtPOFBOT2NhUTBtMHNoemlEcmZOVWxyNzJvXzBuby1YbmxPWmZ4dUgxZTZiTmhsUUF1QWhyb2NmU3BIX0xmQ0F4eWxsaUdvVEtrZzB3SmxmRWdTUWNHSEZIaDBsczY1OEtzci1ydkZ4VVJZSnJDSTVjLWtUY1drQ3R2dTU1YXRxcVlJaFFiQUZWY2ZJSXZoZndjQ3lCNDg5VktZNTlmV0pPS2NPWlZjU0c1dzZkcUNvS2c5YWUtc2NDNVZ6aGJHT3JtazRYSnJKZ3ktSlV0UQ?oc=5",
+    "pub": "Mon, 30 Nov 2026 20:19:05 GMT",
+    "src": "Moomoo",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Recovery in Middle East Energy Exports Knocks Crude Oil Prices Lower - Barchart.com",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa25xYTUxQlVuTzlHVlhxdks0Sm95bTU5ZlotQ2RuMnN3bzdEMEltMElEb2ZrYzNON0FLdVlsM2xUM0k1SG9xYjN0bXNNSWw1WGVWU29VYkhlakNFbzV0bDBNUVJyT2VPVWV4dXgzNjlVSTFDN2NVaVFQbDlfQzF3VTEwUW9OODgtOWY0X2ZWdmdyN05WT01Jc3RYdENjZlZFc24xX0xGZkF0MExQUlhMY2J3?oc=5",
     "pub": "Mon, 30 Nov 2026 20:14:20 GMT",
@@ -1421,18 +1429,10 @@
     "geo": false
    },
    {
-    "title": "How Baghdad Just Killed Kurdistan's Oil Dream -- And Why Trump Allowed It - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVFUNl81MkE4SkdoOTVWMURpaHg1bTFhYlNJYjVVYVVYUVJIaGgzTDRTbGc3TDE0MWZhWWN1c3Y3WklKR1RhT05GdFRIbmxzbVV4S053UktCeXlKZ1QxWWN0akJPZnpDSXJrN1FUUlNkQ0ZKYUlFV2h1STRHajdEbkF2V2NJMXRPNmRUSElqNkJORkZvWmphem5ZTWVha0xrQjJuc2F0clJyNDQ5aDdseWVR0gG3AUFVX3lxTE1hRFVkUDZfNXY3X3FjSTdJdU9nWjdfeHhzNTFVby1jekhPNWdmbTliOHFKNTlsWjNDeWd2ZmNaQy0xN3QtTDJZYjMxNkJJeUNqWDBINmdZeXN2TldlZmp5dG1KcGlkLVQtNGpPYzZVNDFsSWpQeURmME9SY0tQUndiNTRxWWdIOUdFM2ZYY25YRi00VTBKdUR3bUt0RDJ5Q1dTTzhVSkRpRHZHZU5aOXA4ckdkZ3JMRQ?oc=5",
-    "pub": "Mon, 30 Nov 2026 20:00:00 GMT",
-    "src": "Crude Oil Prices Today | OilPrice.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Iraqi Panel Targets Kurdish Government, Oil Firms and Barzani's Son - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGJvdUp2TF9qeW5KaGlLZl80ZkJDQ3p2RklHdlRMbERhV2ZEaG41bVc2ZlZtdWJ5cUZPZ0tWTWZvdFA1VGlNVzNjTkRMRXNZZm5DNVR1Ui1fZGsyWVU4Z29reUpMZ0xaRzh6bzNXX2dZWkhoZzNybDVoeXh3NTRBUkZOcGFfWXExa2R0Z3dHVVU2N3dtenVMcTdYNERvQ0V6eW4xR01Md0puak9jRDU3YUw2eENiU0hRZFM0bzRR?oc=5",
-    "pub": "Mon, 30 Nov 2026 19:30:00 GMT",
-    "src": "Crude Oil Prices Today | OilPrice.com",
+    "title": "Copper price heads for largest monthly loss in 15 years - Mining.com.au",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQS1lRGkxNTVVaVZ6Q2dxclQ2YUNuekt4MEx3Mm5oUzRJTlV0aHJoSnFFSU1WMEhRZkNoQ1Y0ejJidkdkeVN2dXZzbS0wRG9DLUhPYzh4NWREQVBfeUo2a1Zoa0J2QjcyTEFma1RobkFMNm8xUnR4d0lwRE9wT3F5T1RfQkw?oc=5",
+    "pub": "Mon, 30 Nov 2026 19:48:17 GMT",
+    "src": "Mining.com.au",
     "trig": false,
     "geo": false
    },
@@ -1631,7 +1631,7 @@
    101.75,
    101.65,
    103.55,
-   104.44
+   104.42
   ],
   "bizd": [
    13.35,
@@ -1736,7 +1736,7 @@
    76677.3,
    75223.15,
    64855.84,
-   58745.08
+   58877.52
   ],
   "vixts": [
    0.814,
@@ -2819,7 +2819,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-11-30T22:32:28+00:00",
+  "checked": "2026-11-30T22:42:04+00:00",
   "openai": {
    "found": false
   },
@@ -2936,17 +2936,17 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 159.55,
-   "usdjpy_chg20": 1.19,
+   "usdjpy": 159.57,
+   "usdjpy_chg20": 1.2,
    "vix_chg5": -17.51,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 104.44,
-   "dxy_chg20": 2.52,
-   "usdkrw": 1325.97,
-   "usdkrw_chg20": 0.03,
+   "dxy": 104.42,
+   "dxy_chg20": 2.5,
+   "usdkrw": 1325.11,
+   "usdkrw_chg20": -0.03,
    "hit": false,
    "missing": []
   },

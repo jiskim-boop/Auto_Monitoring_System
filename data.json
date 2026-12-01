@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:22:22+00:00",
+ "updated": "2026-12-01T10:32:39+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -123,17 +123,17 @@
   },
   "SNDK": {
    "price": 89.83,
-   "chg": -7.42,
-   "chg5": -23.34,
-   "chg20": -43.01,
-   "sma20": 126.56,
-   "sma50": 170.69,
-   "sma200": 191.25,
+   "chg": 5.24,
+   "chg5": 13.36,
+   "chg20": -37.56,
+   "sma20": 103.22,
+   "sma50": 156.45,
+   "sma200": 186.11,
    "high3m": 235.88,
    "reg": 89.83,
    "pre": null,
    "post": null,
-   "regClose": 94.39,
+   "regClose": 89.83,
    "sess": "reg",
    "mt": 1796072401,
    "ok": true
@@ -768,20 +768,20 @@
    "ok": true
   },
   "^VIX": {
-   "price": 21.13,
-   "chg": -3.78,
-   "chg5": -19.84,
-   "chg20": 1.44,
+   "price": 21.16,
+   "chg": -3.64,
+   "chg5": -19.73,
+   "chg20": 1.58,
    "sma20": 23.88,
    "sma50": 19.71,
    "sma200": 17.79,
    "high3m": 35.89,
-   "reg": 21.13,
+   "reg": 21.16,
    "pre": null,
    "post": null,
-   "regClose": 21.13,
+   "regClose": 21.16,
    "sess": "reg",
-   "mt": 1796119591,
+   "mt": 1796120206,
    "ok": true
   },
   "^VIX3M": {
@@ -853,20 +853,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.16,
+   "price": 104.15,
    "chg": -0.23,
-   "chg5": -0.16,
+   "chg5": -0.17,
    "chg20": 2.36,
    "sma20": 103.18,
    "sma50": 102.37,
    "sma200": 101.01,
    "high3m": 104.39,
-   "reg": 104.16,
+   "reg": 104.15,
    "pre": null,
    "post": null,
    "regClose": 104.15,
    "sess": "reg",
-   "mt": 1796119894,
+   "mt": 1796120520,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 61035.84,
-   "chg": 2.52,
-   "chg5": 0.89,
-   "chg20": -17.48,
-   "sma20": 62263.48,
-   "sma50": 72421.38,
-   "sma200": 71016.67,
+   "price": 61082.53,
+   "chg": 2.6,
+   "chg5": 0.97,
+   "chg20": -17.42,
+   "sma20": 62265.82,
+   "sma50": 72422.32,
+   "sma200": 71016.92,
    "high3m": 86480.3,
-   "reg": 61035.84,
+   "reg": 61082.53,
    "pre": null,
    "post": null,
-   "regClose": 61035.84,
+   "regClose": 61082.53,
    "sess": "reg",
-   "mt": 1796120498,
+   "mt": 1796121124,
    "ok": true
   },
   "USO": {
@@ -1040,37 +1040,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 159.76,
-   "chg": 0.13,
-   "chg5": 0.48,
-   "chg20": 1.17,
+   "price": 159.75,
+   "chg": 0.12,
+   "chg5": 0.47,
+   "chg20": 1.16,
    "sma20": 159.09,
    "sma50": 158.36,
    "sma200": 159.26,
    "high3m": 159.88,
-   "reg": 159.76,
+   "reg": 159.75,
    "pre": null,
    "post": null,
-   "regClose": 159.76,
+   "regClose": 159.75,
    "sess": "reg",
-   "mt": 1796120504,
+   "mt": 1796121128,
    "ok": true
   },
   "KRW=X": {
-   "price": 1326.17,
-   "chg": -0.4,
-   "chg5": -1.11,
-   "chg20": -1.39,
-   "sma20": 1339.85,
-   "sma50": 1340.48,
+   "price": 1326.64,
+   "chg": -0.36,
+   "chg5": -1.07,
+   "chg20": -1.35,
+   "sma20": 1339.88,
+   "sma50": 1340.49,
    "sma200": 1410.67,
    "high3m": 1384.86,
-   "reg": 1326.17,
+   "reg": 1326.64,
    "pre": null,
    "post": null,
-   "regClose": 1326.17,
+   "regClose": 1326.64,
    "sess": "reg",
-   "mt": 1796120499,
+   "mt": 1796121122,
    "ok": true
   },
   "^OVX": {
@@ -1091,122 +1091,122 @@
    "ok": true
   },
   "ES=F": {
-   "price": 7374.75,
+   "price": 7374.25,
    "chg": 0.32,
-   "chg5": 1.66,
+   "chg5": 1.65,
    "chg20": -2.64,
-   "sma20": 7401.6,
+   "sma20": 7401.57,
    "sma50": 7619.27,
    "sma200": 7602.67,
    "high3m": 7874.0,
-   "reg": 7374.75,
+   "reg": 7374.25,
    "pre": null,
    "post": null,
-   "regClose": 7374.75,
+   "regClose": 7374.25,
    "sess": "24h",
-   "mt": 1796119904,
+   "mt": 1796120528,
    "ok": true
   },
   "NQ=F": {
-   "price": 27206.25,
+   "price": 27205.5,
    "chg": 0.39,
-   "chg5": 1.49,
+   "chg5": 1.48,
    "chg20": -3.28,
-   "sma20": 27249.05,
-   "sma50": 29058.74,
-   "sma200": 29325.01,
+   "sma20": 27249.01,
+   "sma50": 29058.72,
+   "sma200": 29325.0,
    "high3m": 31483.25,
-   "reg": 27206.25,
+   "reg": 27205.5,
    "pre": null,
    "post": null,
-   "regClose": 27206.25,
+   "regClose": 27205.5,
    "sess": "24h",
-   "mt": 1796119907,
+   "mt": 1796120529,
    "ok": true
   },
   "YM=F": {
-   "price": 50925.0,
-   "chg": 0.15,
-   "chg5": 2.51,
-   "chg20": -2.32,
-   "sma20": 51165.7,
-   "sma50": 51709.6,
-   "sma200": 52257.86,
+   "price": 50914.0,
+   "chg": 0.12,
+   "chg5": 2.49,
+   "chg20": -2.34,
+   "sma20": 51165.15,
+   "sma50": 51709.38,
+   "sma200": 52257.77,
    "high3m": 53745.0,
-   "reg": 50925.0,
+   "reg": 50914.0,
    "pre": null,
    "post": null,
-   "regClose": 50925.0,
+   "regClose": 50914.0,
    "sess": "24h",
-   "mt": 1796119898,
+   "mt": 1796120526,
    "ok": true
   },
   "GC=F": {
-   "price": 3676.4,
-   "chg": 0.29,
-   "chg5": 0.68,
-   "chg20": -7.39,
-   "sma20": 3825.47,
-   "sma50": 4019.87,
-   "sma200": 4186.02,
+   "price": 3677.1,
+   "chg": 0.31,
+   "chg5": 0.7,
+   "chg20": -7.37,
+   "sma20": 3825.51,
+   "sma50": 4019.88,
+   "sma200": 4186.03,
    "high3m": 4539.9,
-   "reg": 3676.4,
+   "reg": 3677.1,
    "pre": null,
    "post": null,
-   "regClose": 3676.4,
+   "regClose": 3677.1,
    "sess": "24h",
-   "mt": 1796119906,
+   "mt": 1796120528,
    "ok": true
   },
   "CL=F": {
-   "price": 83.51,
-   "chg": 1.35,
-   "chg5": 4.17,
-   "chg20": -13.43,
-   "sma20": 85.97,
-   "sma50": 91.89,
+   "price": 83.81,
+   "chg": 1.71,
+   "chg5": 4.54,
+   "chg20": -13.11,
+   "sma20": 85.98,
+   "sma50": 91.9,
    "sma200": 87.11,
    "high3m": 105.83,
-   "reg": 83.51,
+   "reg": 83.81,
    "pre": null,
    "post": null,
-   "regClose": 83.51,
+   "regClose": 83.81,
    "sess": "24h",
-   "mt": 1796119905,
+   "mt": 1796120530,
    "ok": true
   },
   "HG=F": {
-   "price": 5.6,
-   "chg": 2.58,
-   "chg5": -0.43,
-   "chg20": -14.37,
+   "price": 5.61,
+   "chg": 2.7,
+   "chg5": -0.31,
+   "chg20": -14.27,
    "sma20": 5.9,
    "sma50": 6.31,
    "sma200": 6.38,
    "high3m": 6.8,
-   "reg": 5.6,
+   "reg": 5.61,
    "pre": null,
    "post": null,
-   "regClose": 5.6,
+   "regClose": 5.61,
    "sess": "24h",
-   "mt": 1796119884,
+   "mt": 1796120531,
    "ok": true
   },
   "ZN=F": {
-   "price": 106.19,
-   "chg": -0.4,
-   "chg5": -0.53,
-   "chg20": -0.63,
+   "price": 106.16,
+   "chg": -0.43,
+   "chg5": -0.56,
+   "chg20": -0.66,
    "sma20": 106.38,
    "sma50": 105.68,
    "sma200": 107.51,
    "high3m": 107.92,
-   "reg": 106.19,
+   "reg": 106.16,
    "pre": null,
    "post": null,
-   "regClose": 106.19,
+   "regClose": 106.16,
    "sess": "24h",
-   "mt": 1796119905,
+   "mt": 1796120531,
    "ok": true
   },
   "EWY": {
@@ -1227,20 +1227,20 @@
    "ok": true
   },
   "BZ=F": {
-   "price": 89.38,
-   "chg": -6.56,
-   "chg5": 0.01,
-   "chg20": -14.69,
-   "sma20": 94.06,
-   "sma50": 101.88,
+   "price": 89.72,
+   "chg": -6.21,
+   "chg5": 0.39,
+   "chg20": -14.36,
+   "sma20": 94.08,
+   "sma50": 101.89,
    "sma200": 93.77,
    "high3m": 117.64,
-   "reg": 89.38,
+   "reg": 89.72,
    "pre": null,
    "post": null,
-   "regClose": 89.38,
+   "regClose": 89.72,
    "sess": "24h",
-   "mt": 1796119908,
+   "mt": 1796120472,
    "ok": true
   }
  },
@@ -1263,14 +1263,6 @@
     "geo": false
    },
    {
-    "title": "Diesel, gasoline prices up on first day of trading on world market - ABS-CBN",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaUJ1OUFBN0J0OEQxN19IZDZpcUxEdmdndUpLWGlJN0Jucy1qRXV0Z0htLUJySWc4OHI0TXY0VUxWSzY1U2NYbXdvU05Gb1pGMFNmUHIyeG5Obno3VmNndVo5US1JNi1UdkM0ZkpmUHJvTzNWOE5LcVdIV0FBalZrYk0yRW9EU1F1TUltUm1EMU85MkY5M3o0Z18zVW9vM2pIOTk4NTVMRmY2Q0ozQ0J2eElkQzAyNVNhdGc?oc=5",
-    "pub": "Tue, 01 Dec 2026 07:12:35 GMT",
-    "src": "ABS-CBN",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Donald Lim exits DITO CME leadership as telco hit by weak peso, higher borrowing costs - ABS-CBN",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObmhyRWRycVZiUGFTWFUzMkRSemg5OGNBMUdxMGItTVNXM2l2Z3JVTC1SaWVSTVZESTZsZFlYbWw0cnA3NjZxdGJCNUlobFBPNDNLRVF0YVl6dUl6djVVNnhRQjBleWxUT2VPMGdoOENyczF2ZHFJanNybGJPNzFqOW5VQnhMZ2hKZVg5RmVGOVFfeE0?oc=5",
     "pub": "Tue, 01 Dec 2026 07:12:35 GMT",
@@ -1279,18 +1271,26 @@
     "geo": false
    },
    {
-    "title": "CG Stock News Today: Latest Updates & Live Price | MEXC - MEXC",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQanZNSnpuMy1XNDkyNW1hRU1pdE04NkdLRTBYbXU3U1pJMDBvZExzZVg1MDRfUk5qUW93MTJQaDdhMktRTEo4TGc2WQ?oc=5",
-    "pub": "Tue, 01 Dec 2026 06:19:37 GMT",
-    "src": "MEXC",
+    "title": "Data Centers Done Right? Samsung Heavy Wants to Float 100 MW on a Texas River - Energy News Beat",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDBXakVZaDNXTEYwWnpqV1Jla0prd0lyWmlnR0Q2cDh0VGdXYzl0Nnd4d0pVdmVSNUhhR190UzV6VTdNOEFMbGExR2N2bmFZYWhHQ2JubExtWUlIelNNbE1TRlNnekszaXJONlZ3cEdOVkpfNDE0YzJJMzAyaFMwX3Jpdkd1anpUS0pKdlZsbUx3UjNIMU00cF81VDlLNmhGeF9uc3NoT0xqQQ?oc=5",
+    "pub": "Tue, 01 Dec 2026 04:55:47 GMT",
+    "src": "Energy News Beat",
     "trig": false,
     "geo": false
    },
    {
-    "title": "Massive account deficit another blow for Labor economy - News24",
-    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQTBwRmM1dFM2OUlGX3RUYnNoaFhHWkdWSnJwRHlxWU13YmwtSkxnTUJGRkdyenNJYUxmOFNtVXdDdTNjNGg2bEwwc2JjM19NVTBBYmJ5TUNFenF5aTYyZDZIZGxpaWxfYkUtWTBlUTA2cHVxRTFoN01faWJxcGE3VDhoTGpRYVd4QWFOdVZGNFcwdnNxS3NnZEswRXRQVG9mYS1ZUDFyMHMwOUNzYzBFOGNSNDZNNG9QM2VLVjdrUmQ3TWpZTU5yTXJhNjc2TGFKX0xXaGw4NXVwSy1Qa05PcmhRUW1LRW9MWFhVeVIxV2NzZjkyTUR2a24yQnlqN2FMZ2E1SNIBigJBVV95cUxPN0NyX0xxMXNDQlZZSE13T3ZFdWdRcjhvd0p5LVZFQUhBcjZYUjBNZk9TQUlsM2t4em1GY2VVaE5BOFVBb3VKSVBzV25qX0NJRGtkc2JZVGpPMUdFcGFCNjF0YnUyQkF6VEkwaExjWDZFekg3WnBWRTUzM1NEZmhDNmp6RlhhNXp5N1hvVmx6a092NjB1QWozbDNHLTNwMDlWaFg1eFBUSzBMWnB2Y1N6TU4zQlVTblVNYmEyd055aF9rQ2xJOWlOSFJRcl9BZi1WOW02VFRWS204SWdscmQxWUJMc0t2Wkx0Sk5pamNrbmx2Uk83b0pWMGdscUNtaGYxWERRZmNQOHZRZw?oc=5",
-    "pub": "Tue, 01 Dec 2026 06:00:11 GMT",
-    "src": "News24",
+    "title": "CoreWeave Is Borrowing Against Its Meta Chips. The $4.3 Billion Bet Depends on 2 Things - Inc.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTThuVWhYdVpRUzV2ZlNCUmg5NWVFbTFJeHI2aXhHNC1oeVhocm5OTE1TYTZ5b01hb1k0NHdONnNIMTNtcHBlbExSeHo2X1NLeHV3cUxxTC0yRXVBUWszQTRGLXZwNmZucHM2MGM1TkVJbFNseHg1WlFtWC1NZVJadWhuZVFYblpNZWVWV0hhLTlPUWxtWTUzamljMzBycjZ6bjBSYUwzYmRqZlU1eDhDcFpuRmxxSmVqenJR?oc=5",
+    "pub": "Tue, 01 Dec 2026 02:20:52 GMT",
+    "src": "Inc.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Pomona Capital on lessons learned in secondaries - PEI Private Equity",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXpNbXJyUzRiZE9xRWt2bFQ5LS1JUlpqd0tRZE1rWWVHcjRvWkZ0MG1Gclp0VzVHR2QtVHNUU1JBc0RfUzNDNlJ3S1ppTXI5VFZDMVh5VldjQmdBb3EzdGw5QXlGUlRuNG5tNFI5eWUyZDV3T2tPUlJpeU9jWTNVZm1KVUlvQThBanVhQXJVekExVlBBTHBr?oc=5",
+    "pub": "Tue, 01 Dec 2026 02:11:54 GMT",
+    "src": "PEI Private Equity",
     "trig": false,
     "geo": false
    }
@@ -1302,6 +1302,14 @@
     "pub": "Tue, 01 Dec 2026 10:07:11 GMT",
     "src": "KuCoin",
     "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Apple vs OpenAI lawsuit: Who is Tang Tan, the man at the center of an escalating legal battle between the - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNVldReWlLSEotODhYcGFUbEZHNjhFbjZCdjZBdXJVZkt0ckI3dDNNbFRVTjByRmpFV3hqbzd5ekhlOTZjVWFJX0ZIMDh0QmRsUlFkUnpIY1Z1ejV6QXBZTEhzZ2J1ZEx3UEI2OU5ielhKNEwyYTZsR1RqbHZSeGJLNkJ3SUxILVBZX2JLTVJLWDlOVnA4Uk1RQjNCOUZzbEswNUFPaW1LZTFaWlRjQ2RHRUNNd3FvOVU0R25ncW1hR21EVWZ2cXJ1bm83ZUtLNTVWTm42cmk3VjNPblRrZ1hjQ2xHVkdHbTF2Nkx1dC1BLVhWYTNoYU4wTzI1MVRwM2d4RXJpMGdiUmxuU2w1WmVaRDFLMlNKUdIBmwJBVV95cUxNLWlMY3NoSG5BRGhkNWx0OFNyM1pIWjFSQnVzWm41aXN4NFJpcUhFMGFiaF9nTFFqdkVXQ2ZyVGllZnVLRWRveC1YQ0dFdWRTa0ZhLUdHMFRFQklTaW5kaDBweUN6RERwN2FVYXBBQURNVTdseE5pTVNQdFUxYjNIbHlQSHJTWXBrN05SM1BqeTZTQl9Xc2d2WW55OWhUUEtIQXlkMTRFbHpsYU5PRWJSdllBVTkyOFRNWHhNVE1IM3ZVdDE1TjFmNjAzYW16TnRaMTh3T1h6VFZuV3NHckVQUEtxR2p4Z2U2clk2dkhfTHFVWHV3SFlYNGtkSkNPY2tBMXl4eUJOVml6WWR4a0M0b3ZGUF9HRE5qN3Mw?oc=5",
+    "pub": "Tue, 01 Dec 2026 10:06:15 GMT",
+    "src": "The Economic Times",
+    "trig": true,
     "geo": false
    },
    {
@@ -1321,26 +1329,18 @@
     "geo": false
    },
    {
+    "title": "Anthropic stock holds gains after stunning rally - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkRqcXRoN1ZTTVYwTkVPaU9jdF9wcXhzMm9RNVcxT3F4WFZoRlBIcmI3d2ktaUxSSU1NLWFFZWkwUWN4cHpuLU1qLWw1SlNsZFJadWkwWmJMR0RucnI2bF95T25SRXEyLXRodUV0czZzUEUwa29zWDRZbW5GWlkzOWd4SmJZMzlrcW14SXR0Z25ZVmVuUXcwaENxcHNLTWVJRTNxdi1wWEtqOW1JOHVUSERR?oc=5",
+    "pub": "Tue, 01 Dec 2026 09:54:33 GMT",
+    "src": "Yahoo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "OpenAI Struggles to Complete Funding Round Despite Lowering Target, Price Tag - marketscreener.com",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQkNROHJWQnk3RWFxOU1jWThLN3BVTXYyZjFqMlB6SmVHT2JHQ0hSakxhbThLTWtrdkhoN1p3VGRCdTVPZ25udnFuVlVraU9CYUhBTnZ5R0duenNTY3JGOVU5RmtEUmpsbVpVM0NTa2lncDdqV2gtSmI1VTlreTFQZHhvNlUzM3lnSlczMEhKQmFmRTd0eU85NGJtTk5CeEVsdHhMLUZBeWE2UXFrMnVwSkpETE5BMjVNVzJ6Ukt5bmcwNzZDUHpGNA?oc=5",
     "pub": "Tue, 01 Dec 2026 09:45:59 GMT",
     "src": "marketscreener.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OpenAI struggles to close $20 bn fundraise amid investor concerns: Report - Inshorts",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXZqSWNfa1huVFM1dHJpN2x3YmxScVYxWUNDQzBIS19YWWdTZEZ3VjFtd2tUcDVENTNMYjdwdFUtREtIQ19vV1FJb0taa09za2hBWFNidkt0Wm9zNDg0NlBFaHBhNjhvcVkzRENRcm5xZFJ4dFYydFUtT3NkWnVoMmh2a3lBcDI4RVJwbUtvTFJKUTROLUNReWw1WTFXdHZ0TndGdXI5TmxhWmZBU2lLcnk5Q1ZRTUU?oc=5",
-    "pub": "Tue, 01 Dec 2026 09:09:13 GMT",
-    "src": "Inshorts",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OpenAI is Struggling to Close a $20 Billion Funding Round: Report - Analytics India Magazine",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORV9WanJaS3JZN1k1c0d1TjRQUVNCdzl0UDhVa1EzT3dVdEVkbUh3ZGhfWXFUNE9VNHdpNG41QUJ2T0VzWkVmcl9kWWJFOVNsX0FvWDVfc25pSTEtNGM2UXA5Zm52cnZ4UndFYkxNeTdDN1RxVUFUQ19pUnZYWGlnN25FLU1SakxJVG9jTURoNllKcThoMEc5bVRFVm1BUXJLcXpB?oc=5",
-    "pub": "Tue, 01 Dec 2026 09:03:13 GMT",
-    "src": "Analytics India Magazine",
     "trig": false,
     "geo": false
    }
@@ -1355,10 +1355,26 @@
     "geo": false
    },
    {
+    "title": "RBA governor warns of more pain to bring inflation down - ABC News & Headlines – Australian Broadcasting Corporation",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVhINU5TQ1FrcE13bUNuTjZJRVNOQ0JoMmNFSXZ4RFVfTW9tb2Z4YlhEd29FbndrTUxsTGYtUWhwNzJCa1JQM3hITThGemJCMmdfbHNldVFUMmV3RUo1OEZsUUM3cGtFUGsyZGdxNEFJajFzQzhaaUhQVUd0RmtKWlY5dFQ3bTN1QTNSYUpTSEwwSGg0MnFtZmd3?oc=5",
+    "pub": "Tue, 01 Dec 2026 09:15:57 GMT",
+    "src": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "Bitcoin Slips to $59,000 on First Day of December as Fed Rate-Hike Jitters Cloud 'Santa Rally' Prospects - BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IU19iTmJXU3pFU1VDSndaR2pqcllxMlBTMmRxaGVRQUoteEdtM0hQQ0NfQmxya2padWhkLXB4UUtHSDZZX3RfdTAxQkxFYllFU09NV1p5TUJqSHZFVkZfVDY2SGhOOW9PdHRKN05xZUNpejNCa3c?oc=5",
     "pub": "Tue, 01 Dec 2026 09:15:00 GMT",
     "src": "BigGo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Gold prices steady ahead of US jobs data, Fed decision - Profit by Pakistan Today",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVpEMzhxb2pqS1QxM2NmdUNwS0Y3N19XQVROeHpWdjZqT2NZaDFuQ2xPMFhnOEdDN0dQeXZxelN0SWg3a2FUemhTRE5FaVAwRjdUNWdQSFZaNkNJMW85b3h6SGt0THc5U1BrLWtlbHNTTG5KckFHbHVhTmlaSlF0b0VSUVNsS1N3U1pKVHpsR3NwLWZwVmo3MWk5b29aOWhfV2txYW9tRUpHNHQ4R2ZYNjNQdVpxNWQ0eFE?oc=5",
+    "pub": "Tue, 01 Dec 2026 08:54:14 GMT",
+    "src": "Profit by Pakistan Today",
     "trig": false,
     "geo": false
    },
@@ -1375,22 +1391,6 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlQtMzlyemZiaUNfWVQtZ3lDT2pVMDFMQm1sS2I3MENpTHdzS1FiUnZVY1ZrdUlpUGdFSG5URFpSbHVteDc3ajV3RzJHVnA4Z1ZFa2JmdmxJMDhfa2NqaUhFcEpPRUQzLW5tbHNZT0xtRWpsZ2ZhTV9GRDlvUmpOWWY3aXduZm56?oc=5",
     "pub": "Tue, 01 Dec 2026 07:51:42 GMT",
     "src": "조선일보",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Crude Oil Prices Global, 1 Dec 2026: Softer on Middle East Flows - CMB News",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlhPNkx0Q0RuVnBMUlBycXFMXzhlQXV0T3o2ZU80UFBaQTkyRllXbnp2dDhVeFREZ0tPcGsyQm5XYXpZNEdEa2RxRE9rSVh4N1MzZV9BVlRPQ3Jta0hUZGtSSkpNcjlOX09lYVloVFRBdzdTYTlGdkt4RF9JLXJZV3pLNF90QjgtYXdjTXpGTEUxQQ?oc=5",
-    "pub": "Tue, 01 Dec 2026 07:47:23 GMT",
-    "src": "CMB News",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Ongoing conflict in Middle East hits online holidays group On the Beach - TheBusinessDesk.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNk1rQm1vTzdPQmdVeWRraC1mRjBScDl5ZFhYSC1ZSjNxeE1WaS1kQ0ZkVlNEVVN6bDdVRDg4QkVSSlYxWU9aVTBteHl4YUZhV0hjUTdfT0lUQnZPR1l2TVZma3hIbkVRdXJNWTA5LVhyWDU0RDVnZWp1ZGh5aXBCZnNxR0N0S1pocnJKRjRfNXN5Uko1N3c5RGNyNWJ0UE9EMkFQOWtoZlAwcHIyeHV6XzVFTDFiRUJXTkhFVmJRU2JYMWsy?oc=5",
-    "pub": "Tue, 01 Dec 2026 07:44:08 GMT",
-    "src": "TheBusinessDesk.com",
     "trig": false,
     "geo": false
    }
@@ -1421,18 +1421,10 @@
     "geo": false
    },
    {
-    "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUxNY3Utc2N0Z1NaSnUzM2Z1czRkSkRiM29KT1RHSHE5WHE2UmZOa1YzUUdTRkhWc1dKUXdGbE5lR21PbUFSX2tQcWJ3QzMxWm15ZUpvSmdKNDhFYk04aU5ZMU42WXd1QnoyZDBmMmVncUtnSzN2VlVyQmktcTJHam5mYU5lZEFIQmZtT1RVTXpOUFpwdWN2SVIyM0NXb0k1YnpBdm13?oc=5",
-    "pub": "Tue, 01 Dec 2026 09:08:48 GMT",
-    "src": "Mining.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "GBP/JPY slides as haven yen demand bites, bears eye break below 207.69 support - VT Markets",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYmptOE9HcTNGNWNoMTJ6MmJDTEp0dWRJOHRNVnJ5bDhWUzFfOWtud2ZhOVRpdlE1aEF4V3FBTXNQVTE4dk5DWElOOXN6MnRtNmg0WURMRkt0aTVEbmtZMUh0LXlVdWE4dlBRVFh0WUpsa2xPMENkQURkSHlIdnN0OGNvcjBMUmFXQzB6US1OUklnaDRWcFNkUnlEa3o5QnA2bFgxbllxbHkyYVljTXVsd2hLTGpjbHVnVC1QTEkwSVE?oc=5",
-    "pub": "Tue, 01 Dec 2026 09:02:19 GMT",
-    "src": "VT Markets",
+    "title": "Will Brent crude oil price break higher as buyer support and resistance cap volatility? - Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXN3d2pYaHpQbXc0STNkTXpEbFlYTk12T2lwMHpQR2JqenJ4QXNXWWgxRGk2ajBEcUowSTRRYmRLTEhtazd5dDZLODFHUFMzbVFtTXg2dHBDWDh1MUxUckJHRXVqRmpMN2xNSXVzNTRvTElhZ2lYYTI2dlpTNFY4M25raW1paG5sYm1DLV9yX2Ntem8?oc=5",
+    "pub": "Tue, 01 Dec 2026 09:19:39 GMT",
+    "src": "Traders Union",
     "trig": false,
     "geo": false
    },
@@ -1441,6 +1433,14 @@
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1h4OV94YUQwaTF1VVBHVmt5OTI4eGZyWXpldHU3dzFMREM1ZjRoRmF1Q0lEMVNQVUxOZGVOMXpuT1A3cU9WUHN2c1pkRk9yd3BsZnNnX0R6VHpxcFRISzZkYS1OaXpKaXptTE9QMmlCU0FUOUJoS21DY2ZFSlRveC1fYUZELUs2SnVKbENYODdLdnpDV3p6NW1TcEVmX1FlVFU4S0lXZVJwck9PdWJjbEFNVGZxVjFqUmp5R01kbEZPQQ?oc=5",
     "pub": "Tue, 01 Dec 2026 08:58:36 GMT",
     "src": "FXStreet",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Asia's Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound - Crude Oil Prices Today | OilPrice.com",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUxIX2FFMUFQclhQZUV0NFRtT2JoMXVBQlN6VGJVS09UTFVkTlJaUnV5TlpFYmpNWW1GNHhReFJtT1dwa0NRUlpRZExFVmo3alhvZWxIdWduX29xck1DS3ZCdDY1aXRHZkdBMEVTcjlpZ0VYbWNfWExxZ0NFcDhiTzFsTGlCczBpUGxUVGxReGQxVWhJaWp0bEx2XzJ0eTE4WV9sNlJIWWtROEFBYUUycU85Q1lQb0ZNcEF1ZF9nTElDV1R3YzJsVFBRVdIB0AFBVV95cUxNWTlBdEtpN3huTHVyVndYNHhWYTV4UnEyYkpKNHo0cHN6dzJEbXZqOEpwc3dJa1JKZVFOX2JreWVjQTN5WUJjOE9DbDhWblduNmlTTzdCMjliWjliY0xxVWxWRDFUai1KcmVGYWpfejZyMkdoc2NvVXROOWFyeHNJYWM1cW1KYnVodTFybWJCV2JYUlNVTW9XTEJyRE9lQVB6NUFORjNVdGRsbGpXcHY3RjFyRVVNSTYyX3ZNb05DeVZoeEpHQWs4Z2RLcWgyWFZh?oc=5",
+    "pub": "Tue, 01 Dec 2026 08:45:00 GMT",
+    "src": "Crude Oil Prices Today | OilPrice.com",
     "trig": false,
     "geo": false
    }
@@ -1601,7 +1601,7 @@
    20.83,
    19.46,
    25.46,
-   21.09
+   21.18
   ],
   "tnx": [
    4.76,
@@ -1631,7 +1631,7 @@
    101.87,
    102.23,
    103.49,
-   104.16
+   104.15
   ],
   "bizd": [
    13.35,
@@ -1676,7 +1676,7 @@
    157.91,
    157.98,
    159.52,
-   159.76
+   159.75
   ],
   "uso": [
    141.0,
@@ -1736,7 +1736,7 @@
    77345.05,
    73720.12,
    64893.95,
-   61058.07
+   61093.93
   ],
   "vixts": [
    0.891,
@@ -1751,7 +1751,7 @@
    0.964,
    0.933,
    1.106,
-   0.932
+   0.936
   ],
   "hyoas": [
    2.66,
@@ -1855,8 +1855,8 @@
   ]
  },
  "summary": {
-  "text": "VIX 23.18에서 21.13으로 2.05 하락했으며, 실질금리는 2.73에서 2.79로 0.06 상승했습니다.\n주의 판정으로 사모대출 주가 약세, AI 밸류체인 약세가 진행 중이며 VIX 23.0으로 주의 밴드, 실질금리 2.73%는 위험 수준을 유지하고 있습니다. · (뉴스 기준) Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow…",
-  "change": "VIX 23.18에서 21.13으로 2.05 하락했으며, 실질금리는 2.73에서 2.79로 0.06 상승했습니다.",
+  "text": "VIX 23.18에서 21.16으로 2.02 하락했으며, 실질금리는 2.73에서 2.79로 0.06 상승했습니다.\n주의 판정으로 사모대출 주가 약세, AI 밸류체인 약세가 진행 중이며 VIX 23.0으로 주의 밴드, 실질금리 2.73%는 위험 수준을 유지하고 있습니다. · (뉴스 기준) Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow…",
+  "change": "VIX 23.18에서 21.16으로 2.02 하락했으며, 실질금리는 2.73에서 2.79로 0.06 상승했습니다.",
   "regime": "주의 판정으로 사모대출 주가 약세, AI 밸류체인 약세가 진행 중이며 VIX 23.0으로 주의 밴드, 실질금리 2.73%는 위험 수준을 유지하고 있습니다. · (뉴스 기준) Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field - EnergyNow…",
   "by": "claude",
   "base_d": "2026-11-30",
@@ -1947,10 +1947,10 @@
     "real": 2.79,
     "real_chg1": 0.06,
     "real_band": "위험",
-    "vix": 21.13,
-    "vix_chg1": -3.78,
+    "vix": 21.16,
+    "vix_chg1": -3.64,
     "vix_band": "주의",
-    "vixts": 0.93,
+    "vixts": 0.94,
     "move": 94.37,
     "move_chg1": -0.98,
     "move_band": "정상",
@@ -1979,10 +1979,10 @@
     }
    }
   },
-  "_delta_key": "0c6b991c26",
+  "_delta_key": "17e49c38fd",
   "_regime_key": "641300d212",
   "_deltas": [
-   "VIX 23.18→21.13(-2.05)"
+   "VIX 23.18→21.16(-2.02)"
   ],
   "_src": {
    "change": "claude",
@@ -2819,16 +2819,12 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-01T10:22:03+00:00",
+  "checked": "2026-12-01T10:32:23+00:00",
   "openai": {
    "found": false
   },
   "anthropic": {
-   "found": true,
-   "ticker": "ANT",
-   "name": "Anthropic, PBC",
-   "quoteType": "EQUITY",
-   "exchange": "NMS"
+   "found": false
   },
   "candidates": [
    {
@@ -2929,24 +2925,24 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": 89.38,
-   "brent_chg20": -14.69,
+   "brent": 89.72,
+   "brent_chg20": -14.36,
    "ovx": 45.86,
    "hit": false,
    "missing": []
   },
   "carry": {
-   "usdjpy": 159.76,
-   "usdjpy_chg20": 1.17,
-   "vix_chg5": -19.84,
+   "usdjpy": 159.75,
+   "usdjpy_chg20": 1.16,
+   "vix_chg5": -19.73,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 104.16,
+   "dxy": 104.15,
    "dxy_chg20": 2.36,
-   "usdkrw": 1326.17,
-   "usdkrw_chg20": -1.39,
+   "usdkrw": 1326.64,
+   "usdkrw_chg20": -1.35,
    "hit": false,
    "missing": []
   },

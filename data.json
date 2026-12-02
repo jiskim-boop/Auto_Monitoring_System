@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:22:18+00:00",
+ "updated": "2026-12-02T09:32:39+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -123,17 +123,17 @@
   },
   "SNDK": {
    "price": 93.87,
-   "chg": 4.5,
-   "chg5": 7.02,
-   "chg20": -30.15,
-   "sma20": 101.19,
-   "sma50": 153.91,
-   "sma200": 185.11,
+   "chg": -3.25,
+   "chg5": -19.89,
+   "chg20": -40.44,
+   "sma20": 126.56,
+   "sma50": 170.69,
+   "sma200": 191.01,
    "high3m": 235.88,
    "reg": 93.87,
    "pre": null,
    "post": null,
-   "regClose": 93.87,
+   "regClose": 94.39,
    "sess": "reg",
    "mt": 1796158800,
    "ok": true
@@ -768,20 +768,20 @@
    "ok": true
   },
   "^VIX": {
-   "price": 19.76,
-   "chg": 2.6,
-   "chg5": -30.15,
-   "chg20": 18.96,
+   "price": 19.68,
+   "chg": 2.18,
+   "chg5": -30.43,
+   "chg20": 18.48,
    "sma20": 23.94,
    "sma50": 19.76,
    "sma200": 17.8,
    "high3m": 35.89,
-   "reg": 19.76,
+   "reg": 19.68,
    "pre": null,
    "post": null,
-   "regClose": 19.76,
+   "regClose": 19.68,
    "sess": "reg",
-   "mt": 1796202391,
+   "mt": 1796203006,
    "ok": true
   },
   "^VIX3M": {
@@ -853,20 +853,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.74,
-   "chg": 0.02,
-   "chg5": 0.9,
-   "chg20": 2.82,
+   "price": 104.72,
+   "chg": 0.0,
+   "chg5": 0.88,
+   "chg20": 2.8,
    "sma20": 103.35,
    "sma50": 102.46,
    "sma200": 101.05,
-   "high3m": 104.74,
-   "reg": 104.74,
+   "high3m": 104.72,
+   "reg": 104.72,
    "pre": null,
    "post": null,
-   "regClose": 104.74,
+   "regClose": 104.72,
    "sess": "reg",
-   "mt": 1796202699,
+   "mt": 1796203313,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 59862.91,
-   "chg": 0.4,
-   "chg5": -0.01,
-   "chg20": -16.09,
-   "sma20": 61618.77,
-   "sma50": 71928.45,
-   "sma200": 70946.72,
+   "price": 59787.73,
+   "chg": 0.28,
+   "chg5": -0.13,
+   "chg20": -16.2,
+   "sma20": 61615.01,
+   "sma50": 71926.95,
+   "sma200": 70946.31,
    "high3m": 86480.3,
-   "reg": 59862.91,
+   "reg": 59787.73,
    "pre": null,
    "post": null,
-   "regClose": 59862.91,
+   "regClose": 59787.73,
    "sess": "reg",
-   "mt": 1796203305,
+   "mt": 1796203918,
    "ok": true
   },
   "USO": {
@@ -1053,7 +1053,7 @@
    "post": null,
    "regClose": 161.16,
    "sess": "reg",
-   "mt": 1796203308,
+   "mt": 1796203921,
    "ok": true
   },
   "KRW=X": {
@@ -1091,122 +1091,122 @@
    "ok": true
   },
   "ES=F": {
-   "price": 7400.0,
-   "chg": -0.21,
-   "chg5": 2.53,
-   "chg20": -2.59,
-   "sma20": 7393.79,
-   "sma50": 7611.45,
-   "sma200": 7601.32,
+   "price": 7401.0,
+   "chg": -0.19,
+   "chg5": 2.54,
+   "chg20": -2.58,
+   "sma20": 7393.84,
+   "sma50": 7611.47,
+   "sma200": 7601.33,
    "high3m": 7874.0,
-   "reg": 7400.0,
+   "reg": 7401.0,
    "pre": null,
    "post": null,
-   "regClose": 7400.0,
+   "regClose": 7401.0,
    "sess": "24h",
-   "mt": 1796202708,
+   "mt": 1796203322,
    "ok": true
   },
   "NQ=F": {
-   "price": 27323.5,
-   "chg": -0.87,
-   "chg5": 3.99,
-   "chg20": -3.47,
-   "sma20": 27217.79,
-   "sma50": 28991.78,
-   "sma200": 29302.46,
+   "price": 27335.0,
+   "chg": -0.83,
+   "chg5": 4.03,
+   "chg20": -3.43,
+   "sma20": 27218.36,
+   "sma50": 28992.01,
+   "sma200": 29302.55,
    "high3m": 31483.25,
-   "reg": 27323.5,
+   "reg": 27335.0,
    "pre": null,
    "post": null,
-   "regClose": 27323.5,
+   "regClose": 27335.0,
    "sess": "24h",
-   "mt": 1796202710,
+   "mt": 1796203320,
    "ok": true
   },
   "YM=F": {
-   "price": 51102.0,
-   "chg": 0.24,
-   "chg5": 2.08,
-   "chg20": -1.53,
-   "sma20": 51128.8,
-   "sma50": 51687.16,
-   "sma200": 52258.04,
+   "price": 51092.0,
+   "chg": 0.22,
+   "chg5": 2.06,
+   "chg20": -1.55,
+   "sma20": 51128.3,
+   "sma50": 51686.96,
+   "sma200": 52257.96,
    "high3m": 53745.0,
-   "reg": 51102.0,
+   "reg": 51092.0,
    "pre": null,
    "post": null,
-   "regClose": 51102.0,
+   "regClose": 51092.0,
    "sess": "24h",
-   "mt": 1796202704,
+   "mt": 1796203308,
    "ok": true
   },
   "GC=F": {
-   "price": 3650.2,
-   "chg": 0.62,
-   "chg5": 2.48,
-   "chg20": -7.36,
-   "sma20": 3808.53,
-   "sma50": 4004.37,
-   "sma200": 4178.95,
+   "price": 3648.9,
+   "chg": 0.58,
+   "chg5": 2.44,
+   "chg20": -7.4,
+   "sma20": 3808.46,
+   "sma50": 4004.34,
+   "sma200": 4178.94,
    "high3m": 4539.9,
-   "reg": 3650.2,
+   "reg": 3648.9,
    "pre": null,
    "post": null,
-   "regClose": 3650.2,
+   "regClose": 3648.9,
    "sess": "24h",
-   "mt": 1796202700,
+   "mt": 1796203313,
    "ok": true
   },
   "CL=F": {
-   "price": 86.98,
-   "chg": 0.66,
-   "chg5": 6.01,
-   "chg20": -9.48,
-   "sma20": 85.66,
+   "price": 87.22,
+   "chg": 0.94,
+   "chg5": 6.3,
+   "chg20": -9.23,
+   "sma20": 85.67,
    "sma50": 91.8,
    "sma200": 87.09,
    "high3m": 105.83,
-   "reg": 86.98,
+   "reg": 87.22,
    "pre": null,
    "post": null,
-   "regClose": 86.98,
+   "regClose": 87.22,
    "sess": "24h",
-   "mt": 1796202713,
+   "mt": 1796203320,
    "ok": true
   },
   "HG=F": {
-   "price": 5.64,
-   "chg": 2.53,
-   "chg5": 5.23,
-   "chg20": -11.53,
+   "price": 5.66,
+   "chg": 2.76,
+   "chg5": 5.47,
+   "chg20": -11.33,
    "sma20": 5.86,
    "sma50": 6.28,
    "sma200": 6.37,
    "high3m": 6.8,
-   "reg": 5.64,
+   "reg": 5.66,
    "pre": null,
    "post": null,
-   "regClose": 5.64,
+   "regClose": 5.66,
    "sess": "24h",
-   "mt": 1796202697,
+   "mt": 1796203320,
    "ok": true
   },
   "ZN=F": {
-   "price": 105.62,
-   "chg": -0.19,
-   "chg5": -1.16,
-   "chg20": -0.82,
+   "price": 105.61,
+   "chg": -0.21,
+   "chg5": -1.17,
+   "chg20": -0.84,
    "sma20": 106.32,
    "sma50": 105.67,
    "sma200": 107.47,
    "high3m": 107.92,
-   "reg": 105.62,
+   "reg": 105.61,
    "pre": null,
    "post": null,
-   "regClose": 105.62,
+   "regClose": 105.61,
    "sess": "24h",
-   "mt": 1796202705,
+   "mt": 1796203322,
    "ok": true
   },
   "EWY": {
@@ -1227,25 +1227,41 @@
    "ok": true
   },
   "BZ=F": {
-   "price": 95.6,
-   "chg": 0.85,
-   "chg5": 4.6,
-   "chg20": -7.72,
-   "sma20": 93.93,
+   "price": 95.89,
+   "chg": 1.16,
+   "chg5": 4.91,
+   "chg20": -7.44,
+   "sma20": 93.95,
    "sma50": 101.92,
    "sma200": 93.82,
    "high3m": 117.64,
-   "reg": 95.6,
+   "reg": 95.89,
    "pre": null,
    "post": null,
-   "regClose": 95.6,
+   "regClose": 95.89,
    "sess": "24h",
-   "mt": 1796202678,
+   "mt": 1796203329,
    "ok": true
   }
  },
  "news": {
   "credit": [
+   {
+    "title": "Nvidia CEO says he never gave secrets to suspected Chinese spy - ABS-CBN",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcE1CWm9jVDFPV0dSOEQtOWhsTnBMelZ3dVpWS3ZYTi1TdGp6ZmpkbE10aXRnb3M3WmhLLWd0THRrRlp4NDByYkN6bVlabUFVZEIzeFU0LVpxR2t6WEp1U2FPWm0zWjFlc2JpRktmcTA3SXFaaW50N2RxbU94VW90YTBjblhiMEFjeXgxWGRRcUxEbGtxcDVFZ3pNUXYxY1VIWlExOVVIVHhWZmIzRzRUVWdR?oc=5",
+    "pub": "Wed, 02 Dec 2026 05:48:24 GMT",
+    "src": "ABS-CBN",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "IKEA opens in Cebu; customers line up as early as 7 AM - ABS-CBN",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWFrMGtTQnJtbnpwXzFzb3pFdjc4Tld2THhIc1FjeWRQdC1tV1VsaHJmc053MWRfSzd4ZUNTWXFGLTlVTDNCS3FrbmZfV09GN1FpZTBRVDNSZVhNZGNGNksxcXZUQm1wQUNsOWtkVEhiQmU5ZHJkWVE5TjZnZnJMZThQNzZHQ1I5TVFCdENPNUlFbHFrSkltQm0tQzAzSXJoWnN4bjhXUzNxQQ?oc=5",
+    "pub": "Wed, 02 Dec 2026 04:11:18 GMT",
+    "src": "ABS-CBN",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Data Centers Done Right? Samsung Heavy Wants to Float 100 MW on a Texas River - Energy News Beat",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDBXakVZaDNXTEYwWnpqV1Jla0prd0lyWmlnR0Q2cDh0VGdXYzl0Nnd4d0pVdmVSNUhhR190UzV6VTdNOEFMbGExR2N2bmFZYWhHQ2JubExtWUlIelNNbE1TRlNnekszaXJONlZ3cEdOVkpfNDE0YzJJMzAyaFMwX3Jpdkd1anpUS0pKdlZsbUx3UjNIMU00cF81VDlLNmhGeF9uc3NoT0xqQQ?oc=5",
@@ -1275,22 +1291,6 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNnlPMGhtOFowLXF4UUtLX2o5UkZGMUFrdkREWVd1UkxBYi1vVWpuNjBObzZTOVhMVi1iS2Ftai04NXVDTzZENWRZMVJzT3gzM2hLYlFkYnRMZVd0Z3J1Yk1TSG9GdndNUG5vNGFxY3d6end6VkN6TkVwcmg0MzlLcjBBa1N4cmtSQVdrRzNkdnZoai1NSFkxMjFZUzFUSEhNSzg4eTlscE45akN2Ui11Q0ZVNkxCLTZQUG8tcGhCWGlTVnlUMnJtM0JXaGM5Vmx1X0tTREJKWThBQQ?oc=5",
     "pub": "Tue, 01 Dec 2026 22:00:00 GMT",
     "src": "TradingView",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "AI Builders Turn to SPVs and Structured Deals to Fund Massive Chip and Data Center Bets - Briefs Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQmhfMmpKVjg5LUNMY1d4dWRKVm5YMG9hMUFqWk5OYkh4ZXRWUS1pb2JCV0xsYjNkT0ZacGF2eE05U0pleUNIcGpKUnJmUkZaR3FHRnB0Z00tT28tSzE4N2F5dFF4TTMyMXhjcXJtck1fankyaGFkWFJIc2FMQ0p3NnpsSjNDOTItdGQ4c2pxTDBXUQ?oc=5",
-    "pub": "Tue, 01 Dec 2026 20:15:00 GMT",
-    "src": "Briefs Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Amazon Issues $13 Billion in Convertible Bonds, Borrowing Cost Gap With CoreWeave Nears 5 Percentage Points - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QdGk0MWN0b2x3V2Y0Nm5NTkc5MVU4Vi0wOE91RU1ucTllTXBPQmdwOUVxLVF5ZVdiX2I5aDljWl9OQ2d6ZEM5SU5OZWg1LVNYaHR2Vld6YW5UdWlkZzZ4MHQybmp0cDVuWk0wTWotdHo4WG5hQ1E?oc=5",
-    "pub": "Tue, 01 Dec 2026 20:05:00 GMT",
-    "src": "BigGo Finance",
     "trig": false,
     "geo": false
    }
@@ -1347,14 +1347,6 @@
   ],
   "macro": [
    {
-    "title": "Fed rate decision and lending protocol delay could trigger XRP’s next big move - CoinJournal",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeURUdUh1SlBIcFFrZUVjb3VMeEZrQTZndWp0LXlxR0dxTUtVSVlseUcwODhWNENpSlU4SzIzM2FHWXZoRmNfTm8xTUUyNENHN091cGdOb0lkX2VkdG5VSTN1cGF0REZFUGh3TkY2SmFJekdXdHRudzZZbHpzY2tGUjQzcl9UMjlTS0JyS3d0SjF1MnlOTnRBUk1hUW16cTBhcVFuMmpaZEpSSXM?oc=5",
-    "pub": "Wed, 02 Dec 2026 08:43:53 GMT",
-    "src": "CoinJournal",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Hormuz workarounds keep Mideast oil flowing, but risks mount | Daily Sabah - Daily Sabah",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1RTQ3NCM082VENtU0NkNDFNTUJUWU5oN0MxRXlZRG42OTNBcXZJNkZTdUNLWUxBR3Uxa1gzQ05pUXBDclJ2X3F5Qmpaem1IS1YwOUZaaGx0cTdZclYyZXBMMXRVd1k5bzB1SHVqVFJ0MTE0NTRqejlwMVVSdmd2Y1FLLVhEUEFKNGt2SkdNQ245WVBEQ2tQQzZBUWVoelhXaUdfTUtR0gGrAUFVX3lxTFBKWngtdkxBYldIcXRzVWpRMmYxSTZ2eGNjX3ljcWRJRWctWkpTb1JLSmVYTUFUSEEtcElrWDNtQjltVmxqNkpxTlBZczZ1SDJTS1FRQ090cWxMRVgxTE5iZ0gzQnhIbWFCckN5VEZVMFItVUFxS1Fvb2x2bFpqMHlkc1FPbXZpNHpudzJ2b2RRU0lVOUNCZllrUmk2Y2VBdXNaNWs3ekV4OG5Hcw?oc=5",
     "pub": "Wed, 02 Dec 2026 08:22:00 GMT",
@@ -1379,23 +1371,39 @@
     "geo": false
    },
    {
-    "title": "OPINION | Why the reason behind a Fed Rate move matters for Indian markets - Moneycontrol.com",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXcyZU5NNkFPcEVxc09qY2pJY2pyeGktaGsyUDRKSE9tWDJBMndyRjY4a01IYVZaXzdVbjBpclloNFlZZHFNVUFJVjhJT2diRDRsekU4Z19vTzZKbVlYMTBGY0NCUk14bmgwWFRJMFFxNkc1eHFseUVucGN6ZDhrRl94dFJfcUV1S3NqanlneGhnU1BUTUZSdXFWSXZCQUh0ZUVpWXVmSWZnVmZNR0daZG52STFxdG52NlJkctIBwgFBVV95cUxQMk5KenNGSm1CMVFoQ0ZoWU1iekZPbUt3TFRNUUliTjE0WkItNUpLMGhwdEJfVE84LTRoTGlLR3pYWWpKNkVzeGYyX0hDUy1uUkQtR2JPOTZhbEdZZ0xpUThGY2dWdl9pQ2owLVZZNHJydEVoQ0o5UWV5bnZGVTVQbTgySlNxMUtnR05waENRb1ZGNkxsalFFakpMYlh0Q2hIWlBxeENKVTlTaDEzMGZKOElMU25NRDdBLU8yd09UTVh2UQ?oc=5",
-    "pub": "Wed, 02 Dec 2026 07:07:50 GMT",
-    "src": "Moneycontrol.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "A Stroll on the Dark Side: Are We Closer to a Recession Than Wall Street Thinks? - The Dark Side Of The Boom",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWxDUEFmbVA1ampaRzBmM29DZFVxa2JwdnFNSTJWanpQSUVxZGM3c3p6S0pjNFJocU8tX05uSGJKMlVla1o0TWp4NndWTDVKUGI4dFFrektQcF84S1J1NWE3endzdUhEQlprSTZRbW9OWWZMRkFYX3Zwc2w0QThMTHRB?oc=5",
     "pub": "Wed, 02 Dec 2026 07:02:01 GMT",
     "src": "The Dark Side Of The Boom",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "Geopolitical risks keep investors wary of 2027 market outlook - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObnFESDkwN21jemdWWXBGdzFOTm9Qai10MWx5cXpqYnVPWlJsWXlxcVdXQXR4SW81RmVULTlfOFBpeVc4THdKOExUYUo4X0ZCakhBV2FKMmJyQVpJcGpSaWJ2X01LWlRwX20zak9TZms2T2pNNEVIT0NsdzNVSEhVTnZlVnZfbkozcTBEb3FhbVpMdndZdENIVTl6dEJOZVp2Zld5R29NVHRuMXJxVHo1RDRNajZNTXRJd01sTTBHeHJ5RWtoT2wwS0FGd0ZnLU00NGE1NdIB2gFBVV95cUxNdjVnRVdDMkE3QlpoWTNFcE5jNlBNMllscWprNk0ySUlvT3NJTkNrc3FpXzRKS1V1TGtmc0xSQ3V4TzF1QVJ0NFhMb3NXcTFCSmRiYTRsQlJQRDNhQTVGWnRWaTdWN0ZqVjg1NkF0MHBnem4yc2RXMENRcDAyYzdzVk5lWjhFU0Y4ZFJhN20weDI4dTVWRnpjNGs5cXRwSVQyV0F2R0FIN0tsSUZVSGNnVFNRbk92ZklWT0FOVFhoVDJILWlKOUFiLUR3QXFzaEVMWlA3enV0Rm54QQ?oc=5",
+    "pub": "Wed, 02 Dec 2026 06:32:13 GMT",
+    "src": "The Economic Times",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Nifty December Rally at Risk as RBI Rate Decision and Fed Signals Loom - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdzNrbXlLNWVNakNSMFhKYkM1c0MtYmlySzV0TTlUZGc0bndUM015bGlDbXBJamo5WUN1ZTNiV2ZmdjJDZklsWE9ObUFOMmpBR3BFZmxJX2lJUHRaUHFyYXIyT3pKb0lfSTBKQUtGdUF1MXc4VVYtZFc5TUc1TWdodzAxMDFqcWk2V0VDczJNUmdIbFhETDBIT3psbTVvTlNZc2c?oc=5",
+    "pub": "Wed, 02 Dec 2026 05:41:37 GMT",
+    "src": "Kotak Neo",
+    "trig": false,
+    "geo": false
    }
   ],
   "flow": [
+   {
+    "title": "British Pound advances to near two-week top vs bearish Yen | FXStreet - شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PWGxzQ2FuUjhZLWJ2Wm1UalZSb3l4UGVwOHZjT2k3WHFhX0RycjNJaHI2T1NMRjFkcWlJTXVYUnlNNHdXS3R3Z1FjRXJhX3ExZnE0?oc=5",
+    "pub": "Wed, 02 Dec 2026 09:22:48 GMT",
+    "src": "شبكة تواصل الإخبارية",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "FX Daily (Part 2): The Yen's 160 Dilemma — Tokyo Holds Its Fire as the Dollar Keeps Climbing - The Dark Side Of The Boom",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUm9lcWVLM2F3NVEyWVhoZEh2di10dngzNWVFd2JuYnAxRDhKV1hrR3pKenF0NzVDWDVnbVl2cnYyazF1aUFYdmZWM0cxeXhHbS02QjNxMlFMNVhsOEp4ejNIT3BmeHp3VVl4VXpyY05GSFJBVGVTM3Y0UWN3bFZ4TGs0dzFWczA?oc=5",
@@ -1433,14 +1441,6 @@
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdDBldm9zWEt1bkxQQXJleHRTNmNhLUh6Rm5KVlRRWE5HUUxpeXYzRWp6QmdHaTVISnZwZ0ZjNmxPUDE1cmU5Sm5YOW8tSC1hM3dHSE9uVzd6bTg0N1JiVWZSQVZMd0NvZ1h4cGJzLTd1ZU4wcWxOR0JyRnhKeFFOOV91YTJmanRKNWR0b0hUN3EwcExKVWVzNUVlWkpidFFXeWhzUU5MODNuR1FuYUV2REtXVlExc05NOUdfajBHY0g1U2V4dzl0cFZLUEwtdkxpWEc4WkFLYlhyZXQtREVYZjZxT2dkT3Jva3plQUlKYzRLekV3c0VCVVdHbUZPc0k?oc=5",
     "pub": "Wed, 02 Dec 2026 07:57:00 GMT",
     "src": "TradingView",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "BlackRock 2027 Outlook: Bullish on AI Applications and Short-Term U.S. Treasuries, Reassessing Bitcoin's Safe-Haven Val… - 深潮TechFlow",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlUWVpSnkxaWFhQmUtSkhCYXBYRlNWcV90bGZKenVJZ1J0YlR5R2lOeE04cWlyWHo5YjBGTGhybFlTengtU05DZDFfWmtyOUlTVXpJWXlXaTBLUXhmMHBzakd3REpOUnk1U0E3c0tZSDNqM0E?oc=5",
-    "pub": "Wed, 02 Dec 2026 07:40:23 GMT",
-    "src": "深潮TechFlow",
     "trig": false,
     "geo": false
    }
@@ -1601,7 +1601,7 @@
    16.61,
    17.49,
    24.56,
-   19.75
+   19.68
   ],
   "tnx": [
    4.8,
@@ -1631,7 +1631,7 @@
    101.51,
    102.91,
    103.86,
-   104.74
+   104.72
   ],
   "bizd": [
    13.34,
@@ -1676,7 +1676,7 @@
    158.47,
    158.71,
    159.5,
-   161.16
+   161.17
   ],
   "uso": [
    141.15,
@@ -1736,7 +1736,7 @@
    80405.29,
    73964.47,
    62987.27,
-   59878.19
+   59780.48
   ],
   "vixts": [
    0.857,
@@ -1751,7 +1751,7 @@
    0.781,
    0.847,
    0.983,
-   0.95
+   0.947
   ],
   "hyoas": [
    2.71,
@@ -1947,8 +1947,8 @@
     "real": 2.78,
     "real_chg1": -0.01,
     "real_band": "위험",
-    "vix": 19.76,
-    "vix_chg1": 2.6,
+    "vix": 19.68,
+    "vix_chg1": 2.18,
     "vix_band": "정상",
     "vixts": 0.95,
     "move": 90.55,
@@ -2003,7 +2003,6 @@
    "조정 지속(고점 -11.8%)"
   ],
   "early": [
-   "기간구조 임박",
    "숨은 헤지"
   ],
   "strong": 0,
@@ -2817,7 +2816,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-02T09:22:06+00:00",
+  "checked": "2026-12-02T09:32:25+00:00",
   "openai": {
    "found": false
   },
@@ -2848,7 +2847,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 19,
   "curve_inverted": false,
@@ -2927,8 +2926,8 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": 95.6,
-   "brent_chg20": -7.72,
+   "brent": 95.89,
+   "brent_chg20": -7.44,
    "ovx": 43.73,
    "hit": false,
    "missing": []
@@ -2936,13 +2935,13 @@
   "carry": {
    "usdjpy": 161.16,
    "usdjpy_chg20": 1.7,
-   "vix_chg5": -30.15,
+   "vix_chg5": -30.43,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 104.74,
-   "dxy_chg20": 2.82,
+   "dxy": 104.72,
+   "dxy_chg20": 2.8,
    "usdkrw": 1328.5,
    "usdkrw_chg20": -1.07,
    "hit": false,

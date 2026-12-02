@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:22:14+00:00",
+ "updated": "2026-12-02T22:32:49+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -853,20 +853,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.84,
-   "chg": 0.12,
-   "chg5": 1.0,
-   "chg20": 2.92,
-   "sma20": 103.36,
+   "price": 104.83,
+   "chg": 0.1,
+   "chg5": 0.98,
+   "chg20": 2.9,
+   "sma20": 103.35,
    "sma50": 102.46,
    "sma200": 101.05,
-   "high3m": 104.85,
-   "reg": 104.84,
+   "high3m": 104.83,
+   "reg": 104.83,
    "pre": null,
    "post": null,
-   "regClose": 104.85,
+   "regClose": 104.83,
    "sess": "reg",
-   "mt": 1796249490,
+   "mt": 1796250126,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 59335.7,
-   "chg": -0.48,
-   "chg5": -0.89,
-   "chg20": -16.83,
-   "sma20": 61592.41,
-   "sma50": 71917.91,
-   "sma200": 70943.85,
+   "price": 59249.43,
+   "chg": -0.62,
+   "chg5": -1.03,
+   "chg20": -16.95,
+   "sma20": 61588.09,
+   "sma50": 71916.18,
+   "sma200": 70943.38,
    "high3m": 86480.3,
-   "reg": 59335.7,
+   "reg": 59249.43,
    "pre": null,
    "post": null,
-   "regClose": 59335.7,
+   "regClose": 59249.43,
    "sess": "reg",
-   "mt": 1796250095,
+   "mt": 1796250732,
    "ok": true
   },
   "USO": {
@@ -1041,8 +1041,8 @@
   },
   "JPY=X": {
    "price": 160.8,
-   "chg": 0.75,
-   "chg5": 0.97,
+   "chg": 0.74,
+   "chg5": 0.96,
    "chg20": 1.47,
    "sma20": 159.2,
    "sma50": 158.43,
@@ -1053,7 +1053,7 @@
    "post": null,
    "regClose": 160.8,
    "sess": "reg",
-   "mt": 1796250100,
+   "mt": 1796250738,
    "ok": true
   },
   "KRW=X": {
@@ -1091,18 +1091,18 @@
    "ok": true
   },
   "ES=F": {
-   "price": 7404.75,
+   "price": 7405.0,
    "chg": -0.14,
-   "chg5": 2.59,
-   "chg20": -2.53,
-   "sma20": 7394.02,
+   "chg5": 2.6,
+   "chg20": -2.52,
+   "sma20": 7394.04,
    "sma50": 7611.55,
    "sma200": 7601.36,
    "high3m": 7874.0,
-   "reg": 7404.75,
+   "reg": 7405.0,
    "pre": null,
    "post": null,
-   "regClose": 7404.75,
+   "regClose": 7405.0,
    "sess": "24h",
    "mt": 1796248799,
    "ok": true
@@ -1297,6 +1297,14 @@
   ],
   "fundamental": [
    {
+    "title": "Anthropic CFO sells $75M in stock after IPO - CFO Dive",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmZCRGE1eTJjdnRGVWJsWTRCeG8xUklvN0V0VXVqN1VwLUJicEVUU1VnQ2w1bEhWdUgtY2daZUlhUWpxT2hGbW1HM1BVTGZKbFNwX0Z0c1NRZkhmOGdHOVhyX3dHeDRvc0dOWmtKNkNDei1OTFYybTkxaXNDeHVFeWZWUGFiaXl0R1o1YVc4UFl6aF9E?oc=5",
+    "pub": "Wed, 02 Dec 2026 22:13:48 GMT",
+    "src": "CFO Dive",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFYzSU1BWGF0T1ZqRHVWSjdEM3FNaUgzdjA2c2h2UllLNHc0T3BwQVlYVlRjZWF0d3FEd1l4WDVXalpXVnVDclMtcFV6ZHRoMkIxQUpzcm9oaWlHX2pRb0JQSFJuU3MwTURJSHVXdWxkaGZQVG1td0dteHVnU3NyWWVYZkxRWkY1RmhGVjNXbTFCSlJPUUU5Y0duZXpLY0YzS1FGYXZjck5xMXpGRUNyWmswS20xTWwxQlBnc0xLbzRBdw?oc=5",
     "pub": "Wed, 02 Dec 2026 22:07:54 GMT",
@@ -1329,18 +1337,10 @@
     "geo": false
    },
    {
-    "title": "2027 Market Outlook: Rotation Out Of Tech And Into The Rest Of The Market (SPX) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmNMS1ZMVkgwbEw0eUhHT2Z5RVhUZkpYbGZ6Um1YeTd6LW5LbXRHVmpUT3JSdTFoamNNaElQV2JfekFvTUEtS01XcW15MjQxQnBCWFZOS2FaYTZYNWp2RVZwT1IzQ19ibEFUOExOaWhlclJzMVRmbFVpSnBGRFVibmRtajNldmZMa0NTVy0ydzNiSGdKWXQ4bnBqT2h6RWczTzQycjZmSXlwY1laVkJ1YWdyOUxwM3JZSlRpTjBqSFZRZw?oc=5",
-    "pub": "Wed, 02 Dec 2026 20:08:28 GMT",
-    "src": "Seeking Alpha",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Florida rocket launch to send image satellites up for national security - Florida Today",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY0YwYlpPeGRjVWh3R0QxX1E4cnlTV3p3Y0lxUFRXeFl5bUhrWWw4SGkxVl9kT3k5VXU5NzBzT0VISWo4VEdWcnZNQ1RMLXF3QWZRRjV5ZktkVzMxcXY2TTltc1c3QWhHSDZkdUVhYnZqeXZmd244ZXFhdUlHZWYtM05qYlBpTUR0QlpVSzdod2lxa3E5cjVyemRuTFpWUUl6dUw5TmhrUHZGZG5PcDFaS242NlFZS21odHlBQl90bGlFbkZMTXlRLXFvdnMwcldxaFl1eE9iODhLOVU?oc=5",
-    "pub": "Wed, 02 Dec 2026 20:07:00 GMT",
-    "src": "Florida Today",
+    "title": "Finding logic bugs without general-purpose bug oracles - Anthropic",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5",
+    "pub": "Wed, 02 Dec 2026 20:52:56 GMT",
+    "src": "Anthropic",
     "trig": false,
     "geo": false
    }
@@ -1379,18 +1379,18 @@
     "geo": false
    },
    {
-    "title": "Gold Price Forecast: How Will the Fed’s FOMC Meeting Results Impact Precious Metals Prices? Is Now a Good Time to Buy? - Moomoo",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeUlHVjZ4TWhveXRCTG1HMU4wVkIzd2pFVDJaaWd4VWxZdjh4LXRjYzRUVUF6RlRLN3g4bWpuelBrbWMxSDl5ZUwta0hzT3V6amJISW11QVVoVTJZQnNRQ2JnRkZvcG9ZNmJnR2NUMnFYT25tWUFPWm4yTzJ0ak1NdFE3MU1wS2lsVFMtTG84OEdMRDVycjVsaW10QQ?oc=5",
-    "pub": "Wed, 02 Dec 2026 18:14:36 GMT",
-    "src": "Moomoo",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "VIX Rises 2.28% as Tech Rally Loses Momentum - ad-hoc-news.de",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcDUzd2pOajRWWnN5VW0zVXl1TS1uQWtFZTdyUS1ZTGhNdUNUelY3endBU0NwQ29ZT1pmV2VVYVZEdFpQWUFGbERzYVFxYzlVZ1RPUnpZOER6XzhQdGJBY1FkNEhiMnRKYzdLd21HVUFqUjkzOHZiWUJTM2lGejBTT1ZuSHBmeXBQeTBNUEEwU3B5NENrU09vMzRWNldiQk1QVlByRHp2cDU?oc=5",
     "pub": "Wed, 02 Dec 2026 17:43:34 GMT",
     "src": "ad-hoc-news.de",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed - Chase Bank",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
+    "pub": "Wed, 02 Dec 2026 17:40:10 GMT",
+    "src": "Chase Bank",
     "trig": false,
     "geo": false
    }
@@ -1413,18 +1413,18 @@
     "geo": false
    },
    {
-    "title": "USD/JPY Price Forecast — USDJPY (160.90) 162.00 Upside Target on 5.07% Treasury Yields - TradingNEWS",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUgyNDlTaENiS1VCODhwcTRYcnNiTHU3c3puU2tiOVNTY2FKYlJaSjdzMDB4RWJYWWlpWkVxbF9WTWN3YWZhMVNFakxGWng5Rmw0Ujd4eXdZVFdGX2dweGRTZENRTUZRVWJJdHhCcHJsYWZpdFFRblQzRlFrcU0tUG9GdG9JQTJGd2VYa1RDN3dmRnB1dXE1T0s4MnV5eDY2bkxmcWVTZDRwR0d3eFo4b0xZVzAyVDA0TGNpb3pCSUpVZHZJV3FSNlJn?oc=5",
-    "pub": "Wed, 02 Dec 2026 21:12:39 GMT",
-    "src": "TradingNEWS",
+    "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision: JPY/INR - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVhyb0h4MDVUbHM3LW5FZ3VkWm4wTDFVU2JVTktTdmhWSkl4dXlYd0RSYjlaUjlBNXZ6QmRVTkFnWWxyelhEVjdqT1p0c2JmdHMzZ1FiWDdHYlZmYUNnNnQwbTZkeFdzaTIzZFZ0NzBlVEFKYnRsUWNWWDJnUV85Q2huRExITlR4MTd5MV9IdnhYZmZaT0JUWVh6Rmw0T3hlMHdvNEIyQW9VZU9xa0duSQ?oc=5",
+    "pub": "Wed, 02 Dec 2026 21:19:42 GMT",
+    "src": "Bloomberg.com",
     "trig": false,
     "geo": false
    },
    {
-    "title": "USD/JPY Takes the Path of Least Resistance – Through Resistance - FOREX.com",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTUF5Y3ZLcWxSRWluTEtZM2IzZkxaQ28tcXRyVVZRN2t5c1RYSkZvemJmVmlDOUhmaTFzY0s1c3ZJVmJZc29sWTdsNmxSSU00UWtEcVFKOUtGR0QxN1NLY1BjQldGWmxVeFpuSUFPeE5NWDVSdFFFWEdWNjl2NnVPeTE4bHZGYU1ORm9KWU9XZGQzaV8xOE5yb0FwVjdDT1ltNWVsR1RGQ3NjeVJKQWY3NjI2OGZzN2J50gG4AUFVX3lxTE9NQXljdktxbFJFaW5MS1kzYjNmTFpDby1xdHJVVlE3a3lzVFhKRm96YmZWaUM5SGZpMXNjSzVzdklWYllzb2xZN2w2bFJJTTRRa0RxUUo5S0ZHRDE3U0tjUGNCV0ZabFV4Wm5JQU94Tk1YNVJ0UUVYR1Y2OXY2dU95MThsdkZhTU5Gb0pZT1dkZDNpXzE4TnJvQXBWN0NPWW01ZWxHVEZDc2N5UkpBZjc2MjY4ZnM3Ynk?oc=5",
-    "pub": "Wed, 02 Dec 2026 21:03:26 GMT",
-    "src": "FOREX.com",
+    "title": "USD/JPY Price Forecast — USDJPY (160.90) 162.00 Upside Target on 5.07% Treasury Yields - TradingNEWS",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUgyNDlTaENiS1VCODhwcTRYcnNiTHU3c3puU2tiOVNTY2FKYlJaSjdzMDB4RWJYWWlpWkVxbF9WTWN3YWZhMVNFakxGWng5Rmw0Ujd4eXdZVFdGX2dweGRTZENRTUZRVWJJdHhCcHJsYWZpdFFRblQzRlFrcU0tUG9GdG9JQTJGd2VYa1RDN3dmRnB1dXE1T0s4MnV5eDY2bkxmcWVTZDRwR0d3eFo4b0xZVzAyVDA0TGNpb3pCSUpVZHZJV3FSNlJn?oc=5",
+    "pub": "Wed, 02 Dec 2026 21:12:39 GMT",
+    "src": "TradingNEWS",
     "trig": false,
     "geo": false
    },
@@ -1631,7 +1631,7 @@
    101.51,
    102.91,
    103.86,
-   104.84
+   104.83
   ],
   "bizd": [
    13.35,
@@ -1736,7 +1736,7 @@
    80405.29,
    73964.47,
    62987.27,
-   59335.39
+   59261.79
   ],
   "vixts": [
    0.873,
@@ -2817,7 +2817,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-02T22:21:59+00:00",
+  "checked": "2026-12-02T22:32:35+00:00",
   "openai": {
    "found": false
   },
@@ -2941,8 +2941,8 @@
    "missing": []
   },
   "dollar": {
-   "dxy": 104.84,
-   "dxy_chg20": 2.92,
+   "dxy": 104.83,
+   "dxy_chg20": 2.9,
    "usdkrw": 1326.26,
    "usdkrw_chg20": -1.24,
    "hit": false,

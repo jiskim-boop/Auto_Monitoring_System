@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:52:13+00:00",
+ "updated": "2026-12-02T23:03:16+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -853,7 +853,7 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.82,
+   "price": 104.83,
    "chg": 0.1,
    "chg5": 0.98,
    "chg20": 2.9,
@@ -861,12 +861,12 @@
    "sma50": 102.46,
    "sma200": 101.05,
    "high3m": 104.82,
-   "reg": 104.82,
+   "reg": 104.83,
    "pre": null,
    "post": null,
    "regClose": 104.82,
    "sess": "reg",
-   "mt": 1796251294,
+   "mt": 1796251948,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 59208.18,
-   "chg": -0.69,
-   "chg5": -1.1,
-   "chg20": -17.01,
-   "sma20": 61586.03,
-   "sma50": 71915.36,
-   "sma200": 70943.16,
+   "price": 59057.28,
+   "chg": -0.95,
+   "chg5": -1.35,
+   "chg20": -17.22,
+   "sma20": 61578.49,
+   "sma50": 71912.34,
+   "sma200": 70942.34,
    "high3m": 86480.3,
-   "reg": 59208.18,
+   "reg": 59057.28,
    "pre": null,
    "post": null,
-   "regClose": 59208.18,
+   "regClose": 59057.28,
    "sess": "reg",
-   "mt": 1796251898,
+   "mt": 1796252555,
    "ok": true
   },
   "USO": {
@@ -1040,37 +1040,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 160.75,
-   "chg": 0.72,
-   "chg5": 0.94,
-   "chg20": 1.44,
+   "price": 160.77,
+   "chg": 0.73,
+   "chg5": 0.95,
+   "chg20": 1.45,
    "sma20": 159.2,
    "sma50": 158.43,
    "sma200": 159.27,
-   "high3m": 160.75,
-   "reg": 160.75,
+   "high3m": 160.77,
+   "reg": 160.77,
    "pre": null,
    "post": null,
-   "regClose": 160.75,
+   "regClose": 160.77,
    "sess": "reg",
-   "mt": 1796251903,
+   "mt": 1796252560,
    "ok": true
   },
   "KRW=X": {
-   "price": 1327.32,
-   "chg": 0.25,
-   "chg5": -1.14,
-   "chg20": -1.16,
-   "sma20": 1338.96,
-   "sma50": 1339.97,
-   "sma200": 1409.29,
+   "price": 1326.4,
+   "chg": 0.18,
+   "chg5": -1.21,
+   "chg20": -1.23,
+   "sma20": 1338.92,
+   "sma50": 1339.96,
+   "sma200": 1409.28,
    "high3m": 1384.86,
-   "reg": 1327.32,
+   "reg": 1326.4,
    "pre": null,
    "post": null,
-   "regClose": 1327.32,
+   "regClose": 1326.4,
    "sess": "reg",
-   "mt": 1796251905,
+   "mt": 1796252562,
    "ok": true
   },
   "^OVX": {
@@ -1247,14 +1247,6 @@
  "news": {
   "credit": [
    {
-    "title": "CoreWeave’s $4.3 billion loan sale draws double the demand - Rolling Out",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oX2lnMGZuaHhwakpUa2tfYWRDYUdHdFpobGQxWmlab0wwSjBoMkZpdVdObjduR1NtSUMxdmdFTjZPR3hXSWNlX0p2VlNBWXhyY2FIR2F4WGRpVDJRTERXWTRGaEM3UXY0WmU4akx6Y1NSakw2?oc=5",
-    "pub": "Wed, 02 Dec 2026 20:29:15 GMT",
-    "src": "Rolling Out",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "CoreWeave's $4.3 billion AI chip loan draws more than $8 billion in orders - Quartz",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vdXZZVi1fdlVESWJKSXFxc1M4ejBWWjYxeDNwZlVNTmpwSXdzd3ZhdW9wdG1XMW1nUXFMR3E0aEJrQkt0YktPdkJYcWlxUmxreDYwZnBCcDNzUVZhbk1vazZvV2g5Q0E?oc=5",
     "pub": "Wed, 02 Dec 2026 20:24:13 GMT",
@@ -1293,9 +1285,25 @@
     "src": "BDC.ca",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "KBRA flags rising private credit pressure in BDC sector as 2027 consolidation risk grows - Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRjFoemwzcVRJSjQ0eHVmdnQxeVE0RFV3cXhrLUpDTXVSd2lkNnpfTmZ5V0R2QmNFXzQ2amlwbnBrTXduQjE0dzd3ZDduNURpbFZKRjJ4RXZLNjhOQ2U1WDhjR0F4VmN3UGJqX0Flbk56RFVaM1ZEdjFXT1A0N0VTSmtuTnJQYXJFeS1NZ2d6dnNBYTJyWFE?oc=5",
+    "pub": "Wed, 02 Dec 2026 16:21:47 GMT",
+    "src": "Traders Union",
+    "trig": false,
+    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "Anthropic CFO sells $75M in stock after IPO - CFO Dive",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmZCRGE1eTJjdnRGVWJsWTRCeG8xUklvN0V0VXVqN1VwLUJicEVUU1VnQ2w1bEhWdUgtY2daZUlhUWpxT2hGbW1HM1BVTGZKbFNwX0Z0c1NRZkhmOGdHOVhyX3dHeDRvc0dOWmtKNkNDei1OTFYybTkxaXNDeHVFeWZWUGFiaXl0R1o1YVc4UFl6aF9E?oc=5",
+    "pub": "Wed, 02 Dec 2026 22:13:48 GMT",
+    "src": "CFO Dive",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFYzSU1BWGF0T1ZqRHVWSjdEM3FNaUgzdjA2c2h2UllLNHc0T3BwQVlYVlRjZWF0d3FEd1l4WDVXalpXVnVDclMtcFV6ZHRoMkIxQUpzcm9oaWlHX2pRb0JQSFJuU3MwTURJSHVXdWxkaGZQVG1td0dteHVnU3NyWWVYZkxRWkY1RmhGVjNXbTFCSlJPUUU5Y0duZXpLY0YzS1FGYXZjck5xMXpGRUNyWmswS20xTWwxQlBnc0xLbzRBdw?oc=5",
@@ -1335,22 +1343,14 @@
     "src": "Quartz",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "2027 Market Outlook: Rotation Out Of Tech And Into The Rest Of The Market (SPX) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZmNMS1ZMVkgwbEw0eUhHT2Z5RVhUZkpYbGZ6Um1YeTd6LW5LbXRHVmpUT3JSdTFoamNNaElQV2JfekFvTUEtS01XcW15MjQxQnBCWFZOS2FaYTZYNWp2RVZwT1IzQ19ibEFUOExOaWhlclJzMVRmbFVpSnBGRFVibmRtajNldmZMa0NTVy0ydzNiSGdKWXQ4bnBqT2h6RWczTzQycjZmSXlwY1laVkJ1YWdyOUxwM3JZSlRpTjBqSFZRZw?oc=5",
-    "pub": "Wed, 02 Dec 2026 20:08:28 GMT",
-    "src": "Seeking Alpha",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq - finance.biggo.com",
+    "title": "New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq - BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYVZTTWNQLXlrQTRMOHhFUEFUb3dyRVBQRUU3LWYwMnRXblFiRjh3aExKbkVUSFJnVzN2MWFPUk1QcUFGZGpnbENVX3lKU0xSbkFRYmpiQU1wWUp0cW5zY0duN2huX0dqazVqcVY3MVpERDdaTmc?oc=5",
     "pub": "Wed, 02 Dec 2026 21:36:00 GMT",
-    "src": "finance.biggo.com",
+    "src": "BigGo Finance",
     "trig": false,
     "geo": false
    },
@@ -1397,14 +1397,6 @@
   ],
   "flow": [
    {
-    "title": "Continental Resources Signs $6.4 Billion Venezuelan Oil Deal - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMVR1blgzUElNSHdqT0tPVGJIZlhDWkk4RUhVQl9EYnpWTGg2ZVZuVmNiSHdpYTY4RTU4WmViNkJmMU5QY1FZY0E3TU5GS2lpcjBCaU0xZUgtQnk4YlpNQnJVTF9lTWtqVXhsVGktVEtkUWQ3M3YyanhuZW9uMTFnZ0xERm1EbG5UR0VuckZKTWkzRWFoaEJSd3A4bWVtQdIBowFBVV95cUxNN3J4LVY5aGVOUnYxSEtNekFQMy1kOEkydDBHTXNmZjRJMlpTenFieWNqVGkzWWRINEJsSjNEZDRGQlVOV3pmSThOSy1pQldVM2ptVUg3MFZWdlBVbjZjeVpuOWdUbWgwSGQ2Rkp6YnZ3VThnSUxPQWJnRDY4M3hKa3FuUzZlUkU2WDUwZG9uT3RtbnVZdldQdm9ZVXpsTVJDU3hB?oc=5",
-    "pub": "Wed, 02 Dec 2026 22:41:03 GMT",
-    "src": "Crude Oil Prices Today | OilPrice.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "US Copper Inflows Sink Along With Tariff Bets | November shipments marked sharpest monthly decline in a year - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxONmhoN21iTzF6LUZneXBla21yVVJuM0tRSTZhSU8wWkZvUVhYcUFGQlduTHhiUGg4ZERJQmRzeUNNOVVUd1lTYzVKNW50TF9TeTJ1RE5QT0dIR1g5djc5TG1GLS04Qm5EUU1BVjdhWVE1Z01DV3VYLXhIUzJ4NEcxZnh1SWJPM2R2NUJDYnNYbE9LU05TYms4eEd0dkxLQzlmZXJQT01VZmZIRkRRV0J1Zk53b3J3NGZTaE1QaVZ6NTlNZnBRQ2pRRGw4TlYzbUdmNjh3blRwM3BSOXhlZFVmMlBsaXFkd2E5aDhraEJIMzBIeC1MQVhKenctVERyVmRud0QyaE5DdmVUNEVmT3E1QnRxdUdpbUdHZDl6SG5n?oc=5",
     "pub": "Wed, 02 Dec 2026 22:39:56 GMT",
@@ -1439,9 +1431,17 @@
    {
     "title": "USD/JPY Price Forecast — USDJPY (160.90) 162.00 Upside Target on 5.07% Treasury Yields - TradingNEWS",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUgyNDlTaENiS1VCODhwcTRYcnNiTHU3c3puU2tiOVNTY2FKYlJaSjdzMDB4RWJYWWlpWkVxbF9WTWN3YWZhMVNFakxGWng5Rmw0Ujd4eXdZVFdGX2dweGRTZENRTUZRVWJJdHhCcHJsYWZpdFFRblQzRlFrcU0tUG9GdG9JQTJGd2VYa1RDN3dmRnB1dXE1T0s4MnV5eDY2bkxmcWVTZDRwR0d3eFo4b0xZVzAyVDA0TGNpb3pCSUpVZHZJV3FSNlJn?oc=5",
-    "pub": "Wed, 02 Dec 2026 21:12:39 GMT",
+    "pub": "Wed, 02 Dec 2026 21:13:39 GMT",
     "src": "TradingNEWS",
     "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Gulf Oil Exports Plunge as Glut Talk Grows - Crude Oil Prices Today | OilPrice.com",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjhjMWF4MDlYUVlWQUtBV0lXa3I3Ty1FcVZtU19yeXNOeEd3cW9YTGY0eUZJMUUzN01icDhXNjFBalYwbkJfREhUYkZVdWh5UjhZMWNFXzhQYkRLdjdibGhiN0Y3NmY2SXkyc1VDYmN0d1BNOHJ2QWh4c2xLdlBhT3pzMWNpUGdya19QSUVn0gGTAUFVX3lxTE9WTjVFOFhpNk1nTzl6anRkM2lMTTJsQmZRZE5LWGthS3JxSFZ6ajhqMjY1ZW5HR0p1ZV9nMkdkSnM4eXRiTHBmcTF5MlVCVXdWUmQyZ3FVejQ4Vkx1WW5PZ0E5aklwTDdIOTlDMmRUazlhQ0xvZFN5aHoxY1lQeUp0VXJtYWc5VS1ISjNUMEh0QXBEZw?oc=5",
+    "pub": "Wed, 02 Dec 2026 21:00:00 GMT",
+    "src": "Crude Oil Prices Today | OilPrice.com",
+    "trig": true,
     "geo": false
    }
   ]
@@ -1676,7 +1676,7 @@
    158.47,
    158.71,
    159.5,
-   160.75
+   160.77
   ],
   "uso": [
    142.09,
@@ -1736,7 +1736,7 @@
    80405.29,
    73964.47,
    62987.27,
-   59214.15
+   59062.43
   ],
   "vixts": [
    0.873,
@@ -2817,7 +2817,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-02T22:52:01+00:00",
+  "checked": "2026-12-02T23:03:00+00:00",
   "openai": {
    "found": false
   },
@@ -2934,17 +2934,17 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 160.75,
-   "usdjpy_chg20": 1.44,
+   "usdjpy": 160.77,
+   "usdjpy_chg20": 1.45,
    "vix_chg5": -35.03,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 104.82,
+   "dxy": 104.83,
    "dxy_chg20": 2.9,
-   "usdkrw": 1327.32,
-   "usdkrw_chg20": -1.16,
+   "usdkrw": 1326.4,
+   "usdkrw_chg20": -1.23,
    "hit": false,
    "missing": []
   },

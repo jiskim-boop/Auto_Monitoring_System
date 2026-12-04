@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:12:20+00:00",
+ "updated": "2026-12-04T22:22:23+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -819,20 +819,20 @@
    "ok": true
   },
   "^SKEW": {
-   "price": 155.07,
-   "chg": 1.49,
-   "chg5": 9.16,
-   "chg20": 2.76,
-   "sma20": 147.06,
-   "sma50": 149.17,
-   "sma200": 146.28,
+   "price": 152.23,
+   "chg": -1.83,
+   "chg5": 4.34,
+   "chg20": 1.91,
+   "sma20": 147.2,
+   "sma50": 149.29,
+   "sma200": 146.33,
    "high3m": 168.59,
-   "reg": 155.07,
+   "reg": 152.23,
    "pre": null,
    "post": null,
-   "regClose": 155.07,
+   "regClose": 152.23,
    "sess": "reg",
-   "mt": 1796335220,
+   "mt": 1796421646,
    "ok": true
   },
   "^MOVE": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48320.25,
-   "chg": -8.42,
-   "chg5": -19.41,
-   "chg20": -24.65,
-   "sma20": 60004.21,
-   "sma50": 70656.1,
-   "sma200": 70780.24,
+   "price": 48129.35,
+   "chg": -8.78,
+   "chg5": -19.73,
+   "chg20": -24.95,
+   "sma20": 59994.67,
+   "sma50": 70652.28,
+   "sma200": 70779.2,
    "high3m": 86480.3,
-   "reg": 48320.25,
+   "reg": 48129.35,
    "pre": null,
    "post": null,
-   "regClose": 48320.25,
+   "regClose": 48129.35,
    "sess": "reg",
-   "mt": 1796422301,
+   "mt": 1796422909,
    "ok": true
   },
   "USO": {
@@ -1297,6 +1297,14 @@
   ],
   "fundamental": [
    {
+    "title": "Space Coast launch schedule: - Orlando Sentinel",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xMWpZSVZKN2tGRVZjeXVmTzQ0RHplQTBKZDJJUWxQd1RWamtWZUJpUTlyZjVJNGVzWVhzWDNFS0VCOUFFNEgxSmMzMi1IYk05WGlTMzRtYTV0ZUJ1QjJjMVBGUE1mZ0d0aElnTVlVcFlWY0w4ZUVnVnNZMA?oc=5",
+    "pub": "Fri, 04 Dec 2026 22:13:27 GMT",
+    "src": "Orlando Sentinel",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "NROL-132 Mission - SpaceX",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YXzVCT25VSDZmYVY5ZXY4ZWw1cXZBeW9FbExxeWhJQ1pWVVJtcllPVXVibVJzaElyQVNJUS0tLURNQXVkZ0x0dUd0U2k5VDRT?oc=5",
     "pub": "Fri, 04 Dec 2026 21:58:22 GMT",
@@ -1313,6 +1321,14 @@
     "geo": false
    },
    {
+    "title": "Anthropic cofounder says most of this year's Claude models were trained with a lot less compute - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5",
+    "pub": "Fri, 04 Dec 2026 21:45:00 GMT",
+    "src": "Business Insider",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "SpaceX finalizes GPU financing deal with Apollo, bigger than initially announced - Crypto Briefing",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObldEeWtEMWE4QTc0NGhmbjM3MFpqMWFjUXhxU2pKQUVmY3owZTdiOXk2dklLNUgxZmZ0VEFzY0VrZ1Y2Rm5BcGRTVHRoT0QzMHVQVnJYOTBpX19CZGxTVmU5RHJxcUhCSGNGb1dDX1k3eFhkQlVPUXNxOHRPZHM3bnhpOWYyWkJ2RWRCbzlOXzllLUtfaFFMS045XzhWZ0RUWE1lQllGQWFUaUU?oc=5",
     "pub": "Fri, 04 Dec 2026 21:29:43 GMT",
@@ -1325,22 +1341,6 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlRXZmJaeUVwWXZycGktVGQ4OWMtaTlUTVFINkJ5ZWliUjhrV1lsREFPOVpOWnM2TDJGdW8za1JSZGVrNmdidWxndEt2VVE1enpHTExpVEhMYkJYMDRhRVdaMTRPNzJkYjNiUmFkWWw2QS1rTXItMV9qMjVLZXh0ajllTGVSQl95Y2RnY3lqWXRjQXhTb3ZQMFpTWG1zSlRLNlZMQW13?oc=5",
     "pub": "Fri, 04 Dec 2026 21:27:00 GMT",
     "src": "WSJ",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OpenAI finances under pressure ahead of planned IPO: reports - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPekZval9BRjZRWGI0QjNTdDFVWV9mMGRpVVVUTTJTNC1jeDBSVVBlR2xBRWV6TTJ6SjZ6cW9hcURiMkU0cjNSUjlEVmlNSjZUVkQzX2NSUlhYUkFxLXlYZ3RDejFHY3hwYkk3N1RkVDJUbWlYQ2tEX3RwdE1RTDk2WDkwVmlTUVRmMEZrOE1TbUFTdEEtOTlCSEN1Q1p3b2ZDN3c?oc=5",
-    "pub": "Fri, 04 Dec 2026 21:06:31 GMT",
-    "src": "Yahoo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OneWeb Launch 21 Mission - SpaceX",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
-    "pub": "Fri, 04 Dec 2026 21:02:00 GMT",
-    "src": "SpaceX",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    75746.93,
    68249.27,
    58798.98,
-   48378.5
+   48158.31
   ],
   "vixts": [
    0.79,
@@ -2816,7 +2816,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-04T22:12:04+00:00",
+  "checked": "2026-12-04T22:22:10+00:00",
   "openai": {
    "found": false
   },

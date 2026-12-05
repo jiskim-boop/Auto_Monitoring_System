@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:32:26+00:00",
+ "updated": "2026-12-05T04:42:11+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -853,18 +853,18 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.9,
-   "chg": -0.14,
-   "chg5": 0.85,
-   "chg20": 3.3,
+   "price": 104.94,
+   "chg": -0.09,
+   "chg5": 0.9,
+   "chg20": 3.34,
    "sma20": 103.7,
-   "sma50": 102.61,
+   "sma50": 102.62,
    "sma200": 101.14,
    "high3m": 105.04,
-   "reg": 104.9,
+   "reg": 104.94,
    "pre": null,
    "post": null,
-   "regClose": 104.9,
+   "regClose": 104.94,
    "sess": "reg",
    "mt": 1796421599,
    "ok": true
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 44660.66,
-   "chg": -15.35,
-   "chg5": -25.52,
-   "chg20": -30.36,
-   "sma20": 59821.23,
-   "sma50": 70582.91,
-   "sma200": 70798.38,
+   "price": 44516.68,
+   "chg": -15.63,
+   "chg5": -25.76,
+   "chg20": -30.58,
+   "sma20": 59814.03,
+   "sma50": 70580.03,
+   "sma200": 70797.59,
    "high3m": 86480.3,
-   "reg": 44660.66,
+   "reg": 44516.68,
    "pre": null,
    "post": null,
-   "regClose": 44660.66,
+   "regClose": 44516.68,
    "sess": "reg",
-   "mt": 1796445113,
+   "mt": 1796445696,
    "ok": true
   },
   "USO": {
@@ -1091,18 +1091,18 @@
    "ok": true
   },
   "ES=F": {
-   "price": 7300.25,
-   "chg": -1.55,
-   "chg5": -0.11,
-   "chg20": -1.12,
-   "sma20": 7375.14,
-   "sma50": 7595.27,
-   "sma200": 7597.69,
+   "price": 7305.0,
+   "chg": -1.49,
+   "chg5": -0.04,
+   "chg20": -1.06,
+   "sma20": 7375.38,
+   "sma50": 7595.36,
+   "sma200": 7597.73,
    "high3m": 7874.0,
-   "reg": 7300.25,
+   "reg": 7305.0,
    "pre": null,
    "post": null,
-   "regClose": 7300.25,
+   "regClose": 7305.0,
    "sess": "24h",
    "mt": 1796421599,
    "ok": true
@@ -1227,18 +1227,18 @@
    "ok": true
   },
   "BZ=F": {
-   "price": 91.63,
-   "chg": -1.41,
-   "chg5": -3.99,
-   "chg20": -6.78,
-   "sma20": 93.5,
+   "price": 91.44,
+   "chg": -1.61,
+   "chg5": -4.19,
+   "chg20": -6.97,
+   "sma20": 93.49,
    "sma50": 101.41,
    "sma200": 93.74,
    "high3m": 117.64,
-   "reg": 91.63,
+   "reg": 91.44,
    "pre": null,
    "post": null,
-   "regClose": 91.63,
+   "regClose": 91.44,
    "sess": "24h",
    "mt": 1796421570,
    "ok": true
@@ -1246,6 +1246,14 @@
  },
  "news": {
   "credit": [
+   {
+    "title": "CoreWeave borrows like a blue chip as its bonds trade like junk - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2t3OG1XNmMyQlpoYUU0T0FNLVAwYVQwTWw3TGtMU2h2WFBCSkV0RU1faUotN2szNVpUZ2U4aExDTkZkc3JOdjdsUU1GVW80WkI1MkxsdENIdWpiRkd3azhub2NEQXU5QU9XTjNLR1FJV2NqYnEzdHI3RmtBdmlVejFjempzc0g1OFktdHJyaXBvWjl2ZllFTDNHQmJOTlk?oc=5",
+    "pub": "Sat, 05 Dec 2026 02:37:00 GMT",
+    "src": "Yahoo Finance",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Australia GDP rises 0.3% as data centre imports surge - JournalArta",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0FNYlJ5QnlzcFJxVTdsbmw1UmZKNGRzbDNJbHJpZENRWVdLQlRnQ3A2MFpDdE1wWWlQY0NCejl1VG1BV091bEY0SFBBMGJMT09GZEZPV2RBY0NGSE01T3VvMXo3aG53Z2ZZOXBqNXZGNHUwNmxWdWVYaDdMVWoybUhFX1NNemc5anlPSVBnWXZ1NGs1bmdPb1IzNEpKblk?oc=5",
@@ -1259,14 +1267,6 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1I5dmVCN0VMTFJGQXBXRlZUY2pUMVR6U2xGam1wUzNwMmJvc2x0dDMtdGYya0pHYzdWUVZZd1BFc3o2dXNtN2J2WnFNZjF6ekUxMDJycGpjdU9ubVlXMTV4Tzgta0hlRFNOdEZlZkpOUmJYbDBWMkJIZm1ldzZWQTRCSQ?oc=5",
     "pub": "Fri, 04 Dec 2026 23:37:00 GMT",
     "src": "AOL.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "CoreWeave borrows like a blue chip as its bonds trade like junk - TheStreet",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNWtGdkJqejZ4cmJHdUI3UHhnSmw1LXJxbm52dGw2THNvRnJWdlZOOWhsRmRTZThWalBHR1lxVE5VenRZTmxXbU4xVU82X2tMQlRIeEk1NUwtRmVwOExFMTl5Qm9DVWFhVlJWTEszbFpKaDRHNGZKRG9Mbkw0WkRIM19aWThueFBvTUcxZExVNGhVd0hC?oc=5",
-    "pub": "Fri, 04 Dec 2026 23:37:00 GMT",
-    "src": "TheStreet",
     "trig": false,
     "geo": false
    },
@@ -1355,6 +1355,14 @@
     "geo": false
    },
    {
+    "title": "Dec. 10 Tests Korea Stocks With FOMC, AI Earnings and Quadruple Witching - bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXbVR6TzNGbHJOWGdWQ1dqYWFNemcyZzFTZkdXUzNjdUlxYmVnYTJNcjFaQUdnRXFJRDNncndIWEdmSjRsRExMX1pqVDFQRS1fUm1JTg?oc=5",
+    "pub": "Sat, 05 Dec 2026 02:39:43 GMT",
+    "src": "bloomingbit",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "After four straight rounds of rollbacks, domestic pump prices are expected to go up next week amid lingering oil supply risks in the Middle East. http://tiny.cc/y6pe101 - Facebook",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3pTMVNsYTZjd0dReHcwZjlYR0VYaU12akNuNU94SFExZktRMXk0MEE2ZVZQYW1vZ3lJVUVrdm5ES3FvYXBDcVVQTHB5M25IeE5HU3N2eEppY2VSandXTmR4YzM5ZnpYLW5xVkZLSjNIU3ZpcjRsMTdQWkZicTRpQVh4QUZ0THFLc1NKY0hreThXYlZzYjEyMml3bVJGY3ZYR2xrZzlwdzVuU0VSb3BXSkJ4b1p1SzRKVmZ5ZVNQNzFKU29QMHRkWFZGc1ZXa1V1X0t0MXpfbDNjeDVDZkE?oc=5",
     "pub": "Sat, 05 Dec 2026 01:05:17 GMT",
@@ -1383,14 +1391,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
     "pub": "Fri, 04 Dec 2026 23:33:41 GMT",
     "src": "Reuters",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "VIX Falls From November Peak as Markets Price 2027 Risks - Peradaban.id",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjckp6aG9JUndkVVdDN1g0aThIcDMzWVp0VHFKSGl1ellUZUMtNTNCY1EyY1VmVVhPN21Id2ctcG9ULWpESURQeEZqendJMjBnbWZ6cW1oSXI0WWdwMmRUU3RrTDU1QkVsM3c?oc=5",
-    "pub": "Fri, 04 Dec 2026 23:21:00 GMT",
-    "src": "Peradaban.id",
     "trig": false,
     "geo": false
    }
@@ -1630,7 +1630,7 @@
    102.3,
    103.41,
    103.81,
-   104.9
+   104.94
   ],
   "bizd": [
    13.14,
@@ -1735,7 +1735,7 @@
    75747.58,
    64128.05,
    60094.09,
-   44617.19
+   44556.68
   ],
   "vixts": [
    0.79,
@@ -2813,7 +2813,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-05T04:32:14+00:00",
+  "checked": "2026-12-05T04:41:58+00:00",
   "openai": {
    "found": false
   },
@@ -2923,8 +2923,8 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": 91.63,
-   "brent_chg20": -6.78,
+   "brent": 91.44,
+   "brent_chg20": -6.97,
    "ovx": 41.45,
    "hit": false,
    "missing": []
@@ -2937,8 +2937,8 @@
    "missing": []
   },
   "dollar": {
-   "dxy": 104.9,
-   "dxy_chg20": 3.3,
+   "dxy": 104.94,
+   "dxy_chg20": 3.34,
    "usdkrw": 1322.7,
    "usdkrw_chg20": -2.94,
    "hit": false,

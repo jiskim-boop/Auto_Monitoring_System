@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:32:47+00:00",
+ "updated": "2026-12-05T00:42:20+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 45159.91,
-   "chg": -14.41,
-   "chg5": -24.68,
-   "chg20": -29.58,
-   "sma20": 59846.19,
-   "sma50": 70592.89,
-   "sma200": 70801.1,
+   "price": 44700.19,
+   "chg": -15.28,
+   "chg5": -25.45,
+   "chg20": -30.3,
+   "sma20": 59823.21,
+   "sma50": 70583.7,
+   "sma200": 70798.59,
    "high3m": 86480.3,
-   "reg": 45159.91,
+   "reg": 44700.19,
    "pre": null,
    "post": null,
-   "regClose": 45159.91,
+   "regClose": 44700.19,
    "sess": "reg",
-   "mt": 1796430731,
+   "mt": 1796431253,
    "ok": true
   },
   "USO": {
@@ -1297,6 +1297,14 @@
   ],
   "fundamental": [
    {
+    "title": "SpaceX discloses $51.3 billion Apollo GPU lease at 8.28%, up from the $40 billion first announced - Quantisnow",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktJTU9CT2c2X2pvYU5mMWdsaEx3TDhadHIzeW9WaGZuVFg5d3ZjOU5ZNk1hZEVMZ0NqSVhscERkbm1XRERHNTRQbHdkSmtZQmFtVzVOX1FidE5VUk5UTk85UjdVTzAtczJYTVo4WTVYUTNpUG05ZDRadUlHWXZkelE1MGhxT1lSa3YzdUNTSmRfb2F4WkI2eHdrNlBwc1RLYXB2QjZn?oc=5",
+    "pub": "Sat, 05 Dec 2026 00:36:18 GMT",
+    "src": "Quantisnow",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B - TechCrunch",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZjd2NmxZREpRMDZmRGJzOU52S1JxUkpUOUZxWThFX0dnTkxJelN3aF9zQkE2b1J1ZlNUWWZlVHVPSUZscHFyVHpfQWlYeXZ5MWhIdmtpekxmMmJvTDNxY2JvaE8tZ0c4Sl9lQzhuU2dDbUpBdVJ6X0VjNENvaVRudTZCdjgxeUdQbnlzMzJfNA?oc=5",
     "pub": "Sat, 05 Dec 2026 00:14:47 GMT",
@@ -1335,17 +1343,17 @@
     "src": "Notebookcheck",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "OpenAI IPO odds drop after leaked November revenue disappoints - Blockspace Media",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWxzbmR3d0lQRFNrQkJHT1U0dE4tdmoyMHdjX08yX3puUVFYa0RBYV9SblhON2ZsbHozYlNPU2VzV2RzSGhQZkF5UHVRT0ZGOEZRUGRrUldoN2pLZ2wwOUlsWmctbWNwZ0V3WXA3YXFzSVZzSTJjcWcxV181dFpCRVQ0aGpNQVNuVmtNRDVMQ24yeVBveXlpektR?oc=5",
-    "pub": "Fri, 04 Dec 2026 22:41:15 GMT",
-    "src": "Blockspace Media",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "US payrolls fall by 6,000 as Fed rate decision nears - JournalArta",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZTVtaVlYbG5GVDZORVhJS1Jjb1NleXlHaXpmUEFBSWpsQWdUblBHRFpyb19jX0N2Z1ByOE81U0NPb3FXYnMwbTA4c21sYl9uNzlFX0hfUzU5WEZveVdVUmxLZGF5Ykh5NjZOQjFxaUduVE0zOEUzR3J3SnZDbVlScm9mV21MVXVmVFRiRVlNSnFkNHhH?oc=5",
+    "pub": "Sat, 05 Dec 2026 00:30:00 GMT",
+    "src": "JournalArta",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Job market contracts in November as fed considers rate hike - The San Joaquin Valley Sun",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMDQtcU82YkNxUjltSGhOLW55ZXZScjZMNjBxQmMta0ZRekd1aW5xa1F0dFJoXzdsaXFjeVZPaUNaUzB4RUh4bEVCTXJzbGFDczRxWkJvM0dYYVYyUWxFT1ZKVzNlTFlGTTZ3Mld4WG4xMXdJZ1A2OS1mbzBNM3o0Z1Q0a2Fsdm9zVFJJ?oc=5",
@@ -1383,14 +1391,6 @@
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
     "pub": "Fri, 04 Dec 2026 22:55:51 GMT",
     "src": "Reuters",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "VIX Rebounds as Futures Signal Market Risks Through 2027 - cwibc.co.id",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZN0ZwV3p6NmQ0bE9vMGZxYVgwaTV6ZHFDN19FTERxUjgxUGJVbEU1OFc3WllnWjZKQ2ZPcFk0S3lNX0gtcWFYZ2VqRlh2TG9SWDZtcHlvLUo0TGs3cWdDazJn?oc=5",
-    "pub": "Fri, 04 Dec 2026 22:39:00 GMT",
-    "src": "cwibc.co.id",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    75747.58,
    64128.05,
    60094.09,
-   45027.13
+   44700.19
   ],
   "vixts": [
    0.79,
@@ -2813,7 +2813,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-05T00:32:34+00:00",
+  "checked": "2026-12-05T00:42:04+00:00",
   "openai": {
    "found": false
   },

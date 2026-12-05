@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:22:14+00:00",
+ "updated": "2026-12-05T08:32:49+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -781,7 +781,7 @@
    "post": null,
    "regClose": 21.67,
    "sess": "reg",
-   "mt": 1796418900,
+   "mt": 1796418901,
    "ok": true
   },
   "^VIX3M": {
@@ -798,7 +798,7 @@
    "post": null,
    "regClose": 22.54,
    "sess": "reg",
-   "mt": 1796418000,
+   "mt": 1796418901,
    "ok": true
   },
   "^VVIX": {
@@ -815,7 +815,7 @@
    "post": null,
    "regClose": 101.44,
    "sess": "reg",
-   "mt": 1796418000,
+   "mt": 1796418901,
    "ok": true
   },
   "^SKEW": {
@@ -832,7 +832,7 @@
    "post": null,
    "regClose": 152.23,
    "sess": "reg",
-   "mt": 1796418000,
+   "mt": 1796421646,
    "ok": true
   },
   "^MOVE": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 44915.75,
-   "chg": -0.98,
-   "chg5": -24.56,
-   "chg20": -31.22,
-   "sma20": 58836.65,
-   "sma50": 69865.16,
-   "sma200": 70661.5,
+   "price": 44947.87,
+   "chg": -0.9,
+   "chg5": -24.5,
+   "chg20": -31.17,
+   "sma20": 58838.25,
+   "sma50": 69865.8,
+   "sma200": 70661.68,
    "high3m": 86480.3,
-   "reg": 44915.75,
+   "reg": 44947.87,
    "pre": null,
    "post": null,
-   "regClose": 44915.75,
+   "regClose": 44947.87,
    "sess": "reg",
-   "mt": 1796458903,
+   "mt": 1796459531,
    "ok": true
   },
   "USO": {
@@ -1305,14 +1305,6 @@
     "geo": false
    },
    {
-    "title": "SpaceX Has No Falcon 9 Starlink Launch in November - Technology Org",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDFUVV8zOXF6bk1pbmN5MGRmX2pnNmRtbndmbi1DR1hxX1dyU24xUXgzRThzY3pxMHJoWUd4R2JoUjJiUnIzMWJnWk1tYVhBNkdHM2EwS1FYaFRvY2FPcFZRLVF6bUg2ZE9JNmNTWWkzWXk4V21KcVZfalo2WVYtS1VHU1dfa2ZYWUZGU0lJdnkwZ19xSHc?oc=5",
-    "pub": "Sat, 05 Dec 2026 07:07:00 GMT",
-    "src": "Technology Org",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Simulate GPUs on CPU Nodes: NVIDIA Publishes Mokka Guide Faking Xid 79 GPU Faults, No CUDA Code - Tech Times",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMnRVeWJ0a2JiSVRyNGpZWlk4MlkzdUlBd1pPMTh6NGpEeHN0Tks5RXV6UnlWcXVrS1VodExYQXhaNGVENWhDbmItSTVBRTJQNkFoRnhUdERTblI0SmVtUzlqN3B5YVBlbkpYOEFMdUg5TXJPQWhTb0R5aGkzckE0VWhsNno2QzFTcU90dFFfdFVkbFRWODNZaUwwQ0NxRXdpbWMyQTlpQzdoaDQxYU5oeVN2YmlVTWRtQkZBMG1sUU02VzUxVDZnQmhZeWF4YV9KdWRLR0dyeW5TLVhZYVE?oc=5",
     "pub": "Sat, 05 Dec 2026 07:06:02 GMT",
@@ -1342,6 +1334,14 @@
     "pub": "Sat, 05 Dec 2026 06:05:00 GMT",
     "src": "BigGo Finance",
     "trig": false,
+    "geo": false
+   },
+   {
+    "title": "TrendForce Cuts 2027 AI Server Shipment Growth Forecast to 30% as Component Shortages and Export Controls Bite - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2M0tOQWZZaU1VTUVkSGpRXzRUbmNwVFNIdHB3NnUwVktYSHd1ZFA1aGUtVXBPOEF1bkVEWnJHdTZVdnJTS3ZwNXBXMXRuaGVyT2VsSlZTU01nSmFQQ09PREVKQXN6OEJhM1pBcDR0aVpNTG5CQnc?oc=5",
+    "pub": "Sat, 05 Dec 2026 02:05:00 GMT",
+    "src": "BigGo Finance",
+    "trig": true,
     "geo": false
    }
   ],
@@ -1379,18 +1379,18 @@
     "geo": false
    },
    {
+    "title": "US Destroys Second Iranian Sea Drone Attempting To Plant Mines In Strait Of Hormuz In A Week | Watch - Free Press Journal",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXJMZ1lNVnJ0QzNyZUNWQUItUU5jeWd1anB3dFF4TzVNR2xMMTJVa1dwa204d3lJOTkxYlYtb2tqelY5SDhmN2h4YjFyc1BNS2lla0ZjUUJjWU9HOHd5VFpOMFJhV291bTZ2QkZoYk9ZaUJxLU1xRVV1WmpPRmNFemJLaHhrU2VHc21pdENVQUhjYWRETGtfZGJXckhRWWY5bDNGd0x0ZjRkRlVSMlVvVHpxYnRCU0hGVEY5M2NmS3JUc1l5Rkx4clNueExMX3BodmV5dWxDQdIB1wFBVV95cUxQQXJMZ1lNVnJ0QzNyZUNWQUItUU5jeWd1anB3dFF4TzVNR2xMMTJVa1dwa204d3lJOTkxYlYtb2tqelY5SDhmN2h4YjFyc1BNS2lla0ZjUUJjWU9HOHd5VFpOMFJhV291bTZ2QkZoYk9ZaUJxLU1xRVV1WmpPRmNFemJLaHhrU2VHc21pdENVQUhjYWRETGtfZGJXckhRWWY5bDNGd0x0ZjRkRlVSMlVvVHpxYnRCU0hGVEY5M2NmS3JUc1l5Rkx4clNueExMX3BodmV5dWxDQQ?oc=5",
+    "pub": "Sat, 05 Dec 2026 02:33:41 GMT",
+    "src": "Free Press Journal",
+    "trig": false,
+    "geo": true
+   },
+   {
     "title": "Is The US Yield Curve About To Invert? - TalkMarkets - Howl.Link",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1IaDlqb2txZzVEbmpSMjBlQ0M4RVNyYjg3Ukg1M3dMd1dCc2RXZjlPcnYwYnRkNWI1N0tj?oc=5",
     "pub": "Sat, 05 Dec 2026 02:00:00 GMT",
     "src": "Howl.Link",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "After four straight rounds of rollbacks, domestic pump prices are expected to go up next week amid lingering oil supply risks in the Middle East. http://tiny.cc/y6pe101 - Facebook",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3pTMVNsYTZjd0dReHcwZjlYR0VYaU12akNuNU94SFExZktRMXk0MEE2ZVZQYW1vZ3lJVUVrdm5ES3FvYXBDcVVQTHB5M25IeE5HU3N2eEppY2VSandXTmR4YzM5ZnpYLW5xVkZLSjNIU3ZpcjRsMTdQWkZicTRpQVh4QUZ0THFLc1NKY0hreThXYlZzYjEyMml3bVJGY3ZYR2xrZzlwdzVuU0VSb3BXSkJ4b1p1SzRKVmZ5ZVNQNzFKU29QMHRkWFZGc1ZXa1V1X0t0MXpfbDNjeDVDZkE?oc=5",
-    "pub": "Sat, 05 Dec 2026 01:05:17 GMT",
-    "src": "Facebook",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    75747.58,
    64128.05,
    60094.09,
-   44881.86
+   44924.06
   ],
   "vixts": [
    0.79,
@@ -2813,7 +2813,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-05T08:22:01+00:00",
+  "checked": "2026-12-05T08:32:32+00:00",
   "openai": {
    "found": false
   },

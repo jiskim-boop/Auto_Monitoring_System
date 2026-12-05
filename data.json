@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:42:19+00:00",
+ "updated": "2026-12-05T05:52:22+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 44794.02,
-   "chg": -15.1,
-   "chg5": -25.29,
-   "chg20": -30.15,
-   "sma20": 59827.9,
-   "sma50": 70585.58,
-   "sma200": 70799.11,
+   "price": 44407.49,
+   "chg": -15.83,
+   "chg5": -25.94,
+   "chg20": -30.75,
+   "sma20": 59808.57,
+   "sma50": 70577.84,
+   "sma200": 70796.99,
    "high3m": 86480.3,
-   "reg": 44794.02,
+   "reg": 44407.49,
    "pre": null,
    "post": null,
-   "regClose": 44794.02,
+   "regClose": 44407.49,
    "sess": "reg",
-   "mt": 1796449300,
+   "mt": 1796449902,
    "ok": true
   },
   "USO": {
@@ -1125,15 +1125,15 @@
    "ok": true
   },
   "YM=F": {
-   "price": 50794.0,
-   "chg": -0.87,
-   "chg5": -0.05,
-   "chg20": -1.59,
+   "price": 50809.0,
+   "chg": -0.84,
+   "chg5": -0.02,
+   "chg20": -1.56,
    "sma20": 50986.7,
    "sma50": 51660.88,
    "sma200": 52263.24,
    "high3m": 53503.0,
-   "reg": 50794.0,
+   "reg": 50809.0,
    "pre": null,
    "post": null,
    "regClose": 50809.0,
@@ -1247,14 +1247,6 @@
  "news": {
   "credit": [
    {
-    "title": "CoreWeave borrows like a blue chip as its bonds trade like junk - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2t3OG1XNmMyQlpoYUU0T0FNLVAwYVQwTWw3TGtMU2h2WFBCSkV0RU1faUotN2szNVpUZ2U4aExDTkZkc3JOdjdsUU1GVW80WkI1MkxsdENIdWpiRkd3azhub2NEQXU5QU9XTjNLR1FJV2NqYnEzdHI3RmtBdmlVejFjempzc0g1OFktdHJyaXBvWjl2ZllFTDNHQmJOTlk?oc=5",
-    "pub": "Sat, 05 Dec 2026 02:37:00 GMT",
-    "src": "Yahoo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Plane drops 'independence' leaflets - and mashed potato - over Cuba - ABS-CBN",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUVZKdDNudUt4Y2I5OUl3akgyejRxeEltU01ZQVZGakVWd2lYMmx3anpabWNieWRYNVlLLW13Njd4MVZYSEs3U2c4aDlzcjV1YnBrWmtVU0szakpqTWJacWFDb3Bhdmo2emlLeW9mSDVJRmVhdTRuTHdOU1BrX0RpaUttdWlQRmxOUlFVal9WN2lYRkNLRHlwZU55SjNNMTZ3MnVKaHRrRjZSdGMxQVdIMA?oc=5",
     "pub": "Sat, 05 Dec 2026 02:17:10 GMT",
@@ -1275,6 +1267,14 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1I5dmVCN0VMTFJGQXBXRlZUY2pUMVR6U2xGam1wUzNwMmJvc2x0dDMtdGYya0pHYzdWUVZZd1BFc3o2dXNtN2J2WnFNZjF6ekUxMDJycGpjdU9ubVlXMTV4Tzgta0hlRFNOdEZlZkpOUmJYbDBWMkJIZm1ldzZWQTRCSQ?oc=5",
     "pub": "Fri, 04 Dec 2026 23:37:00 GMT",
     "src": "AOL.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave borrows like a blue chip as its bonds trade like junk - TheStreet",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNWtGdkJqejZ4cmJHdUI3UHhnSmw1LXJxbm52dGw2THNvRnJWdlZOOWhsRmRTZThWalBHR1lxVE5VenRZTmxXbU4xVU82X2tMQlRIeEk1NUwtRmVwOExFMTl5Qm9DVWFhVlJWTEszbFpKaDRHNGZKRG9Mbkw0WkRIM19aWThueFBvTUcxZExVNGhVd0hC?oc=5",
+    "pub": "Fri, 04 Dec 2026 23:37:00 GMT",
+    "src": "TheStreet",
     "trig": false,
     "geo": false
    },
@@ -1347,14 +1347,6 @@
   ],
   "macro": [
    {
-    "title": "Bursa Malaysia expected to trade cautiously next week amid US data, Fed decision - The Malaysian Reserve",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWR2aHlYMmQ3UlpfZEI0M1hvU0ZOWUppdU9qdFRfR3IySjlxMjAzQWxTMkQ0cDVFRVJXcUc2VlZVckdSendCaEE5ZWVHQ21FcFpueFR4YktyMWcyQnNjR2YtR1pNWnBPOU4tbTJjeFBCMjNfV3VTTTRROGt3SnFoenVpMGQ1M290MVdxcmxKUzh3c01naWd1Tkw5SmYwYkdWanZ2NlNFRzhsSmZreDhqUDl3cXlTRlFWa3kyVmR3TUo?oc=5",
-    "pub": "Sat, 05 Dec 2026 03:53:36 GMT",
-    "src": "The Malaysian Reserve",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "U.S. Loses 6,000 Jobs in November Days Before Fed Decision - The South Shore Press",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObU1uTnR5UE4yc2VEQ3ozRVNVclVtaUNOcmdkRFlXMDAwUkJDZEQ2elFmUzNDTmJDY0tuZlppaGt3T1hlcVFUcDlRODgzOGYybGRwVGVoMjNtaFlRdUFUNGRkOFdrSEtuMmZwQmxFckhzTmw5NEFnZnlFZ2J2SWxIZENlV0xQNkJZUnpXYWZudU9HcTB3S0NhY0ZWWGVwYTZ4NUJmNm5mMGs1LXc?oc=5",
     "pub": "Sat, 05 Dec 2026 02:57:55 GMT",
@@ -1369,6 +1361,14 @@
     "src": "bloomingbit",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "US Destroys Second Iranian Sea Drone Attempting To Plant Mines In Strait Of Hormuz In A Week | Watch - Free Press Journal",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXJMZ1lNVnJ0QzNyZUNWQUItUU5jeWd1anB3dFF4TzVNR2xMMTJVa1dwa204d3lJOTkxYlYtb2tqelY5SDhmN2h4YjFyc1BNS2lla0ZjUUJjWU9HOHd5VFpOMFJhV291bTZ2QkZoYk9ZaUJxLU1xRVV1WmpPRmNFemJLaHhrU2VHc21pdENVQUhjYWRETGtfZGJXckhRWWY5bDNGd0x0ZjRkRlVSMlVvVHpxYnRCU0hGVEY5M2NmS3JUc1l5Rkx4clNueExMX3BodmV5dWxDQdIB1wFBVV95cUxQQXJMZ1lNVnJ0QzNyZUNWQUItUU5jeWd1anB3dFF4TzVNR2xMMTJVa1dwa204d3lJOTkxYlYtb2tqelY5SDhmN2h4YjFyc1BNS2lla0ZjUUJjWU9HOHd5VFpOMFJhV291bTZ2QkZoYk9ZaUJxLU1xRVV1WmpPRmNFemJLaHhrU2VHc21pdENVQUhjYWRETGtfZGJXckhRWWY5bDNGd0x0ZjRkRlVSMlVvVHpxYnRCU0hGVEY5M2NmS3JUc1l5Rkx4clNueExMX3BodmV5dWxDQQ?oc=5",
+    "pub": "Sat, 05 Dec 2026 02:33:41 GMT",
+    "src": "Free Press Journal",
+    "trig": false,
+    "geo": true
    },
    {
     "title": "Is The US Yield Curve About To Invert? - TalkMarkets - Howl.Link",
@@ -1429,18 +1429,18 @@
     "geo": false
    },
    {
-    "title": "Risk-Off Sentiment and Global Glut Fears Pressure Crude Oil Prices - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2JkVFhKN2RRUlAzWHVpNks4ZWw4UVg1anpEOUhUMjFNTFpmQ0dSWUFrLWdwY3pHRzJJeUtmM3dqOUtqU1Noa1VmOUl1OUVnN05KZzZtcEhjUkN0ZXNncU1JRzZwSWRGMmR1dzRmSTBFczVlcXk2VmxTSnhJUk0yRFBxVjBNQ3JrdVU4eGNvd29MNHlKMU5HZ3Nn?oc=5",
-    "pub": "Fri, 04 Dec 2026 22:04:00 GMT",
-    "src": "Nasdaq",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Gold price trims losses after weak US payrolls data - Mining.com.au",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51cEFiT1JIODFuLTJfTThmUEV1MkpwR2NFM3hiYjdfQnZyLXY5NTVXSmFIYmxLNG5MbVlJb0xLQXhpZWRXSmtNSm96cFZXSFRYekxHU1oweE4xWXBRWE5sS3c1RnhlSjUySXc5eS1Mdmc?oc=5",
     "pub": "Fri, 04 Dec 2026 21:02:54 GMT",
     "src": "Mining.com.au",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Gold price drop draws some Indian buyers back, others wait for deeper fall - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDRzdy12N0RaSDg1NWRucHRkZ0g2UEJ0azVEOC1QQzNkTm1ra2N1LU5INnNKRzVMeXV6VllKQXJ5T1ltZXBGRFhkb0U4MDhxWjRqTEFDVkM3SmFEVTRuQVlKRkJyQXdtUVplUTQ3QXVLYzFjeXNGeDU5Rm41eGpuSHlPYWcxdm9ucHQtaWtGT25WMU1YTDVqZDdxLWdJZWlBay13?oc=5",
+    "pub": "Fri, 04 Dec 2026 20:38:55 GMT",
+    "src": "Mining.com",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    75747.58,
    64128.05,
    60094.09,
-   44789.69
+   44336.79
   ],
   "vixts": [
    0.79,
@@ -2813,7 +2813,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-05T05:42:05+00:00",
+  "checked": "2026-12-05T05:52:08+00:00",
   "openai": {
    "found": false
   },

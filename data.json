@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:42:14+00:00",
+ "updated": "2026-12-05T12:52:21+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 42307.53,
-   "chg": -6.73,
-   "chg5": -28.94,
-   "chg20": -35.22,
-   "sma20": 58706.24,
-   "sma50": 69813.0,
-   "sma200": 70647.33,
+   "price": 41955.53,
+   "chg": -7.5,
+   "chg5": -29.53,
+   "chg20": -35.75,
+   "sma20": 58688.64,
+   "sma50": 69805.96,
+   "sma200": 70645.41,
    "high3m": 86480.3,
-   "reg": 42307.53,
+   "reg": 41955.53,
    "pre": null,
    "post": null,
-   "regClose": 42307.53,
+   "regClose": 41955.53,
    "sess": "reg",
-   "mt": 1796474500,
+   "mt": 1796475102,
    "ok": true
   },
   "USO": {
@@ -1305,6 +1305,14 @@
     "geo": false
    },
    {
+    "title": "Only SpaceX Has Permission to Launch 1 Million Satellites -- and Only SpaceX Can - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWtKM0tFdXJHTHVkeDNSUTdqNGYzOGpRNTlBVWNBZERqVkFYNlVYUGdTa1pNZnBIMlRncHVWVXZxNnBJa21XWlVLLTVaMENxY1hFdzdJcHNYR1pFdllMcE9WakhzN0dVSHFmNHlGdXBRdmtXNmlxVXRsVElOU282Tk9WY25hemVpNDBzUFhwc0xkZ2hRZ0wwZktLOWwwUQ?oc=5",
+    "pub": "Sat, 05 Dec 2026 12:07:02 GMT",
+    "src": "The Motley Fool",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "OpenAI is leaping blind into its IPO, even with Anthropic paving the way - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0piTVg5UFJCeWt2cGFOazFBM2hnX2RqS1NVb2paSFI2RnpETGkzbkw4MmUwQngydUFaVFVsUWZvY2huZXg0ZVlvNDNYWWxpSlFPbGZoMkpUN2ozcE1UNDFRbTZxcDFXRUQ4V1BpYkJfYnhPZXJBdWhFczkwSTBrZndDQkdLVUZMeEhGU0w0UjBXV1lQVi1nQy1lbjVDc1RLQ1A2QktJQkNlTC0zX3FFY3d5WGs0YXJDcDNaSUZJSW0wYUJHVlZzcGQwMA?oc=5",
     "pub": "Sat, 05 Dec 2026 11:00:00 GMT",
@@ -1334,14 +1342,6 @@
     "pub": "Sat, 05 Dec 2026 10:00:00 GMT",
     "src": "MishTalk",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Steve Eisman Warns OpenAI Growth Stalling Could Trigger A $2 Trillion Reckoning For The AI Trade - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM1BiRHk1NmhFVWVqejlUWnRjcmF4V0dqckE3cTdpekpBdk4yLWJqTTctc0FnT2xnQUhzOG1FMHBBNHZPT2FHWVh0d1ZwRi1RYUdaZGItb0QzU3o5WU02Y0pNUV9zTGtsTkppbjNtWEdYYW52TzV3bmhTWDZUbkpUN1A3M2ZVN3l6Y1NPUDZrWXNvYkg2blEwY2J5bFV2a1BQaUxlRG1HT2wwcWI3M1ZaeEdwVHI2MWNJck1xUUdGUTJZQnY3V3ZVSGV4WkZ0UVlYRWh6NXNDUEFHNWdzMExwLVVjc240VFVqd3dDNA?oc=5",
-    "pub": "Sat, 05 Dec 2026 08:53:48 GMT",
-    "src": "TradingView",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1735,7 +1735,7 @@
    75747.58,
    64128.05,
    60094.09,
-   42358.55
+   41913.58
   ],
   "vixts": [
    0.79,
@@ -2813,7 +2813,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-05T12:42:01+00:00",
+  "checked": "2026-12-05T12:52:05+00:00",
   "openai": {
    "found": false
   },
@@ -2844,7 +2844,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 22,
   "curve_inverted": false,

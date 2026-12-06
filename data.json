@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:02:49+00:00",
+ "updated": "2026-12-06T22:12:13+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46218.45,
-   "chg": 7.44,
-   "chg5": -22.48,
-   "chg20": -28.74,
-   "sma20": 57809.91,
-   "sma50": 69123.94,
-   "sma200": 70571.28,
+   "price": 46296.95,
+   "chg": 7.62,
+   "chg5": -22.35,
+   "chg20": -28.62,
+   "sma20": 57813.83,
+   "sma50": 69125.51,
+   "sma200": 70571.7,
    "high3m": 85786.59,
-   "reg": 46218.45,
+   "reg": 46296.95,
    "pre": null,
    "post": null,
-   "regClose": 46218.45,
+   "regClose": 46296.95,
    "sess": "reg",
-   "mt": 1796594523,
+   "mt": 1796595093,
    "ok": true
   },
   "USO": {
@@ -1040,20 +1040,20 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 160.67,
-   "chg": -0.17,
-   "chg5": 0.69,
-   "chg20": 1.5,
+   "price": 160.64,
+   "chg": -0.19,
+   "chg5": 0.67,
+   "chg20": 1.48,
    "sma20": 159.6,
    "sma50": 158.58,
    "sma200": 159.29,
    "high3m": 160.93,
-   "reg": 160.67,
+   "reg": 160.64,
    "pre": null,
    "post": null,
-   "regClose": 160.67,
+   "regClose": 160.64,
    "sess": "reg",
-   "mt": 1796594404,
+   "mt": 1796595090,
    "ok": true
   },
   "KRW=X": {
@@ -1247,6 +1247,14 @@
  "news": {
   "credit": [
    {
+    "title": "why AI infrastructure stocks falling after CoreWeave collapse - Startup Fortune",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0lEcktVOGY2NW9TYUpYZ1NzNmxoaVNyRHN5ZV8weWJYUEhaRTdsSV9oMGg4SjNMRkVaaWhCdXI1Q3ZkSVlRa3dCMmdVYkdZNEVkUjhmWGJzNlhJMFJlRjZCU1VoazU4NlBRa29LeTcwNkozbVNjOU9EbFpQU1JLRUhmXzc0Q3FfRVRZanBPVmFpSlhVSXd2Mw?oc=5",
+    "pub": "Sun, 06 Dec 2026 08:13:02 GMT",
+    "src": "Startup Fortune",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Private Credit Funds Still Facing Big Redemptions as Managers Limit Buybacks - Briefs Finance",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRktzekU4cjR5QUtzdWlZQWk2blZCWmN1UkRuS1NOUnBBbEpZdnJxNTRNUVdVZzBmeGlONzMxVmF2Y0hzX0dSSjItX2pZS3p0QklpblhaWXVQWHdWbUtEZ2lCTG11VUpjeVREQTZkMFRzSzFkb3lvM0FiR0pNampOa2VndjI3UFFFTkxuSWZWOUtpZw?oc=5",
     "pub": "Sun, 06 Dec 2026 04:12:00 GMT",
@@ -1284,14 +1292,6 @@
     "pub": "Sat, 05 Dec 2026 18:00:00 GMT",
     "src": "ABC News & Headlines – Australian Broadcasting Corporation",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "CoreWeave Downgraded to Neutral on Financing Costs - Wisevoter",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHdNaGRZUGxFN01sYXJsUkt2aWxQdHRfMGoxY0JCd3pTaXpteEZlM09pYkdILVlXQ1BGYXhYaDQ0amZoekpiMm5ZRjZXSjRPdkJtOWw5VlFXVWF1QWxEcFhyM1hVVzh4SmthRzhKU0JxbmxZSVd5UmFUX3I4R2NNNERZcl9iQ1BrSFNv?oc=5",
-    "pub": "Sat, 05 Dec 2026 14:14:00 GMT",
-    "src": "Wisevoter",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1422,7 +1422,7 @@
    },
    {
     "title": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUWoxMV9fM3R0N055WHFMUTk4QnNMWTZRWldSS09UT0NNTkViTGtzQ3pyZTNBbkgwcEZISTVMVlB2MjBzZ1RaU3F3ZnpOQnR6a253WVg1OUdic1F2VS10X1Zpek5DQXN1WXJjQWtBZEw2dXREbG9iSW4zWFFteHJRS0ItYmZXTUN6U1dlX3VEVGVhQ0Q1THlGM0N6UnlqMGtSVWY0NzZXNUtfUFZBbmRPNmh0cG5BZVFuUVVkSmZTYi04aUcxTnZGUXRPTjJWVmR6R1NncUljUGxKMjdzT09abkVaQXZjX0JzS1EwN29kY3ZkWHBtSzlEVjhTc0VfTmsxQWc?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeXhvSVhKY2ZLN1l1QTdJSmZWTkdpQzdNVEV1eEZWY2dmbHludy10eEdZSTM4ZlcxR3RsWjZ0dWZMLUxWLVRHNDBrUTBWT2ZDV1ZFR3gwMXNyMGsyMFhtbUJsYjNOcUF1T0JrLVY5YUJBQVJrOVdoUk9BWHBQLVMyelU1anoxN0M5d3B6bm1ZN0JNR1ZDcllBLXRjRUIweXY1QTAwQW1hNVdMWVdLUENRZ1dhSlJ6VW9PaGE1UWhPaXdIWFNlU01Edng1dDMtZzJEZjJJRHlWRHI0bTFDd2h1YVZiVkQ4eHpiZGJ1VFJJZnpUejdpNHVGY2c5c1V2NHZRRGt3?oc=5",
     "pub": "Sun, 06 Dec 2026 08:44:36 GMT",
     "src": "TradingView",
     "trig": true,
@@ -1437,10 +1437,10 @@
     "geo": false
    },
    {
-    "title": "USD/JPY Outlook: Yen Strength Builds as Carry Trades Come Under Threat - FOREX.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWVCZVRSdVFkVlJpV1dSMTZ4MUJNU3k3X0l3SkNfZFBzQ2VjdFBEVmVzRkQxMUpEenZfUUx5aXdsNHg5S2lTMDFvUHZuTUJYd2FBLXFOdjZHNzhac0c5LU1KMkZpdGRTYXZJaG9ld2R1TzVVU0d3YXByZjZlNG9ub1dpRGxNQVd6VXJrNFBSLXFnc3pSM3E4RzdsRUV2WlJiQUk2LXBnS0t0Y3czcGcxN1Rnaw?oc=5",
-    "pub": "Sun, 06 Dec 2026 00:22:19 GMT",
-    "src": "FOREX.com",
+    "title": "Gold and silver prices fall, why has the demand for safe havens faded amid the war in Iran? - World Today - Bota Sot",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNektvT1h2dDFSZFYwQzZ0LWU2V0JIVnQta094SHY1blR3aGp3R21hNEdCU3pWQTBMdGZZOThrQksxbl91b3ZJRlVFNFFFRWpHSkptYkJPUk05bVFUOGNxX2dJbEFXQzN0ZXlTZTEwSmlKREdXcGFldmxPTmJRU0U0MzdUbWhrbUYxSXRKR3pjWEFodTN6MTQyd3o3b1BqSjNVZW1WSzJtcWMwY2lBd3EwVXlTelRZWnRNN1VLcEZoY1FSVlo3MWhHQnljeF9SSEgybkI0RjdLYw?oc=5",
+    "pub": "Sun, 06 Dec 2026 02:37:19 GMT",
+    "src": "Bota Sot",
     "trig": false,
     "geo": false
    }
@@ -1675,7 +1675,7 @@
    158.29,
    159.78,
    158.93,
-   160.67
+   160.64
   ],
   "uso": [
    146.03,
@@ -1735,7 +1735,7 @@
    74584.65,
    65305.06,
    61161.91,
-   46233.95
+   46313.32
   ],
   "vixts": [
    0.79,
@@ -2805,7 +2805,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-06T22:02:28+00:00",
+  "checked": "2026-12-06T22:11:56+00:00",
   "openai": {
    "found": false
   },
@@ -2922,8 +2922,8 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 160.67,
-   "usdjpy_chg20": 1.5,
+   "usdjpy": 160.64,
+   "usdjpy_chg20": 1.48,
    "vix_chg5": -8.99,
    "hit": false,
    "missing": []

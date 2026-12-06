@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:42:43+00:00",
+ "updated": "2026-12-06T15:52:19+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46687.92,
-   "chg": 8.53,
-   "chg5": -21.69,
-   "chg20": -28.01,
-   "sma20": 57833.38,
-   "sma50": 69133.33,
-   "sma200": 70573.83,
+   "price": 46461.23,
+   "chg": 8.0,
+   "chg5": -22.07,
+   "chg20": -28.36,
+   "sma20": 57822.05,
+   "sma50": 69128.79,
+   "sma200": 70572.59,
    "high3m": 85786.59,
-   "reg": 46687.92,
+   "reg": 46461.23,
    "pre": null,
    "post": null,
-   "regClose": 46687.92,
+   "regClose": 46461.23,
    "sess": "reg",
-   "mt": 1796571698,
+   "mt": 1796572295,
    "ok": true
   },
   "USO": {
@@ -1263,10 +1263,10 @@
     "geo": false
    },
    {
-    "title": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg",
+    "title": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VhbktYOHM4ZklOeFVNYmQ4RnltR2VWUl9GYlJyUXY3TGlrU2RKU0VycTRKRDhENWkxc21SZFVnMlZ4c2pXNDFnNnFLdnR6YVA0T0tTQjEtcWFoMVd2YW1xbDM2d3UyMGFaZTg1MWs4M3VURmZRX0NkR1l1VnppVUdWVndCazNTWUVIeGg1THNxVlNfYTREZVE1VUNQTmpDTjZXZzFFY1FIdVppZm9KSQ?oc=5",
     "pub": "Sat, 05 Dec 2026 20:00:00 GMT",
-    "src": "Bloomberg",
+    "src": "Bloomberg.com",
     "trig": false,
     "geo": false
    },
@@ -1297,6 +1297,14 @@
   ],
   "fundamental": [
    {
+    "title": "OneWeb Launch 21 Mission - SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
+    "pub": "Sun, 06 Dec 2026 15:46:35 GMT",
+    "src": "SpaceX",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Moore Threads says it delivered 20,000 GPUs for one Chinese AI cluster - Startup Fortune",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNERzdklnd2RJM09yOVExbmpzc09jVzJyRlpFTzJucEdpbXlMT1RDM2JsQmhyQ09uQUwwV1N2TXlJUjJEWmstSm5FcUFtbk82alpWd1AwWEdGd1BpV0RMemRsbnhudHhDYUJ1QkQxWGgySWRjbmEtb01UMnRyQ0RUZkVZYlYyeEdnYjJTUjlldUhkcGt1UjlnQldRS19vdw?oc=5",
     "pub": "Sun, 06 Dec 2026 15:13:33 GMT",
@@ -1317,14 +1325,6 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWdU1hMDRJRVVybzkzS1R0ODh2dENDZWp5RXFuMmxDOElrZ0pYWmdNN2hkRTN0RzI3M3RTQXEtd2pWR05mOHFoUkdpdUtSOGxvbEkwX1F4VDR4ejRVc1QtSWdwTWhLMlJOd0xtcDUwTW5sMzBpNEE?oc=5",
     "pub": "Sun, 06 Dec 2026 14:28:14 GMT",
     "src": "Crypto Briefing",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OneWeb Launch 21 Mission - SpaceX",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
-    "pub": "Sun, 06 Dec 2026 12:45:30 GMT",
-    "src": "SpaceX",
     "trig": false,
     "geo": false
    },
@@ -1371,18 +1371,10 @@
     "geo": false
    },
    {
-    "title": "Israeli strike kills Hamas' military chief Nafiz Sobaih, other leaders in Gaza - India TV News",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXI3UUhVak54OXRxdW1CZnRTdm1ZMlRGSUlfN3R6TEJUV3V3OVg4QlIyWXlqVE10V21hOWt6UlhhQlY0M1FFYWxLRGl0RnJ4amtuRGZfNVJsVlZweTFuOUYxaTBXckNrQk8yYWp1UG9tMnByT2F6VHdSRXlueDVRb1NtYWZUSmlybW13bjE1ektFMVY1aWdPNWVaU1AwSEdEeE9ETjA4c2JxWWM4VGFabEZFVG9yclJ1X1VWeXMtbDdUeWRJR0J3cDBIOE5sY1XSAdQBQVVfeXFMT3dBcGl1bjgyZWFVai1RaDhhNG9vcFhVTUs5eE9OSEZQcVBNeTM4d0J1UTFrdkRmR0xvUkdjSmxRNW5yZFRqRkRLUVY4aGtaMW5QMmtLaEVIM0dkd3FKZU9IVTFrdUxtdVpDcWYwa050LUVPZFBiN0tqUWgzSjFMZjZUeHdKaUtZREdsM0NFbkJXZ0l6Uk04TW5lQUdfQVJIdDlnYzBvVTMySTlJRnNEamZHSGxoNFRBNXhLUnFTSUs1emFKVkoyUUN1QlVkbTFTYjNQc3A?oc=5",
-    "pub": "Sun, 06 Dec 2026 14:58:13 GMT",
-    "src": "India TV News",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Israeli strike kills Hamas military chief in Gaza - NPR",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnhNb1cySFZhVG9zOHE3VFBaYm00RzU5ZnF4czlmazFXMW5jcjkwUzNnNGkwblJvWjI0cXJza3FnZXZZSDVkMkNhNVBZUnFEOEdGeTR2NTBKemVycTdNNG1KR1VJd2IyOU1sODlPRXhoT2ZQZ3dqdjNsWng5aHpfR2VEcC1lSzJWOXZ5R2F5djBMdExlOE5GdGFR?oc=5",
-    "pub": "Sun, 06 Dec 2026 14:55:35 GMT",
-    "src": "NPR",
+    "title": "US stocks face Fed rate decision, CPI data and Broadcom earnings as Nvidia, Bitcoin sell-offs weigh on markets | Hindustan Times - Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQ2JENHZuV1ByTmdKRlgxb0VoejNzRWF6YUhWd1dlSnloaFdnWlJ6RU45UnR1ZUFzd0RmdERaTEt1VzNwa0RxSE9FLXl5bFFGUmxsbzllZm1iMl9tV3lpNjliM1NRNElDV2dldUVyekp1ZU0wM3k5RnNhTEp5U0poNHdKcmtBUmlSNUVaZXpNRWlabnoxS3BzOVAtXzFLZjZSYm9td0UzN3BaS1RkV2FZSEhRNFoxUlMxN1BJOXU0V3JpN1RUVFBMYVFmRURDZEdoZHY0X3hOQmFiQ2N3OVozbEY2LUg1RGtoMXVURmNfX0IxNnFHRnJGTjc4UlV0LTQwdDk3UHBreDE3bm_SAZACQVVfeXFMTk5pNWFpZlN2ZDlnd0RKUEkxZ25nU0RHamxXSjVOOWFPRU9GaklCVXJKZXNPUHpWV2RyRHU4TUo1QlVXSXJ2Y2czenZMLUg4bmg1bm0zT3k3SzllcHN4R0prem1zYzBQZGxfTzlxWDR4U2xxSzdMcDE0RmllQWtBWVF1TVprbmkwWHUyeFRhTnBkZHh3S1NRUThGRUdXZThjcC1ndjlYS2IzLXF5NDdMYm1PMTIwZzV3ZGRhTVBuSTRQSDNmVElPS2tsSkVOU193NkIwT3NrMHlpT3RzT0t3VjE2dWt3eWoyM2lTV0lzYzg4ck1McTVQS202Z0VWTHVsRk5WU2NNZGJaYngtSFFycWY?oc=5",
+    "pub": "Sun, 06 Dec 2026 14:40:40 GMT",
+    "src": "Hindustan Times",
     "trig": false,
     "geo": false
    },
@@ -1391,6 +1383,14 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hSmgzWXFaWVJjaVJyekZocV9TU0ttcEJEMDB6YWhRaF9scFMyWkdXLXBZSFIzZXlBN0JHdmJ2b04telJJQ2k3VlFkU2YyWFJQOUpmWE16STh6RFJuRmk5azRqYkhpLTluMzJ4Wjg1Zy02ZEpKRnc?oc=5",
     "pub": "Sun, 06 Dec 2026 14:35:00 GMT",
     "src": "BigGo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5",
+    "pub": "Sun, 06 Dec 2026 14:00:00 GMT",
+    "src": "MarketWatch",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    74584.65,
    65305.06,
    61161.91,
-   46675.39
+   46510.2
   ],
   "vixts": [
    0.79,
@@ -2805,7 +2805,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-06T15:42:01+00:00",
+  "checked": "2026-12-06T15:51:59+00:00",
   "openai": {
    "found": false
   },
@@ -2836,7 +2836,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 22,
   "curve_inverted": false,

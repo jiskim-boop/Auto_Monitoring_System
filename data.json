@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:32:34+00:00",
+ "updated": "2026-12-06T03:42:17+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 44357.67,
-   "chg": -2.21,
-   "chg5": -25.49,
-   "chg20": -32.08,
-   "sma20": 58808.74,
-   "sma50": 69854.0,
-   "sma200": 70711.67,
+   "price": 44226.99,
+   "chg": -2.49,
+   "chg5": -25.71,
+   "chg20": -32.28,
+   "sma20": 58802.21,
+   "sma50": 69851.38,
+   "sma200": 70710.96,
    "high3m": 86480.3,
-   "reg": 44357.67,
+   "reg": 44226.99,
    "pre": null,
    "post": null,
-   "regClose": 44357.67,
+   "regClose": 44226.99,
    "sess": "reg",
-   "mt": 1796527913,
+   "mt": 1796528490,
    "ok": true
   },
   "USO": {
@@ -1070,7 +1070,7 @@
    "post": null,
    "regClose": 1322.7,
    "sess": "reg",
-   "mt": 1796441430,
+   "mt": 1796527838,
    "ok": true
   },
   "^OVX": {
@@ -1297,6 +1297,14 @@
   ],
   "fundamental": [
    {
+    "title": "OneWeb Launch 21 Mission - SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
+    "pub": "Sun, 06 Dec 2026 03:39:09 GMT",
+    "src": "SpaceX",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "SpaceX Completes Starship Launch Tower at LC-39A - TalkOfTitusville.com",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU2p2YkJxcFhTNlFJYUFzd3loOEx6eEdsdTdlVE5Yc3g2bUJlNzA0NFVadkVDWlFwczhOMWdwWS1MU2V1NGlYb1Z4ZV82WWF2UDdZYW5BeGluN2FlcFFaRGszN1VORzBpREVoMHctQnBlNFMxa2hVTkxHQ1BINGxvY2p4WmFYS3ROU0VhY0h6SWxaamdpQTRpVWxrMnI0Y2gyMWc?oc=5",
     "pub": "Sun, 06 Dec 2026 01:50:37 GMT",
@@ -1308,14 +1316,6 @@
     "title": "NROL-132 Mission - SpaceX",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YXzVCT25VSDZmYVY5ZXY4ZWw1cXZBeW9FbExxeWhJQ1pWVVJtcllPVXVibVJzaElyQVNJUS0tLURNQXVkZ0x0dUd0U2k5VDRT?oc=5",
     "pub": "Sun, 06 Dec 2026 01:06:31 GMT",
-    "src": "SpaceX",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OneWeb Launch 21 Mission - SpaceX",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
-    "pub": "Sun, 06 Dec 2026 00:36:20 GMT",
     "src": "SpaceX",
     "trig": false,
     "geo": false
@@ -1735,7 +1735,7 @@
    74584.65,
    65305.06,
    61161.91,
-   44347.15
+   44228.47
   ],
   "vixts": [
    0.79,
@@ -2805,7 +2805,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-06T03:32:15+00:00",
+  "checked": "2026-12-06T03:41:56+00:00",
   "openai": {
    "found": false
   },

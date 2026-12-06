@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:42:14+00:00",
+ "updated": "2026-12-06T09:52:26+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 44230.37,
-   "chg": 2.82,
-   "chg5": -25.81,
-   "chg20": -31.8,
-   "sma20": 57710.5,
-   "sma50": 69084.18,
-   "sma200": 70560.47,
+   "price": 44320.0,
+   "chg": 3.03,
+   "chg5": -25.66,
+   "chg20": -31.66,
+   "sma20": 57714.98,
+   "sma50": 69085.97,
+   "sma200": 70560.96,
    "high3m": 85786.59,
-   "reg": 44230.37,
+   "reg": 44320.0,
    "pre": null,
    "post": null,
-   "regClose": 44230.37,
+   "regClose": 44320.0,
    "sess": "reg",
-   "mt": 1796550096,
+   "mt": 1796550704,
    "ok": true
   },
   "USO": {
@@ -1247,6 +1247,14 @@
  "news": {
   "credit": [
    {
+    "title": "why AI infrastructure stocks falling after CoreWeave collapse - Startup Fortune",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0lEcktVOGY2NW9TYUpYZ1NzNmxoaVNyRHN5ZV8weWJYUEhaRTdsSV9oMGg4SjNMRkVaaWhCdXI1Q3ZkSVlRa3dCMmdVYkdZNEVkUjhmWGJzNlhJMFJlRjZCU1VoazU4NlBRa29LeTcwNkozbVNjOU9EbFpQU1JLRUhmXzc0Q3FfRVRZanBPVmFpSlhVSXd2Mw?oc=5",
+    "pub": "Sun, 06 Dec 2026 08:13:02 GMT",
+    "src": "Startup Fortune",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VhbktYOHM4ZklOeFVNYmQ4RnltR2VWUl9GYlJyUXY3TGlrU2RKU0VycTRKRDhENWkxc21SZFVnMlZ4c2pXNDFnNnFLdnR6YVA0T0tTQjEtcWFoMVd2YW1xbDM2d3UyMGFaZTg1MWs4M3VURmZRX0NkR1l1VnppVUdWVndCazNTWUVIeGg1THNxVlNfYTREZVE1VUNQTmpDTjZXZzFFY1FIdVppZm9KSQ?oc=5",
     "pub": "Sat, 05 Dec 2026 20:00:00 GMT",
@@ -1285,17 +1293,25 @@
     "src": "PrimeXBT",
     "trig": true,
     "geo": false
-   },
-   {
-    "title": "CoreWeave downgraded to Neutral amid debt concerns, potential bankruptcy risks - Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDhsQnVpZzdNTzhTbV9pTXNjWnlMS0M5dUtuTzZycjcxdE15UE1ad0xTRmp2V2ZiNTVRMlJGRTIzdmt2TGMtdy1rUlZWWmVaWXZNY3RwR293bF9lZ0tEeW1YNEFjU1diQXAxS3dOUjRCUEZuQV95YVNhMlBxQUh5aHVfWUU4OVNWZFpNb2NVWDlla0hFR3BhSDdCbmNRSzIycHNfN21KM3Q?oc=5",
-    "pub": "Sat, 05 Dec 2026 13:34:42 GMT",
-    "src": "Crypto Briefing",
-    "trig": true,
-    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "SpaceX Is Leasing $51.3 Billion of Nvidia GPUs at 8.28%. Here’s the Rent It Has to Earn - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUtVUzczS3pfZ19MQS02WUc3cXhsNkllLVVreDdpeWZGWFN6UDNQb21NQ2pIZEtJOG42bVBlTW1iUGJaYlZVaFctSEt1Q1ctWDBoOG5WSU5iM0F5WVVOU2xVVEFYMXVjcFMxamJ0WXpGb0t1bGVwclZGaHZzRDltNTA0SHNqT0xROTN3S2pSeWI0NTJyVlJDN19pZmtHZjdzZXFuT0F6TXo2RWdJbHc?oc=5",
+    "pub": "Sun, 06 Dec 2026 09:47:11 GMT",
+    "src": "TIKR.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "OneWeb Launch 21 Mission - SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
+    "pub": "Sun, 06 Dec 2026 09:42:46 GMT",
+    "src": "SpaceX",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT) - Simply Wall St",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5",
@@ -1327,25 +1343,17 @@
     "src": "파이낸셜뉴스",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "SK hynix to Skip 24GB Mobile DRAM Production Next Year - 매일경제",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQTWVUb1gwMDJQM2IwWmNUbF9WWDVkengxMUcydlZwdi1LM0hlcndxZVNrUmhJNmtHT2tQbVZoU2RwMUhxLUktOWpGMGNNdjhhQzdZ?oc=5",
-    "pub": "Sun, 06 Dec 2026 08:08:05 GMT",
-    "src": "매일경제",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Musk says SpaceX 'desperately' wants to rent GPUs for Grok inference - MLQ.ai",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1JXVTBlQUprLTUxT3UzcnpGRVhvMFNCdWI5LW5ZaEc3eW94c3hGcVg5UnNXelJpR0hZNnQ1NXc5X3BCYUFfa3VkTkM1UnZBbTdRb2l6UjZhUG45dm50TkpLQmJLV3loMmVHTzNSOHNPM216TC1vdklEckI0aE0wT3hZbWdndENEbzYtX04tN2M?oc=5",
-    "pub": "Sun, 06 Dec 2026 08:02:06 GMT",
-    "src": "MLQ.ai",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQY1dLeWljTVpzNG9Wak4ySHVzUHZuMEVzeHBnd0MzS3NHd0RWdGQ5QjFWQm9zcS1uaXd4NFp6SkJOUFhrSzc0eTV1anVPWTJwMTU4NnpBWmZRUldWQnhSekFQNkFZSC03MDJjTktBZHRRc29jY3U1VUprVy1TM1NvUHRTUk1BdlNLbzNwNDZLc2Q0eVhVZXV4bVAxMGMzVWRpbUJKQUd6bzBMSFdsVG5VY2Z2bjhnbDFNaU40WDczbVFZUFpUcGR4NW5JR3NNRnFIZGdzSWlnd2FlSElJcDNXdnVXdU4zOEE5MUhMWHZ3NS0welhHNWlpbHA4cnhlbG9QZUFzT0NocWJHc1ZkdXNXQUt1R2gxa1prZWMtRWFJYTg0X2FVNFdhMGFEN2w1cEhjOTdoeVZ0eFF1T1JEOElFMEVOWmpiN21jVVlheVZOR0JndzlYTDRlekJIVlRDYzN5VWxSVGVhbw?oc=5",
+    "pub": "Sun, 06 Dec 2026 09:43:00 GMT",
+    "src": "The Times of India",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Israel says Hamas's latest military chief killed in strike on Gaza - India Today",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaEs4VnQ5RnZrOGFSZ2ExSkJpbUxNZDhPa3ZjNU1oNWVEZUs3V0lMQ2MwTzZwVVhFNmszc3lIODlRMEFRdjcxRmZBRC1qMGNIU3hidTZZT0lESGhVbk8xYUQ4eWgydS1WaExIYW9NRHlHTXZLYW1oRzVtVFhhY2plUERLN3k4ZUpQbGR4aTBVQ2MteUNlWGRnUXhhZEFwTXV5akVPci1Cd3oxYjJ5MnpXZFJjdk9zQnlWdFh5RDRtQVpIb3ozc3pVX3VMdnhnREd6b1NkSHMxUUvSAd4BQVVfeXFMTk9jTFVNc0JaYVJ2Szl2ZG90Ti1GSFA5RXdIREl1cnJvX2hzdDNrRHVQU01BVVRaZ2NKUHA5NzlYSmZYMVhCUDRLbnJKNTFvSm9ySjROZks0UlJUX21pa3pPa2ZWSl91Ym9kNFA3RHRqU2NYTXJCaTVlaXVXWlNqQXUyRVhMMG85SGNDMjdMdjVfLTFlMzJyUVBzb2VHLXVoS3hGaXE2SXlxUWhMRXM4NUNjNXVBcG05NkhNMVo1dHBIa1Ezal9UU3ZZLXd4S2d4NWl6R2ZOSXk4aUF0M3dn?oc=5",
@@ -1371,26 +1379,18 @@
     "geo": false
    },
    {
-    "title": "Israeli military says chief of Hamas' armed wing killed in Gaza strike - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
-    "pub": "Sun, 06 Dec 2026 08:33:43 GMT",
-    "src": "Reuters",
+    "title": "Tornadoes strike Texas and Oklahoma as severe storm sweeps east - Dosya Haber",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ04tVU5GNUZJRlZXdFRqWVFjU3Fhd1ZSRi1KM1gzbW0tRUhiRk5qY1dRcWNxLWdSVS1iZHdYemVodEtvX3NQbElDbnlRSEFsSFgtZU5BZElDVUU5UHpJa2ZsVDhIa2x3UFFTQkhxSWlnN1h5VVVxVlpudjRVVnBnTXBQYi1fVkg1ZlJXMDRmTVNZMm5uTWJJTl9Ra2dYMXUzbmJVRk0xc1lodw?oc=5",
+    "pub": "Sun, 06 Dec 2026 08:36:42 GMT",
+    "src": "Dosya Haber",
     "trig": false,
     "geo": false
    },
    {
-    "title": "Hamas military chief killed in overnight Gaza strike, says IDF - Yahoo",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGhDbHBMVVZ3cm9jeWdydkxET29QNVJKWTliOGwzN3l0RHFBSEtWVDU1UDVCd0FZTl9oTE5HelVVWkJmM0hnZExOcmNPWTBQWWUwVV9kaVZ6em9kZUJnOExhbkZRd2lpTW16S25DMi02QWtZQVJFeElrMC1KMWVhaDhaQmNMRk5vOHRUdjl2X09QeUlWTUstYmxn?oc=5",
-    "pub": "Sun, 06 Dec 2026 08:14:00 GMT",
-    "src": "Yahoo",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Israel says it killed fifth Hamas military chief in Gaza apartment strike despite ceasefire - Malay Mail",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOEhoUU1VUGt4SW5pNEhXcXNuQV8yakJkOHlQblB1X0tDQkFrTmloQjFLT0tyaHgtb0Zha2w4dmljUmFGQkxKUmdVZV9OWU9pWS1zVi1QeGtIS0o1Q0ZfY21TQUxjcGxoaVNza3JVcUZDNGhaXzA5dWZSWFdwLXlOMlYzbmtSdnVkV2VUeXdLZnhFckdsNnAtOEswSzVyOS14bURWYU5QYmJJUUV4cFMwVzB4bTdGQk1xeUNlanpXOUpaV21oZGNHejR3a25WTkpjOTZyZGtMSUhJX1BhWDNv0gHkAUFVX3lxTE5udUtsV0R1OWlWRmU2anBvTTdpdG9GQVhIeHp4SjhZWnhRX0pLcVVxdjdPUm05cnctVHBoa3NJUWdvUnYtQ0RNaWJ4eWJueHdNOFFCNkowUW1NM1hGSU9IcmQwNVBKMEhQVVl5Mml2RGJSdkJFTms5bVBMak9zRlVtV3dldFBUbVNOUDN1dlpreThEYUlYak15cDUwNkdMWEUwcVF4SGdncUZwZXVfTkdhV0s3SVVESFp4TWExM2h2cEFSSnhCMTlaYkxxeXhJSkJnQW9QWnI1MXlyY0lTQkNFc19Ueg?oc=5",
-    "pub": "Sun, 06 Dec 2026 07:59:40 GMT",
-    "src": "Malay Mail",
+    "title": "Israel targets Hamas military chief Nafiz Sabih in Gaza strike - Dosya Haber",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGNsVzE1OFpFTENWYzBTV3plcVVER3hBU2FLZFgzY19LYS1kX2VCdmpoaFI5RlItMDZlT1g0RWFVMXVPaVNvdDJmcFZ3dW9WaEg5dGpVMFltY1czMzJQMUFrUjA4R0tZREViMTRna0VzMVR4SUI0Q01ScDFySzdLczBsbHptQmU5NWxfSnVHeE5UTlB2V1dsb1VkVWJWVUx3YkJDSHhFYVM?oc=5",
+    "pub": "Sun, 06 Dec 2026 08:36:39 GMT",
+    "src": "Dosya Haber",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    74584.65,
    65305.06,
    61161.91,
-   44246.67
+   44346.23
   ],
   "vixts": [
    0.79,
@@ -2805,7 +2805,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-06T09:41:58+00:00",
+  "checked": "2026-12-06T09:52:10+00:00",
   "openai": {
    "found": false
   },

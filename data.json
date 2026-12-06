@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:12:13+00:00",
+ "updated": "2026-12-06T22:22:25+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -854,19 +854,19 @@
   },
   "DX-Y.NYB": {
    "price": 104.94,
-   "chg": -0.09,
-   "chg5": 0.9,
-   "chg20": 3.34,
-   "sma20": 103.7,
-   "sma50": 102.61,
-   "sma200": 101.16,
+   "chg": 0.04,
+   "chg5": 0.53,
+   "chg20": 2.59,
+   "sma20": 103.83,
+   "sma50": 102.69,
+   "sma200": 101.19,
    "high3m": 105.04,
    "reg": 104.94,
    "pre": null,
    "post": null,
-   "regClose": 104.9,
+   "regClose": 104.94,
    "sess": "reg",
-   "mt": 1796421599,
+   "mt": 1796594661,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46296.95,
-   "chg": 7.62,
-   "chg5": -22.35,
-   "chg20": -28.62,
-   "sma20": 57813.83,
-   "sma50": 69125.51,
-   "sma200": 70571.7,
+   "price": 46264.55,
+   "chg": 7.55,
+   "chg5": -22.4,
+   "chg20": -28.67,
+   "sma20": 57812.21,
+   "sma50": 69124.86,
+   "sma200": 70571.53,
    "high3m": 85786.59,
-   "reg": 46296.95,
+   "reg": 46264.55,
    "pre": null,
    "post": null,
-   "regClose": 46296.95,
+   "regClose": 46264.55,
    "sess": "reg",
-   "mt": 1796595093,
+   "mt": 1796595700,
    "ok": true
   },
   "USO": {
@@ -1040,20 +1040,20 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 160.64,
-   "chg": -0.19,
-   "chg5": 0.67,
-   "chg20": 1.48,
+   "price": 160.66,
+   "chg": -0.17,
+   "chg5": 0.69,
+   "chg20": 1.5,
    "sma20": 159.6,
    "sma50": 158.58,
    "sma200": 159.29,
    "high3m": 160.93,
-   "reg": 160.64,
+   "reg": 160.66,
    "pre": null,
    "post": null,
-   "regClose": 160.64,
+   "regClose": 160.66,
    "sess": "reg",
-   "mt": 1796595090,
+   "mt": 1796595690,
    "ok": true
   },
   "KRW=X": {
@@ -1347,6 +1347,38 @@
   ],
   "macro": [
    {
+    "title": "Trump Says Fed Needs Big Rate Cuts, Not Small Ones, and Must Move Quickly - bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BQ2VaTXQ2YjBHd3k0dUpMNnpVMFktZEtNTkdtMnNZRUpQVHBXUFR1bTBCVmcweFdzUlJxbzRubUE4OXVGLUpOZmVKRmtuZWwwdWx6eA?oc=5",
+    "pub": "Sun, 06 Dec 2026 22:15:12 GMT",
+    "src": "bloomingbit",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Ticker: Fed rate decision looms - Boston Herald",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMjNxdmZVdFJLbm5RLTVVNGEzTkFyUV9wd214dGZVOHhlS0oxN2NhZEtVbnBLZFZHdXV2X0ItN0hzanMyQUxHZXBBb2kyNlN6RkpCdk9NUTdhc0dRUk1PTlFlWFRCX3VyVHVfcWZaWXc1SlFGbW9SNkJKbw?oc=5",
+    "pub": "Sun, 06 Dec 2026 22:11:31 GMT",
+    "src": "Boston Herald",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "US military kills 2 in strike on alleged drug boat in Caribbean - Union-Bulletin",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVWc4RkNyOUFPcXNJUmJuTU1Xei0yMHlHMkN4RTBYQkNCWklnU1FrMkFudFJPNE9ybE1ZcTY1QlpmZ01rd1E3N1lBQVMzM3gxalUxUVZpWkhXQ01jYkdFdkQwVWVyRE0yRy1lOHJRcnQ5NnpGN2hCamhQUDVuSlhmSVRUQ1E4LVJrWEpyTDFjOEJ2enVjQURCODUyRXlTUlpSVGlDR0NvWFpKaFFtNWctazdqNEJ0UlFCQXlReXdYZk5jVU4xSHJwZjNfVUYwSlJ6UnhjOG9sa3dSaWhwalNmUDZzbDJvUmsxMmxCTFZGQQ?oc=5",
+    "pub": "Sun, 06 Dec 2026 22:00:45 GMT",
+    "src": "Union-Bulletin",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Trump Blames Fed for 'Too High' Interest Rates, Demands Major Cuts - SBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQV3B6NHZuQ2w4eldITDhmWW90QzYxeFJONlVPbWZfTnZPYi1vSU82Zi1LU0pqUFdNYkxqMkhPNzhORWprNVBZakRxRnhEQWdMM2ZpaTRfcHlveFBaamtGSUJxNnJaNXc5YS05dl9n0gFmQVVfeXFMUE1DdGdlT1BsdUFKRzhzX0h0UERzeXFkZ1pCZ2ZXNlUzcFVvOC1LUTRobTYxVE1LbTZsTmRpZHYxYTJZVnNQd194cVZNeWpUMFJEdVNSM3pFYU8yeGxROC1jWldtVU1B?oc=5",
+    "pub": "Sun, 06 Dec 2026 21:17:00 GMT",
+    "src": "SBS 뉴스",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "Stock Futures, 23-Hour Trading, the Fed, Nvidia’s Huang, and Much More - Barron's",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
     "pub": "Sun, 06 Dec 2026 21:04:00 GMT",
@@ -1359,38 +1391,6 @@
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS2Y0Z2VWQk5wVENrVXBDVVV3ZDVuVmdpRnVwY01rWi01QUV2dzJzU1BHcDRkUmIwZE5BUy0wLXVzT3Q1UWxKWXFEYmtPM0RSenpaLS1oaWRkWkFYdjNxVlBuOHRab2tjcFVISWhGb3FOMHd5N0pYOS0xX2I3VXRrVVlCMFBOelZUMklqMGkwWUowRTVuT29xdy1wdkR6eVdRQk10cjF6U3BESG9LRGFWSGwxa1JnNnNLZlV1WDJQRUpjZXVJYjdkYm4zQ2otQTQ4MnN0d2hLSGFheVlt?oc=5",
     "pub": "Sun, 06 Dec 2026 20:01:05 GMT",
     "src": "Benzinga",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5",
-    "pub": "Sun, 06 Dec 2026 20:00:00 GMT",
-    "src": "Yahoo Finance",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3VVR0ZidF9BaWZ5VzJJZWRmaUxHOUVreHE0cE9IWndhRE11MVRqeXA4LXZGUzRQY3dUWlVSODFUQVZhNHNVVnFKMDJ1cWVBRmRBT3NMdGxZa29Bbmh2M1g5TVBSMWlOUnJpWE85S0d4SjE1OWNMZ1NLQ0p6RVBOVHh3VDJad3huNDA0UV90ay1HcEtuM0gtdkpuSDk1ZzB5WG1IZVhQeFdHSko2RXJlbEd4RVV3Y1E2WUsxLTJ3?oc=5",
-    "pub": "Sun, 06 Dec 2026 19:40:52 GMT",
-    "src": "FXEmpire",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Trump Demands 'Giant' Rate Cut Days Before Expected Fed Hike - Bitbo",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSXpNSjA3ZW5MUHV2WWtKeFRFaE16ZWpVVHZSOVJGMmJxcF9UVVkyb3JNOXhrLTA4ckNYVHJ5YlAtaUJkRlBkM3lNUVlDZUxuNF90aWtRZDY3OU1kNGFKag?oc=5",
-    "pub": "Sun, 06 Dec 2026 18:25:00 GMT",
-    "src": "Bitbo",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Bangladesh taps China, Turkiye to build military capabilities - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeThoZlpQVUpmWF9ZQ21ZT1JDa1R0V3Z5cFdYVTYwZW82YVpXdGlDS1dGZERXc1ptNXZSVl9TOWVvcFJkTjJHYzhuR2N4Qnl0SDJvbkZiX200MTI1WGxqeHA5NFA3RnRYbDR1ZXkyWnZFU2lrNTZSa2thRnMzOTRrSzFwQnBmWnJoOFNVc2hYZGk2NXZDU3JQWk5VbEtQZ0dLNkVXTThNUHVuam1PQlZmM2VRTmVTWXF2RnV0WFBZOHdxSTJCaHfSAcsBQVVfeXFMTWgzNS1OMm0wWDN0Y2phYU1CN0pQMnZaMWRkSTJFdUhpNEVCaTB3c0VWMnJLbzBxejBUaFQyRzI1VXYzTUtSVFdHZGFvNGxZRktJLU9lMkl5dHk2ZEwtR2JWV2lTaXdoNUY2RUhNRVBWWDY1d3VnUTVNNjZlajVTeV9objgtTnR6aGtmdHZiLWVyemZPRHVoQXJzV2d2TjhVdXpLWlVRdkpxT2lOZFd6bF92NDh4WHpxUlFUVEcwZUYyWWNnQl92NFlGajQ?oc=5",
-    "pub": "Sun, 06 Dec 2026 18:21:45 GMT",
-    "src": "The Economic Times",
     "trig": false,
     "geo": false
    }
@@ -1625,12 +1625,12 @@
    102.17,
    102.58,
    101.98,
-   101.81,
-   101.88,
-   102.3,
-   103.41,
-   103.81,
-   104.9
+   101.96,
+   101.75,
+   101.65,
+   103.55,
+   104.32,
+   104.94
   ],
   "bizd": [
    13.14,
@@ -1675,7 +1675,7 @@
    158.29,
    159.78,
    158.93,
-   160.64
+   160.66
   ],
   "uso": [
    146.03,
@@ -1735,7 +1735,7 @@
    74584.65,
    65305.06,
    61161.91,
-   46313.32
+   46267.05
   ],
   "vixts": [
    0.79,
@@ -2805,7 +2805,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-06T22:11:56+00:00",
+  "checked": "2026-12-06T22:22:08+00:00",
   "openai": {
    "found": false
   },
@@ -2922,15 +2922,15 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 160.64,
-   "usdjpy_chg20": 1.48,
+   "usdjpy": 160.66,
+   "usdjpy_chg20": 1.5,
    "vix_chg5": -8.99,
    "hit": false,
    "missing": []
   },
   "dollar": {
    "dxy": 104.94,
-   "dxy_chg20": 3.34,
+   "dxy_chg20": 2.59,
    "usdkrw": 1317.32,
    "usdkrw_chg20": -3.33,
    "hit": false,

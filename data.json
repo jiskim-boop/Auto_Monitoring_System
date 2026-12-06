@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:42:10+00:00",
+ "updated": "2026-12-06T04:52:13+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 43961.51,
-   "chg": -3.08,
-   "chg5": -26.16,
-   "chg20": -32.68,
-   "sma20": 58788.94,
-   "sma50": 69846.07,
-   "sma200": 70709.5,
+   "price": 44261.53,
+   "chg": -2.42,
+   "chg5": -25.66,
+   "chg20": -32.22,
+   "sma20": 58803.94,
+   "sma50": 69852.08,
+   "sma200": 70711.14,
    "high3m": 86480.3,
-   "reg": 43961.51,
+   "reg": 44261.53,
    "pre": null,
    "post": null,
-   "regClose": 43961.51,
+   "regClose": 44261.53,
    "sess": "reg",
-   "mt": 1796532090,
+   "mt": 1796532692,
    "ok": true
   },
   "USO": {
@@ -1247,14 +1247,6 @@
  "news": {
   "credit": [
    {
-    "title": "Data centres and gas exports carry a slowing Australian economy - grafa.com",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFVTRkZ3WGdOb2xIT3hMSzRrel9jZnVvWHFaZ0ZyTmVVYVBGZm41RWI1X3ZGN0hPVFVXWFZQMTlXOEF5MmZ1WnVyWEpSN0pJOVVZQVJ2ZDBkaVJ0VWlEQjRCaV92OGNPLU05TEhaMVgtcUlwN3RQbmJHUk9lWmR6ZUJyYWFLRW1vbWJGM1dNX1FkcGpnS05VUHFYTVo?oc=5",
-    "pub": "Sat, 05 Dec 2026 20:00:00 GMT",
-    "src": "grafa.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "In AI Tug of War, US Bond Investors Gain Ground - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VhbktYOHM4ZklOeFVNYmQ4RnltR2VWUl9GYlJyUXY3TGlrU2RKU0VycTRKRDhENWkxc21SZFVnMlZ4c2pXNDFnNnFLdnR6YVA0T0tTQjEtcWFoMVd2YW1xbDM2d3UyMGFaZTg1MWs4M3VURmZRX0NkR1l1VnppVUdWVndCazNTWUVIeGg1THNxVlNfYTREZVE1VUNQTmpDTjZXZzFFY1FIdVppZm9KSQ?oc=5",
     "pub": "Sat, 05 Dec 2026 20:00:00 GMT",
@@ -1293,9 +1285,25 @@
     "src": "PrimeXBT",
     "trig": true,
     "geo": false
+   },
+   {
+    "title": "CoreWeave downgraded to Neutral amid debt concerns, potential bankruptcy risks - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDhsQnVpZzdNTzhTbV9pTXNjWnlMS0M5dUtuTzZycjcxdE15UE1ad0xTRmp2V2ZiNTVRMlJGRTIzdmt2TGMtdy1rUlZWWmVaWXZNY3RwR293bF9lZ0tEeW1YNEFjU1diQXAxS3dOUjRCUEZuQV95YVNhMlBxQUh5aHVfWUU4OVNWZFpNb2NVWDlla0hFR3BhSDdCbmNRSzIycHNfN21KM3Q?oc=5",
+    "pub": "Sat, 05 Dec 2026 13:34:42 GMT",
+    "src": "Crypto Briefing",
+    "trig": true,
+    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "SpaceX completes Starship upper stage's static fire test, Flight 17 Booster moves towards Florida - Starlust.org",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUmVQc2h5QlBsc215b0swSW5EeXNDTElfQ05fZXZOdXMtNXgycGFrSFVPTHFBeFJ1R1htcHBIdkNvOFFuYnFjQkgtUk5fTEtoUDNYOU5SMm5SX1ZRLXhhckpDNFNyWGlQX1MzRlVUWkV2U3BjQV9BWGlfdEJ2a3YtWk1xTGxmdDhIdnlPYUxyOEJCd2UtQ0JZVmg0YmRxeUx2T1dJY1gwU21qUFNkR0ZVQmJnUVJBXy0yZnZyeFNmR2N5bk9PNW96X2xR?oc=5",
+    "pub": "Sun, 06 Dec 2026 04:43:06 GMT",
+    "src": "Starlust.org",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Has the best time to poach orders from TSMC arrived? - 36Kr",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yeVVtaGY5blNGMm1TUDRpQ3haVW9ZWEdOaUN1VEROeUpZcXVIdHQ2eHZ4WnNQZ3VaTEZzLW5xYXRWVWJNU0ZCcGhiZm9sX3lfdktz?oc=5",
@@ -1334,14 +1342,6 @@
     "pub": "Sat, 05 Dec 2026 22:20:00 GMT",
     "src": "The Cool Down",
     "trig": true,
-    "geo": false
-   },
-   {
-    "title": "OpenAI revelation rattles Wall Street - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2JKa3RmLTZZS2JiZ3JSV3RYSDdnbjBrRDQ4WFo1WTBNS2RveTNhNWdqNzFxQ3ZYMXhjUWRRanJPZG9ReXI0TzMyMlZlbWFmRkl5YjlNeFZ1UGwtZ25ORkJkcXlkMl9uWTBfTHdNUWlZMzA0WHNybW1MblJDN1lYZWtqU3Vjb2xla0ppV0NkQ19oRUJyU0Mxc1V2TEpmci01TlA4?oc=5",
-    "pub": "Sat, 05 Dec 2026 22:03:00 GMT",
-    "src": "Yahoo Finance",
-    "trig": false,
     "geo": false
    }
   ],
@@ -1735,7 +1735,7 @@
    74584.65,
    65305.06,
    61161.91,
-   43892.06
+   44264.95
   ],
   "vixts": [
    0.79,
@@ -2805,7 +2805,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-06T04:41:54+00:00",
+  "checked": "2026-12-06T04:51:55+00:00",
   "openai": {
    "found": false
   },

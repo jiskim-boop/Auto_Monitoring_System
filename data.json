@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:42:15+00:00",
+ "updated": "2026-12-06T20:52:16+00:00",
  "version": "2.24.0",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46743.24,
-   "chg": 8.66,
-   "chg5": -21.6,
-   "chg20": -27.93,
-   "sma20": 57836.15,
-   "sma50": 69134.43,
-   "sma200": 70574.13,
+   "price": 46651.9,
+   "chg": 8.45,
+   "chg5": -21.75,
+   "chg20": -28.07,
+   "sma20": 57831.58,
+   "sma50": 69132.61,
+   "sma200": 70573.63,
    "high3m": 85786.59,
-   "reg": 46743.24,
+   "reg": 46651.9,
    "pre": null,
    "post": null,
-   "regClose": 46743.24,
+   "regClose": 46651.9,
    "sess": "reg",
-   "mt": 1796589694,
+   "mt": 1796590301,
    "ok": true
   },
   "USO": {
@@ -1247,14 +1247,6 @@
  "news": {
   "credit": [
    {
-    "title": "why AI infrastructure stocks falling after CoreWeave collapse - Startup Fortune",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ0lEcktVOGY2NW9TYUpYZ1NzNmxoaVNyRHN5ZV8weWJYUEhaRTdsSV9oMGg4SjNMRkVaaWhCdXI1Q3ZkSVlRa3dCMmdVYkdZNEVkUjhmWGJzNlhJMFJlRjZCU1VoazU4NlBRa29LeTcwNkozbVNjOU9EbFpQU1JLRUhmXzc0Q3FfRVRZanBPVmFpSlhVSXd2Mw?oc=5",
-    "pub": "Sun, 06 Dec 2026 08:13:02 GMT",
-    "src": "Startup Fortune",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Private Credit Funds Still Facing Big Redemptions as Managers Limit Buybacks - Briefs Finance",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRktzekU4cjR5QUtzdWlZQWk2blZCWmN1UkRuS1NOUnBBbEpZdnJxNTRNUVdVZzBmeGlONzMxVmF2Y0hzX0dSSjItX2pZS3p0QklpblhaWXVQWHdWbUtEZ2lCTG11VUpjeVREQTZkMFRzSzFkb3lvM0FiR0pNampOa2VndjI3UFFFTkxuSWZWOUtpZw?oc=5",
     "pub": "Sun, 06 Dec 2026 04:12:00 GMT",
@@ -1293,9 +1285,25 @@
     "src": "ABC News & Headlines – Australian Broadcasting Corporation",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "CoreWeave Downgraded to Neutral on Financing Costs - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMHdNaGRZUGxFN01sYXJsUkt2aWxQdHRfMGoxY0JCd3pTaXpteEZlM09pYkdILVlXQ1BGYXhYaDQ0amZoekpiMm5ZRjZXSjRPdkJtOWw5VlFXVWF1QWxEcFhyM1hVVzh4SmthRzhKU0JxbmxZSVd5UmFUX3I4R2NNNERZcl9iQ1BrSFNv?oc=5",
+    "pub": "Sat, 05 Dec 2026 14:14:00 GMT",
+    "src": "Wisevoter",
+    "trig": true,
+    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "Memory shortages could weigh on Intel’s PC busi... - Pluang",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTEZQcUZNakpoNElXX0p4UzR2aUt5bUExWmY1allFb0FOdEJRdXQ5eFJaU0dpVjZDbUdVNFZrMkVYTHpiVW43ZnBhcThXU2tINnNJVXladm8yQ2JNazd0M1ZBYjlsM1JxNlhfRTBmSTFZbkNOZndBaEFFRGtmVGROT0dyejdlWWpoc0M2aQ?oc=5",
+    "pub": "Sun, 06 Dec 2026 19:08:09 GMT",
+    "src": "Pluang",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "OneWeb Launch 21 Mission - SpaceX",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
@@ -1335,14 +1343,6 @@
     "src": "finance.biggo.com",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Moore Threads says it delivered 20,000 GPUs for one Chinese AI cluster - Startup Fortune",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNERzdklnd2RJM09yOVExbmpzc09jVzJyRlpFTzJucEdpbXlMT1RDM2JsQmhyQ09uQUwwV1N2TXlJUjJEWmstSm5FcUFtbk82alpWd1AwWEdGd1BpV0RMemRsbnhudHhDYUJ1QkQxWGgySWRjbmEtb01UMnRyQ0RUZkVZYlYyeEdnYjJTUjlldUhkcGt1UjlnQldRS19vdw?oc=5",
-    "pub": "Sun, 06 Dec 2026 15:13:33 GMT",
-    "src": "Startup Fortune",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
@@ -1352,6 +1352,14 @@
     "pub": "Sun, 06 Dec 2026 20:01:05 GMT",
     "src": "Benzinga",
     "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5",
+    "pub": "Sun, 06 Dec 2026 20:00:00 GMT",
+    "src": "Yahoo Finance",
+    "trig": true,
     "geo": false
    },
    {
@@ -1384,14 +1392,6 @@
     "pub": "Sun, 06 Dec 2026 18:09:29 GMT",
     "src": "NBC News",
     "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
-    "pub": "Sun, 06 Dec 2026 18:06:47 GMT",
-    "src": "CoinDesk",
-    "trig": false,
     "geo": false
    }
   ],
@@ -1735,7 +1735,7 @@
    74584.65,
    65305.06,
    61161.91,
-   46763.32
+   46675.38
   ],
   "vixts": [
    0.79,
@@ -2805,7 +2805,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-06T20:42:00+00:00",
+  "checked": "2026-12-06T20:52:04+00:00",
   "openai": {
    "found": false
   },

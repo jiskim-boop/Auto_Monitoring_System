@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:52:23+00:00",
+ "updated": "2026-12-08T23:03:06+00:00",
  "version": "2.24.1",
  "prices": {
   "NVDA": {
@@ -853,20 +853,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.73,
+   "price": 104.74,
    "chg": 0.09,
-   "chg5": 0.01,
-   "chg20": 3.03,
+   "chg5": 0.02,
+   "chg20": 3.04,
    "sma20": 103.97,
    "sma50": 102.76,
    "sma200": 101.22,
    "high3m": 105.04,
-   "reg": 104.73,
+   "reg": 104.74,
    "pre": null,
    "post": null,
    "regClose": 104.74,
    "sess": "reg",
-   "mt": 1796769690,
+   "mt": 1796770341,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47475.83,
-   "chg": 0.15,
-   "chg5": -10.02,
-   "chg20": -24.63,
-   "sma20": 56169.33,
-   "sma50": 67747.91,
-   "sma200": 70413.46,
+   "price": 47528.41,
+   "chg": 0.26,
+   "chg5": -9.92,
+   "chg20": -24.54,
+   "sma20": 56171.96,
+   "sma50": 67748.96,
+   "sma200": 70413.75,
    "high3m": 84011.97,
-   "reg": 47475.83,
+   "reg": 47528.41,
    "pre": null,
    "post": null,
-   "regClose": 47475.83,
+   "regClose": 47528.41,
    "sess": "reg",
-   "mt": 1796770298,
+   "mt": 1796770945,
    "ok": true
   },
   "USO": {
@@ -1040,24 +1040,24 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 160.71,
-   "chg": -0.02,
-   "chg5": 0.69,
-   "chg20": 1.72,
+   "price": 160.75,
+   "chg": 0.01,
+   "chg5": 0.71,
+   "chg20": 1.75,
    "sma20": 159.74,
    "sma50": 158.65,
    "sma200": 159.29,
    "high3m": 160.93,
-   "reg": 160.71,
+   "reg": 160.75,
    "pre": null,
    "post": null,
-   "regClose": 160.71,
+   "regClose": 160.75,
    "sess": "reg",
-   "mt": 1796770297,
+   "mt": 1796770949,
    "ok": true
   },
   "KRW=X": {
-   "price": 1318.02,
+   "price": 1318.05,
    "chg": 0.16,
    "chg5": -0.45,
    "chg20": -1.92,
@@ -1065,12 +1065,12 @@
    "sma50": 1336.62,
    "sma200": 1403.11,
    "high3m": 1384.86,
-   "reg": 1318.02,
+   "reg": 1318.05,
    "pre": null,
    "post": null,
-   "regClose": 1318.02,
+   "regClose": 1318.05,
    "sess": "reg",
-   "mt": 1796770300,
+   "mt": 1796770930,
    "ok": true
   },
   "^OVX": {
@@ -1247,6 +1247,14 @@
  "news": {
   "credit": [
    {
+    "title": "Nebius Forecasts Breakeven on Its Spending in Q4 2027 as It Plans $10-15B in Asset-Backed Financing - Wisevoter",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMeDRhLXozWkxNUEk0M2hPeFg1ZVU1ZkY2ODlQRWk1ek5PYW1rTV9XNUcyNWRqMFVEWVpzYlZ2WURkN1pEdUVhSFpRVkV3ekdMYVNjSFRrWEVmRXVLcTZYbzZKZ1pQd2U0R2RHYzl2ZkdSM2xod3Vyd09RU1dndw?oc=5",
+    "pub": "Tue, 08 Dec 2026 22:47:00 GMT",
+    "src": "Wisevoter",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "BlackRock CFO says private credit outperforming despite industry-wide pressures - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamotOUdOSHpPSWpnZWV4RmRRRXk0d0EtcGlMajIzdHBHVGZBRnVzR0dIQzZic0JLcU5Ja2FGN2VDeTg5eVBkMlREZFRKdmptUldmRWRWM09XYktWb3A1N01ZeXNiS0tWX3B1T0ZnTlZwZUJaTUVGTU1FV09rSUZocTZHM0tNQUtoWUl0bVRvVHdXWW9Ka1VhMkgyYWM4VDQ?oc=5",
     "pub": "Tue, 08 Dec 2026 21:57:15 GMT",
@@ -1285,14 +1293,6 @@
     "src": "Barron's",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Visa opens new BPO facility, eyes headcount growth for high-complexity global roles, AI-augmented workflows - ABS-CBN",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU2stTDV4VDlzbm9uT3RoWUhTdXRjUmVFaERWeWtxMDFCemJISkEtSVc1VUVBY3RjWUJIbWtDN0doOFcxYlBSSVpEVzcta25yTUJVM2dhb3BxUmpqUDJ5eFJ6cFE4LWc2c2FiNkpDcGs1ZFNOVUpDRThrWmtEczhLZ3JqRWxDYTZuZWZaWkpUM1lScnhnQmcxRlRFcWh2OVpRSW15REg1QXhhXy1z?oc=5",
-    "pub": "Tue, 08 Dec 2026 17:27:29 GMT",
-    "src": "ABS-CBN",
-    "trig": false,
-    "geo": false
    }
   ],
   "fundamental": [
@@ -1329,23 +1329,31 @@
     "geo": false
    },
    {
-    "title": "Anthropic bans Claude from breaking cryptography - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTXduNjlURzRSSzVTT29fVS13WVhBZHA1c0xoT0tqaXlkdkZ4X1I1RThhdURXazZsRWNGYlZJUndkbHk3a2NZOXpZd0pZNUhFRVExWU5MNzRiem90Zno0RV81QVVPakRjd0VVQlBFOE5zZWplYUJ0MHJseU1NbEFuRHp2VEVXb09aT1VUVU8tNUk4blZ4VjVpbnNUWWpRTTZqWTJEZTRTT1pVMk0?oc=5",
-    "pub": "Tue, 08 Dec 2026 21:36:49 GMT",
-    "src": "Yahoo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "SpaceX ships Starship parts to Florida ahead of first Space Coast launch - Central Florida Public Media",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ3FrUUo1dUt4cGZMeGVPZFEwelhWbkxxSXhmV1ZKR2hoMjNxem1aSXpuT3daUklpeVdJbTJzcVBOVkZZbHNqUGdBX3VrWlZ0UFF4MG5uVXozSG9LYTlhdGY1Y2RkS01udG9rdnBIblJqZzFQNEJnWjNaay14Vmx6dnhrWmkyS3JkZl8tVkswMTF6bFBpSmdBODJlaG9FTGsxWUV6Z0VxRVREVFQz?oc=5",
     "pub": "Tue, 08 Dec 2026 21:28:00 GMT",
     "src": "Central Florida Public Media",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "Trump Administration Moves to Ease Rocket Launch Safety Laws - Time Magazine",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZWJaeU5wX21QSGpwMEw4REZYVGF6dDZJd3hQV0JobHJsdWNsc1JNdUZZNDM5RWhxMGlYd2NHQkVhWEFQNXZyRjJHVUlYRlZCbWNnZVI0Zi1Kc2hfLU1IUlFjeTFhRHdDbk45eEZ3WXpMV1ozOE5nUXllTHNYcmVTLWdzc3ktRTV0bkNR?oc=5",
+    "pub": "Tue, 08 Dec 2026 21:22:12 GMT",
+    "src": "Time Magazine",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "U.S. Pacific Commander Warns China's Taiwan Invasion Window Nears - Seoul Economic Daily",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2VlOGRBeVJBNkdaVEtvS2QtQTNTcTZodzlVVXVmSDVsc1lNVUVZLTR4QmFvV1NVVVJTWm5SeGRKbU0yTXNRaWs3Yzg3Q0c2V2M4WUZ4RG1PeGdsQXRvR3dObDh1WGlfVUl0TEFoWnd0ckFKVGRnbDVQQ0NRT3A3emFrVXFqcTBSaGlMNXAyaVptTlM4X0dOS3NpU3Y?oc=5",
+    "pub": "Tue, 08 Dec 2026 22:20:24 GMT",
+    "src": "Seoul Economic Daily",
+    "trig": true,
+    "geo": true
+   },
    {
     "title": "US stocks rebound ahead of Federal Reserve rate decision - Anadolu Ajansı",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkp6YnMzMFZNS0ZPa1RhaUNwUXgyTHFHb1JRVVl0UVZtYkJGYTRLbVQ4SGRnTkJpUnZrZFc1di0yclhTcFRiZEZiU1JsT2JENFRtWnVwOEx4NU5CLVhGS2lSN1F0N25VRTc0YzlPT0FYbU9vNmRYTW01bDhLTmtLTzBnV1E3aHFXakUxbEtnLTNVd1B2cXFITEl3?oc=5",
@@ -1385,14 +1393,6 @@
     "src": "marketscreener.com",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "InspereX Survey: Financial Advisors Forecast Market Gains in 2027 Despite Inflation and AI Skepticism - FF News",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR2VSOUswaF9MMHJVTDZNeFloSUVra29xYThpUnZkVmp5am9OcjVQWV9qRmRGZXhDS3l1Tkl1QjhNS0VpbFktMnVQU1g1Vm93SWhjNnhrNVpDWVhLZUFLeXRKNUJFeGhSczRMdy1NczZYYXJZOEZLM2pMZ2pGTzJRSVlSbHFQNkRMc0U5ZTZXSjF5eWZNbklFb3lCTUxzb1pUTWxqdkZqcGd0NUc5ZngxbXVB?oc=5",
-    "pub": "Tue, 08 Dec 2026 21:06:32 GMT",
-    "src": "FF News",
-    "trig": false,
-    "geo": false
    }
   ],
   "flow": [
@@ -1429,18 +1429,18 @@
     "geo": false
    },
    {
-    "title": "Concerns Over Middle East Supply Disruptions Lift Crude Oil Prices - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOell2NkxmUjVwVVRnTXlEaVNpNGZXLXkyRGJ3QVhnMTNtWm5JV3dDMHpJWjgxLVhLalFBaWxIakR0NzBJVWwxZWIxOEhwWXFEYkpnU2Mtc0gtZ0J3ZlZSNDM1b20tVzR4TEFLaFVnQ2U4cHBvNzlsaUxUUlJtenRHZVpiSzFDd0R0Z0FPR0d4OTMxRGwtZXdhWmU1QXVaS0U?oc=5",
-    "pub": "Tue, 08 Dec 2026 21:58:00 GMT",
-    "src": "Nasdaq",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "US copper imports surge to record in October, set annual high in 10 months - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRl92UjVROTFWUERWbWx6YlNxZC1oR2NtU29TVHJoVHNHNkkyOWQxWmlueXpyRjgxSDl0ZFljaVAtX2xKZEFZT1dGNjMxR3JOR1AzMjdjZnFzSzZVMXU3azMwcU05eTFxdDBTd2dHaE4yYzRsVDhzOVliRWtraDNNZjhTZF9wcDl4TXFucFBkNF9vaFVVTkJ5emZlbUZlTnB0YktR?oc=5",
     "pub": "Tue, 08 Dec 2026 21:22:50 GMT",
     "src": "Mining.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
+    "pub": "Tue, 08 Dec 2026 21:15:23 GMT",
+    "src": "WSJ",
     "trig": false,
     "geo": false
    }
@@ -1675,7 +1675,7 @@
    157.98,
    159.52,
    159.01,
-   160.7
+   160.75
   ],
   "uso": [
    149.97,
@@ -1735,7 +1735,7 @@
    73720.12,
    64893.95,
    59747.77,
-   47471.17
+   47526.04
   ],
   "vixts": [
    0.833,
@@ -2803,7 +2803,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-08T22:52:03+00:00",
+  "checked": "2026-12-08T23:02:50+00:00",
   "openai": {
    "found": false
   },
@@ -2920,16 +2920,16 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 160.71,
-   "usdjpy_chg20": 1.72,
+   "usdjpy": 160.75,
+   "usdjpy_chg20": 1.75,
    "vix_chg5": 13.34,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 104.73,
-   "dxy_chg20": 3.03,
-   "usdkrw": 1318.02,
+   "dxy": 104.74,
+   "dxy_chg20": 3.04,
+   "usdkrw": 1318.05,
    "usdkrw_chg20": -1.92,
    "hit": false,
    "missing": []

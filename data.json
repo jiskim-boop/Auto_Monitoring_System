@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:32:53+00:00",
+ "updated": "2026-12-08T22:42:19+00:00",
  "version": "2.24.1",
  "prices": {
   "NVDA": {
@@ -853,20 +853,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.74,
-   "chg": 0.09,
-   "chg5": 0.02,
-   "chg20": 3.04,
+   "price": 104.73,
+   "chg": 0.08,
+   "chg5": 0.01,
+   "chg20": 3.03,
    "sma20": 103.97,
    "sma50": 102.76,
    "sma200": 101.22,
    "high3m": 105.04,
-   "reg": 104.74,
+   "reg": 104.73,
    "pre": null,
    "post": null,
-   "regClose": 104.74,
+   "regClose": 104.73,
    "sess": "reg",
-   "mt": 1796768528,
+   "mt": 1796769094,
    "ok": true
   },
   "^IRX": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47422.87,
-   "chg": 0.04,
-   "chg5": -10.12,
-   "chg20": -24.71,
-   "sma20": 56166.69,
-   "sma50": 67746.85,
-   "sma200": 70413.18,
+   "price": 47561.7,
+   "chg": 0.33,
+   "chg5": -9.85,
+   "chg20": -24.49,
+   "sma20": 56173.63,
+   "sma50": 67749.63,
+   "sma200": 70413.93,
    "high3m": 84011.97,
-   "reg": 47422.87,
+   "reg": 47561.7,
    "pre": null,
    "post": null,
-   "regClose": 47422.87,
+   "regClose": 47561.7,
    "sess": "reg",
-   "mt": 1796769133,
+   "mt": 1796769700,
    "ok": true
   },
   "USO": {
@@ -1042,7 +1042,7 @@
   "JPY=X": {
    "price": 160.69,
    "chg": -0.03,
-   "chg5": 0.67,
+   "chg5": 0.68,
    "chg20": 1.71,
    "sma20": 159.74,
    "sma50": 158.65,
@@ -1053,24 +1053,24 @@
    "post": null,
    "regClose": 160.69,
    "sess": "reg",
-   "mt": 1796769136,
+   "mt": 1796769702,
    "ok": true
   },
   "KRW=X": {
-   "price": 1318.34,
-   "chg": 0.18,
-   "chg5": -0.43,
-   "chg20": -1.9,
-   "sma20": 1332.64,
+   "price": 1318.0,
+   "chg": 0.16,
+   "chg5": -0.45,
+   "chg20": -1.92,
+   "sma20": 1332.62,
    "sma50": 1336.62,
-   "sma200": 1403.12,
+   "sma200": 1403.11,
    "high3m": 1384.86,
-   "reg": 1318.34,
+   "reg": 1318.0,
    "pre": null,
    "post": null,
-   "regClose": 1318.34,
+   "regClose": 1318.0,
    "sess": "reg",
-   "mt": 1796769139,
+   "mt": 1796769703,
    "ok": true
   },
   "^OVX": {
@@ -1297,6 +1297,14 @@
   ],
   "fundamental": [
    {
+    "title": "Anthropic is restricting Claude’s cryptography work as concerns mount over AI's rapid development - WLWT",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQejZJbjlUWTNOYnZTc19WSHcyM1E1ZEN3X3IyeExoamhyamhsVjZUMDJUU0FDTVVuQ1g2UkdoX1dkM3lvYkV6VFVtVXd3YXZ0YjlvOHJDeHNUM0pzeE42QzVVTkU1cUJEZEI2ZnYyUk9CeHZadnI4Mi1jZndoMTNqc3dZWWlxVnVTWWN0b09Fd1lqUQ?oc=5",
+    "pub": "Tue, 08 Dec 2026 22:21:00 GMT",
+    "src": "WLWT",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Data Centers Done Right? In Memphis, SpaceXSI's Tax Bill Is Funding Home Repairs, and the Turbine Fight Is Still On - Energy News Beat",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZUJqdEJpcE1jdEs1X2VIaTRjRHZYR1oxRTVseE1yX3BadlFhNEpxRVQ5b2I2bUpEd1l2eUhzajZCSkJ2RllscGFHZVgzaGxQeW1ZUDc3ZU4xZWZUczdkbzVKc053aDBhZFB2bS1ZLW1uTU1nR1hSOXkxY3ZEUURXTFg1ay1Wbnh4WDNDaHRRVExBZnNhNkpTOXR2bHJBOXY3djNPWkhyQWdhM3BDU240YzZwTUJzUkNnMzdHaV9ZcXJob2xid0ljNk8zaWZ4cDBINmcxUGFjb1I?oc=5",
     "pub": "Tue, 08 Dec 2026 22:12:22 GMT",
@@ -1309,14 +1317,6 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
     "pub": "Tue, 08 Dec 2026 22:01:00 GMT",
     "src": "Politico",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI’s rapid development - WSVN",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cEtkTXlaRW9TTzF0LUlDa0NyQ25pME1ndGZRTVM1dWk5S1diVjZHbTBfbnBvMjF3cHktVWtjMkc3NjdpQWhxN2xaMW5meDVLSkl6TUg0clR1bzAtckZacHRPZzhWYzZSRmNRVWNGdjZhZnpWc0E?oc=5",
-    "pub": "Tue, 08 Dec 2026 21:43:00 GMT",
-    "src": "WSVN",
     "trig": false,
     "geo": false
    },
@@ -1348,8 +1348,8 @@
   "macro": [
    {
     "title": "US stocks rebound ahead of Federal Reserve rate decision - Anadolu Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQnpqdVRtTUhYRnU4OFVuZWY1SnZPODQ3YjB6TGRQMy1fQjhWak9oOWRwVWVVaHJsMmh4Nm5ONE90aDROc2xTYnNwZnZHR0M1SUU5OWtIbFhZbkw1MWxCenJCVGpGV2JCd2UzZ2NwYmV1Y2pqOWs3Vnh3UFNpWkdndVMteFcyWWxyTkw2SnpoWXJEWFdxbUtRTFdPcVowdw?oc=5",
-    "pub": "Tue, 08 Dec 2026 22:17:43 GMT",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkp6YnMzMFZNS0ZPa1RhaUNwUXgyTHFHb1JRVVl0UVZtYkJGYTRLbVQ4SGRnTkJpUnZrZFc1di0yclhTcFRiZEZiU1JsT2JENFRtWnVwOEx4NU5CLVhGS2lSN1F0N25VRTc0YzlPT0FYbU9vNmRYTW01bDhLTmtLTzBnV1E3aHFXakUxbEtnLTNVd1B2cXFITEl3?oc=5",
+    "pub": "Tue, 08 Dec 2026 22:17:24 GMT",
     "src": "Anadolu Ajansı",
     "trig": false,
     "geo": false
@@ -1630,7 +1630,7 @@
    102.23,
    103.49,
    103.81,
-   104.74
+   104.73
   ],
   "bizd": [
    13.06,
@@ -1735,7 +1735,7 @@
    73720.12,
    64893.95,
    59747.77,
-   47434.42
+   47543.01
   ],
   "vixts": [
    0.833,
@@ -2803,7 +2803,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-08T22:32:38+00:00",
+  "checked": "2026-12-08T22:42:04+00:00",
   "openai": {
    "found": false
   },
@@ -2834,7 +2834,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 18,
   "curve_inverted": false,
@@ -2927,10 +2927,10 @@
    "missing": []
   },
   "dollar": {
-   "dxy": 104.74,
-   "dxy_chg20": 3.04,
-   "usdkrw": 1318.34,
-   "usdkrw_chg20": -1.9,
+   "dxy": 104.73,
+   "dxy_chg20": 3.03,
+   "usdkrw": 1318.0,
+   "usdkrw_chg20": -1.92,
    "hit": false,
    "missing": []
   },

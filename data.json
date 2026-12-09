@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:53:58+00:00",
+ "updated": "2026-12-09T12:03:07+00:00",
  "version": "2.24.1",
  "prices": {
   "NVDA": {
@@ -241,8 +241,21 @@
    "ok": true
   },
   "CRDO": {
-   "ok": false,
-   "err": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "price": 90.85,
+   "chg": -4.36,
+   "chg5": -22.36,
+   "chg20": -31.64,
+   "sma20": 116.56,
+   "sma50": 151.88,
+   "sma200": 195.76,
+   "high3m": 220.83,
+   "reg": 90.85,
+   "pre": null,
+   "post": null,
+   "regClose": 90.85,
+   "sess": "reg",
+   "mt": 1796763601,
+   "ok": true
   },
   "VRT": {
    "price": 178.85,
@@ -296,8 +309,21 @@
    "ok": true
   },
   "VST": {
-   "ok": false,
-   "err": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "price": 131.05,
+   "chg": 1.42,
+   "chg5": 0.03,
+   "chg20": -2.14,
+   "sma20": 127.9,
+   "sma50": 137.98,
+   "sma200": 144.83,
+   "high3m": 166.72,
+   "reg": 131.05,
+   "pre": null,
+   "post": null,
+   "regClose": 131.05,
+   "sess": "reg",
+   "mt": 1796763602,
+   "ok": true
   },
   "CEG": {
    "price": 240.12,
@@ -742,20 +768,20 @@
    "ok": true
   },
   "^VIX": {
-   "price": 22.66,
-   "chg": 3.8,
-   "chg5": 23.29,
-   "chg20": 29.56,
-   "sma20": 23.73,
-   "sma50": 20.31,
+   "price": 22.84,
+   "chg": 4.63,
+   "chg5": 24.27,
+   "chg20": 30.59,
+   "sma20": 23.74,
+   "sma50": 20.32,
    "sma200": 17.95,
    "high3m": 35.89,
-   "reg": 22.66,
+   "reg": 22.84,
    "pre": null,
    "post": null,
-   "regClose": 22.66,
+   "regClose": 22.84,
    "sess": "reg",
-   "mt": 1796816236,
+   "mt": 1796816836,
    "ok": true
   },
   "^VIX3M": {
@@ -827,20 +853,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 104.77,
-   "chg": 0.03,
-   "chg5": -0.07,
-   "chg20": 2.48,
+   "price": 104.73,
+   "chg": -0.01,
+   "chg5": -0.1,
+   "chg20": 2.45,
    "sma20": 104.1,
    "sma50": 102.83,
    "sma200": 101.26,
    "high3m": 105.04,
-   "reg": 104.77,
+   "reg": 104.73,
    "pre": null,
    "post": null,
-   "regClose": 104.77,
+   "regClose": 104.73,
    "sess": "reg",
-   "mt": 1796816544,
+   "mt": 1796817143,
    "ok": true
   },
   "^IRX": {
@@ -980,8 +1006,21 @@
    "ok": true
   },
   "BTC-USD": {
-   "ok": false,
-   "err": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+   "price": 48571.94,
+   "chg": 2.69,
+   "chg5": 7.09,
+   "chg20": -21.53,
+   "sma20": 55493.93,
+   "sma50": 67056.96,
+   "sma200": 70333.59,
+   "high3m": 84011.97,
+   "reg": 48571.94,
+   "pre": null,
+   "post": null,
+   "regClose": 48571.94,
+   "sess": "reg",
+   "mt": 1796817745,
+   "ok": true
   },
   "USO": {
    "price": 137.17,
@@ -1001,37 +1040,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.27,
-   "chg": 0.58,
+   "price": 161.28,
+   "chg": 0.59,
    "chg5": 0.35,
-   "chg20": 1.61,
+   "chg20": 1.62,
    "sma20": 159.85,
    "sma50": 158.72,
    "sma200": 159.3,
-   "high3m": 161.27,
-   "reg": 161.27,
+   "high3m": 161.28,
+   "reg": 161.28,
    "pre": null,
    "post": null,
-   "regClose": 161.27,
+   "regClose": 161.28,
    "sess": "reg",
-   "mt": 1796817177,
+   "mt": 1796817752,
    "ok": true
   },
   "KRW=X": {
-   "price": 1320.26,
-   "chg": 0.65,
-   "chg5": -0.54,
-   "chg20": -1.61,
-   "sma20": 1331.22,
-   "sma50": 1335.88,
-   "sma200": 1401.29,
+   "price": 1320.85,
+   "chg": 0.7,
+   "chg5": -0.5,
+   "chg20": -1.57,
+   "sma20": 1331.25,
+   "sma50": 1335.9,
+   "sma200": 1401.3,
    "high3m": 1384.86,
-   "reg": 1320.26,
+   "reg": 1320.85,
    "pre": null,
    "post": null,
-   "regClose": 1320.26,
+   "regClose": 1320.85,
    "sess": "reg",
-   "mt": 1796817170,
+   "mt": 1796817749,
    "ok": true
   },
   "^OVX": {
@@ -1052,95 +1091,95 @@
    "ok": true
   },
   "ES=F": {
-   "price": 7222.25,
-   "chg": -0.54,
-   "chg5": -2.6,
-   "chg20": -4.27,
-   "sma20": 7335.1,
-   "sma50": 7564.02,
-   "sma200": 7592.24,
+   "price": 7223.25,
+   "chg": -0.53,
+   "chg5": -2.58,
+   "chg20": -4.25,
+   "sma20": 7335.15,
+   "sma50": 7564.03,
+   "sma200": 7592.25,
    "high3m": 7874.0,
-   "reg": 7222.25,
+   "reg": 7223.25,
    "pre": null,
    "post": null,
-   "regClose": 7222.25,
+   "regClose": 7223.25,
    "sess": "24h",
-   "mt": 1796816579,
+   "mt": 1796817153,
    "ok": true
   },
   "NQ=F": {
-   "price": 26455.25,
-   "chg": -0.96,
-   "chg5": -3.5,
-   "chg20": -4.96,
-   "sma20": 27022.34,
-   "sma50": 28606.67,
-   "sma200": 29177.69,
+   "price": 26462.0,
+   "chg": -0.94,
+   "chg5": -3.48,
+   "chg20": -4.93,
+   "sma20": 27022.67,
+   "sma50": 28606.8,
+   "sma200": 29177.74,
    "high3m": 31483.25,
-   "reg": 26455.25,
+   "reg": 26462.0,
    "pre": null,
    "post": null,
-   "regClose": 26455.25,
+   "regClose": 26462.0,
    "sess": "24h",
-   "mt": 1796816578,
+   "mt": 1796817154,
    "ok": true
   },
   "YM=F": {
-   "price": 50558.0,
-   "chg": -0.44,
-   "chg5": -1.51,
-   "chg20": -3.36,
-   "sma20": 50767.7,
-   "sma50": 51583.2,
-   "sma200": 52245.76,
+   "price": 50570.0,
+   "chg": -0.41,
+   "chg5": -1.48,
+   "chg20": -3.34,
+   "sma20": 50768.3,
+   "sma50": 51583.44,
+   "sma200": 52245.85,
    "high3m": 53503.0,
-   "reg": 50558.0,
+   "reg": 50570.0,
    "pre": null,
    "post": null,
-   "regClose": 50558.0,
+   "regClose": 50570.0,
    "sess": "24h",
-   "mt": 1796816576,
+   "mt": 1796817143,
    "ok": true
   },
   "GC=F": {
-   "price": 3800.2,
-   "chg": 0.08,
-   "chg5": 3.28,
-   "chg20": -5.71,
-   "sma20": 3736.5,
-   "sma50": 3957.97,
-   "sma200": 4153.52,
+   "price": 3801.3,
+   "chg": 0.11,
+   "chg5": 3.31,
+   "chg20": -5.68,
+   "sma20": 3736.56,
+   "sma50": 3957.99,
+   "sma200": 4153.53,
    "high3m": 4424.9,
-   "reg": 3800.2,
+   "reg": 3801.3,
    "pre": null,
    "post": null,
-   "regClose": 3800.2,
+   "regClose": 3801.3,
    "sess": "24h",
-   "mt": 1796816572,
+   "mt": 1796817149,
    "ok": true
   },
   "CL=F": {
-   "price": 82.2,
-   "chg": -0.11,
-   "chg5": -5.51,
-   "chg20": -4.46,
-   "sma20": 84.22,
+   "price": 82.5,
+   "chg": 0.26,
+   "chg5": -5.16,
+   "chg20": -4.11,
+   "sma20": 84.23,
    "sma50": 90.85,
    "sma200": 86.69,
    "high3m": 105.83,
-   "reg": 82.2,
+   "reg": 82.5,
    "pre": null,
    "post": null,
-   "regClose": 82.2,
+   "regClose": 82.5,
    "sess": "24h",
-   "mt": 1796816581,
+   "mt": 1796817156,
    "ok": true
   },
   "HG=F": {
    "price": 5.61,
-   "chg": 1.89,
-   "chg5": 0.31,
-   "chg20": -9.86,
+   "chg": 2.04,
+   "chg5": 0.46,
+   "chg20": -9.73,
    "sma20": 5.67,
    "sma50": 6.17,
    "sma200": 6.33,
@@ -1150,24 +1189,24 @@
    "post": null,
    "regClose": 5.61,
    "sess": "24h",
-   "mt": 1796816574,
+   "mt": 1796817152,
    "ok": true
   },
   "ZN=F": {
-   "price": 106.2,
-   "chg": 0.07,
-   "chg5": 0.52,
-   "chg20": -0.04,
-   "sma20": 106.1,
+   "price": 106.19,
+   "chg": 0.06,
+   "chg5": 0.5,
+   "chg20": -0.06,
+   "sma20": 106.09,
    "sma50": 105.8,
    "sma200": 107.33,
    "high3m": 107.33,
-   "reg": 106.2,
+   "reg": 106.19,
    "pre": null,
    "post": null,
-   "regClose": 106.2,
+   "regClose": 106.19,
    "sess": "24h",
-   "mt": 1796816506,
+   "mt": 1796817119,
    "ok": true
   },
   "EWY": {
@@ -1188,20 +1227,20 @@
    "ok": true
   },
   "BZ=F": {
-   "price": 88.19,
-   "chg": -2.82,
-   "chg5": -7.49,
-   "chg20": -3.61,
+   "price": 88.37,
+   "chg": -2.62,
+   "chg5": -7.3,
+   "chg20": -3.41,
    "sma20": 92.83,
-   "sma50": 100.54,
+   "sma50": 100.55,
    "sma200": 93.64,
    "high3m": 117.64,
-   "reg": 88.19,
+   "reg": 88.37,
    "pre": null,
    "post": null,
-   "regClose": 88.19,
+   "regClose": 88.37,
    "sess": "24h",
-   "mt": 1796816572,
+   "mt": 1796817074,
    "ok": true
   }
  },
@@ -1266,14 +1305,6 @@
     "geo": false
    },
    {
-    "title": "Anthropic tests giving Claude agents their own credentials - Help Net Security",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRE5LTHQxdzQyckZvYllGaktOZ2ZjdGNMR00zcXJxenl2VURKTVlSMEg1TnJFdTNUSXF6bFBVZFFuc3RmRjJYaFlrbXZjdXUzX3EwQkJla3Z3NTdNUk82WFZ1Qm9xVXdFWF8xVk1QSmJuTDREOUNFbkZfbU9nNkIxQkd0LVZ0M2txdEkyeVVFOEN5SDZHdlBF?oc=5",
-    "pub": "Wed, 09 Dec 2026 11:05:17 GMT",
-    "src": "Help Net Security",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "AI Boom Shifts Into Deep Debt Waters: Free Cash Flow at All Four Major Cloud Providers Under Strain, Bank of America Warns Capex Is Peaking - BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ENnZrS0otZVlGRzhwd2d1bmo1UC1QNmhmcTZ0NTVaN1NYTzcxSDF3bC1BWHZrRndHTXlJdkRzTUwydUp6WXpVa281b0cyLXNHTDZMZEdzRnJHbE9hM1c5amJ3MzRqQXVNeXcwdVM5d3BWaG1qaWc?oc=5",
     "pub": "Wed, 09 Dec 2026 10:56:00 GMT",
@@ -1304,6 +1335,14 @@
     "src": "theoptimist.news",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
+    "pub": "Wed, 09 Dec 2026 08:29:02 GMT",
+    "src": "Reuters",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
@@ -1320,6 +1359,14 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVQ2NGpHSmpFQWE3dmNQU1FuelRJeXR3MFhPZFNYczZWVHB1LWk2TjBRWXVDalFvLTF3TkVhWEgyT0RSSks3OGNrUG93SXh0dXdzT3RBTVhsTzdlVk5sVFptTzNwZVZtMzVmbk5oRDNQbjAxazdsYmRpV195S2hlMEdkMkpNSGxCeWFJYm1vVGthcjlHampaVE9qVDBYajM5dk1rVWY4V1otdzRhbVE?oc=5",
     "pub": "Wed, 09 Dec 2026 11:14:42 GMT",
     "src": "FXStreet",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "EM currencies hold steady heading into Fed rate decision - marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUThxYkc1Vk13VmUwa3BFdzZnaVFHbk01R04tVmo4Y3VQVWJFank0NWpSMzZZMjViWEdRWVJWY2NCcjc4RnpMN256TGRneTVRd2d3eU9IZ2RlVzJQZmpQeGY1c3QyZUFoMzB3TUVhNUFfVThpaERsSjdlTWdseG9LWnpvSkRxSU5Lb3dUYVBDakUzYjVTSnhGR2ZUSDNOWmpLSDE0Qm9xWGU5dXBsWmc?oc=5",
+    "pub": "Wed, 09 Dec 2026 10:54:15 GMT",
+    "src": "marketscreener.com",
     "trig": false,
     "geo": false
    },
@@ -1344,14 +1391,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
     "pub": "Wed, 09 Dec 2026 10:27:10 GMT",
     "src": "Reuters",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight - ABC News - Breaking News, Latest News and Videos",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTg?oc=5",
-    "pub": "Wed, 09 Dec 2026 10:18:49 GMT",
-    "src": "ABC News - Breaking News, Latest News and Videos",
     "trig": false,
     "geo": false
    }
@@ -1561,7 +1600,7 @@
    17.49,
    24.56,
    28.29,
-   22.65
+   22.84
   ],
   "tnx": [
    4.81,
@@ -1591,7 +1630,7 @@
    102.91,
    103.86,
    103.67,
-   104.78
+   104.73
   ],
   "bizd": [
    13.06,
@@ -1608,7 +1647,21 @@
    12.21,
    11.88
   ],
-  "move": null,
+  "move": [
+   76.74,
+   83.71,
+   78.56,
+   106.6,
+   105.2,
+   101.09,
+   101.7,
+   97.87,
+   99.97,
+   85.98,
+   101.88,
+   98.84,
+   93.51
+  ],
   "jpy": [
    153.48,
    155.27,
@@ -1682,7 +1735,7 @@
    73964.47,
    62987.27,
    60378.2,
-   48551.32
+   48586.81
   ],
   "vixts": [
    0.872,
@@ -1697,7 +1750,7 @@
    0.847,
    0.983,
    1.111,
-   0.993
+   1.001
   ],
   "hyoas": [
    2.71,
@@ -1898,10 +1951,10 @@
     "real": 2.89,
     "real_chg1": -0.01,
     "real_band": "위험",
-    "vix": 22.66,
-    "vix_chg1": 3.8,
+    "vix": 22.84,
+    "vix_chg1": 4.63,
     "vix_band": "주의",
-    "vixts": 0.99,
+    "vixts": 1.0,
     "move": 93.51,
     "move_chg1": -0.78,
     "move_band": "정상",
@@ -2472,15 +2525,39 @@
   },
   {
    "date": "2026-12-10",
+   "name": "AVGO 실적",
+   "at": "2026-12-09T21:00:00+00:00",
+   "dday": 0
+  },
+  {
+   "date": "2026-12-10",
    "name": "미 CPI(11월)",
    "at": "2026-12-10T13:30:00+00:00",
    "dday": 1
+  },
+  {
+   "date": "2026-12-15",
+   "name": "ORCL 실적",
+   "at": "2026-12-14T21:00:00+00:00",
+   "dday": 5
+  },
+  {
+   "date": "2026-12-18",
+   "name": "MU 실적",
+   "at": "2026-12-17T21:00:00+00:00",
+   "dday": 8
   },
   {
    "date": "2027-01-01",
    "name": "미 고용보고서(관례)",
    "at": "2027-01-01T13:30:00+00:00",
    "dday": 23
+  },
+  {
+   "date": "2027-01-14",
+   "name": "TSM 실적(예상)",
+   "at": "2027-01-14T13:30:00+00:00",
+   "dday": 36
   },
   {
    "date": "2027-02-05",
@@ -2717,20 +2794,16 @@
   28
  ],
  "feed": {
-  "fail": 3,
-  "failed": [
-   "CRDO",
-   "VST",
-   "BTC-USD"
-  ],
+  "fail": 0,
+  "failed": [],
   "core_dead": []
  },
  "breadth": {
-  "pct50": 15,
-  "n": 33
+  "pct50": 14,
+  "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-09T11:53:17+00:00",
+  "checked": "2026-12-09T12:02:50+00:00",
   "openai": {
    "found": false
   },
@@ -2840,24 +2913,24 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": 88.19,
-   "brent_chg20": -3.61,
+   "brent": 88.37,
+   "brent_chg20": -3.41,
    "ovx": 38.65,
    "hit": false,
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.27,
-   "usdjpy_chg20": 1.61,
-   "vix_chg5": 23.29,
+   "usdjpy": 161.28,
+   "usdjpy_chg20": 1.62,
+   "vix_chg5": 24.27,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 104.77,
-   "dxy_chg20": 2.48,
-   "usdkrw": 1320.26,
-   "usdkrw_chg20": -1.61,
+   "dxy": 104.73,
+   "dxy_chg20": 2.45,
+   "usdkrw": 1320.85,
+   "usdkrw_chg20": -1.57,
    "hit": false,
    "missing": []
   },

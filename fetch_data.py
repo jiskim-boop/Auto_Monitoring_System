@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.25.0"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.25.1"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -535,9 +535,10 @@ def validate_summary(text, facts_txt, f, require_num=False, kind=None):
         if re.search(r"확실|반드시|틀림없|필연|불가피",text): return "단정 표현"
         if not re.search(r"면|시|경우|조건",text): return "조건부 아님"
         if (f.get("klr_n") or 0)<5 and "유보" not in text: return "원장 유보 누락"
-    if kind=="stance":
-        if not text.startswith("스탠스 "+str(f.get("stance_lab") or "")): return "스탠스 라벨 불일치"
+    if kind=="stance":   # v2.25.1: 모델 출력은 '근거 문장'만 — 라벨·골자·수식어는 엔진(stance_text)이 앞에 붙임(첫 사이클에서 모델이 골자를 누락한 결함 정정)
+        if not text or text.startswith("스탠스"): return "스탠스 라벨 불일치"
         if re.search(r"(매수|매도|진입|청산)\s*하(라|세요|십시오|시기)|추천|권유|종목",text): return "매매 지시"
+        if len(text)>160: return "스탠스 근거 과장"
     return None
 
 def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
@@ -559,7 +560,7 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
     rk={k:f.get(k) for k in ("ew_st","hy_band","real_band","vix_band","move_band","curve_band","netliq_band","broad_band","gpu_excluded","obs_hits","stance_lv")}
     regime_key=hashlib.sha1((json.dumps(rk,ensure_ascii=False,sort_keys=True)+today).encode("utf-8")).hexdigest()[:10]
     src=dict(ps.get("_src") or {}) if isinstance(ps.get("_src"),dict) else {}
-    change_txt=regime_txt=outlook_txt=stance_txt=None
+    change_txt=regime_txt=outlook_txt=stance_txt=None; val={}   # val = 행별 검증 실패 사유(data.json summary._val — Actions 로그 없이 관찰)
     if not deltas:
         change_txt="전일 대비 유의 변화 없음 (기준 "+str(base.get("d"))+")"; src["change"]="engine"
     elif ps.get("_delta_key")==delta_key and ps.get("change"):
@@ -572,7 +573,7 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
                 "1행 = 변화 요약: [전일 대비 유의 변화] 항목만 근거로, 어떤 값이 얼마에서 얼마로 바뀌었는지 숫자를 그대로 인용해 한국어 60~100자. 목록에 없는 변화는 쓰지 말 것. 목록이 비면 '전일 대비 유의 변화 없음'이라고만 쓸 것.\n"
                 "2행 = 진단: [엔진 실측]의 grp(영역별 밴드)·drivers(위험 영역)·watch(주의)·calm(정상)을 근거로 지금이 어떤 국면인지 — 무엇이 주도하고 무엇이 아직 정상인지(신용 전이 여부 포함) 핵심 수치 2~4개를 인용해 한국어 80~140자. '정상' 영역에 악화·확대·경색 표현 금지.\n"
                 "3행 = 시나리오: 점예측 금지. '악화 조건: … / 완화 조건: …' 형식으로, 임계 거리(vix_to_danger·hy_to_danger_bp·real_to_danger·spy_to_sma50_pct·vix_to_warn)·조기경보 격상 조건(ew_strong_need)·klr(spx_to_hit·hy_to_hit_bp·left)만 근거로 한국어 80~160자. klr_n이 5 미만이면 끝에 '원장 n=값 결론 유보'를 반드시 포함. '확실·반드시' 같은 단정어 금지.\n"
-                "4행 = 스탠스: 반드시 '스탠스 "+str(f.get("stance_lab"))+" —'로 시작. [스탠스 규칙 결과]의 라벨·골자·수식어를 바꾸지 말고 왜 그 스탠스인지 근거 한 문장을 덧붙여 한국어 60~120자. 종목 언급·매매 지시(매수하라/매도하라)·권유 금지.\n\n"
+                "4행 = 스탠스 근거: 왜 '"+str(f.get("stance_lab"))+"' 스탠스인지 [엔진 실측]의 판정·밴드를 들어 근거 한 문장만 한국어 40~100자(라벨·골자·수식어는 엔진이 앞에 붙이므로 쓰지 말 것). 종목 언급·매매 지시(매수하라/매도하라)·권유 금지.\n\n"
                 "[전일 대비 유의 변화] (기준일 "+str(base.get("d"))+")\n"+("\n".join("- "+d for d in deltas) or "- 없음")+
                 "\n\n[스탠스 규칙 결과]\n- 라벨: "+str(f.get("stance_lab"))+"\n- 골자: "+STANCE_TXT.get(f.get("stance_lv") or 1,"")+"\n- 수식어: "+(" · ".join(f.get("stance_mods") or []) or "없음")+
                 "\n\n[엔진 실측]\n"+facts_txt+
@@ -583,13 +584,15 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
             if len(lines)>=4:
                 c_txt,r_txt,o_txt,s_txt=lines[:4]
                 vc=validate_summary(c_txt,val_txt,f,require_num=bool(deltas)); vr=validate_summary(r_txt,val_txt,f,kind="diag")
+                s_txt=re.sub(r"^스탠스\s*"+re.escape(str(f.get("stance_lab") or ""))+r"\s*[—–\-:]*\s*","",s_txt)   # v2.25.1: 모델이 라벨을 붙여 와도 근거만 취함
                 vo=validate_summary(o_txt,val_txt,f,kind="outlook"); vs=validate_summary(s_txt,val_txt,f,kind="stance")
+                val={"change":vc,"regime":vr,"outlook":vo,"stance":vs}
                 if change_txt is None and vc is None: change_txt=c_txt; src["change"]="claude"
                 if regime_txt is None and vr is None: regime_txt=r_txt; src["regime"]="claude"
                 if outlook_txt is None and vo is None: outlook_txt=o_txt; src["outlook"]="claude"
-                if stance_txt is None and vs is None: stance_txt=s_txt; src["stance"]="claude"
+                if stance_txt is None and vs is None: stance_txt=stance_text(f)+" · "+s_txt; src["stance"]="claude"   # v2.25.1: 엔진 접두 + 모델 근거
                 if vc or vr or vo or vs: print("[summary] 모델 출력 검증 실패 → 결정적 문장 폴백:",vc,"/",vr,"/",vo,"/",vs)
-            else: print("[summary] 모델 출력 행 수 부족:",len(lines))
+            else: print("[summary] 모델 출력 행 수 부족:",len(lines)); val={"lines":len(lines)}
     if change_txt is None:
         change_txt="전일("+str(base.get("d"))+") 대비: "+" · ".join(deltas[:6]); src["change"]="engine"
     if regime_txt is None:
@@ -603,7 +606,7 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
     by="claude" if "claude" in src.values() else "engine"
     return {"text":"\n".join((change_txt,regime_txt,outlook_txt,stance_txt)),"change":change_txt,"regime":regime_txt,"outlook":outlook_txt,"stance":stance_txt,
             "stance_lv":f.get("stance_lv"),"stance_lab":f.get("stance_lab"),"by":by,"base_d":base.get("d"),
-            "_base":base,"_today":tod,"_delta_key":delta_key,"_regime_key":regime_key,"_deltas":deltas[:12],"_src":src}
+            "_base":base,"_today":tod,"_delta_key":delta_key,"_regime_key":regime_key,"_deltas":deltas[:12],"_src":src,"_val":val}
 
 # ---- FRED 유동성·시스템 스트레스 (선행지표)
 FRED_SERIES = {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:32:53+00:00",
+ "updated": "2026-12-11T23:42:32+00:00",
  "version": "2.25.1",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46928.75,
-   "chg": 0.11,
-   "chg5": 1.12,
-   "chg20": -21.91,
-   "sma20": 54331.95,
-   "sma50": 65663.56,
-   "sma200": 70184.46,
+   "price": 46869.43,
+   "chg": -0.02,
+   "chg5": 0.99,
+   "chg20": -22.01,
+   "sma20": 54328.98,
+   "sma50": 65662.37,
+   "sma200": 70184.14,
    "high3m": 84011.97,
-   "reg": 46928.75,
+   "reg": 46869.43,
    "pre": null,
    "post": null,
-   "regClose": 46928.75,
+   "regClose": 46869.43,
    "sess": "reg",
-   "mt": 1797031937,
+   "mt": 1797032509,
    "ok": true
   },
   "USO": {
@@ -1247,6 +1247,22 @@
  "news": {
   "credit": [
    {
+    "title": "Carpenter Scott (2) – Official Head Shot - Global Custodian",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOE5xdF9fR2xNR0FGcnBjSFBWM1IzOEhDTElWM2lmTVo3SHpZanZGdkl5VXhNVHFDRksxM1FEZzc4TU1fQWxLX2o0NUZLVy1IdkhXb0d4SDRieDZ0STJ0T19VYmljQUplX1ppVkE5MUR2ZkVlRDAtY0tuNU1JQWdxcDJGYXowQ3FKdm1tdDNCVWltdDlZNzc1d2NRZmhBOXoyeXRycFQ5Q2FNTjY0M0NvTTBaVHU3d3RLNXc0andhWG5YTEVwWVhGRldhWmQzMlVURktCSFVMNjJfMHpWNmtBZkxfMA?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:30:55 GMT",
+    "src": "Global Custodian",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Redemption Requests at Morgan Stanley’s North Haven Private Income Fund Fall 20% in the Fourth Quarter, Though Still Above the 5% Cap - HedgeCo.Net",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNbVFoaDBNYllEY0h6bzlmRFVBVEVMQzhqeDZNVTZoNFVMYno2cXY5dWpIZ3lhVGJ3NlVlRFdBSUZDSFV5eVRnNDkxUkpaQy02TE5mQzJrZDNlY1JvdGp5emFyZkdfYWNPTDhsRFFDRzBYc1o1WGtkQUV2eGtsUkowYmdCWTlVTzhhMV9IajlrR1ViUTJNSmhySmNPc0dURWxUSDVZNW9vODJnY2gtdGp1ci1lQWVCalVBSDVUcGwxY0RBX1JnMzBzOXJSQkNVb1Z0dmZMYWVkM1cyNWJxWWRWM2VBbkoxb2tXcFRRSFlNc2o1amxsc2dpME1OYw?oc=5",
+    "pub": "Fri, 11 Dec 2026 21:45:00 GMT",
+    "src": "HedgeCo.Net",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "How the AI trade combined the 2000 and 2008 bubbles—and how the U.S. could still avoid a recession - Fortune",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ3NVSmxfbTQ0XzVlYzNJcy10Z1Y2YnNRVEdsdk42aWhqS0p5aHNyQnNqQUdzRlpuQzRVaHJsbC1ra1JXQ29WMzNxcVhMMndyMWdsZXJOcFIzTGY0NFU2M2NVUFRqMWZkU2FkYU44bnJlODlOckJpZ3Y2M214Q1dSNGZpaGthUmhaWHZEWnZTamJ4OVU5Zks0?oc=5",
     "pub": "Fri, 11 Dec 2026 18:55:00 GMT",
@@ -1275,22 +1291,6 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kb0pMWXlvQ29JS1dFS0VNaG02VWlQV09VREZzSlBWeWFVdGV5UnMtOENGR3d1SUlyLVEzYTFzN1Z4cTRoaGlGQTNmUDRkeEtaYWZ2QnBwLWh1c1Vwb2pwRTN2dXpWeXpYZVJNMnItcDR3ZkpjQkdpeHN3SU05QQ?oc=5",
     "pub": "Fri, 11 Dec 2026 17:41:38 GMT",
     "src": "Crypto Briefing",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "The CoreWeave panic is overdone. Here's why - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEdqVnE3X1hNOXZ4TGI0V0VGeVp4VnRsNVcyV0UyOGVxMl9HaVZRNjQwVzljd3RLcS16MTktNlRFdkJiUlhJN01yZ3BRWTEzX3BCMExpM0RNc3llbDZWUGpHOU5WSUlNOUlaNTVJTlFkdTJVNDEwQzNYczlUbGVrVVhLQXnSAYoBQVVfeXFMTlFjTzRMWlBoVVF3SWJwWTNFT0RSZkJ1Vkgxc2tzRFhPZzZBRlFaSGZMTkdJRDMtUmdOaFk0TklnNGlzTXBlR3QtcjNCd05tcDJkZTl1WnUzcUlOS2ZDZ1gzM3pQRFdSQkpwaHFUTHl5NUFZbk5oeFBMMXFSNk9ST3p4aUF4aFlBUEln?oc=5",
-    "pub": "Fri, 11 Dec 2026 17:20:18 GMT",
-    "src": "CNBC",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "The AI Trade May Wobble in the Short Term. The Long Term Is a Different Story. - The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUUNERTFXMTdycy1qanFVR1docXFzcUw4VVd4bnpLRnZVeEJHa1NSbjkwMS1UODc2UXV4RnlXektHV2FkdklreDRfd3hoem43dTNudjlQek5PS1A3MC12WVBrRjF1QUVnMWNHVmNuMmhKRmh0VFYzLWhhNURKVFRtQjNqVWJTSTZRWjJqY291RF9oVFNERExtYXpUSkFuN2dQekF5emlxMEs3WmRXYThrVVZJSDYyazRIeU9pWHlrMldaQWUtVFpKbllESVdGU3AwRW5uVjlJVndvVDNhZVpXdFkxaVdaUGxsUUhwSkxCNkhFTVBB?oc=5",
-    "pub": "Fri, 11 Dec 2026 17:06:08 GMT",
-    "src": "The Globe and Mail",
     "trig": false,
     "geo": false
    }
@@ -1347,6 +1347,14 @@
   ],
   "macro": [
    {
+    "title": "Why did the Cboe Volatility Index fall today? The VIX dropped about 11% Friday after Thursday's spike - Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmFnS2Y2em5wTUszaWlvTUxIc0I0elRHVWNEbThoTWhxM3dOaTAtUU9Wd1Y2MUlfN3VLVUJCRzFBQk1rRDdMb3J3YUZRR2R1c180WC1iMlN0UDdVM2U0b05oMGJ6SXRrTWQxUk5JUnNMaXh4d0R1ODJKQzFiVUI0dTk5VGlBSzgzWDBZaHNkUE1CdXpfaXlJaGJUSjhGMlRPdXN1ems2RmQyMDhTek55eVZ0T3o4bnow?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:28:47 GMT",
+    "src": "Nacionale",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
     "pub": "Fri, 11 Dec 2026 22:01:44 GMT",
@@ -1383,14 +1391,6 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmt4WEtONFZDejJmcVRjS3N2dHpqU0FObVpldW1nRHZMUEFORElyMlZKY3BYZVhmM2p2Nm9FQURmcHRCRmZnT0NsaFdOVE9MN2NUVkZwQUtyNFBDYUxLOFd4MldqZEYzcnd3Ml9uME8wSWM2Rml4RXVrQkd0dGdwNkllSzVPWkRvM09IUnAzZWpkRmZkeXdDLW0yMzF4bmxCNDE0ZA?oc=5",
     "pub": "Fri, 11 Dec 2026 18:50:00 GMT",
     "src": "WSJ",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "BrandywineGLOBAL - High Yield Fund Q3 2026 Commentary (Mutual Fund:BGHIX) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUhOZTB3cVhXRXdGLVI2aWFJcThaUWF5a3h0UUY4bVRVb2tQWHNadlhyVDZLcHRydzYxNFpzeWl4RjFfQ29tMGNsLTJSOUtteFJEVWQtSWo0aWMzQ1I1MjFqUmRvcC1sUEg3amNjbXZkZ0lvOWR3M0pBZEYtWUVFU2JoRUgxZHdzMGN5YzF5ZHBOcC1wNURj?oc=5",
-    "pub": "Fri, 11 Dec 2026 18:10:00 GMT",
-    "src": "Seeking Alpha",
     "trig": false,
     "geo": false
    }
@@ -1735,7 +1735,7 @@
    68249.27,
    58798.98,
    59866.37,
-   46912.23
+   46880.06
   ],
   "vixts": [
    0.822,
@@ -2835,7 +2835,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-11T23:32:38+00:00",
+  "checked": "2026-12-11T23:42:12+00:00",
   "openai": {
    "found": false
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:03:09+00:00",
+ "updated": "2026-12-12T20:12:28+00:00",
  "version": "2.26.3",
  "prices": {
   "NVDA": {
@@ -1101,20 +1101,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47759.25,
-   "chg": 1.77,
-   "chg5": 0.75,
-   "chg20": -21.91,
-   "sma20": 53661.9,
-   "sma50": 64997.29,
-   "sma200": 70098.59,
+   "price": 47738.31,
+   "chg": 1.72,
+   "chg5": 0.71,
+   "chg20": -21.95,
+   "sma20": 53660.86,
+   "sma50": 64996.87,
+   "sma200": 70098.48,
    "high3m": 84011.97,
-   "reg": 47759.25,
+   "reg": 47738.31,
    "pre": null,
    "post": null,
-   "regClose": 47759.25,
+   "regClose": 47738.31,
    "sess": "reg",
-   "mt": 1797105747,
+   "mt": 1797106303,
    "ok": true
   },
   "USO": {
@@ -1392,6 +1392,14 @@
   ],
   "fundamental": [
    {
+    "title": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHNOOGJZZGtKR2YzbV9KbEsyWWE3bjk5SlpVUkwxS2J0R2w1RmR4a3dhb3cxdTFkTXBvN3ZaNVJSY0U1NktIeXoyNy1tRVV5a1g2UURtSTkxeE9Odk1uNUwtYzZZNndXTkVSZTIwaGlzV1Q5TFZRM1JtRHZLd0xqdUotd3FBUGdGc2dxQjFDWng0UEdNRFZERlZCYkN1bk1ZakY3dU92Ml9UX19jM2N5SWthQnhoeFkyUmc?oc=5",
+    "pub": "Sat, 12 Dec 2026 20:03:45 GMT",
+    "src": "TIKR.com",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Space Force T-Minus 10-Miler run through space history, future - Florida Today",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdkpTaWZobG9icTRtb1lvdTU3Vy1BX1lNMmdCbThiZEFfZEs4ZV95QWtoRmpyVnBfNElEb3hzUW1tMG5PeGJoZFJGaXBydFJ0RGVqQnNQNzF6TlRIZUNOZDAzUHowVkUwaWFjSlR3dFJaZkFpMk5DWERlY3c1alhmcC1TQkhuejFGN1NOMTRaMzkxandSbUNMX19JVzB3LVBGc1I2TGFRd1ZObXlrNS1yOW45dW5ONUpNSHVBWXZZamZ0N3JOd3RNWjVIcHpnY05RRzZuSVE0TVB2bGJia2xMMDNnT2szNHFDMl9mNERnd1h6Z1dwUm9lVk12NWtPcW9jRGcxc0x5cjBEQQ?oc=5",
     "pub": "Sat, 12 Dec 2026 19:22:00 GMT",
@@ -1428,14 +1436,6 @@
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5",
     "pub": "Sat, 12 Dec 2026 17:25:17 GMT",
     "src": "SpaceX",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWlkQTVUM2xwdWN5MThRcnZtdUdUczJ0WE5JZW1PQjN4X1Y3ZG03SFlLY29DSVNCSFQta3VWZnI4dUtKcThPV1dudnNFTGlTanpLcDR1WWpNOENmWEZ0ODZQY0ZWUDZxaU00NGVmQTJEaHR1UEtYZG45WTJIZEYtbWZqc2ZjdGNHLUV0dXB5Yk5hdWNmUHpJZ3NOc0NKeHRzQ0NBMlNuOXNmLS1DeW5GaXl6LThfbmxQeGo3X2MxTkdOX1doTkFIS1VUZUhRdkJvelJjZzlJTW1JZw?oc=5",
-    "pub": "Sat, 12 Dec 2026 17:13:17 GMT",
-    "src": "TIKR.com",
     "trig": false,
     "geo": false
    }
@@ -1837,7 +1837,7 @@
    64128.05,
    60094.09,
    59321.42,
-   47755.46
+   47750.49
   ],
   "vixts": [
    0.822,
@@ -3053,7 +3053,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T20:02:53+00:00",
+  "checked": "2026-12-12T20:12:08+00:00",
   "openai": {
    "found": false
   },
@@ -3084,7 +3084,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

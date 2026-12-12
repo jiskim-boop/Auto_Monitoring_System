@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:03:25+00:00",
+ "updated": "2026-12-12T15:12:17+00:00",
  "version": "2.26.3",
  "prices": {
   "NVDA": {
@@ -1101,20 +1101,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48027.68,
-   "chg": 2.34,
-   "chg5": 1.32,
-   "chg20": -21.47,
-   "sma20": 53675.32,
-   "sma50": 65002.66,
-   "sma200": 70100.05,
+   "price": 48081.65,
+   "chg": 2.45,
+   "chg5": 1.43,
+   "chg20": -21.39,
+   "sma20": 53678.02,
+   "sma50": 65003.74,
+   "sma200": 70100.34,
    "high3m": 84011.97,
-   "reg": 48027.68,
+   "reg": 48081.65,
    "pre": null,
    "post": null,
-   "regClose": 48027.68,
+   "regClose": 48081.65,
    "sess": "reg",
-   "mt": 1797087744,
+   "mt": 1797088301,
    "ok": true
   },
   "USO": {
@@ -1837,7 +1837,7 @@
    64128.05,
    60094.09,
    59321.42,
-   48028.88
+   48091.27
   ],
   "vixts": [
    0.822,
@@ -2184,12 +2184,7 @@
    "stance": "claude",
    "outlook": "claude"
   },
-  "_val": {
-   "change": null,
-   "regime": null,
-   "outlook": null,
-   "stance": null
-  },
+  "_val": {},
   "_pv": 6,
   "_llm": {
    "model": "claude-haiku-5-5",
@@ -3058,16 +3053,12 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T15:02:46+00:00",
+  "checked": "2026-12-12T15:12:03+00:00",
   "openai": {
    "found": false
   },
   "anthropic": {
-   "found": true,
-   "ticker": "ANT",
-   "name": "Anthropic, PBC",
-   "quoteType": "EQUITY",
-   "exchange": "NMS"
+   "found": false
   },
   "candidates": [
    {

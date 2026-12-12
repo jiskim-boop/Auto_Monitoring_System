@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:32:54+00:00",
+ "updated": "2026-12-12T22:42:30+00:00",
  "version": "2.26.3",
  "prices": {
   "NVDA": {
@@ -1101,20 +1101,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48072.24,
-   "chg": 2.43,
-   "chg5": 1.41,
-   "chg20": -21.4,
-   "sma20": 53677.55,
-   "sma50": 65003.55,
-   "sma200": 70100.29,
+   "price": 48052.0,
+   "chg": 2.39,
+   "chg5": 1.37,
+   "chg20": -21.43,
+   "sma20": 53676.54,
+   "sma50": 65003.15,
+   "sma200": 70100.18,
    "high3m": 84011.97,
-   "reg": 48072.24,
+   "reg": 48052.0,
    "pre": null,
    "post": null,
-   "regClose": 48072.24,
+   "regClose": 48052.0,
    "sess": "reg",
-   "mt": 1797114731,
+   "mt": 1797115313,
    "ok": true
   },
   "USO": {
@@ -1393,8 +1393,8 @@
   "fundamental": [
    {
     "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcFhfblNLMUE2SDhYcW9ZLXUtTUhudGw0a1IyajVEWnRqcGt0eUdHWVAxc05PYnVtbS1UWWFOUndJTGswcVE3Yl9RS3ZjbVZEY09uZEtTcUZGOUdISkN1ZFVuQWQyN1FnTVJaRUZ2RENTZkpDdG9mUGFPMTBpbkxuRmlMYlFHVVZGZm9pODY1OVhLS2xQeThVTERDdHlfTHlsOGdlTWp5Z0tLUUN3NlZvQ1RjLXFEbXMwcnBDWEw3cXZ1TVhFaGJoT3YtcFpVczBjNW95eGpBYml2VXMtMEExUHh3ZTBnRWxEd0dOZXBCa0YzRFNNaHVEeGJjcFAybVBuTjJoZmhkcTdRMGpVeGt4M3ln?oc=5",
-    "pub": "Sat, 12 Dec 2026 21:53:28 GMT",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ2g0dnd0ZFhuaWY3U3ZhVlFiOHFOMnVkQkJjR1o3bDFRT2FRS2R0R01CXzEyRzg4ZDQwa3gwNFJPYUlkWGFTUmhYeW56MGhObWRyd0otcWtNOWdUYWNGMElWaE8tV08tR1g5T01aUms5QTd0X3FFWGZHMnRDdlEtN0JDclA4ZHlKcDBSdThjN2JodHgyNXF4QWdKM2J2MXMzVFp3ekRSQjlHVWN6MDVFMjRDVmhmek1abkR6c0F4NFc1TVFTcERiVTd2Y0NRNkx6WkQ3LV81X0c4NVk2ZUl1X1NTUzlZT2V4eWNIeURJZktkb3EwaUFZaGNDNWg4SjZvZ1c2aWQzQUVYNFZ3dFJ2bjBHdTExR1VfN2c?oc=5",
+    "pub": "Sat, 12 Dec 2026 21:39:37 GMT",
     "src": "The Globe and Mail",
     "trig": false,
     "geo": false
@@ -1837,7 +1837,7 @@
    64128.05,
    60094.09,
    59321.42,
-   48080.0
+   48051.99
   ],
   "vixts": [
    0.822,
@@ -3053,7 +3053,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T22:32:36+00:00",
+  "checked": "2026-12-12T22:42:15+00:00",
   "openai": {
    "found": false
   },
@@ -3084,7 +3084,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

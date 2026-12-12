@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.26.1"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.2"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -40,7 +40,7 @@ def claude(prompt, max_tokens=200, effort="low", timeout=60):
     if not APIKEY: return None
     for model in CLAUDE_MODELS:
         new=model.startswith("claude-haiku-5")
-        body={"model":model,"max_tokens":(max_tokens+3000) if new else max_tokens,"messages":[{"role":"user","content":prompt}]}
+        body={"model":model,"max_tokens":(max_tokens+16000) if new else max_tokens,"messages":[{"role":"user","content":prompt}]}
         if new: body["output_config"]={"effort":effort}
         req=urllib.request.Request("https://api.anthropic.com/v1/messages",data=json.dumps(body).encode(),
             headers={"x-api-key":APIKEY,"anthropic-version":"2023-06-01","content-type":"application/json"})
@@ -557,7 +557,7 @@ def stance_level(f):
     return lv,STANCE_LAB[lv],mods
 # ---- v2.26.1 AI 해설 자연어화 — 모델에 필드명 JSON 대신 '의미를 풀어 쓴 브리핑'(한글 지표명·값·구간·임계까지 거리·한 줄 뜻)을 주고,
 #      결정적 폴백 문장도 같은 브리핑에서 만든다. 새 문턱 없음(카드 임계 그대로) · 판정·스탠스 규칙 무변경.
-SUM_PV=3   # 해설 프롬프트 버전 — 캐시 키에 포함(바뀌면 구 문장을 재사용하지 않음)
+SUM_PV=4   # 해설 프롬프트 버전 — 캐시 키에 포함(바뀌면 구 문장을 재사용하지 않음)
 GRP_PLAIN={"신용":"신용시장","금리":"금리","변동성":"변동성","추세":"주가 추세","유동성":"유동성"}
 BAND_PLAIN={"위험":"위험 구간","주의":"주의 구간","정상":"정상 범위"}
 OBS_PLAIN={"energy":"에너지 급등","carry":"엔캐리 청산","dollar":"달러 급등","plumbing":"은행 자금 경색","real":"실물 침체"}
@@ -992,7 +992,7 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
         if ps.get("stance") and keep("stance"): stance_txt=ps["stance"]
     if APIKEY and None in (change_txt,regime_txt,outlook_txt,stance_txt) and tries["n"]<3:
         tries={"k":tk,"n":tries["n"]+1}
-        s=claude(summary_prompt(f,brief,bool(deltas),geo_titles),max_tokens=900,effort="medium",timeout=90)
+        s=claude(summary_prompt(f,brief,bool(deltas),geo_titles),max_tokens=900,effort="medium",timeout=150)
         llm=dict(CLAUDE_LAST) or None
         if s:
             lines=[_strip_row_label(nomd(l)) for l in s.split("\n") if l.strip()]

@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.26.2"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.3"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -21,7 +21,10 @@ GC_TOKEN = os.environ.get("GOATCOUNTER_API_TOKEN", "").strip()
 GC_SITE = os.environ.get("GOATCOUNTER_SITE", "https://jiskim.goatcounter.com").strip()
 # 실러 CAPE 수동값 (자동 스크래이핑 실패 시 사용 — 월 1회 multpl.com 확인 후 갱신)
 CAPE_MANUAL = 42.7  # 2026-06 기준
-CAPE_MANUAL_REF_SPY = 743.0   # v2.26.0 T1: 수동값 기준월(2026-06) SPY 평균 종가(21일) — 가격조정 분모. 수동값 갱신 시 함께 갱신
+CAPE_MANUAL_DATE = "2026-06-04"   # v2.26.3: 수동값 기준일(42.7 입력 b04986ae3 = 6/5 KST 미국 개장 전 → 직전 종가일) — cape_asof·경과일·E10 보정 기산점. 수동값 갱신 시 함께 갱신
+CAPE_MANUAL_REF_SPY = 757.09   # v2.26.3: 기준일 SPY 종가 — 가격조정 분모(종전 743.0 = 6월 평균이라 관측 이후 가격 혼입 +1.9% 과대). 수동값 갱신 시 함께 갱신
+CAPE_E10_GROWTH = 0.07   # v2.26.3: E10 분모(10년 평균 실질이익·현재 달러) 성장 연 7%[추정] — 문헌 CAPE 앵커(24.12 37.5·25.12 40.0) 역산 6.9~7.2%
+CAPE_STALE_D = 45   # v2.26.3: 수동 기준값 경과 45일 초과 → '오래됨' 표시(표시 전용 · 알림 없음)
 
 def get(url, headers=UA, timeout=25):
     req = urllib.request.Request(url, headers=headers)
@@ -71,6 +74,7 @@ PRICE_SYMBOLS = [
     "MSFT","GOOGL","AMZN","META","ORCL",                 # 하이퍼스케일러
     "CRWV","NBIS",                                        # 네오클라우드·GPU임대 (수급 프록시)
     "SPCX",                                               # SpaceX·xAI (상장 — 표시 전용, 바스켓 미포함)
+    "ANT",                                                # v2.26.3: Anthropic(상장) — AI v3 ④ 자금조달 바스켓 가격(누락 시 n=3 거짓 충족) · 체인 바스켓·판정 미포함
     # 신용·사모대출
     "BIZD","ARCC","OBDC","HYG","BKLN","SRLN","JBBB",
     # 거시·시스템
@@ -83,6 +87,7 @@ PRICE_SYMBOLS = [
     "ES=F","NQ=F","YM=F","GC=F","CL=F","HG=F","ZN=F","EWY","BZ=F",   # v2.24.0 관찰: 브렌트
 ]
 FUT_SET = {"ES=F","NQ=F","YM=F","GC=F","CL=F","HG=F","ZN=F","BZ=F"}
+DIVADJ_SET = {"BIZD","ARCC","OBDC","BKLN","SRLN","JBBB","HYG","LQD"}   # v2.26.3: 월·분기 배당 신용 종목 — 추세 필드(sma·chg5/20·high3m)는 배당조정 종가로 계산(리플레이 parse_yahoo와 동일 조건)
 def _chart_json(sym):
     # 야후 chart: query1 404 시 query2로 재시도 (^VIX 등 간헐적 단일심볼 404 대응)
     last=None
@@ -97,12 +102,15 @@ def _chart_json(sym):
             if "404" not in str(e): break   # 404가 아니면 호스트 바꿔도 무의미
     raise last or Exception("chart fetch failed")
 
-def _yahoo_closes(res, meta):
+def _yahoo_closes(res, meta, adj=False):
     """v2.26.1 T1: 야후 일봉의 마지막 봉 종가가 null로 오는 글리치(대개 ET 20:00~21:30 = 00~02Z) 보정.
     그대로 None을 지우면 closes[-1]=전일·closes[-2]=전전일이 되어 '이틀치 변화'를 하루 등락으로 읽음
     (2026-12-12 01:03Z: SPY 표시 −2.69% vs 실제 +0.25% → '시장 급락' 허위 점등·조기경보 주의→경계).
     마지막 원시 봉이 null이고 그 봉의 거래소 날짜 = regularMarketTime 날짜면 regularMarketPrice(그날 정규 종가/현재가)로 채운다."""
     raw=list(res["indicators"]["quote"][0].get("close") or [])
+    if adj:   # v2.26.3: 배당조정 — adjclose 우선·None이면 close(리플레이 parse_yahoo 동일) · adjclose 없거나 길이 불일치면 원 종가 유지
+        aj=((res["indicators"].get("adjclose") or [{}])[0] or {}).get("adjclose") or []
+        if len(aj)==len(raw): raw=[a if a is not None else c for a,c in zip(aj,raw)]
     ts=res.get("timestamp") or []
     reg=meta.get("regularMarketPrice"); mt=meta.get("regularMarketTime")
     if raw and raw[-1] is None and reg is not None and mt and len(ts)==len(raw):
@@ -119,7 +127,8 @@ def fetch_quote(sym):
         # 현재가: 애프터>프리>정규 (장외 변동 반영). meta 값이 가장 최신 체결가.
         price = post if post is not None else (pre if pre is not None else reg)
         closes=_yahoo_closes(res,meta)   # v2.26.1: 마지막 봉 null 보정(이틀치 등락 오독 방지)
-        sma=lambda n: round(sum(closes[-n:])/min(n,len(closes)),2) if closes else None
+        tc=_yahoo_closes(res,meta,adj=True) if sym in DIVADJ_SET else closes   # v2.26.3: 추세(sma·chg5/20·high3m)는 배당조정 종가(배당락 톱니→이평선 하회 허위 방지) — 표시가·당일등락·regClose는 원값
+        sma=lambda n: round(sum(tc[-n:])/min(n,len(tc)),2) if tc else None
         is_fut = sym in FUT_SET
         # 등락률 기준선:
         # - 선물(24h): 직전 정산가 대비. 단 야후 일봉이 '현재 진행봉'을 closes[-1]에 넣을 때가 있어(그땐 closes[-1]≈현재가)
@@ -137,8 +146,8 @@ def fetch_quote(sym):
         else:
             prev = reg
         chg=round((price/prev-1)*100,2) if prev else 0
-        chg5=round((price/closes[-6]-1)*100,2) if len(closes)>5 else None
-        chg20=round((price/closes[-21]-1)*100,2) if len(closes)>20 else None   # v2.24.0: 20거래일 변화(관찰 지표·요약 변화분)
+        chg5=round((price/tc[-6]-1)*100,2) if len(tc)>5 else None
+        chg20=round((price/tc[-21]-1)*100,2) if len(tc)>20 else None   # v2.24.0: 20거래일 변화(관찰 지표·요약 변화분)
         # 세션: 선물은 거의 24시간이라 '24h'로, 주식·지수는 pre/post/reg
         if is_fut:
             sess = "24h"
@@ -148,7 +157,7 @@ def fetch_quote(sym):
         mt = meta.get("regularMarketTime")
         return {"price":round(price,2),"chg":chg,"chg5":chg5,"chg20":chg20,
                 "sma20":sma(20),"sma50":sma(50),"sma200":sma(200),
-                "high3m":round(max(closes[-63:]),2) if closes else None,
+                "high3m":round(max(tc[-63:]),2) if tc else None,
                 "reg":round(reg,2) if reg is not None else None,
                 "pre":round(pre,2) if pre is not None else None,
                 "post":round(post,2) if post is not None else None,
@@ -168,9 +177,27 @@ def fetch_quote(sym):
                         "sess":"reg","mt":r.get("regularMarketTime"),"ok":True,"degraded":True}
         except Exception: pass
         return {"ok":False,"err":str(e)[:120]}
+AI_EXT_SYMS=["NVDA","AVGO","AMD","TSM","MRVL","MU","MSFT","GOOGL","AMZN","META","CRWV","NBIS"]   # v2.26.3: JS aiNight aiSyms와 동일
+def fetch_ai_ext(out):
+    """v2.26.3: AI주 장외 보충 — v8 meta엔 pre/postMarketPrice 키가 없어 aiNight 장외평균이 사문 → v7 quote 배치 1콜(crumb) · 정규 체결보다 늦은 최근 장외 체결만 ext={sess,price,chg(장외분 %),t} 추가(price·chg·sess 불변) · 실패 시 무기록"""
+    try:
+        cr,op=_yahoo_crumb()
+        if not cr: return
+        j=json.loads(op.open("https://query2.finance.yahoo.com/v7/finance/quote?symbols="+",".join(AI_EXT_SYMS)+"&crumb="+urllib.parse.quote(cr),timeout=20).read().decode("utf-8","replace"))
+        for r in (j.get("quoteResponse") or {}).get("result") or []:
+            q=out.get(r.get("symbol")); rt=r.get("regularMarketTime")
+            if not (isinstance(q,dict) and q.get("ok")): continue
+            rt=rt if isinstance(rt,(int,float)) else 0; best=None
+            for ss in ("pre","post"):
+                p,c,t=r.get(ss+"MarketPrice"),r.get(ss+"MarketChangePercent"),r.get(ss+"MarketTime")
+                if all(isinstance(x,(int,float)) for x in (p,c,t)) and t>rt and (best is None or t>best["t"]): best={"sess":ss,"price":round(p,2),"chg":round(c,2),"t":t}
+            if best: q["ext"]=best
+    except Exception as e:
+        print("[ai-ext] 장외 시세 실패:",repr(e)[:80])
 def fetch_prices():
     out={}
     for s in PRICE_SYMBOLS: out[s.replace("%5E","^")]=fetch_quote(s); time.sleep(0.6)
+    fetch_ai_ext(out)   # v2.26.3: AI주 장외 등락 보충(ext 필드만 추가)
     return out
 
 # ---- 뉴스
@@ -370,7 +397,8 @@ def fetch_runpod_h100(prev_hist):
     if len(pts)>=2:
         cut=(datetime.now(timezone.utc)-timedelta(days=90)).strftime("%Y-%m-%d")
         base=next((h for h in pts if h["d"]>=cut),pts[0])
-        if base is not pts[-1] and base["c"]: chg90=round((pts[-1]["c"]/base["c"]-1)*100,1)
+        # v2.26.3: 최초 점이 90일 이전일 때만 산출 — 이력 90일 미만이면 '첫 관측 대비 n일 변화'가 90d로 둔갑(계단 인하 1회로 충족)
+        if base is not pts[-1] and base["c"] and pts[0]["d"]<=cut: chg90=round((pts[-1]["c"]/base["c"]-1)*100,1)
     return {"px":px,"hist":hist,"chg90":chg90,"n":len(pts),"src":"runpod gpuTypes 리스트가(커뮤니티/시큐어) · 시장 중앙값 아님"}
 def fetch_ai3(prev,prices,fred,charts,fragility):
     """AI v3 관찰 전용 5칸 — ①fund 자금(하이퍼5 capex/OCF/FCF/순부채·ORCL) ②money 수익화(NVDA·AVGO·TSM 매출yoy·GM·fwdPE·PEG, capex−매출 괴리)
@@ -387,15 +415,19 @@ def fetch_ai3(prev,prices,fred,charts,fragility):
             q=_yahoo_qs(s,"financialData"); time.sleep(0.4)
             if not t: D["errors"].append(s); continue
             def _v(k): return [x[1] for x in t.get(k,[])]
+            def _cq(k,n):   # v2.26.3: 마지막 n분기 asOfDate 인접 80~100일(연속)일 때만 TTM·yoy — 분기 결측 시 위치 기반 오계산(AMZN '26-06 누락 → 비연속 4분기 합·5분기 비교) 대신 None
+                try: dt=[datetime.strptime(str(x[0])[:10],"%Y-%m-%d") for x in t.get(k,[])[-n:]]
+                except Exception: return False
+                return len(dt)==n and all(80<=(b-a).days<=100 for a,b in zip(dt,dt[1:]))
             def _ttm(k):
-                v=_v(k); return sum(v[-4:]) if len(v)>=4 else None
+                v=_v(k); return sum(v[-4:]) if (len(v)>=4 and _cq(k,4)) else None
             def _yoy(k):
-                v=_v(k); return round((v[-1]/v[-5]-1)*100,1) if (len(v)>=5 and v[-5]) else None
+                v=_v(k); return round((v[-1]/v[-5]-1)*100,1) if (len(v)>=5 and v[-5] and _cq(k,5)) else None
             cap,ocf,fcf,nd=_ttm("quarterlyCapitalExpenditure"),_ttm("quarterlyOperatingCashFlow"),_ttm("quarterlyFreeCashFlow"),_v("quarterlyNetDebt")
             rg=_qv(q,"financialData","revenueGrowth")
             D["hyper"][s]={"capex_bn":round(abs(cap)/1e9,1) if cap is not None else None,"ocf_bn":round(ocf/1e9,1) if ocf is not None else None,
                            "fcf_bn":round(fcf/1e9,1) if fcf is not None else None,"capex_yoy":_yoy("quarterlyCapitalExpenditure"),
-                           "netdebt_bn":round(nd[-1]/1e9,1) if nd else None,"netdebt_chg_bn":round((nd[-1]-nd[-5])/1e9,1) if len(nd)>=5 else None,
+                           "netdebt_bn":round(nd[-1]/1e9,1) if nd else None,"netdebt_chg_bn":round((nd[-1]-nd[-5])/1e9,1) if (len(nd)>=5 and _cq("quarterlyNetDebt",5)) else None,
                            "asof":(t.get("quarterlyCapitalExpenditure") or [(None,None)])[-1][0],"rev_yoy":round(rg*100,1) if rg is not None else None}
         for s in AI3_MONEY:
             q=_yahoo_qs(s,"financialData,defaultKeyStatistics,price,summaryDetail"); time.sleep(0.4)
@@ -417,6 +449,8 @@ def fetch_ai3(prev,prices,fred,charts,fragility):
         # 부분 실패 시 이전 일자 값으로 메움(결측 최소화) — 단 전부 실패면 prev 통째로 유지
         for k in ("hyper","money","neo_ref"):
             if not D[k] and isinstance(pd_.get(k),dict): D[k]=pd_[k]; D["errors"].append(k+":prev")
+            elif isinstance(pd_.get(k),dict):   # v2.26.3: 종목 단위 수집 실패 → 전일 값 보충(stale) — 합계 기준이 하루 5사→4사로 바뀌어 hit가 뒤집히던 결함
+                for s in [s for s in D["errors"] if s in pd_[k] and s not in D[k] and isinstance(pd_[k][s],dict)]: D[k][s]=dict(pd_[k][s],stale=True); D["errors"].append(s+":prev")
         if D["gdp_bn"] is None and pd_.get("gdp_bn"): D["gdp_bn"]=pd_["gdp_bn"]; D["gdp_asof"]=pd_.get("gdp_asof")
     o={"note":"AI v3 관찰 전용(v2.26.0) · 종합/조기경보 판정 무영향 · 트리거=사전등록 후보(문서화만)","trig":AI3_TRIG,"daily":D,"daily_asof":today}
     def nz(*v): return all(x is not None for x in v)
@@ -429,11 +463,11 @@ def fetch_ai3(prev,prices,fred,charts,fragility):
     cap,ocf,fcf=_sum("capex_bn"),_sum("ocf_bn"),_sum("fcf_bn")
     w=[(x["capex_bn"],x["capex_yoy"]) for x in H.values() if nz(x.get("capex_bn"),x.get("capex_yoy"))]
     capex_yoy=round(sum(a*b for a,b in w)/sum(a for a,_ in w),1) if w and sum(a for a,_ in w) else None
-    f={"n":len(H),"capex_bn":cap,"ocf_bn":ocf,"capex_ocf":round(cap/ocf,2) if (cap and ocf) else None,"fcf_bn":fcf,"capex_yoy":capex_yoy,
+    f={"n":sum(1 for x in H.values() if x.get("capex_bn") is not None),"capex_bn":cap,"ocf_bn":ocf,"capex_ocf":round(cap/ocf,2) if (cap and ocf) else None,"fcf_bn":fcf,"capex_yoy":capex_yoy,
        "netdebt_bn":_sum("netdebt_bn"),"netdebt_chg_bn":_sum("netdebt_chg_bn"),"orcl_netdebt_bn":(H.get("ORCL") or {}).get("netdebt_bn"),
        "asof":max([x.get("asof") or "" for x in H.values()] or [""]) or None}
     f["hit"]=bool((f["capex_ocf"] is not None and f["capex_ocf"]>=0.8) or (fcf is not None and fcf<0))
-    f["missing"]=[s for s in AI3_HYPER if s not in H]
+    f["missing"]=[s for s in AI3_HYPER if s not in H]+[s+":gap" for s in AI3_HYPER if s in H and H[s].get("capex_bn") is None]   # v2.26.3: 분기 비연속(TTM 무효) 표기 · n=합산 참여 사 수
     o["fund"]=f
     M=D.get("money") or {}
     rev_med=med([x.get("rev_yoy") for x in H.values()])
@@ -544,6 +578,8 @@ STANCE_TXT={4:"신용 전이 — 위험자산 최소, 현금·단기채 중심, 
             3:"비중 축소·레버리지 해제·분할 매도 검토, 반등은 비중 조절 기회",
             2:"신규는 분할, 손절·헤지 점검, 추가 매수 보류",
             1:"계획 비중 유지"}
+STANCE_TXT4_EW="급성 시장 스트레스 — 위험자산 최소, 현금·단기채 중심, 신규 진입 보류"   # v2.26.3: 최대 방어가 조기경보 '위험'(옵션·신용시스템·가격 3축 동시) 단독·HY 위험 아님 경로일 때 골자 — '신용 전이' 머리말과 덧붙임 '신용시장 전이 없음'의 한 문장 충돌 해소(레벨·규칙 무변경)
+def stance_core(f): return STANCE_TXT4_EW if (f.get("stance_lv") or 1)==4 and f.get("hy_band")!="위험" else STANCE_TXT.get(f.get("stance_lv") or 1,"")
 def stance_level(f):
     """→ (레벨 1~4, 라벨, 수식어[]) — 최대 방어: 조기경보 위험 ∨ HY 위험 밴드 · 방어: 경계 ∨ (광범위 위험 ∧ VIX 주의+) · 중립: 주의 ∨ KLR 추적 중 · 정상: 그 외"""
     ew=f.get("ew_st") or ""
@@ -553,14 +589,17 @@ def stance_level(f):
     else: lv=1
     mods=[]
     if lv>=3: mods.append({"위험":"신용시장 전이 발생","주의":"신용시장 전이 조짐","정상":"신용시장 전이 없음"}.get(f.get("hy_band") or "","신용시장 전이 미확인"))   # v2.26.1 자연어
-    if f.get("klr"): mods.append(f"급락 전조 신호 추적 {f['klr'].get('td')}/60거래일")
+    if f.get("klr"): td=f["klr"].get("td"); mods.append(f"급락 전조 신호 60거래일 안에는 맞지 않아 90거래일까지 연장 추적 {td}/90거래일" if (td or 0)>60 else f"급락 전조 신호 추적 {td}/60거래일")   # v2.26.3: 61~90거래일(60미적중·90추적)은 '75/60' 대신 90 기준
     return lv,STANCE_LAB[lv],mods
 # ---- v2.26.1 AI 해설 자연어화 — 모델에 필드명 JSON 대신 '의미를 풀어 쓴 브리핑'(한글 지표명·값·구간·임계까지 거리·한 줄 뜻)을 주고,
 #      결정적 폴백 문장도 같은 브리핑에서 만든다. 새 문턱 없음(카드 임계 그대로) · 판정·스탠스 규칙 무변경.
-SUM_PV=4   # 해설 프롬프트 버전 — 캐시 키에 포함(바뀌면 구 문장을 재사용하지 않음)
+SUM_PV=6   # 해설 프롬프트 버전 — 캐시 키에 포함(바뀌면 구 문장을 재사용하지 않음)
 GRP_PLAIN={"신용":"신용시장","금리":"금리","변동성":"변동성","추세":"주가 추세","유동성":"유동성"}
 BAND_PLAIN={"위험":"위험 구간","주의":"주의 구간","정상":"정상 범위"}
-OBS_PLAIN={"energy":"에너지 급등","carry":"엔캐리 청산","dollar":"달러 급등","plumbing":"은행 자금 경색","real":"실물 침체"}
+OBS_PLAIN={"energy":"유가 급변","carry":"엔캐리 청산","dollar":"달러 강세·원화 약세","plumbing":"은행 긴급 차입 급증","real":"실업률 상승(침체 신호)"}   # v2.26.3: 트리거 정의(OBS_TRIG)와 방향·사실이 맞는 라벨 — energy는 유가 급락 중 OVX>50으로도 켜짐 · dollar는 원화 1,550원만으로도 켜짐 · real은 Sahm(오경보 이력)
+def _obs_lab(k, f=None):   # v2.26.3: energy만 브렌트 20거래일 변화로 방향 구분(+20%↑ 급등 · 하락 중이면 급락·변동성 급등 · 그 외 변동성 급등), 값 없으면 중립 라벨
+    c=(f or {}).get("obs_brent_chg20") if k=="energy" else None
+    return OBS_PLAIN.get(k,k) if c is None else "유가 급등" if c>=20 else "유가 급락·변동성 급등" if c<0 else "유가 변동성 급등"
 def _jo(w, a, b):
     """받침 유무로 조사 선택(이/가·은/는·을/를) — 괄호 속은 읽지 않고 마지막 한글 음절 기준."""
     w=re.sub(r"\([^)]*\)","",str(w)).strip()
@@ -568,7 +607,7 @@ def _jo(w, a, b):
         if "가"<=ch<="힣": return a if (ord(ch)-0xAC00)%28 else b
         if ch.isdigit(): return a if ch in "013678" else b
     return a
-def plain_delta(s):
+def plain_delta(s, f=None):
     """facts_delta 한 줄 → 사람이 읽는 표현(숫자는 그대로 둬서 검증 풀과 일치)."""
     m=re.match(r"^조기경보 (\S+) (\S+)점→(\S+) (\S+)점$",s)
     if m:
@@ -579,12 +618,12 @@ def plain_delta(s):
     if s=="KLR 추적 종결": return "급락 전조 신호 추적 종료"
     if s.startswith("관찰 트리거 "):
         ks=s[len("관찰 트리거 "):]
-        return "관찰 신호: "+(", ".join(OBS_PLAIN.get(k,k) for k in ks.split(",")) if ks!="없음" else "모두 꺼짐")
+        return "관찰 신호: "+(", ".join(_obs_lab(k,f) for k in ks.split(",")) if ks!="없음" else "모두 꺼짐")
     for k,v in (("SPY 당일","S&P500(SPY) 하루 변동"),("HY OAS","하이일드 스프레드"),("HY 밴드","하이일드 스프레드 구간"),
                 ("실질10Y 밴드","실질금리 구간"),("실질10Y","실질금리(10년)"),("VIX 밴드","공포지수 구간"),("VIX","공포지수(VIX)"),
                 ("MOVE 밴드","채권 변동성 구간"),("MOVE","채권 변동성(MOVE)"),("커브 밴드","장단기 금리차 구간"),("10Y−3M","장단기 금리차"),
                 ("10Y","미국 10년 금리"),("순유동성 밴드","유동성 구간"),("SPY 50일선 밴드","주가 추세 구간"),("NFCI 밴드","금융여건지수 구간"),
-                ("NFCI","금융여건지수(NFCI)"),("CCC−BB 밴드","저등급 회사채 금리차 구간"),("CCC−BB","저등급 회사채 금리차"),
+                ("NFCI","금융여건지수(NFCI)"),("CCC−BB 밴드","저등급 회사채 금리차 구간"),("CCC-BB 밴드","저등급 회사채 금리차 구간"),("CCC−BB","저등급 회사채 금리차"),
                 ("입력 결측","수집 실패 지표"),("GPU 앵커 판정 제외 진입","AI 핵심 지표(GPU 임대가) 수집 중단으로 판정 제외"),
                 ("GPU 앵커 판정 복귀","AI 핵심 지표(GPU 임대가) 판정 복귀")):
         if s.startswith(k): return v+s[len(k):]
@@ -609,7 +648,7 @@ def stance_reason(f):
     return rs
 def plain_brief(f, deltas, base_d=None, prev_f=None):
     """요약 입력 브리핑 + 결정적 폴백 재료. 각 지표 = (짧은 표기, 꼬리 설명). 순서: 주가 → 변동성 → 금리 → 신용 → 유동성."""
-    B={"chg":[plain_delta(d) for d in (deltas or [])],"hot":[],"warn":[],"calm":[],"worse":[],"better":[],"note":[],"ew":"","credit":""}
+    B={"chg":[plain_delta(d,f) for d in (deltas or [])],"hot":[],"warn":[],"calm":[],"worse":[],"better":[],"note":[],"ew":"","credit":""}
     ORD={"정상":0,"주의":1,"위험":2}
     def put(band,short,tail,grp="",bkey=None):
         k={"위험":"hot","주의":"warn","정상":"calm"}.get(band)
@@ -661,10 +700,11 @@ def plain_brief(f, deltas, base_d=None, prev_f=None):
     est=f.get("ew_st") or "?"
     B["ew"]=(f"조기경보 '위험' 단계(최고 단계) {f.get('ew_score')}점" if "(위험)" in est else f"조기경보 '{est}' 단계 {f.get('ew_score')}점")+(f" (켜진 신호: {', '.join(hits)})" if hits else "")
     g=f.get("grp") or {}
-    if g.get("신용")=="위험": B["credit"]="주식시장 불안이 신용시장까지 번졌습니다(판단 기준: 하이일드 스프레드 등 신용 지표가 위험 구간)."
-    elif f.get("hy_band")=="정상" and not (B["hot"] or B["warn"]): B["credit"]="신용시장도 안정적입니다(판단 기준: 하이일드 스프레드 정상 범위)."
-    elif f.get("hy_band")=="정상": B["credit"]="주식시장 불안이 신용시장으로는 아직 번지지 않았습니다(판단 기준: 하이일드 스프레드 정상 범위)."
-    else: B["credit"]="신용시장에 조짐이 보입니다(판단 기준: 하이일드 스프레드 주의 구간)."
+    if g.get("신용")=="위험": B["credit"]="주식시장 불안이 신용시장까지 번졌습니다. 하이일드 스프레드 등 신용 지표가 위험 구간에 들었습니다."
+    elif f.get("hy_band")=="정상" and not (B["hot"] or B["warn"]): B["credit"]="신용시장도 안정적입니다. 하이일드 스프레드가 정상 범위에 있습니다."
+    elif f.get("hy_band")=="정상": B["credit"]="주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다."
+    elif f.get("hy_band")=="주의": B["credit"]="신용시장에 조짐이 보입니다. 하이일드 스프레드가 주의 구간에 들었습니다."
+    else: B["credit"]="하이일드 스프레드 자료가 없어 불안이 신용시장으로 번졌는지는 판단하지 않습니다."
     # 더 나빠지는 조건 / 나아지는 조건 — 임계까지 거리만(새 문턱 없음). v2.26.1 r3: 내부 상태명 대신 쉬운 말 · 가까운 순 정렬
     ew=f.get("ew_st") or ""; W=[]   # (상대 거리, 문장) — 상대 거리 = 남은 폭 ÷ 현재값
     if ew.startswith("경계") and "(위험)" not in ew and f.get("ew_strong_need"):
@@ -685,7 +725,8 @@ def plain_brief(f, deltas, base_d=None, prev_f=None):
     if k and k.get("spx_to_hit") is not None and k["spx_to_hit"]<0:
         now=f"(지금 {k['spx_now']:+.2f}%)" if k.get("spx_now") is not None else ""
         hyp=(f" 하이일드 스프레드가 그날보다 1.50%p(지금 {k['hy_now_bp']/100:+.2f}%p) 넘게 오르면") if k.get("hy_now_bp") is not None else ""
-        B["worse"].append(f"급락 전조 신호가 {k.get('entry')}에 켜져 {k.get('td')}거래일째 지켜보는 중: 남은 {k.get('left')}거래일 안에 S&P500이 그날보다 10% 넘게 떨어지거나{now}{hyp} 이 신호가 '맞은' 것으로 기록")
+        ext=(k.get("td") or 0)>60   # v2.26.3: 60미적중·90추적 구간 — 잔여는 90 기준(engine_facts left), 적중은 '90일내 적중(60기준 미적중)'으로 기록됨(update_klr)
+        B["worse"].append(f"급락 전조 신호가 {k.get('entry')}에 켜져 {k.get('td')}거래일째 지켜보는 중"+("(60거래일 안에는 맞지 않아 90거래일까지 연장 추적)" if ext else "")+f": 남은 {k.get('left')}거래일 안에 S&P500이 그날보다 10% 넘게 떨어지거나{now}{hyp} 이 신호가 "+("'90거래일 안 적중(60거래일 기준은 빗나감)'으로" if ext else "'맞은' 것으로")+" 기록")
     if hy is not None and hy>=5.0: B["better"].append(f"하이일드 스프레드가 5.0% 아래로 내려가면({hy-5.0:.2f}%p 하락) 신용시장의 '위험' 신호가 꺼짐")
     elif hy is not None and hy>=4.5: B["better"].append(f"하이일드 스프레드가 4.5% 아래로 내려가면({hy-4.5:.2f}%p 하락) 신용시장의 '주의' 신호가 꺼짐")
     if f.get("spy_to_sma50_pct") is not None and f["spy_to_sma50_pct"]>0: B["better"].append(f"S&P500이 {f['spy_to_sma50_pct']:.1f}% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봄")
@@ -702,7 +743,7 @@ def plain_brief(f, deltas, base_d=None, prev_f=None):
                      else f"급락 전조 신호를 사후 채점한 {n}건 중 60거래일 안 적중은 {f.get('klr_hit60')}건입니다.")
     if f.get("gpu_excluded"): B["note"].append("AI 핵심 지표(GPU 임대가) 수집이 끊겨 AI 판정은 관련 주가 흐름만 반영합니다.")
     if f.get("ew_missing"): B["note"].append(f"수집에 실패한 지표가 {len(f['ew_missing'])}개 있어 판단 정확도가 낮습니다.")
-    if f.get("obs_hits"): B["note"].append("관찰 신호 켜짐: "+", ".join(OBS_PLAIN.get(x,x) for x in f["obs_hits"]))
+    if f.get("obs_hits"): B["note"].append("관찰 신호 켜짐: "+", ".join(_obs_lab(x,f) for x in f["obs_hits"]))
     return B
 GLOSS=(("저등급 회사채 금리차","가장 위험한 회사채와 그보다 조금 나은 회사채의 금리 차이. 벌어지면 약한 기업부터 돈을 빌리기 어려워진다는 뜻"),
        ("하이일드 스프레드","신용등급이 낮은 회사가 국채보다 더 얹어 내는 금리. 벌어지면 약한 회사의 돈줄이 마른다는 뜻"),
@@ -726,7 +767,7 @@ def brief_text(B, f, base_d=None):
         sec("신용시장 전이",[B["credit"]]),
         sec("더 나빠지는 조건",B["worse"]), sec("나아지는 조건",B["better"]),
         sec("참고",B["note"]),
-        sec("대응 규칙 결과",[f"대응: {f.get('stance_lab')} — {STANCE_TXT.get(f.get('stance_lv') or 1,'')}",
+        sec("대응 규칙 결과",[f"대응: {f.get('stance_lab')} — {stance_core(f)}",
                          "이유: "+", ".join(stance_reason(f))]+(["덧붙임: "+" · ".join(mods)] if mods else []))]
         +[sec("용어 풀이(처음 나올 때 짧게 덧붙일 수 있음)",[f"{t}: {g}" for t,g in GLOSS if t in "\n".join([*B["chg"],B["ew"],*[x[0] for x in B["hot"]+B["warn"]+B["calm"]],*B["worse"],*B["better"],*B["note"]])])])
 def summary_prompt(f, brief, has_chg, geo_titles):
@@ -760,6 +801,85 @@ def _sent(t):
     for a_,b_ in _END:
         if t.endswith(a_): t=t[:-len(a_)]+b_; break
     return t if t.endswith(".") else t+"."
+def _ro(w):
+    """조사 '으로/로' — 한글은 받침(ㄹ 제외) 유무, 숫자는 끝자리 읽기(0·3·6 = 으로), %·%p·점·개 등은 끝 글자 기준."""
+    w=re.sub(r"\([^)]*\)","",str(w)).strip().strip("'\"")
+    if not w: return "로"
+    ch=w[-1]
+    if "가"<=ch<="힣": j=(ord(ch)-0xAC00)%28; return "로" if j in (0,8) else "으로"
+    if ch.isdigit(): return "으로" if ch in "036" else "로"
+    return "로"
+_BAND_NM={"HY":"하이일드 스프레드","실질10Y":"실질금리","VIX":"공포지수","MOVE":"채권 변동성","커브":"장단기 금리차","순유동성":"시중 유동성",
+          "SPY 50일선":"주가 추세(50일 평균선 기준)","NFCI":"금융여건지수","CCC-BB":"저등급 회사채 금리차","CCC−BB":"저등급 회사채 금리차"}
+_NUM_NM={"VIX":"공포지수","HY OAS":"하이일드 스프레드","MOVE":"채권 변동성","실질10Y":"실질금리","10Y":"미국 10년 금리","10Y−3M":"장단기 금리차",
+         "CCC−BB":"저등급 회사채 금리차","NFCI":"금융여건지수"}
+def change_text(deltas, base_d):
+    """결정적 변화 행(폴백·무키) — facts_delta 원문을 합쇼체 문장으로. 같은 지표의 구간 전환과 수치 변화는 한 문장으로 합침. 숫자는 원문 그대로."""
+    EO={"안정":0,"주의":1,"경계":2,"위험":3}; BO={"정상":0,"주의":1,"위험":2}
+    ew=[]; band={}; num={}; spy=[]; etc=[]
+    for d in deltas or []:
+        m=re.match(r"^조기경보 (\S+) (\S+)점→(\S+) (\S+)점$",d)
+        if m:
+            a,sa,b,sb=m.groups(); a=a.replace("경계(위험)","위험"); b=b.replace("경계(위험)","위험")
+            if a==b:
+                try: up=float(sb)>float(sa)
+                except ValueError: up=True
+                ew.append(f"조기경보 점수가 {sa}점에서 {sb}점{_ro(sb+'점')} {'올랐지만' if up else '내렸지만'} '{b}' 단계는 그대로입니다.")
+            elif a in EO and b in EO:
+                n=abs(EO[b]-EO[a]); ew.append(f"조기경보가 '{a}'에서 '{b}'{_ro(b)} {('한','두','세')[min(n,3)-1]} 단계 {'올라갔습니다' if EO[b]>EO[a] else '내려왔습니다'}({sa}점→{sb}점).")
+            else: ew.append(f"조기경보가 '{a}'에서 '{b}'{_ro(b)} 바뀌었습니다({sa}점→{sb}점).")
+            continue
+        m=re.match(r"^(.+?) 밴드 (\S+)→(\S+)$",d)
+        if m and m.group(1) in _BAND_NM:
+            band[_BAND_NM[m.group(1)]]=(m.group(2),m.group(3)); continue
+        m=re.match(r"^(.+?) (-?\d+(?:\.\d+)?)→(-?\d+(?:\.\d+)?)(%p|%)?\(([+\-]\d+(?:\.\d+)?)\)$",d)
+        if m and m.group(1) in _NUM_NM:
+            num[_NUM_NM[m.group(1)]]=(m.group(2),m.group(3),m.group(4) or "",not m.group(5).startswith("-")); continue
+        m=re.match(r"^SPY 당일 ([+\-]\d+(?:\.\d+)?)%$",d)
+        if m:
+            v=float(m.group(1)); spy.append(f"S&P500은 하루 사이 {abs(v):.2f}% {'올랐습니다' if v>0 else '떨어졌습니다'}."); continue
+        m=re.match(r"^입력 결측 (\d+)→(\d+)종$",d)
+        if m:
+            a,b=int(m.group(1)),int(m.group(2)); etc.append(f"수집에 실패한 지표가 {a}개에서 {b}개{_ro(str(b)+'개')} {'늘었습니다' if b>a else '줄었습니다'}."); continue
+        if d=="GPU 앵커 판정 제외 진입": etc.append("AI 핵심 지표(GPU 임대가) 수집이 끊겨 판정에서 빠졌습니다."); continue
+        if d=="GPU 앵커 판정 복귀": etc.append("AI 핵심 지표(GPU 임대가)가 다시 판정에 들어갔습니다."); continue
+        if d.startswith("관찰 트리거 "):
+            ks=d[len("관찰 트리거 "):]
+            etc.append("관찰 신호가 모두 꺼졌습니다." if ks=="없음" else "지금 켜진 관찰 신호는 "+", ".join(OBS_PLAIN.get(k,k) for k in ks.split(","))+"입니다."); continue
+        m=re.match(r"^KLR (\S+)건 (\S+)td 최저 (\S+)%$",d)
+        if m:
+            try: mn=float(m.group(3))
+            except ValueError: mn=None
+            tail=(f" 그 사이 S&P500은 그날보다 최대 {abs(mn):.2f}% 내려갔습니다." if mn is not None and mn<0 else "")
+            etc.append(f"{m.group(1)}에 켜진 급락 전조 신호를 {m.group(2)}거래일째 지켜보는 중입니다."+tail); continue
+        if d=="KLR 추적 종결": etc.append("급락 전조 신호 추적이 끝났습니다."); continue
+        etc.append(plain_delta(d).rstrip(".")+".")
+    out=ew+spy
+    for nm,(a,b) in band.items():
+        worse=BO.get(b,0)>BO.get(a,0)
+        if nm in num:
+            x,y,u,up=num.pop(nm)
+            out.append(f"{nm}{_jo(nm,'은','는')} {x}{u}에서 {y}{u}{_ro(y+u)} {'올라' if up else '내려'} '{a}' 구간에서 '{b}' 구간으로 {'나빠졌습니다' if worse else '나아졌습니다'}.")
+        else: out.append(f"{nm}{_jo(nm,'은','는')} '{a}' 구간에서 '{b}' 구간으로 {'나빠졌습니다' if worse else '나아졌습니다'}.")
+    for nm,(x,y,u,up) in num.items(): out.append(f"{nm}{_jo(nm,'은','는')} {x}{u}에서 {y}{u}{_ro(y+u)} {'올랐습니다' if up else '내렸습니다'}.")
+    out=(out+etc)[:4]
+    if not out: return "어제와 비교해 눈에 띄는 변화는 없습니다 (기준 "+str(base_d)+")"
+    return "어제와 비교하면 "+" ".join(out)+" (기준 "+str(base_d)+")"
+def _nat_item(short):
+    """브리핑 지표 표기 → 폴백 문장용 '이름(값)' — 영문 약어·마이너스 부호 없이."""
+    m=re.match(r"^S&P500\(SPY\) 50일 평균선 대비 ([+\-]?\d+(?:\.\d+)?)%$",short)
+    if m: v=float(m.group(1)); return f"S&P500(50일 평균선보다 {abs(v):.1f}% {'아래' if v<0 else '위'})"
+    m=re.match(r"^시중 유동성 4주 변화 ([+\-]?\d+(?:\.\d+)?)%$",short)
+    if m: v=float(m.group(1)); return f"시중 유동성(4주 새 {abs(v):.2f}% {'감소' if v<0 else '증가'})"
+    m=re.match(r"^(.+?)(?:\([^)]*\))?\s+([+\-−]?\d[\d.,]*(?:%p|%)?)$",short)
+    return f"{m.group(1).strip()}({m.group(2)})" if m else short
+def _because(rs):
+    """대응 이유(규칙 조건 명사구) → '…이기 때문입니다' 한 문장."""
+    def cl(x,last):
+        if x.endswith("번짐"): return x[:-2]+("번졌기 때문입니다" if last else "번졌고")
+        if x.endswith(" 없음"): return x[:-3]+("가 없기 때문입니다" if last else "가 없고")
+        return x+("이기 때문입니다" if last else "이고")
+    return ", ".join(cl(x,i==len(rs)-1) for i,x in enumerate(rs))
 def diag_text(f, B=None):
     """결정적 진단(폴백·무키) — 자연어 2~4문장."""
     B=B or plain_brief(f,[])
@@ -769,8 +889,8 @@ def diag_text(f, B=None):
     elif wt: s_="·".join(wt); lead=f"{s_}{_jo(s_,'이','가')} 주의 구간에 있어 지켜보는 국면입니다."
     else: lead="위험·주의 구간에 든 지표가 없는 안정 국면입니다."
     out=[lead]; pri=lambda x:(0 if x[2]=="신용" and g.get("신용") in ("위험","주의") else 1)   # 신용이 걸리면 신용 항목을 먼저(가장 중요한 전이 신호)
-    if B["hot"]: out.append("위험 구간에 든 지표는 "+", ".join(x[0] for x in sorted(B["hot"],key=pri)[:3])+"입니다.")
-    if B["warn"]: out.append("주의 구간에 든 지표는 "+", ".join(x[0] for x in sorted(B["warn"],key=pri)[:3])+"입니다.")
+    if B["hot"]: out.append("위험 구간에 든 지표는 "+", ".join(_nat_item(x[0]) for x in sorted(B["hot"],key=pri)[:3])+"입니다.")
+    if B["warn"]: out.append("주의 구간에 든 지표는 "+", ".join(_nat_item(x[0]) for x in sorted(B["warn"],key=pri)[:3])+"입니다.")
     out.append(B["credit"])
     return " ".join(out)
 def outlook_text(f, B=None):
@@ -787,11 +907,16 @@ def outlook_text(f, B=None):
 def stance_text(f, reason=None):
     """스탠스 행 본문(라벨은 화면 배지) — 규칙표 골자 + 이유(모델 문장 또는 규칙 조건) + 덧붙임."""
     lv=f.get("stance_lv") or 1; mods=f.get("stance_mods") or []
-    why=reason if reason else "이유: "+", ".join(stance_reason(f))+"."
-    return f"{STANCE_TXT[lv]}. {why}"+(" ("+" · ".join(mods)+")" if mods else "")
+    why=reason if reason else _because(stance_reason(f))+"."
+    return f"{stance_core(f)}. {why}"+(" ("+" · ".join(mods)+")" if mods else "")
+
+def _irx_bey(d):   # v2.26.3: ^IRX 채권등가 변환(사용자 결정 12/12) — 13주 할인율 d(%) → BEY=365d/(360−91d)(%), JS bey() 미러(연산 순서 동일)
+    if d is None: return None
+    x=d/100; return 365*x/(360-91*x)*100
 
 def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
-    """요약 입력 팩트 — 전부 실측 + 임계 밴드 병기(임계값은 index.html 카드와 동일: HY 4.5/5.0 · 실질 1.8/2.3 · VIX 20/26 · MOVE 100/125 · 커브 0.5/0 · 순유동성 −1.2/−3)."""
+    """요약 입력 팩트 — 전부 실측 + 임계 밴드 병기(임계값은 index.html 카드와 동일: HY 4.5/5.0 · 실질 1.8/2.3 · VIX 20/26 · MOVE 100/125 · 커브 0.5/0 · 순유동성 −1.2/−3).
+    v2.26.3: hy_band는 FRED HY OAS 레벨만 — 신용 스프레드 카드의 'HYG 당일 −1% 격상'과 'FRED 결측 시 HYG/LQD 대체'는 카드 표시 전용(해설·스탠스·종합 미반영)."""
     p=prices or {}; Fd=fred or {}; ch=charts or {}
     def g(sym,k="price"):
         q=p.get(sym); return q.get(k) if q and q.get("ok") else None
@@ -802,17 +927,17 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
     def d20(a):   # 13pt/90일 시계열 → 약 20거래일 전 ≈ 3포인트 전
         v=[x for x in (a or []) if x is not None]; return round(v[-1]-v[-4],2) if len(v)>=4 else None
     _nm=lambda v: v/10 if (v is not None and v>20) else v   # JS norm() 미러 — 야후 ^TNX/^IRX가 ×10 스케일로 올 때
-    tnx,irx=_nm(g("^TNX")),_nm(g("^IRX"))
+    tnx,irx=_nm(g("^TNX")),_irx_bey(_nm(g("^IRX")))
     curve=round(tnx-irx,2) if tnx is not None and irx is not None else None
     vix,v3=g("^VIX"),g("^VIX3M")
     spy,s50=g("SPY"),g("SPY","sma50")
     f={"ew_st":EW_WORD.get(ew.get("st"),"?")+("(위험)" if ew.get("risk") else ""),"ew_score":ew.get("score"),"ew_axis":ew.get("axisCount"),"ew_strong":ew.get("strong"),
        "ew_hits":list(ew.get("hits") or []),"ew_missing":list(((ew.get("inputs") or {}).get("missing")) or []),
        "hy":fv("hyoas"),"hy_chg1":fc("hyoas"),"hy_chg20":d20(ch.get("hyoas")),"hy_band":_band(fv("hyoas"),4.5,5.0),
-       "nfci":fv("nfci"),"nfci_band":_band(fv("nfci"),0,0.5),
+       "nfci":fv("nfci"),"nfci_band":(None if fv("nfci") is None else "위험" if fv("nfci")>0.5 else "주의" if fv("nfci")>0 else "정상"),   # v2.26.3: 미러 정정 — JS fredPanel·calc_early와 같이 >0·>0.5(이전 ≥)
        "cccbb":last(ch.get("ccc_bb")),"cccbb_band":_band(last(ch.get("ccc_bb")),12,15),
        "real":fv("realrate"),"real_chg1":fc("realrate"),"real_band":_band(fv("realrate"),1.8,2.3),
-       "vix":vix,"vix_chg1":g("^VIX","chg"),"vix_band":_band(vix,20,26),"vixts":round(vix/v3,2) if vix and v3 else None,
+       "vix":vix,"vix_chg1":g("^VIX","chg"),"vix_band":_band(vix,20,26),"vixts":round(_vts(p),2) if vix and _vts(p) else None,   # v2.26.3: 동기 비율(_vts)
        "move":g("^MOVE"),"move_chg1":g("^MOVE","chg"),"move_band":_band(g("^MOVE"),100,125),
        "tnx":tnx,"curve":curve,"curve_band":(None if curve is None else ("위험" if tnx-irx<0 else "주의" if tnx-irx<0.5 else "정상")),   # v2.26.1 미러 정정: JS curveAxis와 같이 원값·엄격 부등호
        "netliq_bn":(Fd.get("netliq") or {}).get("value") if isinstance(Fd.get("netliq"),dict) else None,
@@ -821,6 +946,7 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
        "spy_vs50":round((spy/s50-1)*100,1) if spy and s50 else None,"qqq_chg1":g("QQQ","chg"),
        "gpu_excluded":bool((gpu or {}).get("excluded")),"gpu_median":(gpu or {}).get("median"),
        "obs_hits":list((obs or {}).get("hits") or [])}
+    f["obs_brent_chg20"]=((obs or {}).get("energy") or {}).get("brent_chg20")   # v2.26.3: 관찰 '에너지' 라벨 방향(급등/급락) 판별용 — 판정 무관
     # 순유동성: JS netLiqAxis 미러 — chg4w는 $bn 절대값, 판정은 chg4w/value*100(%) 기준 −1.2/−3
     #   [v2.24.1 정정] v2.24.0은 bn을 %로 오독해 −9.3bn(−0.16%)을 '위험'으로 판정 → 요약이 거시 카드(안정)와 모순
     f["netliq_chg4w_pct"]=round(f["netliq_chg4w_bn"]/f["netliq_bn"]*100,2) if (f["netliq_chg4w_bn"] is not None and f["netliq_bn"]) else None
@@ -839,17 +965,17 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
         f["broad_band"]="위험" if _r>_n/2 else "주의" if (_r+_sts.count("a"))>_n/2 else "정상"
     else: f["broad_band"]=None
     # VIX: JS vixAxis 미러 — 기간구조(VIX/VIX3M) ≥1.02면 한 단계 격상
-    if f["vix_band"] and vix and v3 and vix/v3>=1.02:   # v2.26.1 미러 정정: 반올림 전 비율(JS vixAxis)
+    if f["vix_band"] and vix and (_vts(p) or 0)>=1.02:   # v2.26.1 미러 정정: 반올림 전 비율(JS vixAxis) · v2.26.3: 동기 비율(_vts)
         f["vix_band"]={"정상":"주의","주의":"위험","위험":"위험"}[f["vix_band"]]
     # CCC-BB: JS refTrend 미러 — 레벨 12/15 + 최근 6포인트 확대 추세면 최소 주의
     _cv=[x for x in (ch.get("ccc_bb") or []) if x is not None]
     if len(_cv)>=2 and f["cccbb_band"]=="정상":
         _w=_cv[-6:]; _eps=abs(_cv[-1])*0.003 or 1e-6
-        if (_w[-1]-_w[0])>_eps: f["cccbb_band"]="주의"; f["cccbb_trend"]="확대"
-    f["_fv"]=2   # 팩트 스키마 버전 — 밴드 정의 변경 시 증가(구버전 기준일과의 밴드 비교 생략)
+        if (_w[-1]-_w[0])>=_eps: f["cccbb_band"]="주의"; f["cccbb_trend"]="확대"   # v2.26.3: 미러 정정 — JS refTrend(|dir|≥eps ∧ dir>0)와 같이 ≥
+    f["_fv"]=3   # 팩트 스키마 버전 — 밴드 정의 변경 시 증가(구버전 기준일과의 밴드 비교 생략) · 3 = 커브 3M 채권등가(v2.26.3)
     ents=[e for e in ((klr or {}).get("entries") or []) if e.get("status") in ("추적중","60미적중·90추적")]
     if ents:
-        e=ents[-1]; f["klr"]={"entry":e.get("entry_date"),"td":e.get("td"),"min_spx":e.get("min_spx_pct"),"max_hy_bp":e.get("max_hy_bp"),"left":max(0,60-(e.get("td") or 0)),"status":e.get("status"),
+        e=ents[-1]; f["klr"]={"entry":e.get("entry_date"),"td":e.get("td"),"min_spx":e.get("min_spx_pct"),"max_hy_bp":e.get("max_hy_bp"),"left":max(0,(90 if (e.get("td") or 0)>60 else 60)-(e.get("td") or 0)),"status":e.get("status"),   # v2.26.3: left = 60미적중·90추적(td>60)이면 90 기준 잔여(이전 0 고정)
                               "spx_now":e.get("spx_now_pct"),"hy_now_bp":e.get("hy_now_bp")}
     else: f["klr"]=None
     # ---- v2.25.0 진단·시나리오·스탠스 입력 — 전부 기존 판정·임계에서 파생(새 문턱 없음·T3 무관). 거리 부호: + = 임계까지 여유, − = 이미 초과
@@ -916,7 +1042,8 @@ def regime_text(f):
     return " · ".join(parts)
 
 _NUM=re.compile(r"\d+(?:[.,]\d+)?")
-THRESH_NUMS={4.5,5.0,0.0,0.5,12.0,15.0,1.8,2.3,20.0,26.0,0.95,1.02,100.0,125.0,1.2,3.0,60.0,30.0,40.0,90.0,10.0,150.0,50.0,200.0,1550.0}   # 카드 임계·KLR 규칙 상수
+THRESH_NUMS={4.5,5.0,0.0,0.5,12.0,15.0,1.8,2.3,20.0,26.0,0.95,1.02,100.0,125.0,1.2,3.0,60.0,30.0,40.0,90.0,10.0,150.0,50.0,200.0,
+             2.5,45.0,110.0,145.0,0.3,0.7,1.5,97.0,38.0}   # 카드 임계·KLR 규칙 상수 · v2.26.3: 누락 9개 추가(경계 2.5·VIX 항복권/시장 폭 45·VVIX 110·SKEW 145·NFCI 신용서브 0.3·DXY 0.7·사모대출 5d 1.5·고점권 97%·CAPE 38), 관찰 전용 1550 제거(팩트에 없음) — 0·3·5·10·12는 부호 대조의 소수 표기(−3.0% 등) 허용용으로 유지
 # v2.26.1: 지수·기간 '이름' 속 숫자(S&P 500의 500, 50일 평균선의 50 …)는 실측값이 아니므로 숫자 검증 전에 지움 — 12/12 첫 사이클 오탐('실측 외 숫자 500') 정정
 _NAME_NUM=re.compile(r"S&P\s?500|나스닥\s?100|러셀\s?2000|(?:5|20|50|100|200)일\s?(?:이동)?(?:평균선|선)|(?:2|5|10|30)년(?:물)?|3개월(?:물)?|H100|B200|(?:60|90)거래일|4주")
 # v2.26.1: 사람이 읽는 해설에 남으면 안 되는 내부 표기(nomd가 '_'를 지운 뒤에도 남는 토큰 기준)
@@ -927,9 +1054,22 @@ def _nums_in(t):
         try: out.add(float(m.replace(",","")))
         except ValueError: pass
     return out
+def _snums_in(t):
+    """v2.26.3: 부호 대조용 — [(부호 반영 값, 부호 명시 여부, 정수 표기 여부)]. 부호 = 숫자 바로 앞 +·-·− 이고 그 앞 글자가 영숫자·한글이 아닐 때만(10Y−3M·날짜 하이픈 제외)."""
+    t=t or ""; out=[]
+    for m in _NUM.finditer(t):
+        try: a=float(m.group(0).replace(",",""))
+        except ValueError: continue
+        i=m.start(); s=t[i-1:i]; s2=t[i-2:i-1] if i>=2 else ""
+        sg=(-1 if s in "-−" else 1) if (s and s in "+-−" and not s2.isalnum()) else 0
+        out.append((a*(sg or 1),sg!=0,re.fullmatch(r"\d+",m.group(0)) is not None))
+    return out
+# v2.26.3: 방향 모순 — '−6.0% 반등'·'+2% 하락'처럼 부호와 서술 방향이 어긋난 문장(12/12 라이브 'SPX -6.0% 반등' 통과 사례)
+_DIR_BAD=re.compile(r"(?<![0-9A-Za-z가-힣])[-−]\d+(?:[.,]\d+)?\s?(?:%p|%|포인트)?\s?(?:반등|상승(?!률)|회복|오르|올라)|(?<![0-9A-Za-z가-힣])\+\d+(?:[.,]\d+)?\s?(?:%p|%|포인트)?\s?(?:하락(?!률)|급락|떨어|내려|내리)")
 def validate_summary(text, facts_txt, f, require_num=False, kind=None):
     """모델 출력 기계 검증 — 위반 사유 문자열, 통과 None.
     ① 실측·변화목록·브리핑·임계 상수에 없는 숫자(수치 비교 · 19.5↔19.50 동일 취급 · 지수·기간 이름 속 숫자 제외) ② 변화행 숫자 인용 필수 ③ '정상' 밴드 지표에 악화 서술 ④ 마크다운 ⑤ 내부 표기(v2.26.1)
+    ⑥ v2.26.3: 부호 붙은 숫자는 부호까지 실측과 대조(임계 상수·정수 0~12 표기는 부호 무관) · '−x% 반등'·'+x% 하락' 방향 모순 거부
     kind: diag='정상' 영역에 악화 서술 거부 · outlook=단정어 거부·조건부 필수·원장 n<5면 유보 문장 필수 · stance=라벨로 시작 금지·매매 지시 거부"""
     if not text or re.search(r"[#*`]",text): return "형식"
     if require_num and not re.search(r"\d",text): return "숫자 없음"
@@ -939,6 +1079,10 @@ def validate_summary(text, facts_txt, f, require_num=False, kind=None):
     allowed=_nums_in(facts_txt)|THRESH_NUMS
     bad=[n for n in _nums_in(_NAME_NUM.sub(" ",text)) if not any(abs(n-a)<0.006 for a in allowed) and not (n==int(n) and 0<=n<=12)]
     if bad: return "실측 외 숫자 "+",".join(f"{b:g}" for b in bad[:3])
+    sp=[v for v,_,_ in _snums_in(facts_txt)]   # v2.26.3: 부호 있는 허용 풀(부호 없는 실측 = 양수)
+    sbad=[v for v,sg,lit in _snums_in(_NAME_NUM.sub(" ",text)) if sg and not (lit and abs(v)<=12) and not any(abs(abs(v)-a)<0.006 for a in THRESH_NUMS) and not any(abs(v-x)<0.006 for x in sp)]
+    if sbad: return "부호 불일치 "+",".join(f"{x:+g}" for x in sbad[:3])
+    if _DIR_BAD.search(text): return "방향 모순"
     if f.get("hy_band")=="정상" and re.search(r"스프레드\s*(확대|급등|상승)|신용\s*경색|신용경색",text): return "HY 모순"
     if f.get("vix_band")=="정상" and re.search(r"변동성\s*(급등|폭발)|공포\s*(구간|확산|장세)",text): return "VIX 모순"
     if f.get("real_band")=="정상" and re.search(r"실질금리\s*(급등|고공)",text): return "실질금리 모순"
@@ -968,7 +1112,7 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
     if not base: base={"d":today,"f":f}                # 첫 가동: 오늘 첫 팩트 기준(전일 비교는 내일부터)
     tod={"d":today,"f":f}
     if (base.get("f") or {}).get("_fv")!=f.get("_fv"):   # 밴드 정의가 다른 구버전 기준일 → 밴드 전환 비교 생략(가짜 '변화' 방지)
-        base={"d":base.get("d"),"f":{**(base.get("f") or {}),**{k:None for k in ("netliq_band","broad_band","vix_band","cccbb_band")}}}
+        base={"d":base.get("d"),"f":{**(base.get("f") or {}),**{k:None for k in ("netliq_band","broad_band","vix_band","cccbb_band","curve","curve_band")}}}
     deltas=facts_delta(base.get("f"),f)
     B=plain_brief(f,deltas,base.get("d"),base.get("f")); brief=brief_text(B,f,base.get("d"))   # v2.26.1 자연어 브리핑(모델 입력 + 폴백 재료)
     facts_txt=json.dumps(f,ensure_ascii=False)
@@ -1011,7 +1155,7 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
             else: print("[summary] 모델 출력 행 수 부족:",len(lines)); val={"lines":len(lines)}
         elif llm: print("[summary] 모델 호출 실패 → 결정적 문장:",llm)
     if change_txt is None:
-        change_txt="전일("+str(base.get("d"))+") 대비 "+", ".join(B["chg"][:5])+"."; src["change"]="engine"
+        change_txt=change_text(deltas,base.get("d")); src["change"]="engine"
     if regime_txt is None:
         regime_txt=diag_text(f,B); src["regime"]="engine"
     if outlook_txt is None:
@@ -1087,6 +1231,14 @@ def _asof(obs, target):
     for d,v in obs:
         if d<=target: return v
     return obs[-1][1] if obs else None
+
+def _sofr_iorb_bp(sofr_date, sofr_val, iorb_desc, max_gap=3):
+    # v2.26.3: SOFR 관측일 기준 IORB as-of 조인(iorb_desc 최신순·SOFR일 뒤 IORB 무시·공백 3일 초과/창 밖=None) — 최신값끼리 빼면 정책금리 변경일 ±25bp 가짜 스프레드
+    for d,v in (iorb_desc or []):
+        if d<=sofr_date:
+            gap=(datetime.strptime(sofr_date,"%Y-%m-%d")-datetime.strptime(d,"%Y-%m-%d")).days
+            return round((sofr_val-v)*100,1) if gap<=max_gap else None
+    return None
 
 def fetch_netliq():
     # 순유동성[$bn] = WALCL(백만)/1000 - WTREGEN(백만)/1000 - RRPONTSYD(십억), 날짜 as-of 조인
@@ -1166,16 +1318,22 @@ def fetch_g2_m2():
             "eu_t": round((en/1000.0)*xn/1000.0,2) if (en and xn) else None,
             "asof": anchor, "eu_asof": eu[0][0]}
 
-def cape_adjust(fred, prices):
+def cape_adjust(fred, prices, now=None):
     """v2.26.0 T1: 수동 CAPE를 현재 주가로 조정 — CAPE ∝ 가격(분모 10년 실질이익은 월 단위로 느림). 스크래핑 성공(cape_manual=False)이면 원값 유지.
-    ECY(초과 CAPE 수익률, Shiller 2020) = 100/CAPE − 실질10Y [%p] — 음수면 주식 기대 실질수익이 무위험 실질금리보다 낮음(버블 수치화)."""
+    v2.26.3: 수동값 = CAPE_MANUAL × (SPY/기준일 종가) ÷ (1+CAPE_E10_GROWTH)^(경과일/365.25) — E10 성장 보정은 [추정] · cape_asof·cape_age_d·cape_stale(>45일) 동봉.
+    ECY(초과 CAPE 수익률, Shiller 2020) = 100/CAPE − 실질10Y(TIPS·DFII10) [%p] — 음수면 주식 기대 실질수익이 무위험 실질금리보다 낮음(버블 수치화)."""
     if not (isinstance(fred,dict) and fred.get("ok")): return
     q=(prices or {}).get("SPY") or {}
     spy=q.get("price") if q.get("ok") else None
-    if fred.get("cape_manual") and fred.get("cape") is not None and spy:
-        fred["cape_raw"]=fred["cape"]
-        fred["cape_adj_pct"]=round((spy/CAPE_MANUAL_REF_SPY-1)*100,1)
-        fred["cape"]=round(fred["cape"]*spy/CAPE_MANUAL_REF_SPY,1)
+    if fred.get("cape_manual") and fred.get("cape") is not None:
+        age=((now or datetime.now(timezone.utc)).date()-datetime.strptime(CAPE_MANUAL_DATE,"%Y-%m-%d").date()).days   # v2.26.3: 기준일 경과일(일 단위 비례)
+        fred["cape_asof"]=CAPE_MANUAL_DATE; fred["cape_age_d"]=age; fred["cape_stale"]=age>CAPE_STALE_D
+        if spy:
+            g=(1+CAPE_E10_GROWTH)**(max(age,0)/365.25)   # v2.26.3: E10 분모 성장 보정(사용자 결정③ · 추정)
+            fred["cape_raw"]=fred["cape"]
+            fred["cape_adj_pct"]=round((spy/CAPE_MANUAL_REF_SPY-1)*100,1)
+            fred["cape_e10_pct"]=round((g-1)*100,1)
+            fred["cape"]=round(fred["cape"]*spy/CAPE_MANUAL_REF_SPY/g,1)
     rr=(fred.get("realrate") or {}).get("value") if isinstance(fred.get("realrate"),dict) else None
     fred["ecy"]=round(100/fred["cape"]-rr,2) if (fred.get("cape") and rr is not None) else None
 
@@ -1188,7 +1346,8 @@ def fetch_fred():
     # SOFR-IORB 스프레드 (레포 경색 근사, bp)
     try:
         if out.get("sofr") and out.get("iorb"):
-            out["sofr_iorb"]=round((out["sofr"]["value"]-out["iorb"]["value"])*100,1)  # bp
+            # v2.26.3: IORB는 SOFR 관측일 as-of(FRED IORB는 미래일까지 선공표 → 최신값끼리 빼면 FOMC 직후 ±25bp 가짜 값), 조인 실패=None(결측)
+            out["sofr_iorb"]=_sofr_iorb_bp(out["sofr"]["date"],out["sofr"]["value"],fred_obs("IORB",30) or [(out["iorb"]["date"],out["iorb"]["value"])])  # bp
     except Exception:
         out["sofr_iorb"]=None
     # 실러 CAPE (스크래이핑 시도 → 실패 시 수동값)
@@ -1245,6 +1404,22 @@ def fred_series_dated(series_id, limit=1000):
         obs=json.loads(raw).get("observations",[])
         out=[(o["date"],float(o["value"])) for o in obs if o["value"] not in (".","")]
         return out[::-1] or None
+    except Exception:
+        return None
+
+def fred_sofr_iorb_series(points=13):
+    # v2.26.3: SOFR−IORB 차트[bp] — 관측 120개 인덱스 zip(SOFR 영업일·IORB 달력일로 창이 달라 가짜 −24~−28bp) 대신 SOFR 관측일마다 IORB as-of 조인 후 fred_series와 같은 다운샘플
+    try:
+        sofr=fred_series_dated("SOFR",120); iorb=fred_series_dated("IORB",200)
+        if not (sofr and iorb): return None
+        iorb=iorb[::-1]
+        vals=[x for x in (_sofr_iorb_bp(d,v,iorb) for d,v in sofr) if x is not None]
+        if not vals: return None
+        if len(vals)<=points: return vals
+        step=len(vals)/points
+        out=[vals[min(int(i*step),len(vals)-1)] for i in range(points)]
+        out[-1]=vals[-1]
+        return out
     except Exception:
         return None
 
@@ -1352,6 +1527,15 @@ def build_fragility(prev):
           "| margin/GDP:",fr.get("margin_gdp_pct"),"% | curve:",fr.get("curve_bp"),"bp · 재정상화",fr.get("curve_uninv_months"),"개월")
     return fr
 
+def _gpu_win(hist):
+    """v2.26.3: H100 hist 시간창 — 마지막 점 기준 48h 이내(최대 48점) · JS gpuWin 미러. 복구 첫 사이클에 수개월 전 유지값이 first가 되어 가짜 위험·주의가 최대 47h 뜨던 결함 차단."""
+    h=[x for x in (hist or []) if isinstance(x,dict) and x.get("v") is not None]
+    def _t(x):
+        try: return datetime.strptime(str(x.get("d"))[:13],"%Y-%m-%dT%H").replace(tzinfo=timezone.utc).timestamp()
+        except Exception: return None
+    t1=_t(h[-1]) if h else None
+    if t1 is None: return h[-48:]
+    return [x for x in h if _t(x) is not None and t1-_t(x)<48*3600][-48:]
 def fetch_gpu_price(prev):
     """H100 시세(중앙값) 수집 — computeprices.com 무료 JSON(/api/v1/gpu-prices). 실패시 graceful.
     누적: 시간당 1포인트씩 최근 48개 (추세 그래프용)."""
@@ -1399,7 +1583,7 @@ def fetch_gpu_price(prev):
             hist[-1]={"d":hourkey,"v":median}
         else:
             hist.append({"d":hourkey,"v":median})
-        hist=hist[-48:]
+        hist=_gpu_win(hist)   # v2.26.3: 개수(48) 대신 시간창(48h) — 48h+ 공백 뒤 복구면 낡은 점 자동 폐기
         last_ok=hourkey
     if stale and last_ok is None:
         last_ok="2026-07-09T15"   # 1회성 시드: 재스탬프 결함으로 유실된 마지막 실수집 시각(data.json 커밋 a0259225 = stale:false 최종)
@@ -1433,11 +1617,7 @@ def fetch_charts(fred):
     ch["hyoas"]=fred_series("BAMLH0A0HYM2")
     ch["nfci"]=fred_series("NFCI")
     # SOFR-IORB (레포 경색, bp) — 두 시계열 차이
-    sofr=fred_series("SOFR"); iorb=fred_series("IORB")
-    if sofr and iorb and len(sofr)==len(iorb):
-        ch["sofr_iorb"]=[round((a-b)*100,1) for a,b in zip(sofr,iorb)]
-    else:
-        ch["sofr_iorb"]=None
+    ch["sofr_iorb"]=fred_sofr_iorb_series()   # v2.26.3: 관측 수 zip → SOFR 관측일 기준 IORB as-of 조인
     # 신용 품질 분산 (CCC−BB, %p) — 부실 집중도 선행: CCC가 먼저·크게 벌어짐. 확대=조기 신용경색 신호(HY보다 이름)
     ccc=fred_series("BAMLH0A3HYC"); bb=fred_series("BAMLH0A1HYBB")
     if ccc and bb and len(ccc)==len(bb):
@@ -1480,9 +1660,10 @@ def _group_status(p, syms):
     if not n: return None
     return "r" if r>n/2 else ("a" if (r+a)>n/2 else "g")
 
+CREDIT_SYMS=["BIZD","ARCC","OBDC","CRWV","BKLN","SRLN","JBBB"]   # v2.26.3: _credit_status·ew_inputs 공용(출석부 커버리지)
 def _credit_status(p):
     """클라이언트 creditPanel 복제 (7종) — C게이트: 차주(CRWV)는 대주·부채 동반 약세 시에만 투표"""
-    syms=["BIZD","ARCC","OBDC","CRWV","BKLN","SRLN","JBBB"]
+    syms=CREDIT_SYMS
     stats=[]
     for sym in syms:
         q=p.get(sym)
@@ -1502,14 +1683,15 @@ def _credit_status(p):
     if r>=1 or early>=1: return "a"
     return "g"
 
+CHAIN_GROUPS=[["MSFT","GOOGL","AMZN","META","ORCL"],   # v2.26.3: _chain_status·ew_inputs 공용(출석부 커버리지)
+              ["NVDA","AVGO","AMD","TSM","ASML","MRVL"],
+              ["MU","SNDK","STX","WDC","005930.KS","000660.KS"],
+              ["ANET","ALAB","CRDO","VRT","CIEN","COHR"],
+              ["VST","CEG","NRG","TLN","GEV","PWR"],
+              ["FCX","SCCO","CPER","CCJ","URA","UEC"]]
 def _chain_status(p):
     """클라이언트 chainBasket 복제 (그룹 2단 과반)"""
-    groups=[["MSFT","GOOGL","AMZN","META","ORCL"],
-            ["NVDA","AVGO","AMD","TSM","ASML","MRVL"],
-            ["MU","SNDK","STX","WDC","005930.KS","000660.KS"],
-            ["ANET","ALAB","CRDO","VRT","CIEN","COHR"],
-            ["VST","CEG","NRG","TLN","GEV","PWR"],
-            ["FCX","SCCO","CPER","CCJ","URA","UEC"]]
+    groups=CHAIN_GROUPS
     r=a=n=0
     for g in groups:
         st=_group_status(p,g)
@@ -1531,7 +1713,7 @@ CHAIN_ALL=["MSFT","GOOGL","AMZN","META","ORCL","NVDA","AVGO","AMD","TSM","ASML",
 COMP_RULE="그림자(b): 경계 = 합산≥4 ∨ 신용 위험 ∨ (거시 위험 ∧ 신용≥주의) · 위험 = 합산≥6 ∨ 신용∧거시 위험 — 현행 F1(거시 단독 위험→경계) 제거"
 def _lv(b): return {"정상":"g","주의":"a","위험":"r"}.get(b)
 def _set_verd(states):
-    """JS setVerd(kind!='ai') 미러: 2축+ 위험=r · 1축 위험 또는 2축+ 주의=a · 그 외 g · 입력 없음 None"""
+    """JS setVerd 미러(v2.26.3: 도달 불가 kind=='ai' 분기 삭제): 2축+ 위험=r · 1축 위험 또는 2축+ 주의=a · 그 외 g · 입력 없음 None"""
     s=[x for x in states if x]
     if not s: return None
     r=s.count("r"); a=s.count("a")
@@ -1557,7 +1739,7 @@ def _gpu_status(gpu):
     """JS renderGpu 미러: median 없음/S2 제외(excluded)→None('n') · hist 첫→끝 누적 −10%=r · −5%=a · 그 외 g"""
     g=gpu or {}
     if g.get("median") is None or g.get("excluded"): return None
-    hist=[h.get("v") for h in (g.get("hist") or []) if isinstance(h,dict) and h.get("v") is not None]
+    hist=[h.get("v") for h in _gpu_win(g.get("hist"))]   # v2.26.3: 시간창(마지막 점 기준 48h) — JS gpuWin 미러
     if len(hist)>=2 and hist[0]:
         pct=(hist[-1]/hist[0]-1)*100
         return "r" if pct<=-10 else "a" if pct<=-5 else "g"
@@ -1581,6 +1763,7 @@ def composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp):
     if ez is not None:
         if ez>=2: credit="r"
         elif ez>=1 and credit=="g": credit="a"
+    if s_fred is None and not cb and ez is None: credit=None   # v2.26.3: FRED·CCC-BB·EBP 전부 결측 → 신용 미평가(JS credit1='n') — 합산 제외·'안정' 오표기 차단
     s_gpu=_gpu_status(gpu); s_chain=_chain_status(prices or {})
     ai="r" if s_gpu=="r" else "a" if s_gpu=="a" else "a" if s_chain=="r" else ("g" if s_chain else None)
     PT={"g":0,"a":1,"r":2}
@@ -1621,16 +1804,44 @@ def _falling(arr, k=3):
         if t[i] is None or t[i-1] is None or t[i]>=t[i-1]: return False
     return True
 
+VIXTS_SYNC_S=900   # v2.26.3: VIX·VIX3M 체결시각(mt) 차 허용 15분 — 초과면 마지막 동기 비율 유지(임계 1.02·20 무변경)
+def vix_ts_sync(prices, prev):
+    """v2.26.3: prices['^VIX']['ts']={r,sync,mt,lr} 부착 — 두 mt 차 ≤15분이면 r=VIX/VIX3M(동기), 아니면 직전 data.json의 마지막 동기 비율(lr) 승계(없으면 None).
+    VIX·VIX3M 중 하나라도 수집 실패면 r=None(결측=미평가 유지)이되 lr(마지막 동기 비율)·mt(그 시각)는 보존 — 피드 장애 1사이클이 승계를 끊지 않게.
+    배경: 장외엔 VIX만 GTH 값으로 갱신되고 VIX3M은 전일 종가 → 비동기 비율이 역전을 허위로 만듦(역전 사이클 1,590 중 257이 30분+ 어긋남)."""
+    P=prices if isinstance(prices,dict) else {}
+    q=P.get("^VIX"); q3=P.get("^VIX3M") if isinstance(P.get("^VIX3M"),dict) else {}
+    if not isinstance(q,dict): return
+    pt=((((prev or {}).get("prices") or {}).get("^VIX")) or {}).get("ts") if isinstance(prev,dict) else None
+    pt=pt if isinstance(pt,dict) else {}
+    lr=pt.get("lr") if pt.get("lr") is not None else pt.get("r")
+    v=q.get("price") if q.get("ok") else None; v3=q3.get("price") if q3.get("ok") else None
+    m,m3=q.get("mt"),q3.get("mt")
+    if v is not None and v3 and m and m3 and abs(m-m3)<=VIXTS_SYNC_S: r=v/v3; q["ts"]={"r":r,"sync":True,"mt":max(m,m3),"lr":r}
+    else: q["ts"]={"r":(lr if (v is not None and v3) else None),"sync":False,"mt":pt.get("mt") if lr is not None else None,"lr":lr}
+def _vts(p):
+    """v2.26.3: 판정용 VIX/VIX3M — ts(동기 비율) 우선, ts 없는 구 데이터·리플레이는 원비율(JS vixTs 미러)"""
+    q=(p or {}).get("^VIX") or {}; t=q.get("ts")
+    if isinstance(t,dict): return t.get("r")
+    q3=(p or {}).get("^VIX3M") or {}
+    v=q.get("price") if q.get("ok") else None; v3=q3.get("price") if q3.get("ok") else None
+    return v/v3 if (v is not None and v3) else None
+
 def ew_inputs(prices,fred,charts):
     """R3 출석부: calc_early가 실제 소비하는 입력의 가용성 — 결측=해당 신호 미평가(점수 하한 편향).
-    ⚠ calc_early에 신호 추가/삭제 시 이 목록도 함께 갱신(패치 시점 기계 추출로 동기화됨)."""
+    ⚠ calc_early에 신호 추가/삭제 시 이 목록도 함께 갱신(패치 시점 기계 추출로 동기화됨).
+    v2.26.3: 묶음 입력도 점호 — 사모대출 7종(_credit_status) 과반 미만, AI 체인 6그룹(_chain_status) 과반 미만 또는 시장 폭 표본(_breadth) 20종 미만이면 결측(cov에 n/7·n/6그룹·n/35종)."""
     P=prices or {}; F=fred or {}; C=charts or {}
     _p=lambda k: bool(P.get(k) and P[k].get("ok") and P[k].get("price") is not None)
     _f=lambda k: bool((F.get(k) or {}).get("value") is not None)
     _c=lambda k: bool(C.get(k))
     items=[("DX-Y.NYB",_p("DX-Y.NYB")),("ES=F",_p("ES=F")),("GLD",_p("GLD")),("HYG",_p("HYG")),("NQ=F",_p("NQ=F")),("QQQ",_p("QQQ")),("SPY",_p("SPY")),("MOVE",_p("^MOVE")),("SKEW",_p("^SKEW")),("VIX",_p("^VIX")),("VIX3M",_p("^VIX3M")),("VVIX",_p("^VVIX")),("HYOAS",_f("hyoas")),("NFCI",_f("nfci")),("차트:bizd",_c("bizd")),("차트:ccc_bb",_c("ccc_bb")),("차트:hyoas",_c("hyoas")),("차트:rsp_spy",_c("rsp_spy")),("차트:vix",_c("vix")),("차트:xlf_spy",_c("xlf_spy"))]
+    _cn=sum(1 for s in CREDIT_SYMS if _p_status(P.get(s)))   # v2.26.3: 묶음 커버리지 — 7종 전멸 시 강한 신호 무경고 소실 방지
+    _gn=sum(1 for g in CHAIN_GROUPS if _group_status(P,g)); _bn=_breadth(P)[1]
+    items+=[("사모대출",_cn*2>len(CREDIT_SYMS)),("AI체인",_gn*2>len(CHAIN_GROUPS) and _bn>=20)]
     missing=[n for n,okv in items if not okv]
-    return {"total":len(items),"ok":len(items)-len(missing),"missing":missing}
+    return {"total":len(items),"ok":len(items)-len(missing),"missing":missing,
+            "cov":{"사모대출":f"{_cn}/{len(CREDIT_SYMS)}","AI체인":f"{_gn}/{len(CHAIN_GROUPS)}그룹·{_bn}/{len(CHAIN_ALL)}종"}}
 
 def schema_gate(prev_exists, prev, ew, history, klr, ipo=None):
     """R3 현관 검문(구조 보호): 깨진 실행이 좋은 데이터를 덮어쓰지 않게 저장 전 차단.
@@ -1639,7 +1850,8 @@ def schema_gate(prev_exists, prev, ew, history, klr, ipo=None):
     miss=[]
     if not (ew or {}).get("st"): miss.append("early.st 부재")
     if prev_exists and prev is None: miss.append("이전 data.json 파싱 실패")
-    if not history: miss.append("history 소실")
+    _ph=len((prev or {}).get("history")) if isinstance((prev or {}).get("history"),list) else 0
+    if not history or len(history)<min(_ph,30): miss.append(f"history 소실({_ph}→{len(history or [])})")   # v2.26.3: update_history는 늘 1건 이상이라 '비었나'만 보면 무력 → 이전 대비 축소 검사(30 = 구 상한 · 상한 증가와 무관하게 오차단 없음)
     _pk=len((((prev or {}).get("klr") or {}).get("entries")) or [])
     _ck=len(((klr or {}).get("entries")) or [])
     if _ck<_pk: miss.append(f"KLR 원장 축소({_pk}→{_ck})")
@@ -1672,8 +1884,8 @@ def calc_early(prices, fred, charts):
     if sCredit=="r": add("사모대출 주가 급약세",1,"slow")
     elif sCredit=="a": add("사모대출 주가 약세",0.5,"slow")
     # 강한 신호
-    v=g("^VIX"); v3=g("^VIX3M")
-    if v is not None and v3 and v/v3>=1.02 and v>=20: add("기간구조 역전",1,"fast")  # 마진+VIX레벨
+    v=g("^VIX"); vts=_vts(p)   # v2.26.3: VIX/VIX3M = 동기 비율(_vts) — 장외 GTH VIX ÷ 전일 VIX3M 허위 역전 차단
+    if v is not None and vts and vts>=1.02 and v>=20: add("기간구조 역전",1,"fast")  # 마진+VIX레벨
     spy_c,qqq_c,es_c,nq_c=gc("SPY"),gc("QQQ"),gc("ES=F"),gc("NQ=F")
     cash_drop=(spy_c is not None and spy_c<=-2) or (qqq_c is not None and qqq_c<=-2)
     fut_drop=(es_c is not None and es_c<=-2) or (nq_c is not None and nq_c<=-2)
@@ -1729,7 +1941,7 @@ def calc_early(prices, fred, charts):
             add("폭 축소(쏠림 랠리)",0.5,None)   # 지수는 고점권인데 과반이 50일선 아래 = 좁아진 랠리(고전적 선행)
     # 조기징후 (점수 0, 2개+ → 주의)
     early_hits=[]
-    if v is not None and v3 and v/v3>=0.95 and not (v/v3>=1.02 and v>=20): early_hits.append("기간구조 임박")
+    if v is not None and vts and vts>=0.95 and not (vts>=1.02 and v>=20): early_hits.append("기간구조 임박")
     if _falling(ch.get("bizd")): early_hits.append("신용프록시 약화")
     if v is not None and v<20 and sk is not None and sk>=145: early_hits.append("숨은 헤지")
     # 레짐 지속성: 지수가 3개월 고점 대비 -4%+ 낙폭이면 조정 진행 중 — 급성 스파이크 풀려도 유지 (JS와 동일)
@@ -1757,7 +1969,7 @@ def calc_early(prices, fred, charts):
     return {"score":round(score,1),"axisCount":axisCount,"st":st,"hits":hits,"early":early_hits,"strong":strong,"risk":risk}
 
 def update_history(prev, ew):
-    """30일 일별 조기경보 이력 누적 (하루 1개, 최신값으로 갱신)"""
+    """일별 조기경보 이력 누적 (하루 1개, 최신값으로 갱신 · 최근 400일 보존)"""
     hist = (prev or {}).get("history",[]) if prev else []
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     entry={"d":today,"score":ew["score"],"st":ew["st"],"axis":ew["axisCount"],"risk":bool(ew.get("risk")),"hits":ew["hits"]}
@@ -1765,7 +1977,7 @@ def update_history(prev, ew):
         hist[-1]=entry  # 오늘 것 갱신
     else:
         hist.append(entry)
-    return hist[-30:]  # 최근 30일
+    return hist[-400:]  # v2.26.3: 30→400(≈13개월) — 그림자 판정(history[].comp) 4~8주 관찰용 보존 · 화면 타임라인은 index.html이 최근 30개만 표시
 
 IPO_DENY_DEFAULT=["OAIW","ANTW"]   # Harbor ETF Trust 테마 ETF — 야후가 quoteType=EQUITY(PCX)로 표기하지만 상장 본체 아님
 IPO_NAME_EXCL=re.compile(r"(ETF|Fund|Trust|Ecosystem|Index|Tokenized|Pre-?IPO|Derivatives|\d+x\s*(Long|Short))",re.I)
@@ -1867,7 +2079,7 @@ def upcoming_events():
     """주요 거시 이벤트 — 발표 '시각'(미 동부)까지 반영해 24시간 이내면 D-DAY로 계산."""
     from zoneinfo import ZoneInfo
     ET=ZoneInfo("America/New_York")
-    # (날짜, 이름, ET 발표시각). CPI 08:30 · FOMC 14:00 · 실적 16:00(장 마감 후)
+    # (날짜, 이름, ET 발표시각). CPI·고용보고서 08:30 · FOMC 14:00 · 실적 16:00(장 마감 후)
     EVENTS=[
         # FOMC 성명 발표일(2일차) — 연준 공식 캘린더 검증(2026-06-10)
         ("2026-06-17","FOMC 금리결정","14:00"),
@@ -1875,6 +2087,17 @@ def upcoming_events():
         ("2026-09-16","FOMC 금리결정","14:00"),
         ("2026-10-28","FOMC 금리결정","14:00"),
         ("2026-12-09","FOMC 금리결정","14:00"),
+        # v2.26.3: 2027 FOMC — 연준 공식 캘린더 확인(2026-12-12 조회, 페이지 Last Update 2026-12-09 · 각 일정은 직전 회의 확정 전까지 잠정)
+        ("2027-01-27","FOMC 금리결정","14:00"),
+        ("2027-03-17","FOMC 금리결정","14:00"),
+        ("2027-04-28","FOMC 금리결정","14:00"),
+        ("2027-06-09","FOMC 금리결정","14:00"),
+        ("2027-07-28","FOMC 금리결정","14:00"),
+        ("2027-09-15","FOMC 금리결정","14:00"),
+        ("2027-10-27","FOMC 금리결정","14:00"),   # 10/26~27: 페이지에 'Monetary Policy Strategy Meeting' 병기·SEP 표시 없음 — 정례 8회 중 하나라 금리결정 라벨 유지[추정]
+        ("2027-11-17","FOMC 금리결정","14:00"),
+        # 2028 첫 회의(1/25~26) — 같은 페이지 기재(잠정). 소진 경고 시작 2027-09-18 → 2027-11-27
+        ("2028-01-26","FOMC 금리결정","14:00"),
         # 미 CPI — BLS 공식 일정표 검증(2026-06-10)
         ("2026-06-10","미 CPI(5월)","08:30"),
         ("2026-07-14","미 CPI(6월)","08:30"),
@@ -1883,22 +2106,60 @@ def upcoming_events():
         ("2026-10-14","미 CPI(9월)","08:30"),
         ("2026-11-10","미 CPI(10월)","08:30"),
         ("2026-12-10","미 CPI(11월)","08:30"),
+        # v2.26.3: 2027 CPI — BLS 공식 일정표 확인(2026-12-12 조회 · 괄호=기준월, 27년 12월분은 2028-01 발표라 미포함)
+        ("2027-01-13","미 CPI(12월)","08:30"),
+        ("2027-02-11","미 CPI(1월)","08:30"),
+        ("2027-03-10","미 CPI(2월)","08:30"),
+        ("2027-04-13","미 CPI(3월)","08:30"),
+        ("2027-05-12","미 CPI(4월)","08:30"),
+        ("2027-06-10","미 CPI(5월)","08:30"),
+        ("2027-07-14","미 CPI(6월)","08:30"),
+        ("2027-08-11","미 CPI(7월)","08:30"),
+        ("2027-09-14","미 CPI(8월)","08:30"),
+        ("2027-10-14","미 CPI(9월)","08:30"),
+        ("2027-11-10","미 CPI(10월)","08:30"),
+        ("2027-12-10","미 CPI(11월)","08:30"),
+        # v2.26.3: 미 고용보고서 — BLS 공식 일정표(schedule/news_release/empsit.htm, 2026-12-12 조회) 2027 발표 12건(기준월 26년 12월~27년 11월)
+        #   첫 금요일 관례와 다른 달: 1/8(1/1 신정 이월) · 10/8(기준주 규칙) — 관례 대신 공식값 고정
+        ("2027-01-08","미 고용보고서","08:30"),
+        ("2027-02-05","미 고용보고서","08:30"),
+        ("2027-03-05","미 고용보고서","08:30"),
+        ("2027-04-02","미 고용보고서","08:30"),
+        ("2027-05-07","미 고용보고서","08:30"),
+        ("2027-06-04","미 고용보고서","08:30"),
+        ("2027-07-02","미 고용보고서","08:30"),
+        ("2027-08-06","미 고용보고서","08:30"),
+        ("2027-09-03","미 고용보고서","08:30"),
+        ("2027-10-08","미 고용보고서","08:30"),
+        ("2027-11-05","미 고용보고서","08:30"),
+        ("2027-12-03","미 고용보고서","08:30"),
         # 실적 — 회사 공시 전(통상 2~3주 전 확정)이라 예상치
         ("2026-07-23","하이퍼스케일러 실적 시작(예상)","16:00"),
         ("2026-08-27","NVDA 실적(예상)","16:00"),
         # 한은 금통위 — 통방일 10:00 KST (2026-07-06 검색 검증: 7/16 기대 지배적)
         ("2026-07-16","한은 금통위(기준금리)","10:00","KST"),
     ]
-    # 미 고용보고서 — 관례(익월 첫 금요일 08:30 ET). 휴일 예외 가능해 '(관례)' 라벨
-    import calendar as _cal
     _today=datetime.now(timezone.utc).date()   # (EVENTS 정의 시점 — 함수 하단 today보다 먼저 필요)
-    _d=_today.replace(day=1)
-    for _ in range(2):
-        _m=_d.month%12+1; _y=_d.year+(1 if _d.month==12 else 0)
-        _first_fri=next(dd for dd in range(1,8) if _cal.weekday(_y,_m,dd)==4)
-        _ds=f"{_y}-{_m:02d}-{_first_fri:02d}"
-        if _ds>_today.isoformat(): EVENTS.append((_ds,"미 고용보고서(관례)","08:30"))
-        _d=_d.replace(year=_y,month=_m)
+    # v2.26.3: 정적 FOMC·CPI·고용보고서 목록이 60일 이내 소진되면 로그 경고(텔레그램·화면·판정 무변경) · 항목별 try — 오타 날짜 1행이 수집 전체를 멈추지 않게
+    _last={}
+    for _k in ("FOMC","CPI","고용보고서"):
+        try:
+            _lst=_last[_k]=max((r[0] for r in EVENTS if _k in r[1]),default="")
+            if not _lst or (datetime.strptime(_lst,"%Y-%m-%d").date()-_today).days<=60: print(f"[events] 정적 캘린더 {_k} 마지막 {_lst or '없음'} — 60일 이내 소진, 연준·BLS 공식 일정으로 갱신 필요")
+        except Exception as _e: print(f"[events] 정적 캘린더 {_k} 점검 실패: {_e!r}")
+    # 미 고용보고서 폴백 — 정적 공식 목록의 마지막 날짜 이후에만, 당월 발표분부터. '(관례)' 라벨
+    #   BLS 관례: 기준주(12일이 든 일~토) 종료 후 셋째 금요일 08:30 ET · 연초 이월: 1/1~1/3 → 1주 뒤(2016·2020·2021·2025·2026·2027 선례)
+    #   · 7/3·7/4 금요일(독립기념일·대체휴일) → 전날 목요일(2015·2020·2025·2026) — BLS 아카이브 132건(2015-07~2026-12 발표) 중 129건 재현(불일치 3건 = 2025 예산 공백 여파)
+    try:
+        _ref=(_today.replace(day=1)-timedelta(days=1)).replace(day=1)   # 전월 기준월 = 당월 발표분
+        for _ in range(3):
+            _d12=_ref.replace(day=12)
+            _rel=_d12+timedelta(days=(5-_d12.weekday())%7+20)   # 기준주 토요일 + 20일 = 셋째 금요일
+            if _rel.month==1 and _rel.day<=3: _rel+=timedelta(days=7)
+            elif (_rel.month,_rel.day) in ((7,3),(7,4)): _rel-=timedelta(days=1)
+            if _rel.isoformat()>_last.get("고용보고서",""): EVENTS.append((_rel.isoformat(),"미 고용보고서(관례)","08:30"))
+            _ref=(_ref+timedelta(days=32)).replace(day=1)
+    except Exception as _e: print(f"[events] 고용보고서 관례 계산 실패: {_e!r}")
     now=datetime.now(timezone.utc); today=now.date()
     out=[]
     for row in EVENTS:
@@ -1920,7 +2181,7 @@ TG_TOKEN=os.environ.get("TELEGRAM_TOKEN","")
 TG_CHAT=os.environ.get("TELEGRAM_CHAT_ID","")
 NOTIFY_LOG={}        # {sha1[:16](본문): ISO시각} — data.json.notify_log 로 영속 (main에서 prev 복원)
 NOTIFY_TTL_H=24
-def tg_send(text, force=False):
+def tg_send(text, force=False, key=None):
     """텔레그램 발송 — 공통 dedup 계층(v2.23.6, HANDOFF §7.7): 동일 본문 24h 내 재송신 금지. force=True(🎯 적중 등)만 TTL 무시."""
     if not TG_TOKEN or not TG_CHAT: return False
     now=datetime.now(timezone.utc)
@@ -1928,7 +2189,7 @@ def tg_send(text, force=False):
         try:
             if (now-datetime.fromisoformat(ts)).total_seconds()>NOTIFY_TTL_H*3600: NOTIFY_LOG.pop(k,None)
         except Exception: NOTIFY_LOG.pop(k,None)
-    h=hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+    h=hashlib.sha1((key or text).encode("utf-8")).hexdigest()[:16]   # v2.26.3: key 지정 시 본문 대신 key로 24h 중복 차단(🚨 본문은 hits·VIX·요약이 섞여 매번 달라 본문 해시로는 안 걸림)
     if not force and h in NOTIFY_LOG:
         print("텔레그램 dedup 억제(24h 내 동일 본문):",text[:40].replace("\n"," ")); return False
     try:
@@ -1940,7 +2201,7 @@ def tg_send(text, force=False):
     except Exception as e:
         print("텔레그램 발송 실패:",str(e)[:100]); return False
 
-def maybe_alert(prev, ew, summary, prices, fred):
+def maybe_alert(prev, ew, summary, prices, fred, base_ew=None):
     """위험 단계가 '상향 전환'될 때만 알림 (스팸 방지)."""
     # 조기경보 단계: g<a<r 순서 + 3축이면 최상
     order={"g":0,"a":1,"r":2}
@@ -1949,6 +2210,7 @@ def maybe_alert(prev, ew, summary, prices, fred):
         if e.get("risk"): return 3                       # 위험 = 3축+점수3+강한2 (calc_early와 동일 기준)
         return order.get(e.get("st","g"),0)
     prev_ew=(prev or {}).get("early",{}) if prev else {}
+    if isinstance(base_ew,dict): prev_ew=base_ew   # v2.26.3: 직전이 피드 장애 사이클이면 main이 넘긴 마지막 정상 사이클 단계와 비교(복구 직후 가짜 🚨 차단)
     cur_t, prev_t = tier(ew), tier(prev_ew)
     label={0:"안정",1:"주의",2:"경계",3:"위험"}
     # 상향 전환(악화)일 때만 — 완화는 알림 안 함(스팸 방지)
@@ -1960,15 +2222,15 @@ def maybe_alert(prev, ew, summary, prices, fred):
             f"🚨 <b>폭락탐지기</b> — 단계 상향",
             f"<b>{label[prev_t]} → {label[cur_t]}</b>",
         ]
-        if hits: lines.append("신호: "+" · ".join(hits[:4]))
+        if hits: lines.append("신호: "+" · ".join(html.escape(str(h),quote=False) for h in hits[:4]))   # v2.26.3: parse_mode=HTML — 동적 텍스트 &<> 이스케이프(미처리 시 400 can't parse entities로 조용히 실패)
         meta=[]
         if vix is not None: meta.append(f"VIX {vix:.0f}")
         if hy is not None: meta.append(f"HY {hy:.2f}%")
         if meta: lines.append(" / ".join(meta))
-        if summary and summary.get("text"): lines.append("\n"+summary["text"][:120])
+        if summary and summary.get("text"): lines.append("\n"+html.escape(str(summary["text"])[:120],quote=False))
         lines.append("\n<a href='https://jisk.net/'>대시보드 열기</a>")
         lines.append("<i>보조 경보입니다. 단독 매매 근거로 삼지 마세요.</i>")
-        sent=tg_send("\n".join(lines))
+        sent=tg_send("\n".join(lines),key=f"🚨 {label[prev_t]}→{label[cur_t]}")   # v2.26.3: 같은 전환은 NOTIFY_TTL_H(24h) 쿨다운
         print("알림 발송:" , "성공" if sent else "실패/미설정", f"({label[prev_t]}→{label[cur_t]})")
 
 def _gc_get(path, start, end):
@@ -2016,13 +2278,47 @@ def fetch_visit_stats(prev):
     print("[방문자] 수집:", visitors, "| 시간대합:", (sum(hh) if got else "응답에 hourly 없음"))
     return visitors, hours
 
-def update_klr(prev, ew, prices, fred):
+KLR_OLD_BASIS="장중(구 규칙)"   # v2.26.3: 사용자 결정①(12/12) 이전 진입 — 장중 10분 표본 진입·채점 그대로(사후조정 금지), 감사 필드만 병기
+KLR_EOD_KNOWN={"2026-07-07":"주의","2026-11-13":"주의"}   # v2.26.3: 기존 2건 진입일 EOD 상태 [확정: data.json 이력 — 07-07 마감 후 2.0·강1, 11-13 22:22Z~ 1.5·강0]
+def _klr_eod_after(mkt_date):
+    """v2.26.3: 마감 확정 시각 = 그날 17:40 ET(정규장 마감 +100분, 반일장 포함 안전) — [확정: data.json 8/17~12/11 실측] SPY 일봉 종가는 마감 후 ~30분까지 정정,
+    SKEW 등 조기경보 입력은 ~+80분(드물게 +100분)까지 갱신 · 17~18 ET는 CME 정비시간(선물 정지). tz DB 부재 시 22:40Z(EST 기준 — EDT엔 1시간 늦을 뿐)."""
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.strptime(mkt_date+" 17:40","%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo("America/New_York")).astimezone(timezone.utc)
+    except Exception:
+        return datetime.strptime(mkt_date+" 22:40","%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc)
+def _klr_spy_daily():
+    """v2.26.3: 감사 소급용 SPY 일봉 종가 [(거래소 날짜, 종가)] 1년 — 구 규칙 항목의 spx0_close·min_close_pct 1회 산출에만 사용(실패 시 다음 사이클 재시도)."""
+    last=None
+    for host in ("query1","query2"):
+        try:
+            res=json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/SPY?range=1y&interval=1d"))["chart"]["result"][0]
+            off=(res.get("meta") or {}).get("gmtoffset") or 0
+            cl=res["indicators"]["quote"][0].get("close") or []
+            return [(time.strftime("%Y-%m-%d",time.gmtime(t+off)),c) for t,c in zip(res.get("timestamp") or [],cl) if c is not None]
+        except Exception as ex: last=ex
+    raise last or Exception("SPY daily fetch failed")
+def _klr_audit_close(e, bars, cut):
+    """v2.26.3: 구 규칙 항목 감사 — spx0_close(진입일 일봉 종가) · min_close_pct(진입일 종가 대비 추적 구간 일봉 종가 최저, 0 상한). 판정·통계·적중 미사용.
+    추적 구간 = 구 규칙이 실제로 추적한 날과 동일: 진행 중이면 확정 종가(cut)까지, 적중이면 적중일 전날까지, 종결(90일차 첫 사이클)이면 89일차까지."""
+    c0=dict(bars).get(e.get("entry_date"))
+    e["spx0_close"]=round(c0,2) if c0 else None; e["min_close_pct"]=None
+    if not c0: return
+    win=[c for d,c in bars if e["entry_date"]<d<=cut]
+    if e.get("hit_date"): win=[c for d,c in bars if e["entry_date"]<d<e["hit_date"]]
+    elif e.get("status")=="미적중(종결)": win=win[:89]
+    e["min_close_pct"]=round(min([0.0]+[(round(c,2)/e["spx0_close"]-1)*100 for c in win]),2)
+
+def update_klr(prev, ew, prices, fred, now=None):
     """KLR 원장(사전등록 자동 집행) — 사람 손 개입 없이:
-    ① '경계'+ 최초 진입일의 SPY 종가·HY OAS를 박제 ② 매 사이클 60거래일(민감도 40/90) 창에서
-    SPX −10% 또는 HY +150bp 적중을 종가 기준 자동 채점 ③ 재점등 30거래일 쿨다운 관리.
-    전향(prospective) 전용 — 과거 소급 없음. 시장데이터 결측 시 원장 동결(전진·진입 모두 정지)."""
+    ① '경계'+ 최초 진입일의 SPY 종가·HY OAS를 박제 ② 60거래일(민감도 40/90) 창에서
+    SPX −10%(종가) 또는 HY +150bp(매 사이클) 적중을 자동 채점 ③ 재점등 30거래일 쿨다운 관리.
+    v2.26.3: 진입 판정은 마감 확정 후 첫 사이클의 EOD 조기경보 상태로만, SPX 채점은 일봉 종가로만(이전 진입 2건은 장중 구 규칙 그대로 + 감사 필드).
+    전향(prospective) 전용 — 과거 소급 없음. SPY 결측 시 원장 동결(전진·진입 모두 정지) · HY 결측일 진입은 hy0=None → SPX 경로만 채점."""
+    now=now or datetime.now(timezone.utc)
     k=(prev or {}).get("klr") or {"entries":[],"since_last_td":None,"last_mkt":None,
-       "proto":"경계+ 진입 → 60거래일 · SPX −10% ∨ HY +150bp = 적중 · 쿨다운 30거래일 · 민감도 40/90 병기 · n<5 유보"}
+       "proto":"경계+ 진입(마감 확정 후 EOD 상태·SPY 종가 박제) → 60거래일 · SPX 종가 −10% ∨ HY +150bp = 적중 · 쿨다운 30거래일 · 민감도 40/90 병기 · n<5 유보"}
     spy=(prices or {}).get("SPY") or {}
     px=spy.get("regClose") or spy.get("price"); mt=spy.get("mt")
     hyo=((fred or {}).get("hyoas") or {}); hy=hyo.get("value")
@@ -2042,6 +2338,21 @@ def update_klr(prev, ew, prices, fred):
                 if e["td"]<=60 and e["status"]=="60미적중·90추적": e["status"]="추적중"
         if k.get("since_last_td") is not None: k["since_last_td"]=max(0,k["since_last_td"]-4)
         k["td_corr_v2236"]=True
+    # v2.26.3: 규칙 개정 기록(1회) — 기존 항목엔 entry_basis·eod_state만 추가(기존 필드 불변, append-only)
+    if not k.get("basis"):
+        for e in k["entries"]:
+            e.setdefault("entry_basis",KLR_OLD_BASIS); e.setdefault("eod_state",KLR_EOD_KNOWN.get(e.get("entry_date")))
+        k["basis"]={"entry_basis":"종가","since":now.strftime("%Y-%m-%d"),"ver":"v2.26.3",
+                    "rule":"진입 = 마감 확정(17:40 ET) 후 첫 사이클의 EOD 조기경보 경계+ · 박제 = 그날 SPY 일봉 종가 · SPX 채점 = 일봉 종가만 · HY +150bp 경로 불변 · 이전 진입은 장중(구 규칙) 채점 유지"}
+    eod_ok=now>=_klr_eod_after(mkt_date)
+    close=spy.get("regClose") or spy.get("reg")
+    eod_now=bool(eod_ok and close and k.get("eod_mkt")!=mkt_date)   # v2.26.3: 그날 마감 확정 후 첫 사이클(1회) — 종가 결측이면 다음 사이클 재시도
+    if any(e.get("entry_basis")==KLR_OLD_BASIS and "spx0_close" not in e for e in k["entries"]):   # v2.26.3: 구 규칙 항목 감사 소급(1회)
+        try:
+            _bars=_klr_spy_daily(); _cut=mkt_date if eod_ok else (datetime.strptime(mkt_date,"%Y-%m-%d")-timedelta(days=1)).strftime("%Y-%m-%d")
+            for e in k["entries"]:
+                if e.get("entry_basis")==KLR_OLD_BASIS and "spx0_close" not in e: _klr_audit_close(e,_bars,_cut)
+        except Exception as ex: print("[klr] 감사 소급 실패(다음 사이클 재시도):",str(ex)[:80])
     new_day=(k.get("last_mkt")!=mkt_date)
     if new_day:
         k["last_mkt"]=mkt_date
@@ -2049,8 +2360,15 @@ def update_klr(prev, ew, prices, fred):
     for e in k["entries"]:
         if e.get("status") in ("추적중","60미적중·90추적"):
             if new_day and mkt_date>e["entry_date"]: e["td"]=e.get("td",0)+1
-            pct=round((px/e["spx0"]-1)*100,2); e["spx_now_pct"]=pct
-            e["min_spx_pct"]=min(e.get("min_spx_pct",0.0),pct)
+            if e.get("entry_basis")=="종가":   # v2.26.3: 종가 기준 항목 — 마감 확정 사이클의 일봉 종가로만 SPX 채점(장중 표본 미사용)
+                if eod_now and mkt_date>e["entry_date"]:
+                    pct=round((close/e["spx0"]-1)*100,2); e["spx_now_pct"]=pct
+                    e["min_spx_pct"]=min(e.get("min_spx_pct",0.0),pct)
+            else:
+                pct=round((px/e["spx0"]-1)*100,2); e["spx_now_pct"]=pct
+                e["min_spx_pct"]=min(e.get("min_spx_pct",0.0),pct)
+                if eod_now and e.get("spx0_close") and mkt_date>e["entry_date"]:   # v2.26.3: 구 규칙 항목 감사 — 종가 기준 최저 병기(채점 미사용)
+                    e["min_close_pct"]=min(e.get("min_close_pct") or 0.0,round((close/e["spx0_close"]-1)*100,2))
             if hy is not None and e.get("hy0") is not None:
                 bp=round((hy-e["hy0"])*100,1); e["hy_now_bp"]=bp
                 e["max_hy_bp"]=max(e.get("max_hy_bp",0.0),bp)
@@ -2060,7 +2378,7 @@ def update_klr(prev, ew, prices, fred):
                 e["hit_reason"]="SPX -10%" if hit_spx else "HY +150bp"
                 e["hit40"]=e["td"]<=40; e["hit60"]=e["td"]<=60
                 e["status"]="적중" if e["td"]<=60 else "90일내 적중(60기준 미적중)"
-            elif e["td"]>=90:
+            elif e["td"]>=90 and (e.get("entry_basis")!="종가" or eod_now or e["td"]>90):   # v2.26.3: 종가 항목은 90일차 종가 채점 후 종결
                 e["status"]="미적중(종결)"
             elif e["td"]>60 and e["status"]=="추적중":
                 e["status"]="60미적중·90추적"
@@ -2068,17 +2386,21 @@ def update_klr(prev, ew, prices, fred):
     open_exists=any(e.get("status") in ("추적중","60미적중·90추적") for e in k["entries"])
     cd_ok=(k.get("since_last_td") is None) or (k["since_last_td"]>=30)
     dup=any(e.get("entry_date")==mkt_date for e in k["entries"])
-    if tier>=2 and not open_exists and cd_ok and not dup:
+    if eod_now and tier>=2 and not open_exists and cd_ok and not dup:   # v2.26.3: 진입은 마감 확정 사이클의 EOD 상태로만(장중 일시 경계는 진입 안 함)
         k["entries"].append({"entry_date":mkt_date,"tier":("위험" if tier==3 else "경계"),
-            "spx0":px,"inst":"SPY종가","hy0":hy,"hy0_date":hyo.get("date"),
+            "spx0":close,"inst":"SPY종가","entry_basis":"종가","eod_state":("위험" if tier==3 else "경계"),"hy0":hy,"hy0_date":hyo.get("date"),
             "td":0,"min_spx_pct":0.0,"max_hy_bp":0.0,"status":"추적중"})
         k["since_last_td"]=0
+    if eod_now: k["eod_mkt"]=mkt_date
     adj=[e for e in k["entries"] if e.get("hit60") is True or e.get("td",0)>60 and not e.get("hit60")]
     hit60=sum(1 for e in adj if e.get("hit60"))
     k["stats"]={"n":len(adj),"hit60":hit60,"miss60":len(adj)-hit60,
                 "near7":sum(1 for e in k["entries"] if e.get("td",0)>60 and not e.get("hit_date") and (e.get("min_spx_pct") or 0)<=-7),
                 "open":sum(1 for e in k["entries"] if e.get("status")=="추적중"),
                 "hold":("n<5 결론 유보" if len(adj)<5 else "")}
+    _bb=k["stats"]["by_basis"]={}   # v2.26.3: n≥5 게이트는 전체 건수 — 진입 기준별 내역만 병기
+    for e in adj:
+        _b=_bb.setdefault(e.get("entry_basis") or KLR_OLD_BASIS,{"n":0,"hit60":0}); _b["n"]+=1; _b["hit60"]+=1 if e.get("hit60") else 0
     return k
 
 def main():
@@ -2091,8 +2413,14 @@ def main():
     # v2.23.6: 텔레그램 dedup 로그 복원(24h TTL) — 모든 발송이 tg_send 한 곳을 거침
     NOTIFY_LOG.clear()
     if isinstance((prev or {}).get("notify_log"),dict): NOTIFY_LOG.update(prev["notify_log"])
+    if prev_exists and prev is None:   # v2.26.3: 파싱 실패면 게이트 ②가 어차피 저장을 막음 → 수집·통지 전에 중단(prev=None 기준 🚀·📋·🎯·🔌 허위 재통지·모델 호출 차단)
+        print("⛔ 스키마 게이트 차단: ['이전 data.json 파싱 실패'] — 수집 생략")
+        try: tg_send("⛔ <b>스키마 게이트</b>\n이전 data.json 파싱 실패\ndata.json 미갱신 — 이전 상태 보존, Actions 로그 확인 필요")
+        except Exception: pass
+        return
     news=fetch_news()
     prices=fetch_prices()
+    vix_ts_sync(prices,prev)                                          # v2.26.3: VIX 기간구조 비율 동기화(mt 차 >15분 → 마지막 동기 비율)
     fred=fetch_fred()
     cape_adjust(fred,prices)                                          # v2.26.0 T1: 수동 CAPE 가격조정 + ECY (charts·버블·AI v3가 조정값 사용)
     # 피드 건강: 침묵 실패 방어 — 실패 종목·코어 생존 여부를 데이터에 동봉
@@ -2110,17 +2438,22 @@ def main():
                 +"\n대시보드 판정 신뢰 불가 — Actions 로그 확인 필요")
     ipo,_ipo_new=check_ipo_watch(prev)
     for _lb,_c in _ipo_new:   # 필터 통과 + 미통지 티커만 1회 (v2.23.6 — OAIW/ANTW 테마 ETF 재발화 차단)
-        tg_send(f"🚀 <b>{_lb} 상장 감지</b>\n티커: {_c.get('ticker')} ({_c.get('name')}) · {_c.get('exchange')}\n야후 EQUITY 등록 확인 — 검증 필요 · 이 티커는 재통지하지 않음")
+        _q=lambda v: html.escape(str(v),quote=False)   # v2.26.3: 야후 종목명 등 외부 문자열 HTML 이스케이프
+        tg_send(f"🚀 <b>{_lb} 상장 감지</b>\n티커: {_q(_c.get('ticker'))} ({_q(_c.get('name'))}) · {_q(_c.get('exchange'))}\n야후 EQUITY 등록 확인 — 검증 필요 · 이 티커는 재통지하지 않음")
     charts=fetch_charts(fred)
     fragility=build_fragility(prev)
     ebp=fetch_ebp(prev)
     ew=calc_early(prices,fred,charts)
     ew["inputs"]=ew_inputs(prices,fred,charts)   # R3 출석부
-    history=update_history(prev,ew)
+    _hp=(prev or {}).get("history") if isinstance((prev or {}).get("history"),list) else []
+    _last_good=dict(_hp[-1]) if (_was_bad and _hp and isinstance(_hp[-1],dict)) else None   # v2.26.3: 직전 장애 사이클이면 🚨 비교 기준 = 동결된 history[-1](마지막 정상) — update_history가 prev를 제자리 수정하므로 먼저 떠 둠
+    _hist_frz=_now_bad and bool(_hp)
+    history=list(_hp) if _hist_frz else update_history(prev,ew)   # v2.26.3: 피드 장애 사이클은 이력 동결(history[-1]·comp 덮어쓰기 금지 — 일별 표본·다음 🚨 기준 오염 방지)
+    _pk0=[dict(e) for e in ((((prev or {}).get("klr") or {}).get("entries")) or []) if isinstance(e,dict)]   # v2.26.3: update_klr가 prev.klr를 제자리 수정 → 📋·🎯 비교용 직전 원장을 먼저 떠 둠(이전: 같은 객체 비교라 한 번도 발송 안 됨)
     klr=update_klr(prev,ew,prices,fred)
     # KLR 원장 이벤트 알림 — 사전등록 집행 통지 (드문 이벤트만)
     try:
-        _pk=((prev or {}).get("klr") or {}).get("entries",[]); _ck=klr.get("entries",[])
+        _pk=_pk0; _ck=klr.get("entries",[])
         if len(_ck)>len(_pk):
             _e=_ck[-1]; tg_send(f"📋 <b>KLR 원장 진입</b>\n{_e['entry_date']} {_e['tier']} · 기준 SPY {_e['spx0']} · HY {_e['hy0']}%\n60거래일 자동 채점 시작 (SPX −10% ∨ HY +150bp)")
         _ps={e.get("entry_date"):e.get("status") for e in _pk}
@@ -2138,7 +2471,7 @@ def main():
         tg_send("✅ <b>GPU 시세 수집 복구</b>\nH100 $"+str(gpu.get("median"))+"/시간 · AI 앵커 판정 복귀")
     obs=fetch_obs(prices)                                              # v2.24.0 관찰전용 5종(판정 무영향)
     comp=composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp)     # v2.26.0 종합 판정 PY 미러(현행+그림자 b+게이지 a) — 판정 주체는 index.html, 여기선 이력·병기·드리프트 검출
-    if history: history[-1]["comp"]={k:comp.get(k) for k in ("cur","shadow","credit","ai","sys","regime","stress","tot")}
+    if history and not _hist_frz: history[-1]["comp"]={k:comp.get(k) for k in ("cur","shadow","credit","ai","sys","regime","stress","tot")}
     try: ai3=fetch_ai3(prev,prices,fred,charts,fragility)             # v2.26.0 AI v3 관찰(판정 무영향) — 예외가 수집을 죽이지 않게
     except Exception as _e:
         print("[ai3] 예외 → 직전 유지:",type(_e).__name__,_e); ai3=(prev or {}).get("ai3") if isinstance((prev or {}).get("ai3"),dict) else None
@@ -2147,6 +2480,8 @@ def main():
         print("[summary] 예외 → 직전 요약 유지:",type(_e).__name__,_e)
         summary=dict((prev or {}).get("summary") or {}) if isinstance((prev or {}).get("summary"),dict) else {}
         summary.update({"change":"요약 생성 오류("+type(_e).__name__+") — 직전 문장 유지","by":"engine"}); summary.setdefault("regime",""); summary.setdefault("text",summary["change"])
+    _psum=(prev or {}).get("summary")
+    if _now_bad and isinstance(_psum,dict) and isinstance(_psum.get("_today"),dict): summary["_today"]=_psum["_today"]   # v2.26.3: 피드 장애 사이클은 _today(다음 날 '전일' 비교 기준) 갱신 생략 — 마지막 정상 팩트 유지
     visitors, visit_hours = fetch_visit_stats(prev)
     data={"updated":datetime.now(timezone.utc).isoformat(timespec="seconds"),"version":VERSION,
           "prices":prices,"news":news,"edgar":fetch_edgar(prev),"notify_log":dict(NOTIFY_LOG),
@@ -2157,7 +2492,18 @@ def main():
         print("⛔ 스키마 게이트 차단:",_gate)
         try: tg_send("⛔ <b>스키마 게이트</b>\n"+" · ".join(_gate)+"\ndata.json 미갱신 — 이전 상태 보존, Actions 로그 확인 필요")
         except Exception: pass
+        try:   # v2.26.3: 차단 중에도 발송 기록만 영속 — 디스크의 이전 data.json 원본에 notify_log만 교체(그 외 상태 불변) → 같은 ⛔·🚀 24h 재발송 억제(이전: 매 사이클)
+            if prev is not None:
+                with open("data.json","r",encoding="utf-8") as f: _raw=json.load(f)
+                if isinstance(_raw,dict) and _raw.get("notify_log")!=NOTIFY_LOG:
+                    _raw["notify_log"]=dict(NOTIFY_LOG)
+                    with open("data.json","w",encoding="utf-8") as f: json.dump(_raw,f,ensure_ascii=False,indent=1)
+        except Exception as e: print("[gate] notify_log 영속 실패:",str(e)[:80])
         return
+    # v2.26.3: 위험 단계 상향 🚨 알림을 저장 뒤 → 저장 전으로 이동(발송 기록이 notify_log에 영속 · 이전엔 한 번도 기록 안 됨)
+    try: maybe_alert(prev, ew, summary, prices, fred, base_ew=_last_good)
+    except Exception as e: print("알림 처리 오류:",str(e)[:100])
+    data["notify_log"]=dict(NOTIFY_LOG)
     with open("data.json","w",encoding="utf-8") as f:
         json.dump(data,f,ensure_ascii=False,indent=1)
     # 월간 아카이브: 이달 스냅샷 없으면 1회 저장 — FRED 3년창 제한 우회 + 자체 히트율/거짓경보율 데이터 축적 (워크플로가 archive/ 커밋)
@@ -2169,9 +2515,6 @@ def main():
             print("[archive] 월간 스냅샷 저장:",_arc)
     except Exception as e:
         print("[archive] 실패:",str(e)[:80])
-    # 위험 단계 상향 시 텔레그램 알림 (prev와 비교 — 저장 전 prev 사용)
-    try: maybe_alert(prev, ew, summary, prices, fred)
-    except Exception as e: print("알림 처리 오류:",str(e)[:100])
     cached=" (캐시재사용)" if summary.get("_cached") else ""
     print("data.json 저장:",data["updated"],"| summary:",data["summary"]["by"]+cached,"| 조기경보:",ew["st"],ew["score"],"| 이력:",len(history),"일")
 

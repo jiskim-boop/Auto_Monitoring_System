@@ -94,7 +94,7 @@
 </head>
 <body>
   <h1 style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px">
-    <span>시장 조기경보 시스템 <span style="font-size:11px;color:#5f6878;font-weight:400;letter-spacing:0">v2.26.2</span></span>
+    <span>시장 조기경보 시스템 <span style="font-size:11px;color:#5f6878;font-weight:400;letter-spacing:0">v2.26.3</span></span>
     <span style="display:flex;flex-direction:column;align-items:flex-end;gap:3px">
       <span id="visit-count" style="font-size:10px;color:#5f6878;font-weight:400;letter-spacing:0;font-family:'Space Mono',monospace"></span>
       <span id="view-hours" title="오늘 시간대별 뷰" style="display:none;align-items:flex-end;gap:1px;height:11px"></span>
@@ -123,9 +123,10 @@
       </div>
       <span id="total-word" style="font-size:26px;font-weight:900;color:#7b8499">—</span>
     </div>
-    <div id="total-shadow" style="display:none;margin-top:6px;font-size:10px;color:#8a93a6;line-height:1.55"></div>
-    <div id="comp-meta-toggle" onclick="var d=document.getElementById('comp-meta-detail'),c=document.getElementById('comp-meta-caret');var o=d.style.display==='none';d.style.display=o?'block':'none';if(c)c.textContent=o?'▼ 접기':'▶ 계산 방식 · 한계(외생충격 사각지대)';" style="margin-top:8px;font-size:9px;color:#6f7888;cursor:pointer;user-select:none;font-weight:700"><span id="comp-meta-caret">▶ 계산 방식 · 한계(외생충격 사각지대)</span></div>
+    <div id="total-mirror-warn" style="display:none;margin-top:6px;font-size:10px;color:#ff8a5a"></div>
+    <div id="comp-meta-toggle" onclick="var d=document.getElementById('comp-meta-detail'),c=document.getElementById('comp-meta-caret');var o=d.style.display==='none';d.style.display=o?'block':'none';if(c)c.textContent=o?'▼ 접기':'▶ 그림자 판정 · 계산 방식 · 한계';" style="margin-top:8px;font-size:9px;color:#6f7888;cursor:pointer;user-select:none;font-weight:700"><span id="comp-meta-caret">▶ 그림자 판정 · 계산 방식 · 한계</span></div>
     <div id="comp-meta-detail" style="display:none">
+      <div id="total-shadow" style="display:none;margin-top:6px;font-size:10px;color:#8a93a6;line-height:1.55"></div>
       <div style="margin-top:5px;font-size:9.5px;color:#5f6878;line-height:1.5">계산 방식: <b style="color:#6f7888">확정 3영역</b>(신용=HY/NFCI/CCC-BB/EBP — red는 가족 단위(NFCI계열·HY·단기자금): red 2가족=위험·red 1∨amber 2=주의 · AI=H100 임대가 앵커+바스켓 캡, 48h+ 수집중단 시 판정 제외 · 거시=VIX/커브/MOVE/실질금리/순유동성/광범위 — HY는 신용 전담·이중계상 차단) · 영역별 <b style="color:#6f7888">안정0 · 주의1 · 위험2점</b> 합산 0~6 · 0~1 안정 · 2~3 주의 · 4~5 경계 · <b style="color:#ff3b6b">6 위험</b> · <b style="color:#6f7888">승격</b>: 신용∧거시 동시 위험→<b style="color:#ff3b6b">종합 위험</b>(시스템 전이는 섹터 렌즈 불문 — H100 앵커는 최후행이라 6점 단독은 급성 위기 미도달 · '08.9·'20.3·'11.8 정합) · 신용∨거시 위험→최소 경계('08.3형 보정 · 27상태 전수검증) · HY 위험선 <b style="color:#6f7888">5.0%</b>('18 정점 5.44% near-miss 보정) · 조기경보와 독립(선행은 아래 담당) · 점수로 같은 단계 안 깊이 구분</div>
       <div style="margin-top:5px;padding:6px 8px;background:#1a1410;border:1px solid #3a2a18;border-radius:6px;font-size:9px;color:#c99a6a;line-height:1.5"><b>⚠️ 외생충격 사각지대:</b> 팬데믹·전쟁·테러 등 <b>시장 외부에서 오는 충격은 어떤 지표로도 사전 포착 불가</b>. '20 코로나는 폭락 3일 전 VIX 14·HY 3.5%로 완전 평온이었음. <b>이 판정이 '안정'이어도 외생충격 리스크는 별개</b> — 조기경보는 신용발(2008형) 내부 균열에 강하고, 외생충격엔 원리적으로 무력.</div>
       <div style="margin-top:5px;padding:6px 8px;background:#101826;border:1px solid #1f2a3a;border-radius:6px;font-size:9px;color:#8a93a6;line-height:1.5"><b style="color:#aab3c5">v2.26.0 그림자 판정(제안 b · 판정 미적용 · 4~8주 병기 관찰):</b> 현행은 거시 영역 단독 '위험'(6축 중 2축, 예: 실질금리 레벨 + 지수 추세)만으로 종합 '경계'로 승격(F1). 2024~26 재구성에서 이 경로가 전체 일수의 16%를 경계로 만들었고 적중은 9/26(기저 21%)에 그쳤음(HANDOFF §17.2). 그림자 규칙: 경계 = 합산≥4 ∨ 신용 위험 ∨ (거시 위험 ∧ 신용≥주의) · 위험 = 합산≥6 ∨ 신용∧거시 위험 — '두 영역 동시 이상 = 전이 가능성'을 요구. 신용 조용한 '금리 레짐+추세 조정'은 종합 '주의'에 머물고 그 몫은 조기경보가 맡음. 전환은 리플레이('07~'26) 검증 + 그림자 관찰 후 사용자 결정(T3). <b style="color:#aab3c5">게이지(제안 a · 표시 전용):</b> 거시 6축을 레짐(실질·커브·ECY)과 스트레스(VIX·MOVE·순유동성·추세)로 나눠 '지금 경계가 레벨 때문인가, 스트레스 때문인가'를 보이되 판정은 6축 합산 그대로.</div>
@@ -172,12 +173,12 @@
     <div id="ew-rules" style="display:none">
     <div class="risk" style="margin-top:5px">
       <b>계산:</b> 강한 1.0 + 보조·선행약세 0.5 합산 → 1+ 주의 · 경계=(2.5+&2축&강1+) 또는 강2 · 위험=3축&3.0+&강3 · <b style="color:#8a93a6">조기징후만이면 주의까지</b><br>
-      <b>결측:</b> 입력(20종: 가격12·FRED2·차트6) 결손 시 해당 신호 미평가 → 점수 하한 편향 — 카드에 ⚠ 경고 자동 표시 · KLR 원장은 결측 시 동결<br>
+      <b>결측:</b> 입력(22항: 가격12·FRED2·차트6·묶음2 — 사모대출 7종 과반 미만, AI 체인 6그룹 과반 미만 또는 폭 표본 35종 중 20종 미만이면 결측) 결손 시 해당 신호 미평가 → 점수 하한 편향 — 카드에 ⚠ 경고 자동 표시 · KLR 원장은 SPY 결측 시 동결 · HY 결측일 진입은 SPX 경로만 채점<br>
       <b>3축〔위험 판정용〕:</b> <span style="color:#5aa0ff">옵션</span> 기간구조역전·VIX+20%·SKEW·VVIX·MOVE / <span style="color:#ff8a5a">신용</span> 사모ETF 약세·HY급등·NFCI·다이버전스(지수↑내부↓) / <span style="color:#c89bff">가격</span> 시장·선물급락·HYG·안전자산쏠림<br>
-      <b style="color:#9aa3b3">선행약세〔점수만·축 미반영·합산 최대 1.0〕:</b> 지수추세약세·AI약세·VIX추세·HY추세·CCC-BB확대·시장폭악화·금융상대약세(지수정상시)·HY/CCC-BB저점이탈(+30%)·괴리·폭축소<br>
+      <b style="color:#9aa3b3">선행약세〔점수만·축 미반영·합산 최대 1.0〕:</b> 지수추세약세·AI약세·VIX추세·HY추세·CCC-BB확대·시장폭악화·금융상대약세(지수정상시)·HY/CCC-BB저점이탈(+30%)·괴리·폭축소·조정지속(고점−4%↓)<br>
       <b style="color:#8a93a6">표시:</b> <span style="color:#8a93a6">구성(강한/보조/선행약세) · <b style="color:#9aa3b3">선행 클러스터(신용/폭/펀딩 — 어느 영역이 문제인지)</b> · 위험 판정 축별 매트릭스 · 임계 근접도(미점등 상위) 상시 — 같은 단계 안에서도 깊이·다음 후보 식별</span><br>
       <b style="color:#8a93a6">역할:</b> <span style="color:#8a93a6"><b style="color:#9aa3b3">선행</b> — 시장 거래 신호(사모ETF 주가 등)로 먼저 울림. 확정 지표(HY/NFCI)는 나중에 따라옴 → 그게 상단 종합위험도. <b style="color:#9aa3b3">조기경보가 종합보다 먼저 반응하는 게 정상</b> · 선행이라 거짓경보 가능 · 보조도구</span><br>
-      <b style="color:#8a93a6">평가(사전등록·KLR):</b> <span style="color:#8a93a6">'경계'+ 최초 진입 → <b style="color:#9aa3b3">60거래일</b> 내 신호일 대비 SPX <b style="color:#9aa3b3">−10%</b> 또는 HY OAS <b style="color:#9aa3b3">+150bp</b> = 적중 · 재점등 30거래일 쿨다운 · 민감도 40/90일 병기 · <b style="color:#9aa3b3">사건 n&lt;5 결론 유보</b> · NSR 집계 — 월간 아카이브로 산출 · <b style="color:#9aa3b3">게이트 개정 26.07.04</b>(경계 2.5&amp;2축&amp;강1 ∨ 강2 · 위험 강3 — 경계 미진입·시계 미가동 중 개정, 구게이트 병기: 경계 2.5&amp;(강1∨2축)∨강2 · 위험 강2) · <b style="color:#9aa3b3">리플레이 캘리브레이션 26.07.05</b>(in-sample '07~'26 · 실물코드 4,905거래일: 경계→60거래일 내 −10% <b style="color:#9aa3b3">25~28%</b> · −10% 사건 선행 포착 10/10 · 리드 중앙 ~23거래일 · NSR≤3.0(신용경로 차단 하한) · 저스프레드 레짐 '23.7~은 HY+150bp 경로 0/6 — <b style="color:#9aa3b3">문턱·게이트 무조정</b>, 전향 원장 n≥5까지 동결)</span>
+      <b style="color:#8a93a6">평가(사전등록·KLR):</b> <span style="color:#8a93a6">'경계'+ 최초 진입(<b style="color:#9aa3b3">v2.26.3~ 마감 확정 후 EOD 상태·그날 SPY 종가</b> — 이전 2건은 장중 진입·채점 그대로, 종가 감사 병기) → <b style="color:#9aa3b3">60거래일</b> 내 신호일 대비 SPX 종가 <b style="color:#9aa3b3">−10%</b> 또는 HY OAS <b style="color:#9aa3b3">+150bp</b> = 적중 · 재점등 30거래일 쿨다운 · 민감도 40/90일 병기 · <b style="color:#9aa3b3">사건 n&lt;5 결론 유보</b> · NSR 집계 — 월간 아카이브로 산출 · <b style="color:#9aa3b3">게이트 개정 26.07.04</b>(경계 2.5&amp;2축&amp;강1 ∨ 강2 · 위험 강3 — 경계 미진입·시계 미가동 중 개정, 구게이트 병기: 경계 2.5&amp;(강1∨2축)∨강2 · 위험 강2) · <b style="color:#9aa3b3">리플레이 캘리브레이션 26.07.05</b>(in-sample '07~'26 · 실물코드 4,905거래일: 경계→60거래일 내 −10% <b style="color:#9aa3b3">25~28%</b> · −10% 사건 선행 포착 10/10 · 리드 중앙 ~23거래일 · NSR≤3.0(신용경로 차단 하한) · 저스프레드 레짐 '23.7~은 HY+150bp 경로 0/6 — <b style="color:#9aa3b3">문턱·게이트 무조정</b>, 전향 원장 n≥5까지 동결)</span>
       <div id="klr-ledger" style="margin-top:5px;font-size:9px;color:#8a93a6;line-height:1.6;border-top:1px dashed #232b38;padding-top:4px"></div>
     </div>
     </div>
@@ -188,7 +189,7 @@
   <div class="alert" id="alert"><div class="lbl">⚠ 시장 위험 감지</div><div class="txt" id="alert-txt"></div></div>
 
   <!-- AI 해설 (v2.26.1): 오늘 바뀐 것(전일 대비) · 지금 시장(위험·주의 구간·신용 전이) · 앞으로 볼 것(조건부, 점예측 없음) · 대응(PY 규칙표 라벨·골자 + 이유) — 입력은 엔진 실측으로 만든 자연어 브리핑(fetch_data.plain_brief → summary_prompt), 행별 자동 검증 후 실패 행은 규칙 문장 -->
-  <div class="summary"><div class="lbl">AI 해설 — 오늘 바뀐 것 · 지금 시장 · 앞으로 볼 것 · 대응 <span id="sumby"></span></div><div class="txt" id="summary">—</div></div>
+  <div class="summary"><div class="lbl">AI 해설</div><div class="txt" id="summary">—</div></div>
 
   <div class="colhead" id="hist-toggle" style="margin-bottom:6px;color:#7aa5d6;cursor:pointer;user-select:none;display:flex;justify-content:space-between;align-items:center">
     <span><span id="hist-caret">▶</span> 📊 변화·추이</span>
@@ -208,7 +209,7 @@
 
   <!-- 핵심 지표 추세 차트 (조기경보 아래) -->
   <div class="colhead" id="chart-toggle" style="margin-bottom:6px;color:#7aa5d6;cursor:pointer;user-select:none;display:flex;justify-content:space-between;align-items:center">
-    <span><span id="chart-caret">▶</span> 📈 핵심 지표 추세 (최근 90일)</span>
+    <span><span id="chart-caret">▶</span> 📈 핵심 지표 추세 (기간은 카드별 표기)</span>
     <span id="chart-mini" style="font-size:9px;color:#6f7888;font-weight:400"></span>
   </div>
   <div class="card" id="chart-wrap" style="margin-bottom:14px;display:none">
@@ -226,16 +227,6 @@
   <div class="card" id="obs-wrap" style="margin-bottom:14px;display:none">
     <div id="obs-cells" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px"><div class="empty">로딩…</div></div>
     <div class="risk" style="margin-top:8px"><b style="color:#8a93a6">규칙:</b> <span style="color:#8a93a6">관찰 전용 — 종합·조기경보 점수에 들어가지 않음 · 각 칸의 트리거는 <b style="color:#9aa3b3">사전등록 후보</b>(문서화만 · 판정 통합은 KLR 원장 n≥5 확정 후 제안) · ⚠=결측 · 20d=20거래일 변화 · [제안]=이번 세션에서 수치화한 문턱</span></div>
-  </div>
-
-  <!-- AI v3 관찰 (v2.26.0 · HANDOFF §17.3) — ①자금(하이퍼5 capex/OCF/FCF/순부채) ②수익화(투자 vs 매출 괴리·NVDA·AVGO·TSM) ③버블 수치화(ECY·NVDA/GDP·마진/GDP·RSP/SPY) ④자금조달 바스켓(CRWV·NBIS·SPCX·ANT) ⑤RunPod H100. 판정 무영향 · 서버(fetch_ai3) 계산값 표시 전용 -->
-  <div class="colhead" id="ai3-toggle" onclick="var b=document.getElementById('ai3-wrap'),c=document.getElementById('ai3-caret');var o=b.style.display==='none';b.style.display=o?'block':'none';if(c)c.textContent=o?'▼':'▶';" style="margin-bottom:6px;color:#5aa0ff;cursor:pointer;user-select:none;display:flex;justify-content:space-between;align-items:center">
-    <span><span id="ai3-caret">▶</span> 🧮 AI v3 관찰 — 자금·수익화·버블 <span style="font-size:9px;color:#6f7888;font-weight:400">판정 무영향</span> <span onclick="showPop('ai3',event.clientX,event.clientY);event.stopPropagation()" style="cursor:pointer;color:#5f6878;font-size:9px;vertical-align:super">ⓘ</span></span>
-    <span id="ai3-mini" style="font-size:9px;color:#6f7888;font-weight:400"></span>
-  </div>
-  <div class="card" id="ai3-wrap" style="margin-bottom:14px;display:none">
-    <div id="ai3-cells" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px"><div class="empty">로딩…</div></div>
-    <div class="risk" style="margin-top:8px"><b style="color:#8a93a6">규칙:</b> <span style="color:#8a93a6">관찰 전용 — 종합·조기경보 점수에 들어가지 않음 · 분기 재무는 야후 분기 보고(TTM=최근 4분기, 하루 1회 갱신) · 트리거는 <b style="color:#9aa3b3">사전등록 후보</b>(문서화만) · ⚠=결측 · *=수동 CAPE 가격조정 · RunPod 가격은 리스트가(시장 중앙값 아님) · 기존 H100 앵커(computeprices)는 S2 제외 상태 유지</span></div>
   </div>
 
   <div class="alert" id="stale" style="border-left-color:#ffb454;background:#1a1505;"><div class="lbl" style="color:#ffb454">⏱ 데이터 낡음</div><div class="txt" id="stale-txt" style="color:#ffd98a"></div></div>
@@ -258,7 +249,7 @@
       <div class="card crit"><div class="top"><span class="nm">옵션·파생 심리 (빠른 선행)</span><span class="stt s-n" id="st-deriv">—</span></div>
         <div class="desc">당일 갱신 · 현물보다 빠른 신호</div>
         <div id="deriv-rows"><div class="empty">로딩…</div></div>
-        <div class="risk"><b>해석:</b> VVIX 110+=옵션 변동성 불안 · SKEW 150+=급락 헤지 수요 · <b style="color:#8a93a6">빠른 선행이라 신용 도메인을 주의까지 올림(위험은 확정만)</b></div></div>
+        <div class="risk"><b>해석:</b> VVIX 110+=옵션 변동성 불안 · SKEW 150+=급락 헤지 수요 · <b style="color:#8a93a6">조기경보 전용 · 종합 신용에는 반영 안 됨</b></div></div>
       <div class="card crit"><div class="top"><span class="nm">금융 상대강도 (XLF/SPY) <span style="font-size:10px;color:#6f7888;font-weight:400">· 선행</span></span><span class="stt s-b" id="st-xlfspy">참고</span></div>
         <div class="desc">금융섹터/시장 · 은행은 신용 익스포저를 가장 먼저 가격 반영 · '07 지수 정점 수개월 선행 이탈 · '23 SVB 수주 선행</div><div class="verdict" id="lv-xlfspy">—</div>
         <div class="risk"><b style="color:#8a93a6">판정:</b> <span style="color:#8a93a6">하락 추세 = 주의 · <b style="color:#a8946a">하락 + 지수 정상 → 조기경보 ('07형 다이버전스)</b></span></div></div>
@@ -284,25 +275,28 @@
 
     <!-- COL 2: AI VALUE CHAIN -->
     <div>
-      <div class="colhead ch-ai">2 · AI 밸류체인 (자본 흐름)</div>
+      <div class="colhead ch-ai">2 · AI 관찰 (자금·수익화·버블) <span onclick="showPop('ai3',event.clientX,event.clientY);event.stopPropagation()" style="cursor:pointer;color:#5f6878;font-size:9px;vertical-align:super">ⓘ</span></div>
       <div class="colsum coltoggle" id="sum-ai" data-wrap="wrap-ai">—</div>
-      <div class="colcrit">판정 = <b>AI 자산</b> · <b>위험</b> = H100 임대가 누적 -10%↓ (실수급 붕괴) · <b>주의</b> = H100 -5%↓ 또는 바스켓 6그룹 과반 약세 <span class="x">〔H100 임대가(실수급·묵직)가 위험 판정 주축 — 바스켓·야간선물(주가·선행)은 위험 격상 못 함, 조기경보 담당 · 순환성·노이즈 차단〕</span></div>
+      <div class="colcrit">관찰 5칸 = <b>판정 무영향</b>(사전등록 트리거 후보) · 종합 위험도의 AI 영역 판정 = <b>AI 주가 바스켓</b>(6그룹 과반 약세 → 주의, 동행 지표) — H100 앵커(computeprices)는 7/9 이후 수집 중단으로 판정 제외 <span id="ai3-mini" style="color:#6f7888"></span></div>
       <div class="colcards" id="wrap-ai" style="display:none">
-      <div class="card ai"><div class="top"><span class="nm">AI 밸류체인 (통합 바스켓)</span><span class="stt s-n" id="st-chain">—</span></div>
+      <div class="card ai">
+    <div id="ai3-cells" style="display:grid;grid-template-columns:1fr;gap:8px"><div class="empty">로딩…</div></div>
+    <div class="risk" style="margin-top:8px"><b style="color:#8a93a6">규칙:</b> <span style="color:#8a93a6">관찰 전용 — 종합·조기경보 점수에 들어가지 않음 · 분기 재무는 야후 분기 보고(TTM=최근 4분기, 하루 1회 갱신) · 트리거는 <b style="color:#9aa3b3">사전등록 후보</b>(문서화만) · ⚠=결측 · *=수동 CAPE 추정치(가격·E10 성장 보정) · RunPod 가격은 리스트가(시장 중앙값 아님) · 기존 H100 앵커(computeprices)는 S2 제외 상태 유지</span></div>
+      </div>
+      <div class="colhead" onclick="var b=document.getElementById('ai-inputs'),c=document.getElementById('ai-inputs-caret');var o=b.style.display==='none';b.style.display=o?'block':'none';if(c)c.textContent=o?'▼':'▶';" style="margin:8px 2px 6px;font-size:9.5px;color:#6f7888;cursor:pointer;user-select:none"><span id="ai-inputs-caret">▶</span> 판정 입력 — AI 주가 바스켓 · H100 앵커(중단)</div>
+      <div id="ai-inputs" style="display:none">
+      <div class="card ai"><div class="top"><span class="nm">AI 주가 바스켓 (동행)</span><span class="stt s-n" id="st-chain">—</span></div>
         <div class="desc">하이퍼스케일러·반도체·메모리·네트워킹·전력·원자재 통합 · 현물 후행</div>
         <div id="chain-rows" style="margin-top:6px"></div>
         <div id="chain-breadth" style="font-size:10px;color:#6f7888;margin-top:5px"></div>
         <div class="risk"><b style="color:#8a93a6">구성:</b> <span style="color:#8a93a6">하이퍼스케일러(MSFT·GOOGL 등) · 반도체(NVDA·AVGO 등) · 메모리(삼성·SK하이닉스 등) · 네트워킹(ANET·VRT 등) · 전력(VST·GEV 등) · 원자재(구리·우라늄) · <b style="color:#8a93a6">하위 그룹 과반 위험 시 바스켓 위험</b></span></div></div>
-      <div class="card ai" style="border-left-color:#5aa0ff"><div class="top"><span class="nm">GPU·HBM 수급 (AI 필수재)</span><span class="stt s-n" id="st-gpu">—</span></div>
+      <div class="card ai" style="border-left-color:#5aa0ff"><div class="top"><span class="nm">H100 임대가 앵커 (computeprices · 7/9 이후 중단)</span><span class="stt s-n" id="st-gpu">—</span></div>
         <div class="desc">H100 임대 단가 = AI 필수재 수요·공급 직접 지표 (실시간)</div>
         <div id="gpu-h100" style="font-size:13px;color:#c2cad6;margin:7px 0;font-weight:700"></div>
         <div style="font-size:9.5px;color:#5f6878;margin-bottom:4px">임대사업자 주가 (CRWV·NBIS) — v2.26.0: AI v3 자금조달 바스켓 ④에 집계(관찰 패널 · 판정 미반영)</div>
         <div class="mem" id="mem-gpu"></div>
         <div class="risk"><b style="color:#8a93a6">해석:</b> <span style="color:#8a93a6">H100 시간당 임대가(computeprices 중앙값)가 핵심 — 상승=수요 강세(capex 지속), 하락=공급과잉/둔화 · CRWV·NBIS 주가는 보조 참고 · 판정은 임대가 추세 위주</span></div></div>
-      <div class="card ai" style="border-left-color:#5aa0ff"><div class="top"><span class="nm">⏱ AI 야간 선행 (나스닥선물)</span><span class="stt s-n" id="st-ainight">—</span></div>
-        <div class="desc" id="ainight-desc">NQ선물 24시간 — AI 빅테크 비중 큼 · 장 마감 후 방향 선반영</div>
-        <div id="ainight-rows"></div>
-        <div class="risk"><b style="color:#8a93a6">해석:</b> <span style="color:#8a93a6">AI 현물주는 정규장만 거래(후행) → 나스닥선물(24h)이 야간 악재를 먼저 반영. 선물↓+프리장↓ 동반 시 다음 개장 약세 가능성</span></div></div>
+      </div>
       <div class="card ai"><div class="top"><span class="nm">AI 뉴스 (기업·capex·H100)</span><span class="stt s-n">자동</span></div>
         <div class="desc">하이퍼스케일러 capex · H100 임대가 · HBM·CoWoS 납기 · 트리거 탐색</div>
         <ul class="news" id="news-fund" style="margin-top:6px"><li class="empty">로딩…</li></ul></div>
@@ -326,15 +320,15 @@
         <div class="desc">10년 물가연동국채(TIPS) 수익률 · AI·성장주 밸류에이션 핵심 동인</div><div class="verdict" id="lv-real">—</div>
         <div class="risk"><b>기준:</b> 1.8%↓ 정상 · 1.8~2.3% 주의 · 2.3%+ 위험 · <b style="color:#8a93a6">상승=멀티플 압축 압력 (임계는 1차 추정, 보정 예정)</b></div></div>
       <div class="card macro"><div class="top"><span class="nm">신용 스프레드</span><span class="stt s-n" id="st-spread">—</span></div>
-        <div class="desc">실제 HY OAS(FRED) 기준 · HYG/LQD 보조</div><div class="verdict" id="lv-spread">—</div></div>
+        <div class="desc">실제 HY OAS(FRED) 기준 · HYG/LQD 보조(카드 표시 전용 — AI 해설·스탠스는 OAS 레벨만)</div><div class="verdict" id="lv-spread">—</div></div>
       <div class="card macro"><div class="top"><span class="nm">변동성 VIX</span><span class="stt s-n" id="st-vix">—</span></div>
         <div class="desc">공포 지수 + 기간구조(VIX/VIX3M) · 높을수록 위험</div><div class="verdict" id="lv-vix">—</div>
-        <div class="risk"><b>기준:</b> 20↓ 정상 · 20~26 주의 · 26+ 위험 · 45+ 항복권 · <b style="color:#8a93a6">기간구조 역전(VIX/VIX3M≥1.02)이면 급성 → 한 단계 상향</b></div></div>
+        <div class="risk"><b>기준:</b> 20↓ 정상 · 20~26 주의 · 26+ 위험 · 45+ 항복권 · <b style="color:#8a93a6">기간구조 역전(VIX/VIX3M≥1.02)이면 급성 → 한 단계 상향</b> · <span style="color:#6f7888">비율은 두 지수 체결시각 15분 이내 동기값(장외엔 마지막 동기값)</span></div></div>
       <div class="card macro"><div class="top"><span class="nm">MOVE 채권변동성</span><span class="stt s-n" id="st-move">—</span></div>
         <div class="desc">채권판 VIX · 금리 변동성 · 주식 스트레스에 선행하기도</div><div class="verdict" id="lv-move">—</div>
         <div class="risk"><b>기준:</b> 100↓ 정상 · 100~125 주의 · 125+ 위험</div></div>
       <div class="card macro"><div class="top"><span class="nm">광범위 시장</span><span class="stt s-n" id="st-broad">—</span></div>
-        <div class="desc">SPY·QQQ · 200일선 이탈=추세 붕괴</div><div class="mem" id="mem-broad"></div></div>
+        <div class="desc">SPY·QQQ 과반 · 20·50일선 동시 이탈=위험 · 한 선만=주의</div><div class="mem" id="mem-broad"></div></div>
       <div class="card macro"><div class="top"><span class="nm">시장 폭 (RSP/SPY) <span style="font-size:10px;color:#6f7888;font-weight:400">· 선행</span></span><span class="stt s-b" id="st-rspspy">참고</span></div>
         <div class="desc">동일가중/시총가중 · 하락=소수 대형주가 지수 떠받침(폭 narrowing) · '00·'07 정점 공통 선행</div><div class="verdict" id="lv-rspspy">—</div>
         <div class="risk"><b style="color:#8a93a6">판정:</b> <span style="color:#8a93a6">하락 추세 = 주의 · <b style="color:#a8946a">조기경보 선행약세 (2000형 내부 부실 감지)</b></span></div></div>
@@ -397,9 +391,9 @@
     <div style="margin:10px 0 3px;color:#cdd5e3"><b>② 조기경보</b> <span style="color:#6f7888">— 종합과 <b style="color:#9aa3b3">같은 위험</b>을 더 이른 임계로 먼저 포착(더 민감). 강한 1.0 / 보조·선행약세 0.5 합산</span></div>
     위험 = 3축 + 점수 3.0+ + <b>강한 3개</b> · 경계 = (점수 2.5+ &amp; 2축 &amp; 강한 1+) 또는 강한 2개+ · 주의 = 점수 1.0+ 또는 조기징후 2개+<br>
     <span style="color:#5aa0ff">옵션축</span> 기간구조역전(VIX/VIX3M≥1.02)·VIX +20%〔강 1.0〕 / SKEW≥150·VVIX≥110·MOVE≥125〔보조 0.5〕<br>
-    <span style="color:#ff8a5a">신용축</span> 사모대출 급약세·HY OAS≥5.0%〔강 1.0〕 / 사모대출 약세·NFCI&gt;0.5〔보조 0.5〕<br>
+    <span style="color:#ff8a5a">신용축</span> 사모대출 급약세·HY OAS≥5.0%〔강 1.0〕 / 사모대출 약세·NFCI&gt;0.5·다이버전스(지수 고점 −4% 이내 &amp; 폭·금융·HY 중 2+ 악화)〔보조 0.5〕<br>
     <span style="color:#c89bff">가격축</span> 당일 −2%↓ 급락〔강 1.0〕 / HYG 5일 −2%↓·안전자산 쏠림(金+2%&amp;달러+0.7%)〔보조 0.5〕<br>
-    <span style="color:#9aa3b3">선행약세</span> 지수 5일 −2%↓·AI 밸류체인 약세·VIX 상승추세·HY 상승추세·CCC-BB 확대·시장 폭 악화·금융 상대약세(지수 정상시)·HY/CCC-BB 저점이탈(+30%)·시장−신용 괴리·폭 축소(고점권&amp;50일선위&lt;45%) 〔각 0.5, <b>점수만·축 미반영·합산캡 1.0</b>〕<br>
+    <span style="color:#9aa3b3">선행약세</span> 지수 5일 −2%↓·AI 밸류체인 약세·VIX 상승추세·HY 상승추세·CCC-BB 확대·시장 폭 악화·금융 상대약세(지수 정상시)·HY/CCC-BB 저점이탈(+30%)·시장−신용 괴리·폭 축소(고점권&amp;50일선위&lt;45%)·조정 지속(SPY·QQQ 3개월 고점 −4%↓) 〔각 0.5, <b>점수만·축 미반영·합산캡 1.0</b>〕<br>
     <span style="color:#9aa3b3">※ 단계: 점수 1.0+ 주의 · <b>경계</b>는 깊이(2.5+)·폭(2축)·질(강한 1+) <b>셋 다</b>, 또는 강한 2개(명백한 급변) — 무강신호·선행약세(합산 최대 1.0) 누적만으론 주의까지. <b>위험</b>은 3축+점수3+<b>강한3</b> (폭·깊이·질 최대) · <b style="color:#ff8a5a">위험≠탈출신호</b>: 리플레이('07~'26·in-sample) 위험 진입 11건 중 발화 후 60거래일 내 추가 −10%는 1건('08.9) — 선행은 경계 담당, 위험은 급변 절정 <b>동행 마커</b></span><br>
     <span style="color:#6f7888">조기징후(점수 0, 2개+면 주의): 기간구조 임박·BIZD 하락·숨은헤지(VIX&lt;20 &amp; SKEW≥145) · 텔레그램 알림·30일 이력도 동일 로직(서버 동기화)</span>
 
@@ -417,7 +411,7 @@
     CAPE 등 밸류·레버리지 지표가 위험권일수록 hot↑ · hot 2개+ = 고압, 1개 = 경계 · <span style="color:#6f7888">높을수록 하락 시 충격이 클 뿐 '언제'는 못 맞춤</span>
 
     <div style="margin:10px 0 3px;color:#cdd5e3"><b>종목·바스켓 공통</b></div>
-    종목 위험 = 20일선 AND 50일선 동시 아래 또는 당일 −5%↓ · 주의 = 한쪽만 아래 · <span style="color:#6f7888">200일선은 장기추세 보조</span><br>
+    종목 위험 = 20일선 AND 50일선 동시 아래 또는 당일 −5%↓ · 주의 = 한쪽만 아래<br>
     바스켓 위험 = 구성종목 과반 위험 · 주의 = 과반(위험+주의)</div>
 
   <div class="foot"><span style="color:#5f6878">임계: 역사 앵커 + 일부 러프(보정 중) · 평가 사전등록(KLR) 운용 · 투자 자문 아님 · © 2026 Ji · 개인용 보조 도구</span></div>
@@ -427,7 +421,7 @@ const $=id=>document.getElementById(id);
 const WORD={g:'안정',a:'주의',r:'위험'}, SB={g:'s-g',a:'s-a',r:'s-r'};
 function ago(p){const t=Date.parse(p);if(isNaN(t))return"";const h=Math.floor((Date.now()-t)/3600000);return h<1?"방금":h<24?h+"시간 전":Math.floor(h/24)+"일 전";}
 // 종목 위험: (20일선 AND 50일선 동시 아래) OR 당일 -5%↓ = 위험 / 50일선만 아래 = 주의
-// 200일선은 장기추세 보조(판정 주력은 50/20)
+// v2.26.3: 200일선은 쓰지 않음(PY sma200은 range=6mo라 실제 약 126일 평균 · 판정·화면 미사용) — 판정은 50/20
 function pStatus(q){if(!q||!q.ok)return null;
   if(q.chg!=null&&q.chg<=-5)return'r';
   const b20=q.sma20&&q.price<q.sma20, b50=q.sma50&&q.price<q.sma50;
@@ -483,6 +477,7 @@ function chgHtml(q){if(!q||q.chg==null)return'';const up=q.chg>=0;return `<span 
 function lvl(id,h){$(id).innerHTML=h;}
 function num(q){return q&&q.ok?q.price:null;}
 function norm(v){return v!=null&&v>20?v/10:v;}
+function bey(d){if(d==null)return d;const x=d/100;return 365*x/(360-91*x)*100;}   // v2.26.3: ^IRX 채권등가 변환(사용자 결정 12/12) — 13주 할인율 d(%) → BEY=365d/(360−91d)(%), PY _irx_bey 미러
 
 // 바스켓: 과반 위험이면 위험, 과반(위험+주의)이면 주의
 const LABEL={'005930.KS':'삼성전자','000660.KS':'SK하이닉스','^KS11':'코스피','^KQ11':'코스닥','ES=F':'S&P선물','NQ=F':'나스닥선물','YM=F':'다우선물','GC=F':'금선물','CL=F':'WTI선물','HG=F':'구리선물','ZN=F':'10년국채선물'};
@@ -530,14 +525,16 @@ function creditPanel(p){
   badge($('credit-verdict'),st);
   $('credit-note').innerHTML=`종합: <b>${WORD[st]}</b> — ${basis}${cx}`;return st;}
 
-function vixAxis(p){const v=num(p['^VIX']),v3=num(p['^VIX3M']);if(v==null){badge($('st-vix'),'n','N/A');lvl('lv-vix','실패');return null;}
+function vixTs(p){const q=p['^VIX'];if(q&&q.ts)return q.ts.r!=null?q.ts.r:null;const v=num(q),v3=num(p['^VIX3M']);return (v!=null&&v3)?v/v3:null;}   // v2.26.3: PY _vts 미러 — 동기 비율(ts: 체결시각 차 ≤15분, 아니면 마지막 동기값) 우선, ts 없는 구 데이터는 원비율
+function vixAxis(p){const v=num(p['^VIX']),vr=vixTs(p);if(v==null){badge($('st-vix'),'n','N/A');lvl('lv-vix','실패');return null;}
   let st=v>=26?'r':v>=20?'a':'g';
   let tnote='';
-  if(v3!=null&&v3>0){const ratio=v/v3;
+  if(vr!=null){const ratio=vr;
     if(ratio>=1.02){st=st==='g'?'a':'r';tnote=' · 기간구조 역전('+ratio.toFixed(2)+') 급성';}
     else if(ratio>=1){tnote=' · 기간구조 평탄/역전 임박('+ratio.toFixed(2)+')';}
     else if(ratio>=0.97){tnote=' · 기간구조 평탄('+ratio.toFixed(2)+')';}
-    else{tnote=' · 기간구조 정상('+ratio.toFixed(2)+')';}}
+    else{tnote=' · 기간구조 정상('+ratio.toFixed(2)+')';}
+    if(p['^VIX'].ts&&p['^VIX'].ts.sync===false)tnote+=' 〔장외 비동기 → 마지막 동기 비율〕';}
   badge($('st-vix'),st);
   const note=v>=45?' (항복권)':v>=26?' (공포)':'';
   lvl('lv-vix','현재 <b>'+v.toFixed(1)+'</b>'+note+tnote);return st;}
@@ -561,12 +558,14 @@ function dxyFlow(p,series){const q=p['DX-Y.NYB'];if(!q||!q.ok){lvl('lv-dxy','실
   const t=pStatus(q);const tt=t==='g'?'추세 위(강세)':t==='r'?'추세 아래(약세)':'중립';
   lvl('lv-dxy',`<b>${q.price.toFixed(2)}</b> ${chgHtml(q)} · ${tt}`);hdrSpark('lv-dxy',series,'90일');}
 function ratesFlow(p,series){const y=norm(num(p['^TNX']));if(y==null){lvl('lv-rates','실패');return;}
-  const q=p['^TNX'];lvl('lv-rates',`<b>${y.toFixed(2)}%</b> ${chgHtml(q)}`);hdrSpark('lv-rates',series,'90일');}
+  // v2.26.3: 등락 = 수익률 차(bp, Δ=y−y/(1+chg/100)) — chg는 수익률의 상대 변화율이라 '4.88% −0.93%'가 −93bp로 오독됨(실제 약 −4.6bp)
+  const q=p['^TNX'],bp=(q.chg!=null&&q.chg>-100)?Math.round((y-y/(1+q.chg/100))*1000)/10:null;
+  lvl('lv-rates',`<b>${y.toFixed(2)}%</b>`+(bp==null?'':` <span class="ch ${bp>=0?'up':'dn'}">${bp>=0?'+':''}${bp.toFixed(1)}bp</span>`));hdrSpark('lv-rates',series,'90일');}
 function jpyFlow(p,series){const q=p['JPY=X'];if(!q||!q.ok){lvl('lv-jpy','실패');return;}
   lvl('lv-jpy',`<b>${q.price.toFixed(1)}</b> ${chgHtml(q)}`);hdrSpark('lv-jpy',series,'90일');}
-function curveAxis(p){const t=norm(num(p['^TNX'])),i=norm(num(p['^IRX']));if(t==null||i==null){badge($('st-curve'),'n','N/A');lvl('lv-curve','실패');return null;}
+function curveAxis(p){const t=norm(num(p['^TNX'])),i=bey(norm(num(p['^IRX'])));if(t==null||i==null){badge($('st-curve'),'n','N/A');lvl('lv-curve','실패');return null;}
   const sp=t-i;const st=sp<0?'r':sp<0.5?'a':'g';badge($('st-curve'),st);
-  lvl('lv-curve','10Y '+t.toFixed(2)+' − 3M '+i.toFixed(2)+' = <b>'+(sp>=0?'+':'')+sp.toFixed(2)+'%p</b>'+(sp<0?' 역전':''));return st;}
+  lvl('lv-curve','10Y '+t.toFixed(2)+' − 3M(채권등가) '+i.toFixed(2)+' = <b>'+(sp>=0?'+':'')+sp.toFixed(2)+'%p</b>'+(sp<0?' 역전':''));return st;}
 function spreadAxis(p,fred){
   // 실제 HY OAS(FRED) 레벨이 기준 — 미니차트와 일치
   const oas=(fred&&fred.ok&&fred.hyoas)?fred.hyoas.value:null;
@@ -657,12 +656,13 @@ function bubblePanel(f){
     const cmap={g:'s-g',a:'s-a',r:'s-r'};
     r.innerHTML=`<span class="tk">${lbl}</span><span class="pr">${valStr}</span><span class="lv" style="font-size:10px;color:#8a93a6">${note||''}</span><span class="ps ${cmap[level]}">${{g:'보통',a:'높음',r:'극단'}[level]}</span>`;
     rows.appendChild(r);if(!noCount){n++;if(level==='r')hot++;}}   // v2.26.0 noCount=표시 전용(ECY) — 버블 게이지 합산 미반영
-  if(!f||!f.ok){rows.innerHTML='<div class="empty">FRED 키 설정 시 표시</div>';badge($('st-bubble'),'n','—');const vb=$('ov-bubble');if(vb)vb.textContent='데이터 대기';return;}
+  if(!f||!f.ok){rows.innerHTML='<div class="empty">FRED 키 설정 시 표시</div>';badge($('st-bubble'),'n','—');return;}
   // 실러 CAPE: 35+ 높음, 40+ 극단 (역사적)
   if(f.cape!=null){const v=f.cape;const lv=v>=40?'r':v>=30?'a':'g';
-    row('실러 CAPE',v.toFixed(1)+(f.cape_manual?'*':''),lv,((f.cape_manual&&f.cape_raw!=null)?'수동 '+f.cape_raw+"('26.6)×가격"+(f.cape_adj_pct!=null?' '+(f.cape_adj_pct>=0?'+':'')+f.cape_adj_pct+'%':'')+' ':'')+(v>=40?'1999수준':''));}   // v2.26.0 T1: 수동값 가격조정 표기
-  // v2.26.0 ECY(초과 CAPE 수익률 = 100/CAPE − 실질10Y, Shiller 2020) — 표시 전용(noCount): 음수 = 주식 기대 실질수익 < 무위험 실질금리(2000·2021형 버블 수치화)
-  if(f.ecy!=null){const e=f.ecy;row('ECY 초과수익률',(e>=0?'+':'')+e.toFixed(2)+'%p',e<=0?'r':e<1?'a':'g','100/CAPE−실질10Y · 미반영',true);}
+    row('실러 CAPE',v.toFixed(1)+(f.cape_manual?'*':''),lv,((f.cape_manual&&f.cape_raw!=null)?'수동 '+f.cape_raw+(f.cape_asof?'('+String(f.cape_asof).slice(2)+')':'')+'×가격'+(f.cape_adj_pct!=null?' '+(f.cape_adj_pct>=0?'+':'')+f.cape_adj_pct+'%':'')+(f.cape_e10_pct!=null?' ÷E10 +'+f.cape_e10_pct+'%':'')+(f.cape_stale?' · 오래됨':'')+' ':'')+(v>=40?'1999수준':''));   // v2.26.0 T1: 수동값 가격조정 표기
+    if(f.cape_manual&&f.cape_raw!=null)rows.lastChild.title='수동 기준값 '+f.cape_raw+'('+(f.cape_asof||'?')+') × SPY/기준일 종가 ÷ E10 성장 보정 — E10 성장률(연 7%)은 추정(문헌 CAPE 앵커 역산 6.9~7.2%) · 확정 실측 아님';}   // v2.26.3: asof 동적 라벨·E10 보정·오래됨(>45일)·툴팁 '추정'
+  // v2.26.0 ECY(초과 CAPE 수익률 = 100/CAPE − 실질10Y, Shiller 2020) — 표시 전용(noCount): 음수 = 주식 기대 실질수익 < 무위험 실질금리(2000형 버블 수치화 · v2.26.3: 실질10Y=TIPS DFII10 · 2021년은 실질금리 음수로 ECY 양수라 제외)
+  if(f.ecy!=null){const e=f.ecy;row('ECY 초과수익률',(e>=0?'+':'')+e.toFixed(2)+'%p',e<=0?'r':e<1?'a':'g','100/CAPE−실질10Y(TIPS) · 미반영',true);}
   // 가계 부채상환비율 (DSR/TDSP): 평년 ~10%, 13%+ 높음
   if(f.dsr&&f.dsr.value!=null){const v=f.dsr.value;const lv=v>=13?'r':v>=11?'a':'g';
     row('가계 부채상환',v.toFixed(1)+'%',lv,'');}
@@ -675,15 +675,7 @@ function bubblePanel(f){
   if(!n){rows.innerHTML='<div class="empty">데이터 없음</div>';badge($('st-bubble'),'n','—');return;}
   const st=hot>=2?'r':hot>=1?'a':'g';
   badge($('st-bubble'),st,hot>=2?'고압':hot>=1?'경계':'보통');
-  if(f.cape_manual){const note=document.createElement('div');note.className='empty';note.style.fontSize='10px';note.textContent='* CAPE 수동값 (자동수집 차단 시)';rows.appendChild(note);}
-  // 상단 판정 박스
-  const capeStr = f.cape!=null ? `CAPE ${f.cape.toFixed(0)}` : '';
-  const lab = hot>=2 ? '고압' : hot>=1 ? '경계' : '보통';
-  const vb=$('ov-bubble'), box=vb? vb.closest('.vbox'):null;
-  if(vb){
-    vb.innerHTML = `${lab}${capeStr?' · '+capeStr:''}${hot>=1?' — 하락 시 충격 큼':''}`;
-    if(box){const c=st==='r'?'#ff6b6b':st==='a'?'#ffb454':'#37d6a0';box.style.borderLeftColor=c;}
-  }
+  if(f.cape_manual){const note=document.createElement('div');note.className='empty';note.style.fontSize='10px';note.textContent='* CAPE 자동수집 실패 — 수동 기준값'+(f.cape_asof?'('+f.cape_asof+(f.cape_age_d!=null?' · '+f.cape_age_d+'일 경과':'')+')':'')+'을 현재가·E10 성장(추정)으로 보정한 추정치'+(f.cape_stale?' · 오래됨: 수동값 갱신 필요':'');if(f.cape_stale)note.style.color='#ffb454';rows.appendChild(note);}   // v2.26.3: 기준일·경과일·오래됨 표시(자동수집 중단 무표시 해소 · 알림 없음) · 죽은 ov-bubble 판정 박스 제거(DOM 없음, 35f7f3616)
   return st;}
 
 // 한국 지수: 위험판정 없이 수치만
@@ -700,10 +692,10 @@ function krIndex(p){
 function aiNight(p){
   const rows=$('ainight-rows'); if(!rows) return 'n';
   const nq=p['NQ=F'];
-  // AI 종목 프리/애프터 변동 (sess가 pre/post = 장외 거래중인 것만)
+  // v2.26.3: AI 종목 장외 변동 = 서버 q.ext(정규 체결보다 늦은 최근 프리/애프터 체결 · 정규가 대비 장외분) — v8 meta엔 pre/post 키가 없어 sess가 항상 'reg'(장외평균 사문)
   const aiSyms=['NVDA','AVGO','AMD','TSM','MRVL','MU','MSFT','GOOGL','AMZN','META','CRWV','NBIS'];
   let extSum=0, extN=0;
-  aiSyms.forEach(s=>{const q=p[s]; if(q&&q.ok&&q.sess&&q.sess!=='reg'&&q.chg!=null){extSum+=q.chg;extN++;}});
+  aiSyms.forEach(s=>{const q=p[s], x=(q&&q.ok)?q.ext:null; if(x&&x.chg!=null){extSum+=x.chg;extN++;}});
   const extAvg = extN? extSum/extN : null;
   const nqChg = (nq&&nq.ok)? nq.chg : null;
   let st='g', notes=[];
@@ -738,7 +730,7 @@ function futSession(p){
       descEl.innerHTML=`장 마감·주말에도 거래 · 시장 방향 선반영 <span style="color:#6f7888">· 체결 ${hh}:${mm}</span>`;
     }
   }
-  [['ES=F','S&P'],['NQ=F','나스닥'],['YM=F','다우'],['ZN=F','10Y국채'],['GC=F','금'],['CL=F','WTI'],['HG=F','구리'],['EWY','한국(EWY)']].forEach(([sym,lbl])=>{
+  [['ES=F','S&P'],['NQ=F','나스닥'],['YM=F','다우'],['ZN=F','10Y국채(가격·금리 반대)'],['GC=F','금'],['CL=F','WTI'],['HG=F','구리'],['EWY','한국(EWY)']].forEach(([sym,lbl])=>{
     const q=p[sym];if(!q||!q.ok)return;
     const r=document.createElement('div');r.className='prow';n++;const up=q.chg>=0;
     r.innerHTML=`<span class="tk">${lbl}</span><span class="pr">${q.price.toLocaleString()}</span><span class="ch ${up?'up':'dn'}">${up?'+':''}${q.chg}%</span><span></span>`;
@@ -764,7 +756,7 @@ function fredPanel(f){
   row('NFCI 금융상황',f.nfci,v=>v.toFixed(2),o=>o.value>0.5?'r':o.value>0?'a':'g','nfci');
   // 신용 서브: >0 주의, >0.3 위험
   row('└신용 서브',f.nfcicredit,v=>v.toFixed(2),o=>o.value>0.3?'r':o.value>0?'a':'g','nfci');
-  // HY OAS: >5% 주의, >7% 위험 (상승 가속이면 더 위험하나 레벨 기준)
+  // v2.26.3: HY OAS ≥4.5% 주의, ≥5.0% 위험(F2 — 이전 주석 '>5%/>7%'는 구 임계) (상승 가속이면 더 위험하나 레벨 기준)
   row('HY 스프레드',f.hyoas,v=>v.toFixed(2)+'%',o=>o.value>=5.0?'r':o.value>=4.5?'a':'g','hy');  // F2: 위험선 5.0
   // SOFR-IORB: >+10bp 위험(레포경색), >0 주의
   if(f.sofr_iorb!=null){const r=document.createElement('div');r.className='prow';
@@ -802,14 +794,14 @@ function earlyWarning(p,fred,sCredit,sChain){
   else if(sCredit==='a') add('사모대출 주가 약세',0.5,'slow');   // 일부 약세 → 보조 선행
   // ── 강한 신호 (1.0) ──
   // 기간구조 역전 (빠른 축: 옵션)
-  const v=num(p['^VIX']), v3=num(p['^VIX3M']);
-  if(v!=null&&v3!=null&&v/v3>=1.02&&v>=20) add('기간구조 역전',1,'fast');  // 마진(2%)+VIX레벨(20) — 평평·저VIX 깜빡임 차단
+  const v=num(p['^VIX']), vr=vixTs(p);   // v2.26.3: 동기 비율(PY _vts 미러)
+  if(v!=null&&vr!=null&&vr>=1.02&&v>=20) add('기간구조 역전',1,'fast');  // 마진(2%)+VIX레벨(20) — 평평·저VIX 깜빡임 차단
   // 시장/선물 급락 (가격 축)
   const spy=p['SPY'],qqq=p['QQQ'],es=p['ES=F'],nq=p['NQ=F'];
   const cashDrop=(spy&&spy.chg!=null&&spy.chg<=-2)||(qqq&&qqq.chg!=null&&qqq.chg<=-2);
   const futDrop=(es&&es.chg!=null&&es.chg<=-2)||(nq&&nq.chg!=null&&nq.chg<=-2);
   if(cashDrop||futDrop) add(futDrop&&!cashDrop?'선물 급락(장외)':'시장 급락',1,'price');
-  // HY 스프레드 급등 (느린 축: FRED 신용) — 7%+
+  // v2.26.3: HY 스프레드 급등 (느린 축: FRED 신용) — 5.0%+(F2 · 이전 주석 '7%+'는 구 임계)
   if(fred&&fred.ok&&fred.hyoas&&fred.hyoas.value>=5.0) add('HY스프레드 급등',1,'slow');  // F2
   // VIX 당일 급등 +20% (빠른 축)
   const vix=p['^VIX'];
@@ -845,7 +837,7 @@ function earlyWarning(p,fred,sCredit,sChain){
     const t=arr.slice(-(n+1));
     for(let i=1;i<t.length;i++){if(t[i]==null||t[i-1]==null||t[i]>=t[i-1])return false;}
     return true;};
-  if(v!=null&&v3!=null){const r=v/v3; if(r>=0.95&&!(r>=1.02&&v>=20)) addEarly('기간구조 임박','VIX 기간구조 역전 근접(강한신호는 비율≥1.02 & VIX≥20)');}
+  if(v!=null&&vr!=null){const r=vr; if(r>=0.95&&!(r>=1.02&&v>=20)) addEarly('기간구조 임박','VIX 기간구조 역전 근접(강한신호는 비율≥1.02 & VIX≥20)');}
   if(rising(ch.hyoas)&&!(fred&&fred.ok&&fred.hyoas&&fred.hyoas.value>=5.0)) add('HY 상승추세',0.5,null);  // F2
   if(rising(ch.vix)&&!(v!=null&&v>=26)&&!(vix&&vix.ok&&vix.chg!=null&&vix.chg>=20)) add('VIX 상승추세',0.5,null);
   if(rising(ch.ccc_bb)) add('CCC-BB 확대(품질분산)',0.5,null);   // 질 나쁜 채권 먼저 차별 = 신용경색 선행(HY보다 이름)
@@ -936,7 +928,7 @@ function earlyWarning(p,fred,sCredit,sChain){
       </div>`;
   }
   // 카드 전체 색 변경 (단계별)
-  const ewCard=$('ew-card'), ewHead=$('ew-head');
+  const ewCard=$('ew-card');   // v2.26.3: 'ew-head'는 3a50bfb0d(접기형 축소) 때 DOM에서 사라진 id — 헤더 색은 아래 ew-mini·ew-dot·ew-toggle이 담당
   const theme = isRisk
       ? {c:'#ff3b6b',bg:'rgba(255,59,107,0.10)',label:lab}   // 위험: 강렬한 마젠타레드
       : st==='r' ? {c:'#ff9f40',bg:'rgba(255,159,64,0.08)',label:lab}
@@ -944,7 +936,6 @@ function earlyWarning(p,fred,sCredit,sChain){
       : {c:'#1fd6c4',bg:'transparent',label:lab};            // 정상: 시안
   if(ewCard){ewCard.style.borderLeftColor=theme.c;ewCard.style.background=theme.bg;
     ewCard.style.boxShadow = isRisk ? '0 0 0 1px #ff3b6b, 0 0 18px rgba(255,59,107,0.25)' : (st==='r'?'0 0 0 1px rgba(255,159,64,0.45)':'none');}
-  if(ewHead)ewHead.style.color=theme.c;
   // 상황별 무드 (고양이 이모티콘만, 헤더 우측 끝, 아주 작게)
   const mood = isRisk ? '🐈‍⬛💨'
              : st==='r' ? '😿'
@@ -990,7 +981,7 @@ function earlyWarning(p,fred,sCredit,sChain){
     const hyV=(fred&&fred.ok&&fred.hyoas)?fred.hyoas.value:null;
     const prox=[];
     const P=(fired,label,curTxt,pct)=>{if(!fired&&pct!=null&&isFinite(pct))prox.push({label,curTxt,pct:Math.max(0,Math.min(pct,1))});};
-    if(v!=null&&v3!=null) P(v/v3>=1.02&&v>=20,'기간구조 VIX/3M',(v/v3).toFixed(3)+'/1.02·VIX'+(v||0).toFixed(0),v/v3/1.02);
+    if(v!=null&&vr!=null) P(vr>=1.02&&v>=20,'기간구조 VIX/3M',vr.toFixed(3)+'/1.02·VIX'+(v||0).toFixed(0),vr/1.02);
     if(vix&&vix.chg!=null) P(vix.chg>=20,'VIX 당일',(vix.chg>=0?'+':'')+vix.chg.toFixed(1)+'%/+20%',vix.chg/20);
     // 'VIX 레벨' 근접 칩 제거 — 레벨 트리거는 조기경보에 없음(레벨은 종합 거시 담당, 설계 확정). 존재하지 않는 트리거의 근접도 표시는 오해 소지
     if(sk!=null) P(sk>=150,'SKEW',sk.toFixed(0)+'/150',sk/150);
@@ -1082,23 +1073,29 @@ function colSummaries(ctx){
   // 1열 신용·유동성 (신호등 credit1과 동일 기준)
   {
     let lvl=ctx.credit1||'n', t;
-    const confirmed=(sFred==='r'||sFred==='a');
-    if(lvl==='r') t='신용·유동성 위험 — 확정 신용지표(HY/NFCI) 경색.';
-    else if(lvl==='a'&&confirmed) t='확정 신용 일부 약화 조짐. 추세 주시.';
-    else if(lvl==='a') t='선행 급약세 — 확정(HY/NFCI) 전이지만 주의.';
-    else t='확정 신용·유동성 안정(HY/NFCI 정상).';
+    // v2.26.3: 원인 = credit1에 실제 반영된 조건만(renderSignals와 같은 값: FRED 확정 가족 sFred · CCC−BB 12/15 · EBP z 1/2) — 선행(사모대출·옵션)은 P2 이후 credit1 미반영
+    const cb=(window.__charts&&window.__charts.ccc_bb||[]).filter(v=>v!=null).pop(), ez=(window.__ebp&&window.__ebp.z!=null)?window.__ebp.z:null;
+    const why=k=>[sFred===k?(k==='r'?'확정 신용지표(HY/NFCI·단기자금) 2가족 경색':'확정 신용지표(HY/NFCI·단기자금) 일부 약화'):null,
+      cb!=null&&(k==='r'?cb>=15:cb>=12&&cb<15)?`저등급 회사채 금리차(CCC−BB) ${cb.toFixed(2)}%p ≥${k==='r'?15:12}`:null,
+      ez!=null&&(k==='r'?ez>=2:ez>=1&&ez<2)?`초과 신용프리미엄(EBP) z ${ez.toFixed(2)} ≥${k==='r'?2:1}`:null].filter(Boolean).join(' · ');
+    if(lvl==='r') t='신용·유동성 위험 — '+(why('r')||'확정 신용지표 경색')+'.';
+    else if(lvl==='a') t='신용 주의 — '+(why('a')||'확정 신용지표 일부 약화')+(sFred==='g'?' (HY/NFCI·단기자금 가족 판정은 안정)':sFred==null?' (HY/NFCI 결측)':'')+'.';
+    else if(lvl==='n') t='확정 신용지표(HY/NFCI·CCC−BB·EBP) 결측 — 미평가.';   // v2.26.3: 결측을 '안정(HY/NFCI 정상)'으로 쓰지 않음
+    else t='확정 신용·유동성 안정(주의 조건 미달'+(sFred==null?' · HY/NFCI 결측':'')+').';
     const led=[];
     if(sCredit==='r')led.push('사모대출 약세');else if(sCredit==='a')led.push('사모대출 일부 약세');
     if(sDeriv==='r')led.push('옵션 공포');else if(sDeriv==='a')led.push('옵션 경계');
-    if(led.length&&lvl!=='r') t+=' ('+led.join(' · ')+')';
+    if(led.length&&lvl!=='r') t+=' (선행·조기경보 전용: '+led.join(' · ')+')';
     set('sum-credit',t,lvl);
   }
   // 2열 AI 밸류체인
   {
     let lvl=vAi||'n', t;
-    if(lvl==='r') t='AI 수요 붕괴 — H100 임대가 급락(실수급 악화). 자본흐름 둔화.';
-    else if(lvl==='a') t='AI 약세 — H100 약화 또는 바스켓 과반 약세(주가). 동반 악화 주시.';
-    else t='AI 밸류체인 견조 — H100 수요 유지. capex 사이클 견조.';
+    if(lvl==='r') t='AI 수요 붕괴 — H100 임대가 급락(실수급 악화).';
+    else if(lvl==='a') t='AI 주가 바스켓 과반 약세(동행).';
+    else if(lvl==='n') t='AI 영역 판정 대기.';
+    else t='AI 주가 바스켓 안정.';
+    {const o=(ctx.ai3||{}), h=(o.hits||[]).length; if(o.hits) t+=h?` 관찰 트리거 ${h}건 충족(판정 무영향).`:' 관찰 트리거 충족 없음.';}
     set('sum-ai',t,lvl);
   }
   // 3열 거시·시스템
@@ -1115,9 +1112,9 @@ function colSummaries(ctx){
   {
     const dxy=p['DX-Y.NYB'],gld=p['GLD'],tnx=p['^TNX'];
     const bits=[];
-    if(dxy&&dxy.ok) bits.push(`달러 ${dxy.chg>=0?'강':'약'}`);
+    if(dxy&&dxy.ok){const dt=pStatus(dxy);bits.push('달러 '+(dt==='g'?'강세(추세 위)':dt==='r'?'약세(추세 아래)':'중립'));}   // v2.26.3: 당일 등락 부호 대신 카드(dxyFlow)와 같은 추세 판단(pStatus)
     if(gld&&gld.ok&&gld.chg>=1) bits.push('금 강세(안전선호)');
-    if(tnx&&tnx.ok) bits.push(`금리 ${tnx.price}%`);
+    if(tnx&&tnx.ok&&tnx.price!=null) bits.push(`금리 ${norm(tnx.price).toFixed(2)}%`);   // v2.26.3: 카드(ratesFlow)와 같이 norm(×10 스케일 보정)
     const t = bits.length? bits.join(' · ')+'.' : '자금흐름 특이사항 적음.';
     // 안전자산 쏠림이면 주의색
     const safe = gld&&gld.chg>=2&&dxy&&dxy.chg>=0.7;
@@ -1127,7 +1124,7 @@ function colSummaries(ctx){
 
 // 핵심 지표 추세 미니 차트 (sparkline)
 function sparkline(series, opts){
-  const {warn, danger, higherWorse=true, fmt=(v)=>v} = opts||{};
+  const {warn, danger, higherWorse=true, fmt=(v)=>v, period='90일'} = opts||{};   // v2.26.3: 기간 라벨은 시계열별(야후 3mo=90일 기본 · FRED limit=120관측은 카드 per로 지정)
   if(!series||!series.length) return '<div style="color:#5f6878;font-size:10px">데이터 없음</div>';
   const w=140,h=40,pad=3;
   const vals=series.filter(v=>v!=null);
@@ -1151,7 +1148,7 @@ function sparkline(series, opts){
   const dot=`<circle cx="${x(series.length-1).toFixed(1)}" cy="${y(cur).toFixed(1)}" r="2" fill="${col}"/>`;
   return `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:40px">${thr}<polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.3"/>${dot}</svg>
     <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:2px">
-      <span style="font-size:9px;color:#6f7888">90일</span>
+      <span style="font-size:9px;color:#6f7888">${period}</span>
       <span style="font-size:12px;font-weight:700;color:${col}">${fmt(cur)}</span></div>`;
 }
 // 참고 카드(추세만, 판정 미반영): 현재값 + 최근 추세 방향. risingWorse=상승이 악화면 true
@@ -1213,7 +1210,7 @@ function renderObs(d){
 function renderAi3(d){
   const el=$('ai3-cells'), mini=$('ai3-mini'); if(!el) return;
   const o=d.ai3;
-  if(!o){ el.innerHTML='<div class="empty">AI v3 관찰 대기 — 서버 갱신(v2.26.0) 후 표시</div>'; if(mini) mini.textContent='대기'; return; }
+  if(!o){ el.innerHTML='<div class="empty">AI 관찰 대기 — 서버 갱신 후 표시</div>'; if(mini) mini.textContent='대기'; return; }
   const T=o.trig||{};
   const f=(v,dg,unit,pre)=>v==null?'<span style="color:#ffb454">⚠ 결측</span>':(pre||'')+(typeof v==='number'?v.toFixed(dg):v)+(unit||'');
   const pc=(v,dg)=>v==null?'<span style="color:#ffb454">⚠</span>':`<span style="color:${v>=0?'#37d6a0':'#ff8a5a'}">${v>=0?'+':''}${v.toFixed(dg==null?1:dg)}%</span>`;
@@ -1225,7 +1222,7 @@ function renderAi3(d){
   const cells=[
     {n:'① 자금 — 하이퍼스케일러5',k:'fund',rows:[`capex(TTM) <b>${f(F.capex_bn,0,'bn','$')}</b> / OCF <b>${f(F.ocf_bn,0,'bn','$')}</b> = <b>${f(F.capex_ocf,2,'x')}</b>`,`FCF 합계 <b>${f(F.fcf_bn,0,'bn','$')}</b> · capex yoy ${pc(F.capex_yoy)}`,`순부채 ${f(F.netdebt_bn,0,'bn','$')} (yoy ${f(F.netdebt_chg_bn,0,'bn')}) · ORCL ${f(F.orcl_netdebt_bn,0,'bn','$')}`,`<span style="color:#5f6878">분기 ${F.asof||'—'} · ${F.n||0}/5사</span>`],why:'AI 투자가 영업현금으로 감당되나(capex/OCF) · FCF가 양수인가 · 부채로 메우나(ORCL)'},
     {n:'② 수익화 — 투자 vs 매출',k:'money',rows:[`하이퍼 capex yoy ${pc(M.hyper_capex_yoy)} − 매출 yoy ${pc(M.hyper_rev_yoy)} = 괴리 <b>${pcW(M.gap_pp,'%p')}</b>`,mk('NVDA'),mk('AVGO'),mk('TSM')],why:'투자 증가율이 매출 증가율을 얼마나 앞서는가(괴리↑=수익화 지연) · 공급망 3사 매출·마진·밸류'},
-    {n:'③ 버블 수치화',k:'bubble',rows:[`ECY <b>${ecyTxt}</b> <span style="color:#5f6878">= 100/CAPE ${f(B.cape,1)}${B.cape_manual?'*':''} − 실질10Y</span>`,`NVDA 시총/GDP <b>${f(B.nvda_gdp_pct,1,'%')}</b> · 마진부채/GDP ${f(B.margin_gdp_pct,2,'%')}`,`RSP/SPY ${f(B.rsp_spy,4)} 13pt ${pc(B.rsp_spy_chg_pct)}`],why:'음의 ECY = 주식 기대 실질수익 < 무위험 실질금리(2000·2021형) · 단일종목/GDP 집중 · 레버리지'},
+    {n:'③ 버블 수치화',k:'bubble',rows:[`ECY <b>${ecyTxt}</b> <span style="color:#5f6878">= 100/CAPE ${f(B.cape,1)}${B.cape_manual?'*':''} − 실질10Y</span>`,`NVDA 시총/GDP <b>${f(B.nvda_gdp_pct,1,'%')}</b> · 마진부채/GDP ${f(B.margin_gdp_pct,2,'%')}`,`RSP/SPY ${f(B.rsp_spy,4)} 13pt ${pc(B.rsp_spy_chg_pct)}`],why:'음의 ECY = 주식 기대 실질수익 < 무위험 실질금리(TIPS DFII10 · 2000형) · 단일종목/GDP 집중 · 레버리지'},
     {n:'④ 자금조달 바스켓 — 네오클라우드·AI IPO',k:'neo',rows:[neoRow('CRWV'),neoRow('NBIS'),neoRow('SPCX'),neoRow('ANT'),`고점대비 중앙값 <b>${pc(N.med_vs_hi)}</b> · −50%↓ ${N.n50||0}/${N.n||0}`],why:'AI 자금조달 창구(GPU 임대·IPO)의 주가 = 신규 자본 유입 가능성 · 급락=자금조달 경색(기존 "참고" 종목을 여기서 집계)'},
     {n:'⑤ GPU 임대가 — RunPod H100',k:'gpu',rows:[`H100 SXM 커뮤니티 <b>${f(G.sxm_comm,2,'/h','$')}</b> · 시큐어 ${f(G.sxm_sec,2,'/h','$')} · PCIe ${f(G.pcie_comm,2,'/h','$')}`,`H200 ${f(G.h200_comm,2,'/h','$')} · B200 ${f(G.b200_comm,2,'/h','$')} · 90d ${pc(G.chg90)} <span style="color:#5f6878">(${G.n||0}p · ${G.last||'—'})</span>`],why:'computeprices 중단 후 대체 후보(리스트가·단일 공급자) — 30일 누적 뒤 앵커 재연결 여부 검토'},
   ];
@@ -1272,15 +1269,15 @@ function renderCharts(d){
   const grid=$('chart-grid'); if(!grid) return;
   const ch=d.charts||{};
   const cards=[
-    {t:'HY 스프레드', s:ch.hyoas, warn:4.5, danger:5.0, fmt:v=>v.toFixed(2)+'%', anchor:"정상~4.5 · red 5.0('18정점 5.44) · '11 9.1 · '20 10.9 · '08 19.9%", lead:"바닥 반전 후 5% 돌파 = '08 리먼 ~10개월 전 신호 (레벨 낮아도 방향 전환이 핵심 · '20 리드 0)"},
-    {t:'신용 품질분산 (CCC−BB)', s:ch.ccc_bb, warn:null, danger:null, trendOnly:true, fmt:v=>v.toFixed(1)+'%p', lead:"CCC가 먼저·크게 벌어짐 → 전체 HY보다 이른 신용 선행 · 확대(추세)가 핵심 · 절대 임계선은 보정 예정"},
+    {t:'HY 스프레드', s:ch.hyoas, per:'약 6개월', warn:4.5, danger:5.0, fmt:v=>v.toFixed(2)+'%', anchor:"정상~4.5 · red 5.0('18정점 5.44) · '11 9.1 · '20 10.9 · '08 19.9%", lead:"바닥 반전 후 5% 돌파 = '08 리먼 ~10개월 전 신호 (레벨 낮아도 방향 전환이 핵심 · '20 리드 0)"},
+    {t:'신용 품질분산 (CCC−BB)', s:ch.ccc_bb, per:'약 6개월', warn:null, danger:null, trendOnly:true, fmt:v=>v.toFixed(1)+'%p', lead:"CCC가 먼저·크게 벌어짐 → 전체 HY보다 이른 신용 선행 · 확대(추세)가 핵심 · 절대 임계선은 보정 예정"},
     {t:'금융 상대강도 (XLF/SPY)', s:ch.xlf_spy, warn:null, danger:null, trendOnly:true, higherWorse:false, fmt:v=>v.toFixed(4), lead:"'07 금융섹터가 지수 정점 수개월 전 이탈 후 붕괴 주도 · '23 지역은행 SVB 수주 선행 · 하락=신용경색의 주식측 카나리아"},
-    {t:'NFCI', s:ch.nfci, warn:0, danger:0.5, fmt:v=>v.toFixed(2), anchor:"평균 0 · 긴축 +0.5 · '08 +2.3 (σ·재계산)", lead:"레버리지 서브지수가 선행(부채 축적이 스트레스에 앞섬) · 완화→긴축 전환 주목"},
+    {t:'NFCI', s:ch.nfci, per:'약 2.3년', warn:0, danger:0.5, fmt:v=>v.toFixed(2), anchor:"평균 0 · 긴축 +0.5 · '08 +2.3 (σ·재계산)", lead:"레버리지 서브지수가 선행(부채 축적이 스트레스에 앞섬) · 완화→긴축 전환 주목"},
     {t:'시장 폭 (RSP/SPY)', s:ch.rsp_spy, warn:null, danger:null, trendOnly:true, higherWorse:false, fmt:v=>v.toFixed(3), lead:"하락=소수 대형주가 지수 떠받침(폭 narrowing) · '00·'07 정점 공통 선행 · AVGO 집중 리스크와 직결"},
     {t:'VIX', s:ch.vix, warn:20, danger:26, fmt:v=>v.toFixed(0), anchor:"정상 20 · 공포 28 · '11 48 · '08 81 · '20 83", lead:"레벨보다 기간구조 역전이 선행 · VIX는 폭락 직전 오히려 진정될 수 있음('08 여름 ~20)"},
     {t:'VIX 기간구조', s:ch.vixts, warn:0.95, danger:1.02, fmt:v=>v.toFixed(2), lead:"역전(>1.02)=단기 공포>장기 = 일~주 선행 · 레벨 무관 구조 신호(VIX 레벨보다 이름)"},
     {t:'MOVE (채권변동성)', s:ch.move, warn:100, danger:125, fmt:v=>v.toFixed(0), anchor:"정상 100 · 스트레스 150 · '23 200 · '08 265", lead:"채권변동성이 주식 VIX보다 선행('18·'20·'23 SVB 모두) · MOVE 먼저 급등 시 경계"},
-    {t:'레포(SOFR-IORB)', s:ch.sofr_iorb, warn:0, danger:10, fmt:v=>(v>=0?'+':'')+v.toFixed(0)+'bp', lead:"펀딩 경색 = '08 첫 시스템 신호(2007.8 은행간 동결) · +10bp↑ 급등 시 조기 스트레스"},
+    {t:'레포(SOFR-IORB)', s:ch.sofr_iorb, per:'약 6개월', warn:0, danger:10, fmt:v=>(v>=0?'+':'')+v.toFixed(0)+'bp', lead:"펀딩 경색 = '08 첫 시스템 신호(2007.8 은행간 동결) · +10bp↑ 급등 시 조기 스트레스"},
     {t:'미 10년 금리', s:ch.tnx, warn:4.5, danger:5, fmt:v=>v.toFixed(2)+'%'},
     {t:'달러 DXY', s:ch.dxy, warn:null, danger:null, trendOnly:true, fmt:v=>v.toFixed(1)},
     {t:'사모대출(BIZD)', s:ch.bizd, warn:null, danger:null, higherWorse:false, trendOnly:true, fmt:v=>'$'+v.toFixed(1)},
@@ -1298,7 +1295,7 @@ function renderCharts(d){
       note=` <span onclick="showPop('${key}',event.clientX,event.clientY);event.stopPropagation()" style="cursor:pointer;color:#5f6878;font-size:9px;vertical-align:super">ⓘ</span>`;
     }
     div.innerHTML=`<div style="font-size:10px;color:#aab3c5;margin-bottom:3px;font-weight:600">${c.t}${tag}${note}</div>`+
-      sparkline(c.s,{warn:c.warn,danger:c.danger,higherWorse:c.higherWorse!==false,fmt:c.fmt});
+      sparkline(c.s,{warn:c.warn,danger:c.danger,higherWorse:c.higherWorse!==false,fmt:c.fmt,period:c.per});   // v2.26.3: per = FRED 120관측 실제 기간(일간 ≈6개월 · 주간 NFCI ≈2.3년), 없으면 90일
     grid.appendChild(div);
   });
   // 접힌 상태용 미니 요약 (위험/주의 개수)
@@ -1316,10 +1313,13 @@ function renderCharts(d){
   }
 }
 
+// v2.26.3: H100 hist 시간창 — 마지막 점 기준 48h 이내(최대 48점) · PY _gpu_win 미러(복구 첫 사이클 수개월 전 유지값이 first → 가짜 위험·주의 최대 47h 차단)
+function gpuWin(h){const tp=d=>(typeof d==='string'&&d.length>=13)?Date.parse(d.slice(0,13)+':00:00Z'):NaN, t1=h.length?tp(h[h.length-1].d):NaN;
+  return (isNaN(t1)?h:h.filter(x=>{const t=tp(x.d);return !isNaN(t)&&t1-t<48*3600000;})).slice(-48);}
 function renderGpu(d){
   const g=d.gpu||{}; const el=$('gpu-h100'); if(!el) return 'n';
   if(g.median==null){el.innerHTML='<span style="color:#5f6878">H100 시세 수집 대기 (또는 API 미응답)</span>';return 'n';}
-  const hist=(g.hist||[]).filter(h=>h&&h.v!=null);
+  const hist=gpuWin((g.hist||[]).filter(h=>h&&h.v!=null));
   let trend='', st='g', pct=null, spark='', hourChg='';
   if(hist.length>=2){
     const first=hist[0].v, last=hist[hist.length-1].v, prev=hist[hist.length-2].v;
@@ -1433,16 +1433,17 @@ function renderSignals(ctx){
   const {sCredit,sDeriv,sFred,vAi,vSys,comp}=ctx;
   const W={r:'위험',a:'주의',g:'안정',n:'-'};
   // 1열 "신용·유동성" 종합 판정 = 확정(HY OAS/NFCI)만. 선행(사모대출·옵션파생)은 전부 조기경보 담당 — 종합 미반영(P2: 선행·가격 → 조기경보 분리).
-  let credit1='g';
+  let credit1='g', cEv=(sFred!=null);   // v2.26.3: cEv=신용 평가 근거(FRED 가족·CCC−BB·EBP) 하나라도 존재
   if(sFred==='r') credit1='r';        // 확정 신용경색(red 2가족: NFCI계열·HY 5.0·단기자금) → 위험
   else if(sFred==='a') credit1='a';   // HY/NFCI 경계권 → 주의
-  // CCC-BB 품질분산(확정 신용, 러프 임계 — 절대선 보조·확대 위주). 현재 ~8%p는 정상 상단 → 영향 없음
+  // v2.26.3: CCC-BB 품질분산(확정 신용, 레벨 임계 ≥12%p 주의·≥15%p 위험 — 확대 추세는 카드·조기경보 몫, 여기 미반영). 이전 '현재 ~8%p'는 낡은 값(12/12 11.54%p)
   {const cb=(window.__charts&&window.__charts.ccc_bb||[]).filter(v=>v!=null).pop();
-   if(cb!=null){ if(cb>=15) credit1='r'; else if(cb>=12&&credit1==='g') credit1='a'; }}   // 극단 분산→위험 · 경계 분산→주의(HY/NFCI 정상일 때만 격상)
+   if(cb!=null){ cEv=true; if(cb>=15) credit1='r'; else if(cb>=12&&credit1==='g') credit1='a'; }}   // 극단 분산→위험 · 경계 분산→주의(HY/NFCI 정상일 때만 격상)
   // EBP(초과 신용프리미엄, 확정·z기반 — 1973~ 641개월 분포로 매월 자가보정): GZ 분해의 위험선호 악화 확정 신호
   {const ez=(window.__ebp&&window.__ebp.z!=null)?window.__ebp.z:null;
-   if(ez!=null){ if(ez>=2) credit1='r'; else if(ez>=1&&credit1==='g') credit1='a'; }}   // z≥+2σ 위험 · ≥+1σ 주의(정상일 때만 격상)
+   if(ez!=null){ cEv=true; if(ez>=2) credit1='r'; else if(ez>=1&&credit1==='g') credit1='a'; }}   // z≥+2σ 위험 · ≥+1σ 주의(정상일 때만 격상)
   // (P2 제거: 사모대출·옵션파생 급약세도 종합 신용 안 올림 — 조기경보 전용. 종합은 확정만)
+  if(!cEv) credit1='n';   // v2.26.3: FRED·CCC−BB·EBP 전부 결측이면 '안정'(0점)이 아니라 미평가 → validD 합산·분모 제외(PY composite_verdict credit=None 미러)
   setSig('sig-credit',credit1,W[credit1]);
   setSig('sig-ai',vAi||'n',W[vAi||'n']);
   setSig('sig-macro',vSys||'n',W[vSys||'n']);
@@ -1478,7 +1479,8 @@ function renderSignals(ctx){
   {const sh=$('total-shadow'); if(sh){const SC={위험:'#ff3b6b',경계:'#ff6b6b',주의:'#ffb454',안정:'#37d6a0'}; const c=comp||{};
     const mir=(c.cur!=null)?((c.cur===totalWord&&c.shadow===shadowWord)?'<span style="color:#37d6a0">서버 미러 일치</span>':`<span style="color:#ff8a5a">⚠ 서버 미러 불일치(서버 ${c.cur}/${c.shadow})</span>`):'<span style="color:#5f6878">서버 미러 대기</span>';
     sh.style.display='block';
-    sh.innerHTML=`그림자 판정 <span style="color:#5f6878">(제안 b · 판정 미적용)</span> <b style="color:${SC[shadowWord]}">${shadowWord}</b>${shadowWord!==totalWord?' <span style="color:#c99a6a">≠ 현행</span>':''} <span style="color:#5f6878">— 경계는 두 영역 참여(신용 위험 ∨ 거시 위험∧신용≥주의 ∨ 합산≥4)</span> · ${mir}`;}}
+    {const mw=$('total-mirror-warn'); if(mw){const bad=c.cur!=null&&!(c.cur===totalWord&&c.shadow===shadowWord); mw.style.display=bad?'block':'none'; mw.textContent=bad?`⚠ 화면·서버 판정 불일치(서버 ${c.cur}/${c.shadow})`:'';}}   // v2.26.3: 그림자 설명은 접기 안 — 불일치 경고만 밖에
+    sh.innerHTML=`그림자 판정 <span style="color:#5f6878">(제안 b · 판정 미적용)</span> <b style="color:${SC[shadowWord]}">${shadowWord}</b>${shadowWord!==totalWord?' <span style="color:#c99a6a">≠ 현행</span>':''}${credit1==='n'?' <span style="color:#7b8499">· 신용 미평가(FRED·CCC−BB·EBP 결측)</span>':''} <span style="color:#5f6878">— 경계는 두 영역 참여(신용 위험 ∨ 거시 위험∧신용≥주의 ∨ 합산≥4)</span> · ${mir}`;}}
   if(banner){banner.style.borderColor=tc;banner.style.background=totalWord==='안정'?'#0d1320':tc+'14';
     banner.style.boxShadow=(totalWord==='위험')?`0 0 18px ${tc}40`:'none';}
   if(dot){dot.style.background=tc;dot.style.boxShadow=`0 0 10px ${tc}`;}
@@ -1486,7 +1488,7 @@ function renderSignals(ctx){
   return credit1;
 }
 function renderHistory(d){
-  const hist=d.history||[];
+  const histAll=d.history||[], hist=histAll.slice(-30);   // v2.26.3: 서버 이력 400일 보존 → 화면(변화·30일 타임라인·집계)은 최근 30개만, 연속 일수만 전체 이력으로
   // ② 변화: 최근 2개 비교 (오늘 vs 직전)
   const ch=$('changes');
   if(ch){
@@ -1524,7 +1526,7 @@ function renderHistory(d){
       const lvl=h=>h.risk?'위험':(h.st==='r'?'경계':(h.st==='a'?'주의':'안정'));
       const lastLvl=lvl(hist[hist.length-1]);
       let streak=0;
-      for(let i=hist.length-1;i>=0;i--){if(lvl(hist[i])===lastLvl)streak++;else break;}
+      for(let i=histAll.length-1;i>=0;i--){if(lvl(histAll[i])===lastLvl)streak++;else break;}
       // v2.26.0 T1 버그수정: 미정의 변수 lastSt 참조(ReferenceError) → renderHistory 이후의 renderEvents·상단 경고 배너 렌더가 통째로 건너뛰어짐. 사용처 없는 죽은 변수라 제거.
       const riskDays=hist.filter(h=>h.risk).length;
       const guardDays=hist.filter(h=>!h.risk&&h.st==='r').length;
@@ -1547,7 +1549,6 @@ function setVerd(elId,states,kind){
   const reds=states.filter(s=>s==='r').length,amb=states.filter(s=>s==='a').length;
   const el=$(elId),box=el?el.closest('.vbox'):null;let c,t,lv;
   if(!states.length){c='#7b8499';t='데이터 대기';lv='n';}
-  else if(kind==='ai'&&reds>states.length/2){c='#ff6b6b';t='경계: 밸류체인 과반('+reds+'/'+states.length+') 위험 → 대폭 축소';lv='r';}
   else if(reds>=2){c='#ff6b6b';t='경계: '+reds+'개 부문 위험 → 축소 검토';lv='r';}
   else if(reds===1||amb>=2){c='#ffb454';t='주의: 일부 약세 — 동반 악화 주시';lv='a';}
   else{c='#37d6a0';t='안정';lv='g';}
@@ -1558,14 +1559,19 @@ function renderKLR(d){
   const el=$('klr-ledger'); if(!el) return;
   const k=d.klr||{}, ents=k.entries||[];
   if(!ents.length){
-    el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b> · 사건 0건 — 경계+ 최초 진입 시 그날 SPY 종가·HY OAS 자동 박제 → 60거래일 자동 채점 · 쿨다운 30거래일 · 40/90 병기 · 결측 시 원장 동결`;
+    el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b> · 사건 0건 — 경계+ 최초 진입 시(마감 확정 후 EOD 상태) 그날 SPY 종가·HY OAS 자동 박제 → 60거래일 종가 자동 채점 · 쿨다운 30거래일 · 40/90 병기 · SPY 결측 시 원장 동결 · HY 결측일 진입은 SPX 경로만 채점`;
     return;}
   const s=k.stats||{};
   const rows=ents.slice(-4).reverse().map(e=>{
     const col=e.status==='적중'?'#ff6b6b':e.status==='미적중(종결)'?'#37d6a0':'#ffb454';
     const corr=e.td_corr?` <span title="${(e.td_corr.reason||'').replace(/"/g,'')}" style="color:#c2a35e;cursor:help">(td 보정 ${e.td_corr.delta>0?'+':''}${e.td_corr.delta})</span>`:'';   // v2.23.6: 시장일 역행 과다계수 1회 보정 — 감사 표기
-    return `<div style="margin-top:2px">▸ ${e.entry_date} 진입(${e.tier}) · 기준 SPY ${e.spx0}${e.hy0!=null?' · HY '+e.hy0+'%':''} · ${e.td}거래일${corr} · 최저 SPX ${e.min_spx_pct}%${e.max_hy_bp?' · HY +'+e.max_hy_bp+'bp':''} → <b style="color:${col}">${e.status}</b>${e.hit_reason?` (${e.hit_reason}·${e.hit_td}일차${e.hit40?'·40일내':''})`:''}</div>`;}).join('');
-  el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b> — 판정확정 n=${s.n||0} · 적중60 ${s.hit60||0} · 미적중60 ${s.miss60||0}${s.near7?` · <span style="color:#ffb454">근접미달(−7%↓) ${s.near7}건</span>`:''}${s.open?` · 추적중 ${s.open}`:''}${s.hold?` · <b style="color:#ffb454">${s.hold}</b>`:''}${rows}`;
+    const ob=!!e.entry_basis&&e.entry_basis!=='종가', cb=e.entry_basis==='종가';   // v2.26.3: 진입·채점 기준 병기 — 구 규칙(장중)은 종가 감사값을 나란히(판정 미사용), 새 항목은 (종가)
+    const b0=ob?`${e.spx0}(장중)${e.spx0_close!=null?' / '+e.spx0_close+'(종가)':''}`:`${e.spx0}${cb?'(종가)':''}`;
+    const m0=ob?`${e.min_spx_pct}%(장중)${e.min_close_pct!=null?' / '+e.min_close_pct+'%(종가)':''}`:`${e.min_spx_pct}%${cb?'(종가)':''}`;
+    const tag=ob?` <span title="v2.26.3 이전 규칙 — 장중 10분 표본으로 진입·채점(사후조정 없음). 종가 값은 감사용 병기이며 판정·통계에 쓰지 않음" style="color:#c2a35e;cursor:help">[장중 진입${e.eod_state?'·그날 마감 '+e.eod_state:''}]</span>`:'';
+    return `<div style="margin-top:2px">▸ ${e.entry_date} 진입(${e.tier})${tag} · 기준 SPY ${b0}${e.hy0!=null?' · HY '+e.hy0+'%':''} · ${e.td}거래일${corr} · 최저 SPX ${m0}${e.max_hy_bp?' · HY +'+e.max_hy_bp+'bp':''} → <b style="color:${col}">${e.status}</b>${e.hit_reason?` (${e.hit_reason}·${e.hit_td}일차${e.hit40?'·40일내':''})`:''}</div>`;}).join('');
+  const bb=s.by_basis&&Object.keys(s.by_basis).length?` (${Object.entries(s.by_basis).map(([b,v])=>(b==='종가'?'종가 ':'장중 ')+v.n).join('·')})`:'';   // v2.26.3: n은 전체 — 진입 기준별 내역 병기
+  el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b>${k.basis?` <span style="color:#6f7888">(진입·채점 ${k.basis.entry_basis} 기준 ${k.basis.since}~)</span>`:''} — 판정확정 n=${s.n||0}${bb} · 적중60 ${s.hit60||0} · 미적중60 ${s.miss60||0}${s.near7?` · <span style="color:#ffb454">근접미달(−7%↓) ${s.near7}건</span>`:''}${s.open?` · 추적중 ${s.open}`:''}${s.hold?` · <b style="color:#ffb454">${s.hold}</b>`:''}${rows}`;
 }
 function renderEWInputs(d){
   // R3 출석부: 서버(ew_inputs)가 매 사이클 점호한 결측 목록 표시 — 결측=신호 미평가=점수 하한 편향 경고
@@ -1573,9 +1579,22 @@ function renderEWInputs(d){
   const inp=(d.early||{}).inputs;
   if(!inp||!inp.missing||!inp.missing.length){el.style.display='none';el.innerHTML='';return;}
   el.style.display='block';
-  el.innerHTML=`⚠ 입력 결측 ${inp.missing.length}/${inp.total} (${inp.missing.join(', ')}) — 해당 신호 미평가 · 점수가 실제보다 낮게 나올 수 있음(하한 편향)`;
+  el.innerHTML=`⚠ 입력 결측 ${inp.missing.length}/${inp.total} (${inp.missing.map(m=>inp.cov&&inp.cov[m]?m+' '+inp.cov[m]:m).join(', ')}) — 해당 신호 미평가 · 점수가 실제보다 낮게 나올 수 있음(하한 편향)`;   // v2.26.3: 묶음(사모대출·AI체인) 커버리지 병기
 }
+// v2.26.3: 렌더 단계 격리 — 단계 예외를 console.error + 헤더 '렌더 오류(단계명)' 배지로 드러내고 다음 단계는 계속(판정 입력·배너 단계는 시스템 경고에 '판정 신뢰 불가' 병기)
+const __renderErrs=[]; window.__renderErrs=__renderErrs;
+function renderErr(name,e,critical){ try{
+  try{ console.error('[render] '+name,e); }catch(_){}
+  __renderErrs.push(name);
+  const u=$('upd');
+  if(u){ let b=$('render-err'); if(!b){ b=document.createElement('span'); b.id='render-err'; b.className='warn'; u.appendChild(b); }
+    b.textContent=' · 렌더 오류('+__renderErrs.join(', ')+')'; }
+  if(critical){ const ff=$('feedfail'), ft=$('feedfail-txt');
+    if(ff&&ft){ ff.classList.add('on'); ft.textContent=(ft.textContent?ft.textContent+'  ·  ':'')+`렌더 오류(${name}) — 이 단계의 판정·경고 표시가 빠졌을 수 있음(빠진 입력은 미평가) · 종합·조기경보 판정 신뢰 불가 · 브라우저 콘솔 확인`; } }
+}catch(_){} }
+function safeRender(name,fn,critical){ try{ return fn(); }catch(e){ renderErr(name,e,critical); return null; } }
 async function load(){
+  let stage='데이터 로드';   // v2.26.3: 외곽 catch 배지용 단계명(단계 격리 밖 구간)
   try{
     let d;
     try{
@@ -1587,6 +1606,7 @@ async function load(){
       if(lg){ d=lg; setTimeout(()=>{var u=document.getElementById('upd'); if(u) u.innerHTML+=' <span class="warn">· 최신 로드 실패, 직전 데이터 표시</span>';},0); }
       else { throw fetchErr; }
     }
+    stage='공통';
     const updTime=new Date(d.updated);
     $('upd').textContent='갱신 '+updTime.toLocaleString('ko-KR');
     // 데이터 낡음 경고: 3시간 초과 시
@@ -1595,7 +1615,8 @@ async function load(){
       const al=$('stale');al.classList.add('on');
       $('stale-txt').textContent=`마지막 갱신이 ${Math.floor(ageH)}시간 전 — 자동 수집이 지연/중단됐을 수 있습니다. Actions에서 Run workflow 확인 필요.`;
     }
-    if(d.summary&&d.summary.text){
+    const RS=(n,f)=>safeRender(n,f,false), VS=(n,f)=>safeRender(n,f,true);   // v2.26.3: RS=표시 단계 · VS=판정 입력·경고 단계(실패 시 null=미평가 + 시스템 경고)
+    RS('요약',()=>{ if(d.summary&&d.summary.text){
       const sm=d.summary, esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
       if(sm.change!=null&&sm.regime!=null){   // v2.26.1: 4행에 머리표(오늘 바뀐 것·지금 시장·앞으로 볼 것·대응) — 엔진 브리핑 접지 자연어 해설(summarize_engine)
         const noChg=/^(전일 대비 유의 변화 없음|어제와 비교해 눈에 띄는 변화는 없습니다)/.test(sm.change);
@@ -1608,66 +1629,48 @@ async function load(){
         }
         $('summary').innerHTML=hh;
       } else { $('summary').textContent=sm.text; }   // 구버전 data.json 호환
-      $('sumby').textContent=sm.by==='claude'?'· 모델 문장(엔진 브리핑 접지·자동 검증 통과)':(sm.change!=null?'· 엔진 문장(규칙 기반)':'· 기계 요약(키 미설정)');
-    }
+    }});
     const p=d.prices||{};
     window.__charts=d.charts||{};
     window.__ebp=d.ebp||null;
     // 침묵 실패 가드: 타임스탬프는 신선해도 피드가 죽으면 '안정'이 거짓이 됨
-    (function(){
+    VS('피드 점검',function(){
       const fd=d.feed||{}; const failN=fd.fail!=null?fd.fail:Object.values(p).filter(v=>!(v&&v.ok)).length;
       const core=['^VIX','SPY','QQQ','HYG'].filter(s=>!(p[s]&&p[s].ok));
       if(core.length||failN>=8){
         const el=$('feedfail'); if(el){el.classList.add('on');
           $('feedfail-txt').textContent=`수집 실패 ${failN}종목${core.length?` · 핵심 지표 사망: ${core.join(', ')}`:''} — 아래 판정은 신뢰 불가(실패 종목은 신호 미발동 처리되어 '안정'이 과대평가될 수 있음)`;}
       }
-    })();
+    });
     // 거시
-    const sVix=vixAxis(p),sSpread=spreadAxis(p,d.fred),sCurve=curveAxis(p),sBroad=basket(p,['SPY','QQQ'],'mem-broad','st-broad');
-    const sDeriv=derivPanel(p, d.updated);
-    const sMove=moveAxis(p), sReal=realRateAxis(d.fred), sNetliq=netLiqAxis(d.fred);
-    krIndex(p);
+    const sVix=VS('VIX',()=>vixAxis(p)),sSpread=RS('HY 스프레드',()=>spreadAxis(p,d.fred)),sCurve=VS('금리차',()=>curveAxis(p)),sBroad=VS('지수 추세',()=>basket(p,['SPY','QQQ'],'mem-broad','st-broad'));
+    const sDeriv=RS('옵션·파생',()=>derivPanel(p, d.updated));
+    const sMove=VS('MOVE',()=>moveAxis(p)), sReal=VS('실질금리',()=>realRateAxis(d.fred)), sNetliq=VS('순유동성',()=>netLiqAxis(d.fred));
     // AI 밸류체인 — 통합 바스켓 + GPU 수급(H100단가 메인) + 야간선행
-    const sChain=chainBasket(p),
-          sGpuPrice=renderGpu(d),                          // H100 임대가 추세 → GPU 판정 메인
-          sGpuStock=basket(p,['CRWV','NBIS'],'mem-gpu','st-gpu-ignore'),  // 주가는 참고용(mem만)
-          sAiNight=aiNight(p);
-    const sCredit=creditPanel(p);
-    const sFred=fredPanel(d.fred); const ew=earlyWarning(p,d.fred,sCredit,sChain); window.__ew=ew;  // 파리티 하네스·드리프트 진단용
-    renderKLR(d);   // KLR 원장(자동 집행) 표시
-    renderEvents(d);  // 상단 이벤트 스트립 — 정의만 있고 호출 누락이었음(이번에 배선)
-    renderEWInputs(d);  // R3 출석부 — 입력 결측 가시화
+    const sChain=VS('AI 바스켓',()=>chainBasket(p)),
+          sGpuPrice=VS('H100',()=>renderGpu(d)),                          // H100 임대가 추세 → GPU 판정 메인
+          sGpuStock=RS('GPU 주가',()=>basket(p,['CRWV','NBIS'],'mem-gpu','st-gpu-ignore'));  // 주가는 참고용(mem만) · v2.26.3: AI 야간선물 카드 삭제(AI 고유 정보 아님 — 조기경보는 선물을 따로 읽음)
+    const sCredit=VS('사모대출',()=>creditPanel(p));
+    const sFred=VS('FRED 신용·유동성',()=>fredPanel(d.fred)); const ew=VS('조기경보',()=>earlyWarning(p,d.fred,sCredit,sChain)); window.__ew=ew;  // 파리티 하네스·드리프트 진단용
+    RS('KLR 원장',()=>renderKLR(d));   // KLR 원장(자동 집행) 표시
+    RS('일정',()=>renderEvents(d));  // 상단 이벤트 스트립 — 정의만 있고 호출 누락이었음(이번에 배선)
+    RS('출석부',()=>renderEWInputs(d));  // R3 출석부 — 입력 결측 가시화
     // 드리프트 감지: 화면(JS)과 서버(Python) 조기경보가 어긋나면 즉시 경고 — 이중구현 드리프트 재발 방지
-    if(d.early && (Number(d.early.score)!==Number(ew.score) || d.early.st!==ew.st)){
+    if(d.early && ew && (Number(d.early.score)!==Number(ew.score) || d.early.st!==ew.st)){
       const ff=$('feedfail'), ft=$('feedfail-txt'); const W={g:'안정',a:'주의',r:'경계/위험'};
       if(ff&&ft){ff.classList.add('on');
         ft.textContent=(ft.textContent?ft.textContent+'  ·  ':'')+`로직 불일치 — 화면 ${ew.score}점/${W[ew.st]||ew.st} vs 서버 ${d.early.score}점/${W[d.early.st]||d.early.st}. 코드 버전 차이면 다음 갱신(~10분) 후 자동 해소, 지속되면 동기화 필요.`;}
     }
-    const bubbleResult=bubblePanel(d.fred);
-    renderCharts(d);
-    refTrend(d.charts&&d.charts.ccc_bb,'st-cccbb','lv-cccbb',v=>v.toFixed(1)+'%p',true,(c,w)=>c>=15?'r':(c>=12||w)?'a':'g');   // 레벨 <12 안정/≥12 or 확대 주의/≥15 위험
-    refTrend(d.charts&&d.charts.rsp_spy,'st-rspspy','lv-rspspy',v=>v.toFixed(3),false,(c,w)=>w?'a':'g');     // 하락 추세 주의, 아니면 안정(선행약세라 위험 없음)
-    refTrend(d.charts&&d.charts.xlf_spy,'st-xlfspy','lv-xlfspy',v=>v.toFixed(4),false,(c,w)=>w?'a':'g');    // 금융 상대약세 = 주의 (rsp_spy와 동일 규칙)
-    renderFragility(d);
-    renderObs(d);   // v2.24.0 관찰 지표(판정 무영향)
-    renderAi3(d);   // v2.26.0 AI v3 관찰(판정 무영향)
-    renderEbp(d);
-    // 자금흐름
-    dxyFlow(p,d.charts&&d.charts.dxy);gm2Flow(p,d.fred);ratesFlow(p,d.charts&&d.charts.tnx);jpyFlow(p,d.charts&&d.charts.jpy);flowAxis(p,'USO','lv-uso',d.charts&&d.charts.uso);flowAxis(p,'CPER','lv-cper',d.charts&&d.charts.cper);flowAxis(p,'GLD','lv-gld',d.charts&&d.charts.gld);flowAxis(p,'BTC-USD','lv-btc',d.charts&&d.charts.btc);
-    futSession(p);
-    renderEdgar(d.edgar);renderNews('news-credit',(d.news||{}).credit);renderNews('news-fund',(d.news||{}).fundamental);
-    renderNews('news-macro',(d.news||{}).macro);renderNews('news-flow',(d.news||{}).flow);
+    const bubbleResult=VS('버블',()=>bubblePanel(d.fred));
     // 종합 판정 먼저 계산 (배너가 이를 참조)
-    const sBubble=bubbleResult; // bubblePanel이 ov-bubble 설정
+    const sBubble=bubbleResult; // bubblePanel 반환 상태(st-bubble 배지) — v2.26.3: 'ov-bubble' 상단 박스 경로는 DOM 부재로 제거됨(t1/cape)
     const vSys=setVerd('ov-sys',[sVix,sCurve,sBroad,sMove,sReal,sNetliq].filter(Boolean),'sys');  // F4: HY(sSpread) 판정입력 절단 — 신용 전담(카드 표시는 유지)
     // v2.26.0 (a) 게이지 분리 — 표시 전용(거시 판정은 6축 그대로): 레짐=실질·커브(+ECY 표시) / 스트레스=VIX·MOVE·순유동성·추세
     const verdLv=st=>{const s=st.filter(Boolean);if(!s.length)return 'n';const r=s.filter(x=>x==='r').length,a=s.filter(x=>x==='a').length;return r>=2?'r':(r===1||a>=2)?'a':'g';};
     const vRegime=verdLv([sReal,sCurve]), vStress=verdLv([sVix,sMove,sNetliq,sBroad]);
-    {const g=$('macro-gauges'); if(g){const W={r:'위험',a:'주의',g:'안정',n:'—'},C={r:'#ff6b6b',a:'#ffb454',g:'#37d6a0',n:'#7b8499'};
+    RS('게이지',()=>{const g=$('macro-gauges'); if(g){const W={r:'위험',a:'주의',g:'안정',n:'—'},C={r:'#ff6b6b',a:'#ffb454',g:'#37d6a0',n:'#7b8499'};
       const ecy=d.fred&&d.fred.ecy; const ecyTxt=(ecy!=null)?` · ECY <span style="color:${ecy<=0?'#ff6b6b':ecy<1?'#ffb454':'#37d6a0'}">${ecy>=0?'+':''}${ecy.toFixed(2)}%p</span>`:'';
-      g.innerHTML=`<span style="color:#6f7888">게이지(표시 전용)</span> 레짐<span style="color:#5f6878">(실질·커브)</span> <b style="color:${C[vRegime]}">${W[vRegime]}</b>${ecyTxt} <span style="color:#2a3340">·</span> 스트레스<span style="color:#5f6878">(VIX·MOVE·순유동성·추세)</span> <b style="color:${C[vStress]}">${W[vStress]}</b>`;}}
-    const trigNews=((d.news||{}).credit||[]).filter(x=>x.trig);
-    const newFilings=(d.edgar||[]).filter(x=>x.new&&x.form!=='ERR');
+      g.innerHTML=`<span style="color:#6f7888">게이지(표시 전용)</span> 레짐<span style="color:#5f6878">(실질·커브)</span> <b style="color:${C[vRegime]}">${W[vRegime]}</b>${ecyTxt} <span style="color:#2a3340">·</span> 스트레스<span style="color:#5f6878">(VIX·MOVE·순유동성·추세)</span> <b style="color:${C[vStress]}">${W[vStress]}</b>`;}});
     // (신용 트리거·급변 경보는 상단 경고 배너에서 처리 — 영역 판정엔 강제 반영 안 함)
     // AI 종합 = H100 임대가(실수급·묵직)가 위험 판정의 주축 — '수요가 실제로 무너지나'.
     // 바스켓(주가)·야간선물은 선행이라 종합에선 주의까지만(위험 격상은 H100 확인 필요). 빠른 변동은 조기경보 담당(순환성·노이즈 차단).
@@ -1677,11 +1680,13 @@ async function load(){
     else if(sChain==='r') vAi='a';      // H100 견조하나 바스켓 6그룹 과반 약세(주가 지속) → 주의 (위험 아님)
     else if(sChain) vAi='g';            // sChain='a'(일부)·야간선물은 종합 미반영 — 조기경보/카드가 표시
     else vAi='n';
-    (function(){const M={r:['#ff6b6b','AI 수요 붕괴(H100 임대가 급락) → 비중 대폭 축소 검토'],a:['#ffb454','AI 약세 — H100 약화 또는 바스켓 과반 약세(주가)'],g:['#37d6a0','안정'],n:['#7b8499','데이터 대기']};const x=M[vAi]||M.n;const el=$('ov-ai');if(el)el.textContent=x[1];const bx=el?el.closest('.vbox'):null;if(bx)bx.style.borderLeftColor=x[0];})();
-    const credit1=renderSignals({sCredit,sDeriv,sFred,vAi,vSys,ew,comp:d.comp});
-    colSummaries({sCredit,credit1,sDeriv,sFred,fredOk:d.fred&&d.fred.ok,vSys,vAi,sBubble:bubbleResult,p,fred:d.fred});
-    renderHistory(d);
-    renderEvents(d);
+    // v2.26.3: 'ov-ai'(35f7f361 때 DOM 제거)에 쓰던 죽은 IIFE 제거(같은 취지 문구는 열 요약 sum-ai가 표시) · 종합·열 요약·이력·배너를 관찰 패널보다 먼저 · 중복 renderEvents 제거(위에서 1회)
+    const credit1=VS('종합 판정',()=>renderSignals({sCredit,sDeriv,sFred,vAi,vSys,ew,comp:d.comp}));
+    RS('열 요약',()=>colSummaries({sCredit,credit1,sDeriv,sFred,fredOk:d.fred&&d.fred.ok,vSys,vAi,sBubble:bubbleResult,p,fred:d.fred,ai3:d.ai3}));
+    RS('이력',()=>renderHistory(d));
+    VS('경고 배너',()=>{
+    const trigNews=((d.news||{}).credit||[]).filter(x=>x.trig);
+    const newFilings=(d.edgar||[]).filter(x=>x.new&&x.form!=='ERR');
     // 상단 배너: 위험신호 + 선행 + 뉴스·공시를 한 곳에, 단 '확정'과 '선행'을 명확히 구분
     const alertParts=[];
     // 지정학·돌발 거시 이벤트 (최우선)
@@ -1713,12 +1718,29 @@ async function load(){
       $('alert').querySelector('.lbl').textContent = lbl;
       $('alert-txt').textContent=alertParts.join('  ·  ');
     }
+    });
+    // v2.26.3: 관찰·참고 패널은 판정·이력·배너 뒤(각 단계 격리) — 여기서 예외가 나도 위 판정·배너는 이미 렌더됨
+    RS('한국 지수',()=>krIndex(p));
+    RS('차트',()=>renderCharts(d));
+    RS('CCC−BB',()=>refTrend(d.charts&&d.charts.ccc_bb,'st-cccbb','lv-cccbb',v=>v.toFixed(1)+'%p',true,(c,w)=>c>=15?'r':(c>=12||w)?'a':'g'));   // 레벨 <12 안정/≥12 or 확대 주의/≥15 위험
+    RS('RSP/SPY',()=>refTrend(d.charts&&d.charts.rsp_spy,'st-rspspy','lv-rspspy',v=>v.toFixed(3),false,(c,w)=>w?'a':'g'));     // 하락 추세 주의, 아니면 안정(선행약세라 위험 없음)
+    RS('XLF/SPY',()=>refTrend(d.charts&&d.charts.xlf_spy,'st-xlfspy','lv-xlfspy',v=>v.toFixed(4),false,(c,w)=>w?'a':'g'));    // 금융 상대약세 = 주의 (rsp_spy와 동일 규칙)
+    RS('취약성',()=>renderFragility(d));
+    RS('관찰 지표',()=>renderObs(d));   // v2.24.0 관찰 지표(판정 무영향)
+    RS('AI 관찰',()=>renderAi3(d));   // AI 관찰(판정 무영향 · v2.26.3부터 2열 본문)
+    RS('EBP',()=>renderEbp(d));
+    // 자금흐름
+    RS('자금흐름',()=>{dxyFlow(p,d.charts&&d.charts.dxy);gm2Flow(p,d.fred);ratesFlow(p,d.charts&&d.charts.tnx);jpyFlow(p,d.charts&&d.charts.jpy);flowAxis(p,'USO','lv-uso',d.charts&&d.charts.uso);flowAxis(p,'CPER','lv-cper',d.charts&&d.charts.cper);flowAxis(p,'GLD','lv-gld',d.charts&&d.charts.gld);flowAxis(p,'BTC-USD','lv-btc',d.charts&&d.charts.btc);});
+    RS('선물',()=>futSession(p));
+    RS('공시·뉴스',()=>{renderEdgar(d.edgar);renderNews('news-credit',(d.news||{}).credit);renderNews('news-fund',(d.news||{}).fundamental);
+    renderNews('news-macro',(d.news||{}).macro);renderNews('news-flow',(d.news||{}).flow);});
     const any=[sVix,sChain,sCredit,sGpuStock].some(Boolean);
     if(!any)$('upd').innerHTML+=' <span class="warn">· 시세 미수집</span>';
   }catch(e){
     try{ const lg=JSON.parse(localStorage.getItem('lastGood')||'null');
       if(lg){ const u=$('upd'); if(u&&!u.textContent.trim()) u.textContent='갱신 '+new Date(lg.updated).toLocaleString('ko-KR'); }
     }catch(_){}
+    renderErr(stage,e,true);   // v2.26.3: 외곽 예외도 console.error + 배지 + 시스템 경고(기존엔 기록 없이 삼킴 → v2.25.1 lastSt ReferenceError가 숨은 원인)
   }
 }
 // 차트 접기/펼치기
@@ -1769,7 +1791,7 @@ async function load(){
     });
   });
 })();
-// 방문자 수: data.json(visitors)을 우선 — Actions가 GoatCounter API로 갱신(주기=cron). 없으면 공개 카운터(30분 캐시) 폴백.
+// v2.26.3: 방문자 수는 Cloudflare Worker(COUNTER_URL)만 사용 — data.json(visitors·visit_hours, PY fetch_visit_stats/GoatCounter)은 화면이 읽지 않음(이전 주석 'data.json 우선·공개 카운터 폴백'은 사실과 다름).
 // ▼ 배포 후 본인 Worker URL로 교체 (예: https://ai-monitor-counter.xxxx.workers.dev)
 var COUNTER_URL = "https://ai-monitor-computer.jiskim.workers.dev";
 function setVisitors(){
@@ -1800,7 +1822,7 @@ setVisitors();  // 방문자 카운터: Cloudflare Worker 1회 호출(로드당 
 
 // ── 지표 설명 인라인 팝업 (문외한용) ──
 (function(){
-var EX={"ai3": ["AI v3 관찰 (자금·수익화·버블·바스켓·GPU)", "AI 체인을 '주가 35종목 + H100 임대가'로만 보던 v2 구성의 한계(H100 피드 중단·주가 이중계상·버블 수치 부재)를 겨냥한 다섯 개의 관찰 전용 지표입니다. ① 자금: 하이퍼스케일러 5사(MSFT·GOOGL·AMZN·META·ORCL)의 최근 4분기 capex를 영업현금흐름으로 나눈 비율, FCF 합계, 순부채 변화 — AI 투자가 현금으로 감당되는지, 빚으로 메우는지. ② 수익화: capex 증가율이 매출 증가율을 얼마나 앞서는지(괴리)와 공급망 3사(NVDA·AVGO·TSM)의 매출 성장·마진·선행 PER. ③ 버블 수치화: ECY(초과 CAPE 수익률 = 100/CAPE − 실질10Y, 음수면 주식의 기대 실질수익이 무위험 실질금리보다 낮다는 뜻 · 2000·2021형), NVDA 시총/GDP, 마진부채/GDP, RSP/SPY 집중도. ④ 자금조달 바스켓: 네오클라우드(CRWV·NBIS)와 AI IPO(SPCX·ANT)의 고점·첫종가 대비 — AI 자금조달 창구의 건강. ⑤ RunPod H100 리스트가 — 중단된 computeprices 앵커의 대체 후보(30일 누적 후 재연결 검토). 어느 것도 종합·조기경보 점수에 들어가지 않으며, 트리거는 사전등록 후보(문서화만)입니다."], "obs": ["관찰 지표 (외생충격·배관·실물)", "종합 위험도 계산 방식이 스스로 인정하는 '외생충격 사각지대'를 겨냥한 다섯 개의 관찰 전용 지표입니다. ① 외생·에너지: 브렌트 20거래일 변화와 OVX(유가 변동성) ② 외생·캐리: USD/JPY 20거래일 변화 + VIX 동반 여부('24.8 캐리 언와인드형) ③ 외생·달러: DXY와 USD/KRW(자산이 원화 표시라 포트 관점) ④ 배관·은행: 연준 재할인창구 1차신용 잔액(주간 · '23.3 지역은행 사태 때 4.6→152bn) ⑤ 실물: Sahm 지표와 신규실업 4주평균(침체 전이 감시). 각 칸의 '트리거(후보)'는 미리 적어둔 문턱이지만, 여기 표시되는 '충족'은 종합 위험도·조기경보 점수에 전혀 들어가지 않아요. KLR 원장이 n≥5로 쌓여 기존 판정의 성적이 확정된 뒤에야 판정 통합을 제안할 수 있습니다(동결 원칙)."], "comp": ["종합 위험도", "신용·AI·거시 세 영역의 확정 지표를 0~6점으로 합산한 종합 점수입니다. 점수가 높을수록 시장 위험이 크다는 뜻이에요."], "early": ["단기 급변 조기경보", "확정 지표보다 한발 빠른 '선행 경보'입니다. 실시간 거래되는 신호로 급변을 먼저 잡아내요. 빠른 대신 가끔 헛경보도 납니다. 단계 중 '위험'은 선행이 아니라 급변이 이미 절정일 때 켜지는 동행 표지에 가까워요(19.5년 역사 대입 근거) — 먼저 알려주는 건 '경계'입니다."], "credit-private": ["사모대출 신용", "은행이 아닌 곳(사모펀드 등)이 기업에 빌려준 돈이 부실해지는지 봅니다. 부도가 늘면 공식 통계보다 여기 먼저 신호가 떠요."], "deriv": ["옵션·파생 심리", "옵션은 주가가 떨어질 때를 대비해 사두는 '보험'입니다. 이 보험값이 비싸지면 시장이 그만큼 겁먹었다는 뜻 — 공포를 가장 빨리 보여줍니다."], "liq": ["유동성·시스템 스트레스", "시중에 돈이 잘 도는지를 봅니다. 돈줄이 마르면 멀쩡하던 기업도 위태로워져요. 천천히 변하지만 확실한 신호입니다."], "news-credit": ["신용 뉴스", "대출·부도·신용 관련 최신 뉴스를 자동으로 모읍니다. 배경 참고용이고 위험 판정에는 들어가지 않아요."], "gpu": ["GPU·HBM 수급", "AI를 돌리는 핵심 부품(GPU)을 빌리는 값입니다. 값이 오르면 AI 수요가 강하다는 뜻, 내리면 부품이 남아돈다는 신호예요."], "ai-basket": ["AI 밸류체인 바스켓", "반도체·전력·클라우드 등 AI 관련 35개 회사 주가를 한 묶음으로 봅니다. 이들이 전반적으로 오르는지 내리는지를 보여줘요."], "ai-night": ["AI 야간 선행", "미국 장이 닫힌 밤사이 거래되는 '선물' 가격입니다. 다음 날 시장이 오를지 내릴지 미리 엿볼 수 있어요."], "news-ai": ["AI 뉴스", "OpenAI·Anthropic·SpaceX·xAI 같은 대형 AI 기업과 capex·반도체 관련 최신 뉴스를 자동으로 모읍니다. 비상장사라 가격으로 못 잡는 트리거를 여기서 추적해요. 참고용이고 판정에는 안 들어가요."], "edgar": ["EDGAR 8-K", "미국 회사가 인수·대형계약 같은 중요한 사건이 생기면 의무적으로 내는 공시입니다. 회사의 '속보 보고서'라고 보면 돼요."], "vix": ["변동성 VIX", "주식시장이 앞으로 얼마나 출렁일지 보는 '불안 온도계'입니다. 보통 20 아래면 평온, 높을수록 공포가 큽니다."], "spread": ["신용 스프레드", "위험한 회사가 돈을 빌릴 때 안전한 곳보다 이자를 얼마나 더 무는지입니다. 격차가 벌어지면 시장이 부도를 걱정한다는 뜻이에요."], "curve": ["금리차 10Y−3M", "길게 빌릴 때(10년)와 짧게 빌릴 때(3개월)의 이자 차이입니다. 보통은 길수록 이자가 높은데, 거꾸로 뒤집히면 경기침체 신호로 봐요."], "broad": ["광범위 시장", "S&P500·나스닥 같은 대표 지수가 장기 평균선 위에 있는지 봅니다. 그 선을 깨고 내려오면 흐름이 꺾였다는 신호예요."], "kr": ["한국 지수", "코스피·코스닥의 현재 수치입니다. 한국 시장 상황을 참고용으로 보여줘요."], "geo": ["규제·지정학", "수출 통제, 반독점, 관세처럼 정책과 국제 정세가 시장에 줄 충격을 관찰합니다."], "news-macro": ["거시 뉴스", "금리·경기·변동성 관련 최신 뉴스를 자동으로 모읍니다. 참고용이에요."], "fut": ["선물·야간 세션", "정규장이 닫힌 시간과 주말에도 거래되는 시장입니다. 다음 거래일의 방향을 미리 보여줘요."], "dxy": ["달러 DXY", "달러가 다른 주요 통화 대비 강한지 약한지입니다. 달러가 급하게 오르면 전 세계 돈이 미국으로 빨려가 위험자산이 눌려요."], "ust10": ["미 10년물 금리", "미국 정부가 10년 빌릴 때 무는 이자입니다. 이게 오르면 모든 자산의 기준 잣대가 올라가 특히 성장주가 눌립니다."], "jpy": ["일본 엔 (USD/JPY)", "엔화 가치입니다. 엔이 갑자기 강해지면 엔을 싸게 빌려 굴리던 돈이 한꺼번에 빠져나가며 시장이 흔들릴 수 있어요."], "oil": ["유가 (WTI)", "국제 원유 가격입니다. 급등하면 물가·지정학 위험, 급락하면 경기 둔화 신호로 읽어요."], "copper": ["구리 (CPER)", "구리 가격입니다. 공장·전력·건설에 두루 쓰여 경기를 미리 보여줘 '닥터 코퍼'라 불려요. AI 전력 인프라와도 연결됩니다."], "gold": ["금 (GLD)", "금 가격입니다. 불안하면 사람들이 몰리는 대표 안전자산이라, 급등하면 공포나 실질금리 하락 신호일 수 있어요."], "btc": ["비트코인", "대표적인 위험자산 심리 척도입니다. 투자자들이 위험을 얼마나 감수하려 하는지 가늠하는 참고지표예요."], "news-flow": ["자금흐름 뉴스", "달러·금리·원자재 관련 최신 뉴스를 자동으로 모읍니다. 참고용이에요."], "bubble": ["구조적 버블 압력", "지금 시장이 역사적으로 얼마나 비싼지(과열도)를 봅니다. 단 '언제' 터질지는 못 맞히고, 높을수록 터졌을 때 충격이 크다는 의미예요."], "vvix": ["VVIX", "옵션값 자체가 얼마나 출렁이는지 보는 '공포의 공포' 지표입니다. 110을 넘으면 옵션시장이 많이 불안하다는 뜻이에요."], "skew": ["SKEW", "드문 대폭락에 대비한 보험 수요를 봅니다. 150을 넘으면 시장이 갑작스런 급락(꼬리 위험)을 강하게 대비하고 있다는 신호."], "move": ["MOVE", "주식의 VIX에 해당하는 '채권판 불안 온도계'입니다. 채권시장이 흔들리면 주식보다 먼저 신호가 오기도 해요."], "vixterm": ["VIX 기간구조", "당장의 불안과 한 달 뒤 예상 불안을 비교합니다. 당장이 더 크면(역전) 지금 급성 공포 상태라는 뜻이에요."], "nfci": ["NFCI", "미국 금융 환경이 빡빡한지 느슨한지 종합한 지수입니다. 0보다 크면 돈 빌리기가 어려워졌다(긴축)는 의미예요."], "sofr": ["SOFR-IORB", "은행끼리 하루짜리 돈을 빌릴 때 생기는 금리 틈입니다. 벌어지면 단기 자금시장이 경색됐다는 신호예요."], "hyoas": ["HY OAS", "신용도 낮은 회사채가 국채보다 이자를 얼마나 더 주는지입니다. 5.0%를 넘으면 신용 위험이 확실해진 것으로 봐요('18 정점 5.44% near-miss가 보정 근거)."], "hyglqd": ["HYG / LQD", "위험한 회사채(HYG)와 우량 회사채(LQD)의 가격 흐름 비교입니다. 위험채가 더 약하면 신용 경계 신호예요."], "cape": ["실러 CAPE", "최근 10년 평균 이익으로 계산한 주가수익비율(PER)입니다. 40을 넘으면 1999·2021년처럼 극단적으로 비싼 수준이에요."], "debtserv": ["부채상환 비율", "버는 돈 중 빚 갚는 데 쓰는 비중입니다. 높을수록 금리가 오를 때 충격에 약해져요."], "polrate": ["기준금리", "중앙은행이 정하는 기준이 되는 금리입니다. 높으면 돈값이 비싸져 주식 같은 위험자산에 부담이 됩니다."], "h100": ["H100 임대가", "AI용 핵심 GPU(H100)를 시간당 빌리는 값입니다. 오르면 AI 수요가 강하다는 직접적인 증거예요."], "bdc": ["BDC", "중소·비상장 기업에 돈을 빌려주는 상장 투자회사입니다. 이들이 흔들리면 사모대출 부실의 조기 신호로 봐요."], "clo": ["CLO", "여러 기업 대출을 묶어서 만든 채권입니다. 가격이 빠지면 대출 시장에 스트레스가 쌓인다는 뜻이에요."], "levloan": ["레버리지론", "이미 빚이 많은 기업에 해주는 대출입니다. 경기가 나빠지면 가장 먼저 부실해지는 영역이에요."], "ma50": ["50일 이동평균선", "최근 50일 평균 주가선입니다. 주가가 이 위에 있으면 단기 흐름이 좋고, 아래면 약세로 봐요."], "ma200": ["200일 이동평균선", "최근 200일 평균 주가선입니다. 장기 추세의 기준선이라, 깨고 내려오면 큰 흐름이 꺾인 것으로 봐요."], "realrate": ["실질금리 10Y", "미국 정부가 10년 빌릴 때 무는 이자에서 물가상승분을 뺀 '진짜 금리'입니다. 오르면 미래 이익의 가치가 깎여 AI·성장주가 특히 눌려요."], "netliq": ["순유동성", "은행 시스템에 실제로 풀려 있는 돈입니다(Fed 자산 − 정부 잔고 − 역레포). 줄어들면 위험자산을 살 '연료'가 마릅니다."], "gm2": ["Global M2", "세계 통화량 흐름을 보는 참고선입니다. 미국 M2와 유로존 M2를 달러로 환산해 합산했어요(월간, 시차 ~1개월). 통화량이 늘면 위험자산으로 돈이 흘러들 여지가 커집니다. 중국·일본은 최신 무료 데이터가 없어 제외했고, 종합 위험 점수에는 안 들어가는 방향 참고용입니다."], "cccbb": ["신용 품질분산 (CCC−BB)", "신용도가 아주 낮은 회사채(CCC 이하)와 그보다 나은 회사채(BB)의 금리 격차입니다. 위기가 다가오면 가장 약한 CCC가 먼저·크게 벌어져서, 전체 신용시장보다 이른 '균열 신호'가 돼요. 격차가 벌어지는 추세면 조기경보에 반영되고, 12%p를 넘으면 종합 신용도 경계로 올립니다. 지금은 레벨 자체는 정상권이지만 벌어지는 중이라 주시 대상이에요."], "rspspy": ["시장 폭 (RSP/SPY)", "지수 500개 종목이 고르게 오르는지, 소수 대형주만 끌어올리는지 보는 지표입니다. 동일가중(RSP)이 시총가중(SPY)보다 약해지면 = 몇몇 대형주만 지수를 떠받치는 것 → 겉은 신고가여도 속은 부실한 상태(2000·2007년 정점의 공통 신호). 하락 추세면 조기경보에 선행약세로 반영됩니다. AVGO처럼 한 종목에 집중된 리스크와 직결돼요."], "xlfspy": ["금융 상대강도 (XLF/SPY)", "금융섹터(은행·보험 등)가 시장 전체 대비 강한지 약한지를 보는 비율입니다. 은행은 대출·신용 익스포저를 가장 먼저 주가에 반영하는 '신용경색의 주식측 카나리아'예요. 2007년 금융섹터는 지수가 10월 정점을 찍기 수개월 전부터 꺾여 있었고 이후 시스템 붕괴를 주도했으며, 2023년엔 지역은행주가 SVB 사태 수주 전부터 선행 하락했습니다. 이 비율이 하락 추세면(=금융이 시장보다 약하면) 주의로 표시됩니다. 단, 기술주가 주도하는 평시 랠리에서도 하락할 수 있어 단독 판단이 아니라 CCC−BB·HY 같은 채권측 신용 신호와 함께 봐야 해요."], "ebp": ["초과 신용프리미엄 (EBP)", "신용스프레드를 둘로 쪼갠 것 중 '위험선호' 부분입니다. 스프레드 = 기대 디폴트 보상 + 나머지(투자자들이 신용리스크를 지는 대가로 요구하는 추가 프리미엄) — 그 나머지가 EBP예요. 연준이 개별 회사채 자료로 매월 분해해 무료 공개하고(1973년부터 전체 이력, 매월 4영업일 갱신), 자체 검증에서 스프레드의 침체 예측력이 전부 이 잔차에서 나온다고 밝혔습니다. 해석: EBP가 양(+)으로 돌아 오르면 = 원시 스프레드가 조용해도 위험선호가 식는 중. 반대로 스프레드 낮음 + EBP 음수 = 디폴트가 낮아서가 아니라 과열이라 낮은 것(취약형). 같은 파일의 12개월 침체확률은 연준 모델값입니다. 주의: 월간·발표 지연·전 이력 수정 가능, 그리고 2022년 중반 이후 긴축에도 이례적으로 낮게 유지돼 이번 사이클 실효성 논쟁이 있어요. 판정: z≥+1σ → 종합 신용 주의 · ≥+2σ → 위험 (1973~ 전체 분포로 매월 자가보정) · z≤−0.5 과열권은 취약성 신용쿠션의 '과열형' 판정 근거로 결합됩니다."], "fragility": ["구조 취약성", "폭락 = 취약성(연료) × 트리거(발화)입니다. 아래 조기경보가 '발화 감지'라면, 이 패널은 '연료가 얼마나 쌓였나'를 봅니다 — 점수에 반영되지 않는 순수 컨텍스트예요. 5개 지표: ① 밸류(실러 CAPE, 극단≥38 — 닷컴 정점 44 직하) ② 신용쿠션(HY<3% 완충 소진 — 단 EBP 결합: 위험선호가 과열형(z≤0)일 때만 극단, 정당화형(z>0)이면 상위로 완화 · 사상최저 2.41%는 '07.6, 위기 14개월 전) ③ 레버리지(FINRA 마진부채/GDP, ≥4%는 '21 정점 비율 초과) ④ 커브(2s10s 역전 중이거나 재정상화 후 18개월 내 — '89·'07·'19 모두 재정상화가 하강 도래와 정렬. 단 '24.9 재정상화 후 침체 없음 = 이번 사이클 반증 존재) ⑤ 집중도(RSP/SPY 레벨, 시총 쏠림). 극단 4~5개 = 마른 장작: 지표가 평온해도 작은 불씨가 크게 번질 수 있는 상태입니다. '20 코로나·'87 급락 모두 트리거 없이 왔지만, 취약성은 높았어요."]};
+var EX={"ai3": ["AI 관찰 (자금·수익화·버블·자금조달·GPU 임대가)", "AI 체인을 '주가 35종목 + H100 임대가'로만 보던 v2 구성의 한계(H100 피드 중단·주가 이중계상·버블 수치 부재)를 겨냥한 다섯 개의 관찰 전용 지표입니다. ① 자금: 하이퍼스케일러 5사(MSFT·GOOGL·AMZN·META·ORCL)의 최근 4분기 capex를 영업현금흐름으로 나눈 비율, FCF 합계, 순부채 변화 — AI 투자가 현금으로 감당되는지, 빚으로 메우는지. ② 수익화: capex 증가율이 매출 증가율을 얼마나 앞서는지(괴리)와 공급망 3사(NVDA·AVGO·TSM)의 매출 성장·마진·선행 PER. ③ 버블 수치화: ECY(초과 CAPE 수익률 = 100/CAPE − 실질10Y, 실질10Y는 TIPS(DFII10) 기준, 음수면 주식의 기대 실질수익이 무위험 실질금리보다 낮다는 뜻 · 2000년형), NVDA 시총/GDP, 마진부채/GDP, RSP/SPY 집중도. ④ 자금조달 바스켓: 네오클라우드(CRWV·NBIS)와 AI IPO(SPCX·ANT)의 고점·첫종가 대비 — AI 자금조달 창구의 건강. ⑤ RunPod H100 리스트가 — 중단된 computeprices 앵커의 대체 후보(30일 누적 후 재연결 검토). 어느 것도 종합·조기경보 점수에 들어가지 않으며, 트리거는 사전등록 후보(문서화만)입니다."], "obs": ["관찰 지표 (외생충격·배관·실물)", "종합 위험도 계산 방식이 스스로 인정하는 '외생충격 사각지대'를 겨냥한 다섯 개의 관찰 전용 지표입니다. ① 외생·에너지: 브렌트 20거래일 변화와 OVX(유가 변동성) ② 외생·캐리: USD/JPY 20거래일 변화 + VIX 동반 여부('24.8 캐리 언와인드형) ③ 외생·달러: DXY와 USD/KRW(자산이 원화 표시라 포트 관점) ④ 배관·은행: 연준 재할인창구 1차신용 잔액(주간 · '23.3 지역은행 사태 때 4.6→152bn) ⑤ 실물: Sahm 지표와 신규실업 4주평균(침체 전이 감시). 각 칸의 '트리거(후보)'는 미리 적어둔 문턱이지만, 여기 표시되는 '충족'은 종합 위험도·조기경보 점수에 전혀 들어가지 않아요. KLR 원장이 n≥5로 쌓여 기존 판정의 성적이 확정된 뒤에야 판정 통합을 제안할 수 있습니다(동결 원칙)."], "comp": ["종합 위험도", "신용·AI·거시 세 영역의 확정 지표를 0~6점으로 합산한 종합 점수입니다. 점수가 높을수록 시장 위험이 크다는 뜻이에요."], "early": ["단기 급변 조기경보", "확정 지표보다 한발 빠른 '선행 경보'입니다. 실시간 거래되는 신호로 급변을 먼저 잡아내요. 빠른 대신 가끔 헛경보도 납니다. 단계 중 '위험'은 선행이 아니라 급변이 이미 절정일 때 켜지는 동행 표지에 가까워요(19.5년 역사 대입 근거) — 먼저 알려주는 건 '경계'입니다."], "credit-private": ["사모대출 신용", "은행이 아닌 곳(사모펀드 등)이 기업에 빌려준 돈이 부실해지는지 봅니다. 부도가 늘면 공식 통계보다 여기 먼저 신호가 떠요."], "deriv": ["옵션·파생 심리", "옵션은 주가가 떨어질 때를 대비해 사두는 '보험'입니다. 이 보험값이 비싸지면 시장이 그만큼 겁먹었다는 뜻 — 공포를 가장 빨리 보여줍니다."], "liq": ["유동성·시스템 스트레스", "시중에 돈이 잘 도는지를 봅니다. 돈줄이 마르면 멀쩡하던 기업도 위태로워져요. 천천히 변하지만 확실한 신호입니다."], "news-credit": ["신용 뉴스", "대출·부도·신용 관련 최신 뉴스를 자동으로 모읍니다. 배경 참고용이고 위험 판정에는 들어가지 않아요."], "gpu": ["GPU·HBM 수급", "AI를 돌리는 핵심 부품(GPU)을 빌리는 값입니다. 값이 오르면 AI 수요가 강하다는 뜻, 내리면 부품이 남아돈다는 신호예요."], "ai-basket": ["AI 밸류체인 바스켓", "반도체·전력·클라우드 등 AI 관련 35개 회사 주가를 한 묶음으로 봅니다. 이들이 전반적으로 오르는지 내리는지를 보여줘요."], "ai-night": ["AI 야간 선행", "미국 장이 닫힌 밤사이 거래되는 '선물' 가격입니다. 다음 날 시장이 오를지 내릴지 미리 엿볼 수 있어요."], "news-ai": ["AI 뉴스", "OpenAI·Anthropic·SpaceX·xAI 같은 대형 AI 기업과 capex·반도체 관련 최신 뉴스를 자동으로 모읍니다. 비상장사라 가격으로 못 잡는 트리거를 여기서 추적해요. 참고용이고 판정에는 안 들어가요."], "edgar": ["EDGAR 8-K", "미국 회사가 인수·대형계약 같은 중요한 사건이 생기면 의무적으로 내는 공시입니다. 회사의 '속보 보고서'라고 보면 돼요."], "vix": ["변동성 VIX", "주식시장이 앞으로 얼마나 출렁일지 보는 '불안 온도계'입니다. 보통 20 아래면 평온, 높을수록 공포가 큽니다."], "spread": ["신용 스프레드", "위험한 회사가 돈을 빌릴 때 안전한 곳보다 이자를 얼마나 더 무는지입니다. 격차가 벌어지면 시장이 부도를 걱정한다는 뜻이에요."], "curve": ["금리차 10Y−3M", "길게 빌릴 때(10년)와 짧게 빌릴 때(3개월)의 이자 차이입니다. 보통은 길수록 이자가 높은데, 거꾸로 뒤집히면 경기침체 신호로 봐요."], "broad": ["광범위 시장", "S&P500·나스닥 같은 대표 지수가 장기 평균선 위에 있는지 봅니다. 그 선을 깨고 내려오면 흐름이 꺾였다는 신호예요."], "kr": ["한국 지수", "코스피·코스닥의 현재 수치입니다. 한국 시장 상황을 참고용으로 보여줘요."], "geo": ["규제·지정학", "수출 통제, 반독점, 관세처럼 정책과 국제 정세가 시장에 줄 충격을 관찰합니다."], "news-macro": ["거시 뉴스", "금리·경기·변동성 관련 최신 뉴스를 자동으로 모읍니다. 참고용이에요."], "fut": ["선물·야간 세션", "정규장이 닫힌 시간과 주말에도 거래되는 시장입니다. 다음 거래일의 방향을 미리 보여줘요."], "dxy": ["달러 DXY", "달러가 다른 주요 통화 대비 강한지 약한지입니다. 달러가 급하게 오르면 전 세계 돈이 미국으로 빨려가 위험자산이 눌려요."], "ust10": ["미 10년물 금리", "미국 정부가 10년 빌릴 때 무는 이자입니다. 이게 오르면 모든 자산의 기준 잣대가 올라가 특히 성장주가 눌립니다."], "jpy": ["일본 엔 (USD/JPY)", "엔화 가치입니다. 엔이 갑자기 강해지면 엔을 싸게 빌려 굴리던 돈이 한꺼번에 빠져나가며 시장이 흔들릴 수 있어요."], "oil": ["유가 (WTI)", "국제 원유 가격입니다. 급등하면 물가·지정학 위험, 급락하면 경기 둔화 신호로 읽어요."], "copper": ["구리 (CPER)", "구리 가격입니다. 공장·전력·건설에 두루 쓰여 경기를 미리 보여줘 '닥터 코퍼'라 불려요. AI 전력 인프라와도 연결됩니다."], "gold": ["금 (GLD)", "금 가격입니다. 불안하면 사람들이 몰리는 대표 안전자산이라, 급등하면 공포나 실질금리 하락 신호일 수 있어요."], "btc": ["비트코인", "대표적인 위험자산 심리 척도입니다. 투자자들이 위험을 얼마나 감수하려 하는지 가늠하는 참고지표예요."], "news-flow": ["자금흐름 뉴스", "달러·금리·원자재 관련 최신 뉴스를 자동으로 모읍니다. 참고용이에요."], "bubble": ["구조적 버블 압력", "지금 시장이 역사적으로 얼마나 비싼지(과열도)를 봅니다. 단 '언제' 터질지는 못 맞히고, 높을수록 터졌을 때 충격이 크다는 의미예요."], "vvix": ["VVIX", "옵션값 자체가 얼마나 출렁이는지 보는 '공포의 공포' 지표입니다. 110을 넘으면 옵션시장이 많이 불안하다는 뜻이에요."], "skew": ["SKEW", "드문 대폭락에 대비한 보험 수요를 봅니다. 150을 넘으면 시장이 갑작스런 급락(꼬리 위험)을 강하게 대비하고 있다는 신호."], "move": ["MOVE", "주식의 VIX에 해당하는 '채권판 불안 온도계'입니다. 채권시장이 흔들리면 주식보다 먼저 신호가 오기도 해요."], "vixterm": ["VIX 기간구조", "당장의 불안과 한 달 뒤 예상 불안을 비교합니다. 당장이 더 크면(역전) 지금 급성 공포 상태라는 뜻이에요."], "nfci": ["NFCI", "미국 금융 환경이 빡빡한지 느슨한지 종합한 지수입니다. 0보다 크면 돈 빌리기가 어려워졌다(긴축)는 의미예요."], "sofr": ["SOFR-IORB", "은행끼리 하루짜리 돈을 빌릴 때 생기는 금리 틈입니다. 벌어지면 단기 자금시장이 경색됐다는 신호예요."], "hyoas": ["HY OAS", "신용도 낮은 회사채가 국채보다 이자를 얼마나 더 주는지입니다. 5.0%를 넘으면 신용 위험이 확실해진 것으로 봐요('18 정점 5.44% near-miss가 보정 근거)."], "hyglqd": ["HYG / LQD", "위험한 회사채(HYG)와 우량 회사채(LQD)의 가격 흐름 비교입니다. 위험채가 더 약하면 신용 경계 신호예요."], "cape": ["실러 CAPE", "최근 10년 평균 이익으로 계산한 주가수익비율(PER)입니다. 40을 넘으면 1999·2021년처럼 극단적으로 비싼 수준이에요. 값 옆 *는 자동 수집이 막혀 수동 기준값을 현재 주가와 10년 평균이익 성장(연 7%, 추정치)으로 보정한 추정값이라는 뜻이에요."], "debtserv": ["부채상환 비율", "버는 돈 중 빚 갚는 데 쓰는 비중입니다. 높을수록 금리가 오를 때 충격에 약해져요."], "polrate": ["기준금리", "중앙은행이 정하는 기준이 되는 금리입니다. 높으면 돈값이 비싸져 주식 같은 위험자산에 부담이 됩니다."], "h100": ["H100 임대가", "AI용 핵심 GPU(H100)를 시간당 빌리는 값입니다. 오르면 AI 수요가 강하다는 직접적인 증거예요."], "bdc": ["BDC", "중소·비상장 기업에 돈을 빌려주는 상장 투자회사입니다. 이들이 흔들리면 사모대출 부실의 조기 신호로 봐요."], "clo": ["CLO", "여러 기업 대출을 묶어서 만든 채권입니다. 가격이 빠지면 대출 시장에 스트레스가 쌓인다는 뜻이에요."], "levloan": ["레버리지론", "이미 빚이 많은 기업에 해주는 대출입니다. 경기가 나빠지면 가장 먼저 부실해지는 영역이에요."], "ma50": ["50일 이동평균선", "최근 50일 평균 주가선입니다. 주가가 이 위에 있으면 단기 흐름이 좋고, 아래면 약세로 봐요."], "ma200": ["200일 이동평균선", "최근 200일 평균 주가선입니다. 장기 추세의 기준선이라, 깨고 내려오면 큰 흐름이 꺾인 것으로 봐요."], "realrate": ["실질금리 10Y", "미국 정부가 10년 빌릴 때 무는 이자에서 물가상승분을 뺀 '진짜 금리'입니다. 오르면 미래 이익의 가치가 깎여 AI·성장주가 특히 눌려요."], "netliq": ["순유동성", "은행 시스템에 실제로 풀려 있는 돈입니다(Fed 자산 − 정부 잔고 − 역레포). 줄어들면 위험자산을 살 '연료'가 마릅니다."], "gm2": ["Global M2", "세계 통화량 흐름을 보는 참고선입니다. 미국 M2와 유로존 M2를 달러로 환산해 합산했어요(월간, 시차 ~1개월). 통화량이 늘면 위험자산으로 돈이 흘러들 여지가 커집니다. 중국·일본은 최신 무료 데이터가 없어 제외했고, 종합 위험 점수에는 안 들어가는 방향 참고용입니다."], "cccbb": ["신용 품질분산 (CCC−BB)", "신용도가 아주 낮은 회사채(CCC 이하)와 그보다 나은 회사채(BB)의 금리 격차입니다. 위기가 다가오면 가장 약한 CCC가 먼저·크게 벌어져서, 전체 신용시장보다 이른 '균열 신호'가 돼요. 격차가 벌어지는 추세면 조기경보에 반영되고, 12%p를 넘으면 종합 신용도 경계로 올립니다. 지금은 레벨 자체는 정상권이지만 벌어지는 중이라 주시 대상이에요."], "rspspy": ["시장 폭 (RSP/SPY)", "지수 500개 종목이 고르게 오르는지, 소수 대형주만 끌어올리는지 보는 지표입니다. 동일가중(RSP)이 시총가중(SPY)보다 약해지면 = 몇몇 대형주만 지수를 떠받치는 것 → 겉은 신고가여도 속은 부실한 상태(2000·2007년 정점의 공통 신호). 하락 추세면 조기경보에 선행약세로 반영됩니다. AVGO처럼 한 종목에 집중된 리스크와 직결돼요."], "xlfspy": ["금융 상대강도 (XLF/SPY)", "금융섹터(은행·보험 등)가 시장 전체 대비 강한지 약한지를 보는 비율입니다. 은행은 대출·신용 익스포저를 가장 먼저 주가에 반영하는 '신용경색의 주식측 카나리아'예요. 2007년 금융섹터는 지수가 10월 정점을 찍기 수개월 전부터 꺾여 있었고 이후 시스템 붕괴를 주도했으며, 2023년엔 지역은행주가 SVB 사태 수주 전부터 선행 하락했습니다. 이 비율이 하락 추세면(=금융이 시장보다 약하면) 주의로 표시됩니다. 단, 기술주가 주도하는 평시 랠리에서도 하락할 수 있어 단독 판단이 아니라 CCC−BB·HY 같은 채권측 신용 신호와 함께 봐야 해요."], "ebp": ["초과 신용프리미엄 (EBP)", "신용스프레드를 둘로 쪼갠 것 중 '위험선호' 부분입니다. 스프레드 = 기대 디폴트 보상 + 나머지(투자자들이 신용리스크를 지는 대가로 요구하는 추가 프리미엄) — 그 나머지가 EBP예요. 연준이 개별 회사채 자료로 매월 분해해 무료 공개하고(1973년부터 전체 이력, 매월 4영업일 갱신), 자체 검증에서 스프레드의 침체 예측력이 전부 이 잔차에서 나온다고 밝혔습니다. 해석: EBP가 양(+)으로 돌아 오르면 = 원시 스프레드가 조용해도 위험선호가 식는 중. 반대로 스프레드 낮음 + EBP 음수 = 디폴트가 낮아서가 아니라 과열이라 낮은 것(취약형). 같은 파일의 12개월 침체확률은 연준 모델값입니다. 주의: 월간·발표 지연·전 이력 수정 가능, 그리고 2022년 중반 이후 긴축에도 이례적으로 낮게 유지돼 이번 사이클 실효성 논쟁이 있어요. 판정: z≥+1σ → 종합 신용 주의 · ≥+2σ → 위험 (1973~ 전체 분포로 매월 자가보정) · z≤−0.5 과열권은 취약성 신용쿠션의 '과열형' 판정 근거로 결합됩니다."], "fragility": ["구조 취약성", "폭락 = 취약성(연료) × 트리거(발화)입니다. 아래 조기경보가 '발화 감지'라면, 이 패널은 '연료가 얼마나 쌓였나'를 봅니다 — 점수에 반영되지 않는 순수 컨텍스트예요. 5개 지표: ① 밸류(실러 CAPE, 극단≥38 — 닷컴 정점 44 직하) ② 신용쿠션(HY<3% 완충 소진 — 단 EBP 결합: 위험선호가 과열형(z≤0)일 때만 극단, 정당화형(z>0)이면 상위로 완화 · 사상최저 2.41%는 '07.6, 위기 14개월 전) ③ 레버리지(FINRA 마진부채/GDP, ≥4%는 '21 정점 비율 초과) ④ 커브(2s10s 역전 중이거나 재정상화 후 18개월 내 — '89·'07·'19 모두 재정상화가 하강 도래와 정렬. 단 '24.9 재정상화 후 침체 없음 = 이번 사이클 반증 존재) ⑤ 집중도(RSP/SPY 레벨, 시총 쏠림). 극단 4~5개 = 마른 장작: 지표가 평온해도 작은 불씨가 크게 번질 수 있는 상태입니다. '20 코로나·'87 급락 모두 트리거 없이 왔지만, 취약성은 높았어요."]};
 var NM={"⚡ 단기 급변 조기경보": "early", "사모대출 신용": "credit-private", "옵션·파생 심리 (빠른 선행)": "deriv", "유동성·시스템 스트레스 (느린 선행)": "liq", "EDGAR 8-K": "edgar", "신용 뉴스": "news-credit", "⏱ AI 야간 선행 (나스닥선물)": "ai-night", "GPU·HBM 수급 (AI 필수재)": "gpu", "AI 밸류체인 (통합 바스켓)": "ai-basket", "AI 뉴스 (기업·capex·H100)": "news-ai", "구조적 버블 압력": "bubble", "변동성 VIX": "vix", "신용 스프레드": "spread", "금리차 10Y−3M": "curve", "광범위 시장": "broad", "한국 지수": "kr", "규제·지정학": "geo", "거시 뉴스": "news-macro", "⏱ 선물·야간 세션": "fut", "달러 DXY": "dxy", "미 10년물 금리": "ust10", "일본 엔 (USD/JPY)": "jpy", "유가 (WTI/USO)": "oil", "구리 (CPER)": "copper", "금 (GLD)": "gold", "비트코인": "btc", "자금흐름 뉴스": "news-flow", "MOVE 채권변동성": "move", "실질금리 10Y": "realrate", "순유동성": "netliq", "Global M2": "gm2", "신용 품질분산 (CCC−BB) · 선행": "cccbb", "시장 폭 (RSP/SPY) · 선행": "rspspy", "금융 상대강도 (XLF/SPY) · 선행": "xlfspy", "초과 신용프리미엄 (EBP) · 선행": "ebp", "구조 취약성": "fragility"};
 var SK=[["기간구조", "vixterm"], ["VVIX", "vvix"], ["SKEW", "skew"], ["MOVE", "move"], ["SOFR", "sofr"], ["IORB", "sofr"], ["NFCI", "nfci"], ["HY OAS", "hyoas"], ["OAS", "hyoas"], ["레버리지론", "levloan"], ["부채상환", "debtserv"], ["기준금리", "polrate"], ["H100", "h100"], ["CAPE", "cape"], ["HYG", "hyglqd"], ["LQD", "hyglqd"], ["BDC", "bdc"], ["CLO", "clo"], ["200일", "ma200"], ["50일", "ma50"]];
 function norm(s){return (s||'').replace(/\s+/g,' ').trim();}

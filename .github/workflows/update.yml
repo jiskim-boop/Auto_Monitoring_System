@@ -7,11 +7,17 @@ on:
     types: [run-update]
 permissions:
   contents: write
+concurrency:   # v2.26.3: 실행 직렬화 — 겹친 실행이 같은 data.json 상태에서 출발해 중복 알림·상태 역행·push 거부 유실을 내던 것 차단(진행 중 실행은 취소 안 함, 대기는 최신 1건만)
+  group: update-data
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15   # v2.26.3: 멈춘 실행이 동시성 그룹을 기본 360분 붙잡지 않게(11월~ 자동커밋 5,811건의 99.9%가 정시 디스패치 후 2~5분, 이상치도 약 10분 이내 [추정: 정시 디스패치 가정])
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}   # v2.26.3: 이벤트 시점 SHA 대신 실행 시점 브랜치 끝 — 대기했다 시작한 실행도 직전 실행이 푸시한 data.json(notify_log·이력·원장) 위에서 출발
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -28,8 +34,16 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main || true
           git add -f data.json
           git add archive 2>/dev/null || true   # v2.23.6: 월간 스냅샷(archive/YYYY-MM.json) — fetch_data가 저장해도 커밋이 빠져 있었음
-          git commit -m "auto: update data.json" || echo "no changes"
-          git push
+          git diff --cached --quiet && { echo "no changes"; exit 0; }
+          git commit -m "auto: update data.json"
+          # v2.26.3: 커밋 먼저 → pull --rebase -X theirs(충돌 시 이번 산출 우선)·push 최대 3회 — 이전엔 dirty 트리라 pull이 매번 실패(|| true가 삼킴)해 원격이 앞서면 push 거부로 그 사이클 유실
+          mkdir -p .git/info && echo 'data.json -merge' >> .git/info/attributes   # v2.26.3: data.json 줄 단위 병합 금지 → 두 스냅샷 혼합 없이 이번 스냅샷 통째 채택
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "::error::data.json push 3회 실패 — 이번 사이클 미반영"
+          exit 1

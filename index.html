@@ -94,7 +94,7 @@
 </head>
 <body>
   <h1 style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px">
-    <span>시장 조기경보 시스템 <span style="font-size:11px;color:#5f6878;font-weight:400;letter-spacing:0">v2.26.0</span></span>
+    <span>시장 조기경보 시스템 <span style="font-size:11px;color:#5f6878;font-weight:400;letter-spacing:0">v2.26.1</span></span>
     <span style="display:flex;flex-direction:column;align-items:flex-end;gap:3px">
       <span id="visit-count" style="font-size:10px;color:#5f6878;font-weight:400;letter-spacing:0;font-family:'Space Mono',monospace"></span>
       <span id="view-hours" title="오늘 시간대별 뷰" style="display:none;align-items:flex-end;gap:1px;height:11px"></span>
@@ -187,8 +187,8 @@
   <!-- 급변·트리거 배너 (해당 시에만 표시) -->
   <div class="alert" id="alert"><div class="lbl">⚠ 시장 위험 감지</div><div class="txt" id="alert-txt"></div></div>
 
-  <!-- 요약 v3 (v2.25.0): 1행=전일 대비 변화(숫자 인용·없으면 "유의 변화 없음" 고정) · 2행=진단(영역별 밴드 종합) · 3행=조건부 시나리오(점예측 없음) · 4행=스탠스(PY 규칙표 매핑·모델은 서술만) — 입력은 엔진 실측(fetch_data.summarize_engine) -->
-  <div class="summary"><div class="lbl">요약 — 변화 · 진단 · 시나리오 · 스탠스 <span id="sumby"></span></div><div class="txt" id="summary">—</div></div>
+  <!-- AI 해설 (v2.26.1): 오늘 바뀐 것(전일 대비) · 지금 시장(위험·주의 구간·신용 전이) · 앞으로 볼 것(조건부, 점예측 없음) · 대응(PY 규칙표 라벨·골자 + 이유) — 입력은 엔진 실측으로 만든 자연어 브리핑(fetch_data.plain_brief → summary_prompt), 행별 자동 검증 후 실패 행은 규칙 문장 -->
+  <div class="summary"><div class="lbl">AI 해설 — 오늘 바뀐 것 · 지금 시장 · 앞으로 볼 것 · 대응 <span id="sumby"></span></div><div class="txt" id="summary">—</div></div>
 
   <div class="colhead" id="hist-toggle" style="margin-bottom:6px;color:#7aa5d6;cursor:pointer;user-select:none;display:flex;justify-content:space-between;align-items:center">
     <span><span id="hist-caret">▶</span> 📊 변화·추이</span>
@@ -1597,17 +1597,18 @@ async function load(){
     }
     if(d.summary&&d.summary.text){
       const sm=d.summary, esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-      if(sm.change!=null&&sm.regime!=null){   // v2.24.0: 변화 요약(전일 대비·숫자) + 레짐 설명 2분할 — 엔진 실측 접지(summarize_engine)
-        const noChg=/^전일 대비 유의 변화 없음/.test(sm.change);
-        let hh=`<div style="color:${noChg?'#8a93a6':'#dbe7f5'}">${esc(sm.change)}</div><div style="margin-top:4px;font-weight:500;color:#aab3c5;font-size:12px">${esc(sm.regime)}</div>`;
-        if(sm.outlook!=null&&sm.stance!=null){   // v2.25.0: 3행 시나리오 + 4행 스탠스(배지 색 = 규칙표 레벨 4 최대방어·3 방어·2 중립·1 정상)
+      if(sm.change!=null&&sm.regime!=null){   // v2.26.1: 4행에 머리표(오늘 바뀐 것·지금 시장·앞으로 볼 것·대응) — 엔진 브리핑 접지 자연어 해설(summarize_engine)
+        const noChg=/^(전일 대비 유의 변화 없음|어제와 비교해 눈에 띄는 변화는 없습니다)/.test(sm.change);
+        const row=(lab,txt,col,pre)=>`<div style="display:flex;gap:8px;align-items:baseline;margin-top:5px"><span style="flex:0 0 76px;font-size:10.5px;font-weight:700;color:#5aa0ff">${lab}</span><span style="flex:1;min-width:0;font-size:13px;font-weight:500;line-height:1.6;color:${col}">${pre||''}${esc(txt)}</span></div>`;
+        let hh=row('오늘 바뀐 것',sm.change,noChg?'#8a93a6':'#dbe7f5')+row('지금 시장',sm.regime,'#c9d3e2');
+        if(sm.outlook!=null&&sm.stance!=null){   // 대응 배지 색 = 스탠스 규칙표 레벨(4 최대 방어·3 방어·2 중립·1 정상)
           const SC={4:'#ff3b6b',3:'#ff6b6b',2:'#ffb454',1:'#37d6a0'}, sc=SC[sm.stance_lv]||'#aab3c5';
-          hh+=`<div style="margin-top:4px;font-weight:500;color:#aab3c5;font-size:12px">${esc(sm.outlook)}</div>`;
-          hh+=`<div style="margin-top:6px;font-size:12px;font-weight:500;color:#dbe7f5"><span style="display:inline-block;padding:1px 7px;border-radius:9px;background:${sc};color:#0c1620;font-weight:700;margin-right:6px">${esc(sm.stance_lab||'')}</span>${esc(sm.stance)}</div>`;
+          hh+=row('앞으로 볼 것',sm.outlook,'#c9d3e2');
+          hh+=row('대응',String(sm.stance).replace(/^스탠스[^—]*—\s*/,''),'#dbe7f5',`<span style="display:inline-block;padding:0 7px;border-radius:9px;background:${sc};color:#0c1620;font-weight:700;margin-right:6px;font-size:11.5px">${esc(sm.stance_lab||'')}</span>`);
         }
         $('summary').innerHTML=hh;
       } else { $('summary').textContent=sm.text; }   // 구버전 data.json 호환
-      $('sumby').textContent=sm.by==='claude'?'· AI 해설(엔진 실측 접지·검증 통과)':(sm.change!=null?'· 엔진 요약(결정적)':'· 기계 요약(키 미설정)');
+      $('sumby').textContent=sm.by==='claude'?'· 모델 문장(엔진 브리핑 접지·자동 검증 통과)':(sm.change!=null?'· 엔진 문장(규칙 기반)':'· 기계 요약(키 미설정)');
     }
     const p=d.prices||{};
     window.__charts=d.charts||{};

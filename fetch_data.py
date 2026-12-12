@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.26.0"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.1"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -30,18 +30,35 @@ def get(url, headers=UA, timeout=25):
         if r.headers.get("Content-Encoding") == "gzip": raw = gzip.decompress(raw)
         return raw.decode("utf-8", "replace")
 
-def claude(prompt, max_tokens=200):
+CLAUDE_MODELS=("claude-haiku-5-5","claude-haiku-4-5-20251001")   # v2.26.1: 1순위 Haiku 5.5(지시 준수 개선·단가 1/10) → 모델·파라미터 거부(400/404) 시 직전 모델로 1회 폴백
+CLAUDE_LAST={}   # 마지막 호출 진단(→ data.json summary._llm) — Actions 로그 없이 모델·중단 사유 관찰
+def claude(prompt, max_tokens=200, effort="low", timeout=60):
+    """Messages API — 이 스크립트는 표준 라이브러리만 쓰므로 urllib 직접 호출.
+    Haiku 5.5: 적응형 사고가 기본으로 켜지고 사고 토큰도 max_tokens에 포함 → 여유분 가산, 깊이는 effort로 조절.
+    응답은 블록 type으로 읽음(사고 블록이 앞에 올 수 있음) · stop_reason refusal/max_tokens·빈 응답은 None → 호출부가 결정적 문장으로 폴백."""
+    CLAUDE_LAST.clear()
     if not APIKEY: return None
-    try:
-        body = json.dumps({"model": "claude-haiku-4-5-20251001", "max_tokens": max_tokens,
-                           "messages": [{"role": "user", "content": prompt}]}).encode()
-        req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body,
-            headers={"x-api-key": APIKEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
-        with urllib.request.urlopen(req, timeout=40) as r:
-            j = json.loads(r.read().decode())
-        return "".join(b.get("text", "") for b in j.get("content", [])).strip() or None
-    except Exception:
-        return None
+    for model in CLAUDE_MODELS:
+        new=model.startswith("claude-haiku-5")
+        body={"model":model,"max_tokens":(max_tokens+3000) if new else max_tokens,"messages":[{"role":"user","content":prompt}]}
+        if new: body["output_config"]={"effort":effort}
+        req=urllib.request.Request("https://api.anthropic.com/v1/messages",data=json.dumps(body).encode(),
+            headers={"x-api-key":APIKEY,"anthropic-version":"2023-06-01","content-type":"application/json"})
+        try:
+            with urllib.request.urlopen(req,timeout=timeout) as r: j=json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            CLAUDE_LAST.update({"model":model,"err":f"HTTP {e.code}"})
+            if e.code in (400,404) and model!=CLAUDE_MODELS[-1]: continue
+            return None
+        except Exception as e:
+            CLAUDE_LAST.update({"model":model,"err":type(e).__name__}); return None
+        stop=j.get("stop_reason")
+        txt="".join(b.get("text","") for b in (j.get("content") or []) if b.get("type")=="text").strip()
+        CLAUDE_LAST.update({"model":j.get("model") or model,"stop":stop,"err":None})
+        if stop in ("refusal","max_tokens") or not txt:
+            CLAUDE_LAST["err"]=stop if stop in ("refusal","max_tokens") else "빈 응답"; return None
+        return txt
+    return None
 
 # ---- 시세 (신용 종목 BIZD·ARCC·OBDC·HYG 추가)
 PRICE_SYMBOLS = [
@@ -80,6 +97,19 @@ def _chart_json(sym):
             if "404" not in str(e): break   # 404가 아니면 호스트 바꿔도 무의미
     raise last or Exception("chart fetch failed")
 
+def _yahoo_closes(res, meta):
+    """v2.26.1 T1: 야후 일봉의 마지막 봉 종가가 null로 오는 글리치(대개 ET 20:00~21:30 = 00~02Z) 보정.
+    그대로 None을 지우면 closes[-1]=전일·closes[-2]=전전일이 되어 '이틀치 변화'를 하루 등락으로 읽음
+    (2026-12-12 01:03Z: SPY 표시 −2.69% vs 실제 +0.25% → '시장 급락' 허위 점등·조기경보 주의→경계).
+    마지막 원시 봉이 null이고 그 봉의 거래소 날짜 = regularMarketTime 날짜면 regularMarketPrice(그날 정규 종가/현재가)로 채운다."""
+    raw=list(res["indicators"]["quote"][0].get("close") or [])
+    ts=res.get("timestamp") or []
+    reg=meta.get("regularMarketPrice"); mt=meta.get("regularMarketTime")
+    if raw and raw[-1] is None and reg is not None and mt and len(ts)==len(raw):
+        off=meta.get("gmtoffset") or 0
+        if time.gmtime(ts[-1]+off)[:3]==time.gmtime(mt+off)[:3]: raw[-1]=reg
+    return [c for c in raw if c is not None]
+
 def fetch_quote(sym):
     try:
         j=_chart_json(sym); res=j["chart"]["result"][0]
@@ -88,7 +118,7 @@ def fetch_quote(sym):
         pre=meta.get("preMarketPrice"); post=meta.get("postMarketPrice")
         # 현재가: 애프터>프리>정규 (장외 변동 반영). meta 값이 가장 최신 체결가.
         price = post if post is not None else (pre if pre is not None else reg)
-        closes=[c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+        closes=_yahoo_closes(res,meta)   # v2.26.1: 마지막 봉 null 보정(이틀치 등락 오독 방지)
         sma=lambda n: round(sum(closes[-n:])/min(n,len(closes)),2) if closes else None
         is_fut = sym in FUT_SET
         # 등락률 기준선:
@@ -522,36 +552,243 @@ def stance_level(f):
     elif ew.startswith("주의") or f.get("klr"): lv=2
     else: lv=1
     mods=[]
-    if lv>=3: mods.append("신용 전이 "+{"위험":"발생","주의":"주의","정상":"미발생"}.get(f.get("hy_band") or "","미확인"))
-    if f.get("klr"): mods.append(f"KLR 추적 중 {f['klr'].get('td')}/60td")
+    if lv>=3: mods.append({"위험":"신용시장 전이 발생","주의":"신용시장 전이 조짐","정상":"신용시장 전이 없음"}.get(f.get("hy_band") or "","신용시장 전이 미확인"))   # v2.26.1 자연어
+    if f.get("klr"): mods.append(f"급락 전조 신호 추적 {f['klr'].get('td')}/60거래일")
     return lv,STANCE_LAB[lv],mods
-def diag_text(f):
-    """결정적 진단(폴백·무키) — 영역별 밴드 종합 + 임계 거리 나열."""
-    g=f.get("grp") or {}; dr=f.get("drivers") or []; wt=f.get("watch") or []
-    if g.get("신용")=="위험": lead="신용 주도 스트레스 국면"
-    elif dr: lead="신용 전이 미발생 · "+"·".join(dr)+" 주도 조정 국면"
-    elif wt: lead="주의 영역("+"·".join(wt)+") 관찰 국면"
-    else: lead="전 영역 정상 국면"
-    return lead+" — "+regime_text(f)
-def outlook_text(f):
-    """결정적 조건부 시나리오(폴백·무키) — 점예측 없음: 임계 거리·조기경보 격상 조건·KLR 잔여만."""
-    worse=[]; better=[]; k=f.get("klr") or {}
-    if f.get("vix_to_danger") is not None and f["vix_to_danger"]>0: worse.append(f"VIX +{f['vix_to_danger']:.2f}→26 위험 밴드")
-    if f.get("hy_to_danger_bp") is not None and f["hy_to_danger_bp"]>0: worse.append(f"HY +{f['hy_to_danger_bp']}bp→5.0 위험선")
-    if (f.get("ew_st") or "").startswith("경계") and "(위험)" not in f["ew_st"]: worse.append(f"강한 신호 {f['ew_strong_need']}개 추가 시 조기경보 위험")
-    if k.get("spx_to_hit") is not None and k.get("hy_to_hit_bp") is not None: worse.append(f"KLR 적중까지 SPX {k['spx_to_hit']:+.2f}%p·HY +{k['hy_to_hit_bp']}bp(잔여 {k['left']}td)")
-    if f.get("spy_to_sma50_pct") is not None and f["spy_to_sma50_pct"]>0: better.append(f"SPY 50일선 회복에 +{f['spy_to_sma50_pct']:.1f}% 필요")
-    if f.get("vix_to_warn") is not None and f["vix_to_warn"]<0: better.append(f"VIX {f['vix_to_warn']:.2f}→20 하회 시 주의 해제")
-    if f.get("real_to_danger") is not None and f["real_to_danger"]<0: better.append(f"실질10Y {f['real_to_danger']:+.2f}→2.3 하회 시 위험 해제")
-    out=[]
-    if worse: out.append("악화 조건: "+" · ".join(worse))
-    if better: out.append("완화 조건: "+" · ".join(better))
+# ---- v2.26.1 AI 해설 자연어화 — 모델에 필드명 JSON 대신 '의미를 풀어 쓴 브리핑'(한글 지표명·값·구간·임계까지 거리·한 줄 뜻)을 주고,
+#      결정적 폴백 문장도 같은 브리핑에서 만든다. 새 문턱 없음(카드 임계 그대로) · 판정·스탠스 규칙 무변경.
+SUM_PV=3   # 해설 프롬프트 버전 — 캐시 키에 포함(바뀌면 구 문장을 재사용하지 않음)
+GRP_PLAIN={"신용":"신용시장","금리":"금리","변동성":"변동성","추세":"주가 추세","유동성":"유동성"}
+BAND_PLAIN={"위험":"위험 구간","주의":"주의 구간","정상":"정상 범위"}
+OBS_PLAIN={"energy":"에너지 급등","carry":"엔캐리 청산","dollar":"달러 급등","plumbing":"은행 자금 경색","real":"실물 침체"}
+def _jo(w, a, b):
+    """받침 유무로 조사 선택(이/가·은/는·을/를) — 괄호 속은 읽지 않고 마지막 한글 음절 기준."""
+    w=re.sub(r"\([^)]*\)","",str(w)).strip()
+    for ch in reversed(w):
+        if "가"<=ch<="힣": return a if (ord(ch)-0xAC00)%28 else b
+        if ch.isdigit(): return a if ch in "013678" else b
+    return a
+def plain_delta(s):
+    """facts_delta 한 줄 → 사람이 읽는 표현(숫자는 그대로 둬서 검증 풀과 일치)."""
+    m=re.match(r"^조기경보 (\S+) (\S+)점→(\S+) (\S+)점$",s)
+    if m:
+        a,sa,b,sb=m.groups(); a=a.replace("경계(위험)","위험"); b=b.replace("경계(위험)","위험")
+        return f"조기경보 점수 {sa}→{sb}점('{b}' 단계 유지)" if a==b else f"조기경보 단계 '{a}'→'{b}'({sa}→{sb}점)"
+    m=re.match(r"^KLR (\S+)건 (\S+)td 최저 (\S+)%$",s)
+    if m: return f"급락 전조 신호 추적({m.group(1)} 시작) {m.group(2)}거래일째, 그 사이 최저 {m.group(3)}%"
+    if s=="KLR 추적 종결": return "급락 전조 신호 추적 종료"
+    if s.startswith("관찰 트리거 "):
+        ks=s[len("관찰 트리거 "):]
+        return "관찰 신호: "+(", ".join(OBS_PLAIN.get(k,k) for k in ks.split(",")) if ks!="없음" else "모두 꺼짐")
+    for k,v in (("SPY 당일","S&P500(SPY) 하루 변동"),("HY OAS","하이일드 스프레드"),("HY 밴드","하이일드 스프레드 구간"),
+                ("실질10Y 밴드","실질금리 구간"),("실질10Y","실질금리(10년)"),("VIX 밴드","공포지수 구간"),("VIX","공포지수(VIX)"),
+                ("MOVE 밴드","채권 변동성 구간"),("MOVE","채권 변동성(MOVE)"),("커브 밴드","장단기 금리차 구간"),("10Y−3M","장단기 금리차"),
+                ("10Y","미국 10년 금리"),("순유동성 밴드","유동성 구간"),("SPY 50일선 밴드","주가 추세 구간"),("NFCI 밴드","금융여건지수 구간"),
+                ("NFCI","금융여건지수(NFCI)"),("CCC−BB 밴드","저등급 회사채 금리차 구간"),("CCC−BB","저등급 회사채 금리차"),
+                ("입력 결측","수집 실패 지표"),("GPU 앵커 판정 제외 진입","AI 핵심 지표(GPU 임대가) 수집 중단으로 판정 제외"),
+                ("GPU 앵커 판정 복귀","AI 핵심 지표(GPU 임대가) 판정 복귀")):
+        if s.startswith(k): return v+s[len(k):]
+    return s
+def _plain_hit(h):
+    for k,v in (("HY","하이일드 스프레드"),("CCC-BB","저등급 회사채 금리차"),("CCC−BB","저등급 회사채 금리차"),("VIX","공포지수"),("SPX","S&P500")):
+        h=h.replace(k,v)
+    return h
+def stance_reason(f):
+    """스탠스 규칙표(stance_level)가 이 레벨을 고른 이유 — 같은 조건을 그대로 풀어 씀."""
+    ew=f.get("ew_st") or ""; lv=f.get("stance_lv") or 1; rs=[]
+    if lv==4:
+        if "(위험)" in ew: rs.append("조기경보가 최고 단계인 '위험'")
+        if f.get("hy_band")=="위험": rs.append("하이일드 스프레드가 위험 구간이라 불안이 신용시장까지 번짐")
+    elif lv==3:
+        if ew.startswith("경계"): rs.append("조기경보가 '경계' 단계")
+        if f.get("broad_band")=="위험" and f.get("vix_band") in ("주의","위험"): rs.append("주가가 50일 평균선 아래로 크게 밀렸고(위험 구간) 공포지수도 높은 편(주의 구간 이상)")
+    elif lv==2:
+        if ew.startswith("주의"): rs.append("조기경보가 '주의' 단계")
+        if f.get("klr"): rs.append("급락 전조 신호를 아직 지켜보는 중")
+    if not rs: rs.append("뚜렷한 경고 신호 없음")
+    return rs
+def plain_brief(f, deltas, base_d=None, prev_f=None):
+    """요약 입력 브리핑 + 결정적 폴백 재료. 각 지표 = (짧은 표기, 꼬리 설명). 순서: 주가 → 변동성 → 금리 → 신용 → 유동성."""
+    B={"chg":[plain_delta(d) for d in (deltas or [])],"hot":[],"warn":[],"calm":[],"worse":[],"better":[],"note":[],"ew":"","credit":""}
+    ORD={"정상":0,"주의":1,"위험":2}
+    def put(band,short,tail,grp="",bkey=None):
+        k={"위험":"hot","주의":"warn","정상":"calm"}.get(band)
+        if not k: return
+        pb=(prev_f or {}).get(bkey) if bkey else None
+        if pb in ORD and band in ORD and pb!=band:   # 오늘 구간이 바뀐 지표 — 방향을 브리핑에 명시(회복 국면을 '위험을 끌어올린다'로 오독 방지)
+            tail=(tail+", " if tail else "")+f"오늘 {pb}→{band}로 "+("나빠짐" if ORD[band]>ORD[pb] else "나아짐")
+        B[k].append((short,BAND_PLAIN[band]+(", "+tail if tail else ""),grp))
+    v50=f.get("spy_vs50"); dd=None
+    for h in f.get("ew_hits") or []:
+        m=re.search(r"고점\s*(-?\d+(?:\.\d+)?)%",h)
+        if m: dd=m.group(1)
+    if v50 is not None:
+        tl=[]
+        if f.get("spy_chg5") is not None and f.get("spy_chg20") is not None: tl.append(f"최근 5거래일 {f['spy_chg5']:+.2f}%·20거래일 {f['spy_chg20']:+.2f}%")
+        if dd: tl.append(f"고점 대비 {dd}%")
+        if v50<0 and f.get("spy_to_sma50_pct"): tl.append(f"평균선을 되찾으려면 {f['spy_to_sma50_pct']:.1f}% 올라야 함")
+        put(f.get("broad_band"),f"S&P500(SPY) 50일 평균선 대비 {v50:+.1f}%",", ".join(tl),"추세","broad_band")
+    vix=f.get("vix")
+    if vix is not None:
+        tl=["주의 20·위험 26"]
+        if f.get("vixts") is not None and f["vixts"]>=1.02: tl.append("단기 공포가 장기보다 높은 역전 상태라 한 단계 높여 판정")
+        put(f.get("vix_band"),f"공포지수(VIX) {vix:.2f}",", ".join(tl),"변동성","vix_band")
+    r=f.get("real")
+    if r is not None:
+        d=f.get("real_to_danger"); tl=["위험선 2.3%"]
+        if d is not None: tl.append(f"위험선보다 {-d:.2f}%p 높음" if d<0 else f"위험선까지 {d:.2f}%p")
+        tl.append("높을수록 주식 가치평가에 부담")
+        put(f.get("real_band"),f"실질금리(10년) {r:.2f}%",", ".join(tl),"금리","real_band")
+    if f.get("move") is not None: put(f.get("move_band"),f"채권 변동성(MOVE) {f['move']:.2f}","주의 100·위험 125","금리","move_band")
+    if f.get("curve") is not None: put(f.get("curve_band"),f"장단기 금리차(10년−3개월) {f['curve']:+.2f}%p","0.5 미만 주의·0 미만(역전) 위험","금리","curve_band")
+    hy=f.get("hy")
+    if hy is not None:
+        tl=["주의 4.5%·위험 5.0%"]
+        if hy<4.5: tl.append(f"주의선까지 {4.5-hy:.2f}%p 여유")
+        elif hy<5.0: tl.append(f"위험선까지 {5.0-hy:.2f}%p")
+        else: tl.append(f"위험선보다 {hy-5.0:.2f}%p 높음")
+        if f.get("hy_chg20") is not None: tl.append(f"약 한 달 새 {f['hy_chg20']:+.2f}%p")
+        tl.append("투기등급 회사의 자금조달 비용 — 신용시장 스트레스의 핵심 지표")
+        put(f.get("hy_band"),f"하이일드 스프레드 {hy:.2f}%",", ".join(tl),"신용","hy_band")
+    if f.get("cccbb") is not None:
+        trend=f.get("cccbb_trend")=="확대"
+        tl=["주의 12·위험 15"]+((["12 아래지만 최근 확대 추세라 주의"] if f["cccbb"]<12 else ["최근 확대 추세"]) if trend else [])+["저등급 기업부터 자금 사정이 나빠지는지 보는 지표"]
+        put(f.get("cccbb_band"),f"저등급 회사채 금리차(CCC−BB) {f['cccbb']:.2f}%p",", ".join(tl),"신용","cccbb_band")
+    if f.get("nfci") is not None: put(f.get("nfci_band"),f"금융여건지수(NFCI) {f['nfci']:.2f}","0보다 크면 평균보다 빡빡한 금융여건","신용","nfci_band")
+    if f.get("netliq_chg4w_pct") is not None: put(f.get("netliq_band"),f"시중 유동성 4주 변화 {f['netliq_chg4w_pct']:+.2f}%","−1.2% 주의·−3% 위험","유동성","netliq_band")
+    # 조기경보·신용 전이
+    hits=[_plain_hit(h) for h in (f.get("ew_hits") or [])][:5]
+    est=f.get("ew_st") or "?"
+    B["ew"]=(f"조기경보 '위험' 단계(최고 단계) {f.get('ew_score')}점" if "(위험)" in est else f"조기경보 '{est}' 단계 {f.get('ew_score')}점")+(f" (켜진 신호: {', '.join(hits)})" if hits else "")
+    g=f.get("grp") or {}
+    if g.get("신용")=="위험": B["credit"]="주식시장 불안이 신용시장까지 번졌습니다(판단 기준: 하이일드 스프레드 등 신용 지표가 위험 구간)."
+    elif f.get("hy_band")=="정상" and not (B["hot"] or B["warn"]): B["credit"]="신용시장도 안정적입니다(판단 기준: 하이일드 스프레드 정상 범위)."
+    elif f.get("hy_band")=="정상": B["credit"]="주식시장 불안이 신용시장으로는 아직 번지지 않았습니다(판단 기준: 하이일드 스프레드 정상 범위)."
+    else: B["credit"]="신용시장에 조짐이 보입니다(판단 기준: 하이일드 스프레드 주의 구간)."
+    # 더 나빠지는 조건 / 나아지는 조건 — 임계까지 거리만(새 문턱 없음). v2.26.1 r3: 내부 상태명 대신 쉬운 말 · 가까운 순 정렬
+    ew=f.get("ew_st") or ""; W=[]   # (상대 거리, 문장) — 상대 거리 = 남은 폭 ÷ 현재값
+    if ew.startswith("경계") and "(위험)" not in ew and f.get("ew_strong_need"):
+        W.append((-1,f"조기경보의 핵심 경고 신호가 {f['ew_strong_need']}개 더 켜지면 경보가 최고 단계인 '위험'으로 올라감"))
+    if vix is not None and f.get("vix_to_warn") is not None and f["vix_to_warn"]>0:
+        W.append((f["vix_to_warn"]/vix,f"공포지수가 20을 넘으면(지금보다 {f['vix_to_warn']:.2f} 상승) 시장 불안이 '주의' 수준으로 높아짐"))
+    elif vix is not None and f.get("vix_to_danger") is not None and f["vix_to_danger"]>0:
+        W.append((f["vix_to_danger"]/vix,f"공포지수가 26을 넘으면(지금보다 {f['vix_to_danger']:.2f} 상승) 시장 불안이 '위험' 수준으로 높아짐"))
+    if hy is not None:
+        if hy<4.5: W.append(((4.5-hy)/hy,f"하이일드 스프레드가 4.5%를 넘으면(+{4.5-hy:.2f}%p) 신용시장에 '주의' 신호, 5.0%를 넘으면(+{5.0-hy:.2f}%p) '위험' 신호 — 주식시장 불안이 신용시장으로 번지는 신호"))
+        elif hy<5.0: W.append(((5.0-hy)/hy,f"하이일드 스프레드가 5.0%를 넘으면(+{5.0-hy:.2f}%p) 신용시장에 '위험' 신호 — 불안이 신용시장으로 번졌다는 뜻"))
+    if r is not None and f.get("real_to_warn") is not None and f["real_to_warn"]>0:
+        W.append((f["real_to_warn"]/max(abs(r),0.5),f"실질금리가 1.8%를 넘으면(+{f['real_to_warn']:.2f}%p) 금리 부담이 '주의' 수준으로 높아짐"))
+    elif r is not None and f.get("real_to_danger") is not None and f["real_to_danger"]>0:
+        W.append((f["real_to_danger"]/max(abs(r),0.5),f"실질금리가 2.3%를 넘으면(+{f['real_to_danger']:.2f}%p) 금리 부담이 '위험' 수준으로 높아짐"))
+    B["worse"]=[t for _,t in sorted(W,key=lambda x:x[0])]
+    k=f.get("klr") or {}
+    if k and k.get("spx_to_hit") is not None and k["spx_to_hit"]<0:
+        now=f"(지금 {k['spx_now']:+.2f}%)" if k.get("spx_now") is not None else ""
+        hyp=(f" 하이일드 스프레드가 그날보다 1.50%p(지금 {k['hy_now_bp']/100:+.2f}%p) 넘게 오르면") if k.get("hy_now_bp") is not None else ""
+        B["worse"].append(f"급락 전조 신호가 {k.get('entry')}에 켜져 {k.get('td')}거래일째 지켜보는 중: 남은 {k.get('left')}거래일 안에 S&P500이 그날보다 10% 넘게 떨어지거나{now}{hyp} 이 신호가 '맞은' 것으로 기록")
+    if hy is not None and hy>=5.0: B["better"].append(f"하이일드 스프레드가 5.0% 아래로 내려가면({hy-5.0:.2f}%p 하락) 신용시장의 '위험' 신호가 꺼짐")
+    elif hy is not None and hy>=4.5: B["better"].append(f"하이일드 스프레드가 4.5% 아래로 내려가면({hy-4.5:.2f}%p 하락) 신용시장의 '주의' 신호가 꺼짐")
+    if f.get("spy_to_sma50_pct") is not None and f["spy_to_sma50_pct"]>0: B["better"].append(f"S&P500이 {f['spy_to_sma50_pct']:.1f}% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봄")
+    if f.get("vix_to_danger") is not None and f["vix_to_danger"]<=0: B["better"].append(f"공포지수가 26 아래로 내려가면(지금보다 {-f['vix_to_danger']:.2f} 하락) 시장 불안이 '위험'에서 '주의' 수준으로 내려옴")
+    elif f.get("vix_to_warn") is not None and f["vix_to_warn"]<0: B["better"].append(f"공포지수가 20 아래로 내려가면(지금보다 {-f['vix_to_warn']:.2f} 하락) 시장 불안이 평소 수준으로 돌아옴")
+    if f.get("real_to_danger") is not None and f["real_to_danger"]<0: B["better"].append(f"실질금리가 2.3% 아래로 내려가면({-f['real_to_danger']:.2f}%p 하락) 금리 부담이 '위험'에서 '주의' 수준으로 내려옴")
+    elif f.get("real_to_warn") is not None and f["real_to_warn"]<0: B["better"].append(f"실질금리가 1.8% 아래로 내려가면({-f['real_to_warn']:.2f}%p 하락) 금리 부담이 평소 수준으로 돌아옴")
+    if f.get("cccbb_band")=="주의":
+        if f.get("cccbb") is not None and f["cccbb"]>=12: B["better"].append(f"저등급 회사채 금리차가 12 아래로 내려가면({f['cccbb']-12:.2f}%p 하락) 신용 쪽 '주의' 신호가 꺼짐")
+        elif f.get("cccbb_trend")=="확대": B["better"].append("저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼짐")
+    # 참고
     n=f.get("klr_n") or 0
-    out.append(f"원장 n={n} "+("결론 유보" if n<5 else f"60td 적중 {f.get('klr_hit60')}건"))
-    return " / ".join(out)
-def stance_text(f):
+    B["note"].append(f"급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 {n}건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다." if n<5
+                     else f"급락 전조 신호를 사후 채점한 {n}건 중 60거래일 안 적중은 {f.get('klr_hit60')}건입니다.")
+    if f.get("gpu_excluded"): B["note"].append("AI 핵심 지표(GPU 임대가) 수집이 끊겨 AI 판정은 관련 주가 흐름만 반영합니다.")
+    if f.get("ew_missing"): B["note"].append(f"수집에 실패한 지표가 {len(f['ew_missing'])}개 있어 판단 정확도가 낮습니다.")
+    if f.get("obs_hits"): B["note"].append("관찰 신호 켜짐: "+", ".join(OBS_PLAIN.get(x,x) for x in f["obs_hits"]))
+    return B
+GLOSS=(("저등급 회사채 금리차","가장 위험한 회사채와 그보다 조금 나은 회사채의 금리 차이. 벌어지면 약한 기업부터 돈을 빌리기 어려워진다는 뜻"),
+       ("하이일드 스프레드","신용등급이 낮은 회사가 국채보다 더 얹어 내는 금리. 벌어지면 약한 회사의 돈줄이 마른다는 뜻"),
+       ("급락 전조 신호","과거 큰 하락 전에 자주 켜졌던 신호 묶음. 켜진 뒤 60거래일 동안 실제로 크게 떨어지는지 지켜봄"),
+       ("핵심 경고 신호","조기경보 신호 가운데 시장 급락·신용 급변처럼 무게가 큰 것"),
+       ("실질금리","물가 상승분을 뺀 금리. 높을수록 주식의 매력이 줄어듦"),
+       ("공포지수","앞으로 한 달 주가가 얼마나 출렁일지에 대한 시장의 예상치"),
+       ("채권 변동성","국채 금리가 얼마나 출렁일지에 대한 예상치"),
+       ("장단기 금리차","10년 금리에서 3개월 금리를 뺀 값. 마이너스(역전)면 경기 둔화 신호"),
+       ("금융여건지수","기업·가계가 돈을 구하기가 얼마나 어려운지. 0보다 크면 평소보다 빡빡"),
+       ("시중 유동성","연준이 풀어 놓은 돈에서 정부 계좌·역레포에 묶인 돈을 뺀 양"),
+       ("조기경보","여러 선행 신호를 점수로 합친 이 대시보드의 경보. 안정·주의·경계·위험 네 단계"))
+def brief_text(B, f, base_d=None):
+    def sec(t, rows): return f"[{t}]\n"+("\n".join("- "+x for x in rows) if rows else "- 없음")
+    ln=lambda xs:[x[0]+" — "+x[1] for x in xs]
+    mods=f.get("stance_mods") or []
+    return "\n\n".join([
+        sec(f"오늘 바뀐 것 — 전일({base_d}) 대비",B["chg"]),
+        sec("조기경보",[B["ew"]]),
+        sec("위험 구간",ln(B["hot"])), sec("주의 구간",ln(B["warn"])), sec("정상 범위",ln(B["calm"])),
+        sec("신용시장 전이",[B["credit"]]),
+        sec("더 나빠지는 조건",B["worse"]), sec("나아지는 조건",B["better"]),
+        sec("참고",B["note"]),
+        sec("대응 규칙 결과",[f"대응: {f.get('stance_lab')} — {STANCE_TXT.get(f.get('stance_lv') or 1,'')}",
+                         "이유: "+", ".join(stance_reason(f))]+(["덧붙임: "+" · ".join(mods)] if mods else []))]
+        +[sec("용어 풀이(처음 나올 때 짧게 덧붙일 수 있음)",[f"{t}: {g}" for t,g in GLOSS if t in "\n".join([*B["chg"],B["ew"],*[x[0] for x in B["hot"]+B["warn"]+B["calm"]],*B["worse"],*B["better"],*B["note"]])])])
+def summary_prompt(f, brief, has_chg, geo_titles):
+    return ("당신은 개인 투자자용 시장 대시보드의 해설자입니다. 아래 [브리핑]에 적힌 것만 사실로 씁니다. 뉴스는 참고이며, 언급하면 '(뉴스 기준)'을 붙입니다.\n"
+            "목표: 금융 전문가가 아니어도 한 번 읽고 지금 시장이 어떤지, 무엇을 지켜봐야 하는지 알 수 있게 쓰는 것.\n"
+            "문체: 합쇼체(~습니다) 평서문. 한 문장은 70자 안팎으로 짧게. 쉬운 우리말로 풀어 쓰고 나열체·번역투를 피합니다.\n"
+            "규칙:\n"
+            "- 정확히 네 줄만 출력합니다. 줄 앞에 번호·제목·기호·마크다운을 붙이지 않습니다.\n"
+            "- 숫자는 [브리핑]에 적힌 값만 그대로 옮깁니다(반올림·환산·새 계산 금지). 한 줄에 숫자는 꼭 필요한 2~4개만.\n"
+            "- 하락·아래를 말할 때는 마이너스 부호 없이 씁니다(예: '2.69% 떨어졌습니다', '50일 평균선보다 6.0% 아래').\n"
+            "- 지표 이름은 [브리핑]의 한글 이름을 씁니다. 괄호 속 영문 약어는 처음 한 번만 써도 되고, 그 밖의 영어 약어·내부 표기(td, bp, KLR, 밴드, n=, 변수 이름)는 쓰지 않습니다.\n"
+            "- 어려운 지표가 해설에서 처음 나오면 [용어 풀이]의 뜻을 짧은 말로 한 번 덧붙입니다(한 줄에 하나까지, [용어 풀이] 앞쪽 용어 우선, 같은 용어는 다시 풀지 않음). 지표 이름은 그대로 씁니다.\n"
+            "- 앞일은 조건으로만 말합니다. 조건마다 그 조건이 바꾸는 것 하나만 짝지어 씁니다(예: 'A가 X를 넘으면 B 주의, C가 Y를 넘으면 D 위험'. 'A나 C면 B와 D'처럼 묶지 않음). '반드시·확실히' 같은 단정은 하지 않습니다.\n"
+            "- [정상 범위] 지표를 나쁘다고 쓰지 않고, [주의 구간] 지표를 '위험을 끌어올린다'고 쓰지 않습니다. '오늘 …로 나아짐'이 붙은 지표는 나아진 것으로 씁니다.\n"
+            "- 신용시장으로 번졌는지는 [신용시장 전이] 문장 그대로만 말하고, 다른 지표를 그 근거로 끌어오지 않습니다.\n\n"
+            "1줄(오늘 바뀐 것): [오늘 바뀐 것]만 근거로 두 문장 이하(60~120자). S&P500 하루 변동이 있으면 꼭 넣고, 구간이 바뀐 지표는 나빠진 것과 나아진 것을 모두 넣습니다."
+            +("" if has_chg else " 목록이 '없음'이면 '어제와 비교해 눈에 띄는 변화는 없습니다'라고만 씁니다.")+"\n"
+            "2줄(지금 시장): [위험 구간] 지표마다 왜 부담인지 한 마디씩(꼬리 설명 활용) → [주의 구간] 지표는 지켜볼 대상으로(이름만 써도 되고 숫자는 생략 가능) → [신용시장 전이] 문장으로 마무리(100~170자). 조기경보 단계는 1줄에서 말하지 않았을 때만 씁니다. 위험·주의 구간이 없으면 '위험·주의 구간에 든 지표는 없습니다'라고 쓰고, 지켜볼 것이 없다고는 쓰지 않습니다.\n"
+            "3줄(앞으로 볼 것): 세 문장으로 씁니다. ① [더 나빠지는 조건]의 앞쪽 두 가지(가까운 순으로 적혀 있음) ② [나아지는 조건]의 앞쪽 두 가지(목록이 없으면 이 문장은 생략) ③ [참고]의 첫 문장을 쉬운 말로 짧게(120~230자, 문장마다 80자 이내). [참고]에 없는 권고(예: '참고로만 보면 됩니다')는 붙이지 않습니다. 조건마다 숫자는 문턱값 하나면 충분하고, '지금보다 얼마'는 생략해도 됩니다.\n"
+            "4줄(대응 이유): 화면에서 이 줄은 대응 내용 바로 뒤에 이유로 붙습니다. [대응 규칙 결과]의 '이유' 항목만 담아 '…이기 때문입니다'로 끝나는 한 문장으로 씁니다(40~100자). 이유에 없는 결론(예: '대비할 필요가 큽니다', '부담이 큰 상태입니다', '신호가 겹쳐')을 덧붙이지 않습니다. '이렇게·이런·이것' 같은 가리키는 말, 대응 라벨('"+str(f.get("stance_lab"))+"'), 대응 내용, 종목 이름, 매수·매도 지시도 쓰지 않습니다.\n\n"
+            "[브리핑]\n"+brief
+            +("\n\n[지정학 뉴스 제목(참고)]\n"+"\n".join("- "+t for t in geo_titles) if geo_titles else ""))
+_ROW_LABEL=re.compile(r"^\s*(?:\d\s*(?:줄|행)?\s*[.):：]?\s*)?(?:\(?(?:오늘 바뀐 것|지금 시장|앞으로 볼 것|대응 이유|변화 요약|변화|진단|시나리오|스탠스 근거|대응)\)?\s*[:：\-—]\s*)?")
+def _strip_row_label(s): return _ROW_LABEL.sub("",s,count=1).strip()
+_END=(("올라감","올라갑니다"),("높아짐","높아집니다"),("꺼짐","꺼집니다"),("봄","봅니다"),("돌아옴","돌아옵니다"),("내려옴","내려옵니다"))
+def _sent(t):
+    """브리핑 조건 구절 → 합쇼체 문장(엔진 폴백용). 괄호 속 '지금보다 얼마'는 빼고 문턱값만 남김."""
+    t=re.sub(r"\s*\((?:지금보다 )?[+\-−]?\d[^)]*\)","",t).split(" — ")[0].strip()
+    t=t.replace("' 신호, ","' 신호가 켜지고, ")
+    if t.endswith("' 신호"): t+="가 켜집니다"
+    for a_,b_ in _END:
+        if t.endswith(a_): t=t[:-len(a_)]+b_; break
+    return t if t.endswith(".") else t+"."
+def diag_text(f, B=None):
+    """결정적 진단(폴백·무키) — 자연어 2~4문장."""
+    B=B or plain_brief(f,[])
+    g=f.get("grp") or {}; dr=[GRP_PLAIN.get(x,x) for x in (f.get("drivers") or [])]; wt=[GRP_PLAIN.get(x,x) for x in (f.get("watch") or [])]
+    if g.get("신용")=="위험": lead="신용시장 스트레스가 주도하는 국면입니다."
+    elif dr: s_="·".join(dr); lead=f"{s_}{_jo(s_,'이','가')} 위험을 끌어올리는 조정 국면입니다."
+    elif wt: s_="·".join(wt); lead=f"{s_}{_jo(s_,'이','가')} 주의 구간에 있어 지켜보는 국면입니다."
+    else: lead="위험·주의 구간에 든 지표가 없는 안정 국면입니다."
+    out=[lead]; pri=lambda x:(0 if x[2]=="신용" and g.get("신용") in ("위험","주의") else 1)   # 신용이 걸리면 신용 항목을 먼저(가장 중요한 전이 신호)
+    if B["hot"]: out.append("위험 구간에 든 지표는 "+", ".join(x[0] for x in sorted(B["hot"],key=pri)[:3])+"입니다.")
+    if B["warn"]: out.append("주의 구간에 든 지표는 "+", ".join(x[0] for x in sorted(B["warn"],key=pri)[:3])+"입니다.")
+    out.append(B["credit"])
+    return " ".join(out)
+def outlook_text(f, B=None):
+    """결정적 조건부 시나리오(폴백·무키) — 점예측 없음: 임계 거리·조기경보 격상 조건·급락 전조 추적 잔여만. 문장형."""
+    B=B or plain_brief(f,[])
+    w=[_sent(x) for x in B["worse"] if not x.startswith("급락 전조 신호가")][:2]   # 가까운 2개(근접순 정렬)
+    bt=[_sent(x) for x in B["better"]][:2]
+    out=w[:]
+    if bt: out.append("반대로 "+bt[0]); out+=bt[1:]
+    out.append(B["note"][0])
+    txt=" ".join(out)
+    if len(txt)>300 and len(bt)>1: txt=" ".join(w+["반대로 "+bt[0],B["note"][0]])   # 길면 나아지는 조건 1개만
+    return txt
+def stance_text(f, reason=None):
+    """스탠스 행 본문(라벨은 화면 배지) — 규칙표 골자 + 이유(모델 문장 또는 규칙 조건) + 덧붙임."""
     lv=f.get("stance_lv") or 1; mods=f.get("stance_mods") or []
-    return f"스탠스 {STANCE_LAB[lv]} — {STANCE_TXT[lv]}"+(" ("+" · ".join(mods)+")" if mods else "")
+    why=reason if reason else "이유: "+", ".join(stance_reason(f))+"."
+    return f"{STANCE_TXT[lv]}. {why}"+(" ("+" · ".join(mods)+")" if mods else "")
 
 def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
     """요약 입력 팩트 — 전부 실측 + 임계 밴드 병기(임계값은 index.html 카드와 동일: HY 4.5/5.0 · 실질 1.8/2.3 · VIX 20/26 · MOVE 100/125 · 커브 0.5/0 · 순유동성 −1.2/−3)."""
@@ -564,7 +801,8 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
         v=[x for x in (a or []) if x is not None]; return v[-1] if v else None
     def d20(a):   # 13pt/90일 시계열 → 약 20거래일 전 ≈ 3포인트 전
         v=[x for x in (a or []) if x is not None]; return round(v[-1]-v[-4],2) if len(v)>=4 else None
-    tnx,irx=g("^TNX"),g("^IRX")
+    _nm=lambda v: v/10 if (v is not None and v>20) else v   # JS norm() 미러 — 야후 ^TNX/^IRX가 ×10 스케일로 올 때
+    tnx,irx=_nm(g("^TNX")),_nm(g("^IRX"))
     curve=round(tnx-irx,2) if tnx is not None and irx is not None else None
     vix,v3=g("^VIX"),g("^VIX3M")
     spy,s50=g("SPY"),g("SPY","sma50")
@@ -576,7 +814,7 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
        "real":fv("realrate"),"real_chg1":fc("realrate"),"real_band":_band(fv("realrate"),1.8,2.3),
        "vix":vix,"vix_chg1":g("^VIX","chg"),"vix_band":_band(vix,20,26),"vixts":round(vix/v3,2) if vix and v3 else None,
        "move":g("^MOVE"),"move_chg1":g("^MOVE","chg"),"move_band":_band(g("^MOVE"),100,125),
-       "tnx":tnx,"curve":curve,"curve_band":_band(curve,0.5,0,False),
+       "tnx":tnx,"curve":curve,"curve_band":(None if curve is None else ("위험" if tnx-irx<0 else "주의" if tnx-irx<0.5 else "정상")),   # v2.26.1 미러 정정: JS curveAxis와 같이 원값·엄격 부등호
        "netliq_bn":(Fd.get("netliq") or {}).get("value") if isinstance(Fd.get("netliq"),dict) else None,
        "netliq_chg4w_bn":(Fd.get("netliq") or {}).get("chg4w") if isinstance(Fd.get("netliq"),dict) else None,
        "spy":spy,"spy_chg1":g("SPY","chg"),"spy_chg5":g("SPY","chg5"),"spy_chg20":g("SPY","chg20"),
@@ -586,7 +824,8 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
     # 순유동성: JS netLiqAxis 미러 — chg4w는 $bn 절대값, 판정은 chg4w/value*100(%) 기준 −1.2/−3
     #   [v2.24.1 정정] v2.24.0은 bn을 %로 오독해 −9.3bn(−0.16%)을 '위험'으로 판정 → 요약이 거시 카드(안정)와 모순
     f["netliq_chg4w_pct"]=round(f["netliq_chg4w_bn"]/f["netliq_bn"]*100,2) if (f["netliq_chg4w_bn"] is not None and f["netliq_bn"]) else None
-    f["netliq_band"]=_band(f["netliq_chg4w_pct"],-1.2,-3.0,False)
+    _nl=(f["netliq_chg4w_bn"]/f["netliq_bn"]*100) if f["netliq_chg4w_pct"] is not None else None   # v2.26.1 미러 정정: 반올림 전 원값으로 판정(JS netLiqAxis)
+    f["netliq_band"]=_band(_nl,-1.2,-3.0,False)
     # 광범위: JS basket(SPY·QQQ)+pStatus 미러 — chg≤−5 또는 20·50일선 동시 하회=위험 · 한 선 하회=주의 · 과반 규칙
     def _pst(sym):
         q=p.get(sym)
@@ -600,7 +839,7 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
         f["broad_band"]="위험" if _r>_n/2 else "주의" if (_r+_sts.count("a"))>_n/2 else "정상"
     else: f["broad_band"]=None
     # VIX: JS vixAxis 미러 — 기간구조(VIX/VIX3M) ≥1.02면 한 단계 격상
-    if f["vix_band"] and f["vixts"] is not None and f["vixts"]>=1.02:
+    if f["vix_band"] and vix and v3 and vix/v3>=1.02:   # v2.26.1 미러 정정: 반올림 전 비율(JS vixAxis)
         f["vix_band"]={"정상":"주의","주의":"위험","위험":"위험"}[f["vix_band"]]
     # CCC-BB: JS refTrend 미러 — 레벨 12/15 + 최근 6포인트 확대 추세면 최소 주의
     _cv=[x for x in (ch.get("ccc_bb") or []) if x is not None]
@@ -624,7 +863,7 @@ def engine_facts(prices, fred, charts, ew, klr, gpu, obs):
     f["vix_to_warn"]=_to(vix,20); f["vix_to_danger"]=_to(vix,26)
     f["hy_to_warn_bp"]=None if f["hy"] is None else round((4.5-f["hy"])*100); f["hy_to_danger_bp"]=None if f["hy"] is None else round((5.0-f["hy"])*100)
     f["real_to_warn"]=_to(f["real"],1.8); f["real_to_danger"]=_to(f["real"],2.3); f["move_to_warn"]=_to(f["move"],100)
-    f["spy_to_sma50_pct"]=None if f["spy_vs50"] is None else round(-f["spy_vs50"],1)       # 50일선 회복에 필요한 상승률
+    f["spy_to_sma50_pct"]=round((s50/spy-1)*100,1) if (spy and s50) else None   # 50일선 회복에 필요한 상승률 — v2.26.1 정정: −spy_vs50이 아니라 s50/spy−1(−6.0% 아래 → +6.4% 필요)
     f["ew_strong_need"]=max(0,3-(ew.get("strong") or 0)); f["ew_axis_need"]=max(0,3-(ew.get("axisCount") or 0))   # '위험'(3축·3점·강한3)까지
     _st=(klr or {}).get("stats") or {}; f["klr_n"]=_st.get("n",0); f["klr_hit60"]=_st.get("hit60",0)
     if f.get("klr"):
@@ -678,6 +917,10 @@ def regime_text(f):
 
 _NUM=re.compile(r"\d+(?:[.,]\d+)?")
 THRESH_NUMS={4.5,5.0,0.0,0.5,12.0,15.0,1.8,2.3,20.0,26.0,0.95,1.02,100.0,125.0,1.2,3.0,60.0,30.0,40.0,90.0,10.0,150.0,50.0,200.0,1550.0}   # 카드 임계·KLR 규칙 상수
+# v2.26.1: 지수·기간 '이름' 속 숫자(S&P 500의 500, 50일 평균선의 50 …)는 실측값이 아니므로 숫자 검증 전에 지움 — 12/12 첫 사이클 오탐('실측 외 숫자 500') 정정
+_NAME_NUM=re.compile(r"S&P\s?500|나스닥\s?100|러셀\s?2000|(?:5|20|50|100|200)일\s?(?:이동)?(?:평균선|선)|(?:2|5|10|30)년(?:물)?|3개월(?:물)?|H100|B200|(?:60|90)거래일|4주")
+# v2.26.1: 사람이 읽는 해설에 남으면 안 되는 내부 표기(nomd가 '_'를 지운 뒤에도 남는 토큰 기준)
+_JARGON=re.compile(r"(?<![A-Za-z])(?:td|bp|KLR|grp|drivers|calm|band)(?![A-Za-z])|밴드|n\s?=\s?\d")
 def _nums_in(t):
     out=set()
     for m in _NUM.findall(t or ""):
@@ -686,12 +929,15 @@ def _nums_in(t):
     return out
 def validate_summary(text, facts_txt, f, require_num=False, kind=None):
     """모델 출력 기계 검증 — 위반 사유 문자열, 통과 None.
-    ① 실측·변화목록·임계 상수에 없는 숫자(수치 비교 · 19.5↔19.50 동일 취급) ② 변화행 숫자 인용 필수 ③ '정상' 밴드 지표에 악화 서술 ④ 마크다운
-    v2.25.0 kind: diag='정상' 영역에 악화 서술 거부 · outlook=단정어 거부·조건부 필수·원장 n<5면 '유보' 필수 · stance='스탠스 {라벨} —' 시작 필수·매매 지시 거부"""
+    ① 실측·변화목록·브리핑·임계 상수에 없는 숫자(수치 비교 · 19.5↔19.50 동일 취급 · 지수·기간 이름 속 숫자 제외) ② 변화행 숫자 인용 필수 ③ '정상' 밴드 지표에 악화 서술 ④ 마크다운 ⑤ 내부 표기(v2.26.1)
+    kind: diag='정상' 영역에 악화 서술 거부 · outlook=단정어 거부·조건부 필수·원장 n<5면 유보 문장 필수 · stance=라벨로 시작 금지·매매 지시 거부"""
     if not text or re.search(r"[#*`]",text): return "형식"
     if require_num and not re.search(r"\d",text): return "숫자 없음"
+    j=_JARGON.search(text)
+    if j: return "내부 표기 "+j.group(0)
+    if len(text)>320: return "길이 초과"
     allowed=_nums_in(facts_txt)|THRESH_NUMS
-    bad=[n for n in _nums_in(text) if not any(abs(n-a)<0.006 for a in allowed) and not (n==int(n) and 0<=n<=12)]
+    bad=[n for n in _nums_in(_NAME_NUM.sub(" ",text)) if not any(abs(n-a)<0.006 for a in allowed) and not (n==int(n) and 0<=n<=12)]
     if bad: return "실측 외 숫자 "+",".join(f"{b:g}" for b in bad[:3])
     if f.get("hy_band")=="정상" and re.search(r"스프레드\s*(확대|급등|상승)|신용\s*경색|신용경색",text): return "HY 모순"
     if f.get("vix_band")=="정상" and re.search(r"변동성\s*(급등|폭발)|공포\s*(구간|확산|장세)",text): return "VIX 모순"
@@ -704,10 +950,11 @@ def validate_summary(text, facts_txt, f, require_num=False, kind=None):
     if kind=="outlook":
         if re.search(r"확실|반드시|틀림없|필연|불가피",text): return "단정 표현"
         if not re.search(r"면|시|경우|조건",text): return "조건부 아님"
-        if (f.get("klr_n") or 0)<5 and "유보" not in text: return "원장 유보 누락"
-    if kind=="stance":   # v2.25.1: 모델 출력은 '근거 문장'만 — 라벨·골자·수식어는 엔진(stance_text)이 앞에 붙임(첫 사이클에서 모델이 골자를 누락한 결함 정정)
-        if not text or text.startswith("스탠스"): return "스탠스 라벨 불일치"
+        if (f.get("klr_n") or 0)<5 and not re.search(r"유보|이르|이릅|섣부",text): return "원장 유보 누락"
+    if kind=="stance":   # 모델 출력은 '이유 문장'만 — 골자·덧붙임은 엔진(stance_text)이 붙이고 라벨은 화면 배지
+        if not text or re.match(r"(스탠스|대응)\s*[:：\-—]?",text): return "스탠스 라벨 불일치"
         if re.search(r"(매수|매도|진입|청산)\s*하(라|세요|십시오|시기)|추천|권유|종목",text): return "매매 지시"
+        if re.search(r"필요가\s*(크|있)|대비(할|해야)|줄여야|늘려야|낮춰야|높여야|(해야|하셔야)\s*합니다",text): return "근거 밖 결론"
         if len(text)>160: return "스탠스 근거 과장"
     return None
 
@@ -723,60 +970,61 @@ def summarize_engine(prev, prices, fred, charts, ew, klr, gpu, obs, news):
     if (base.get("f") or {}).get("_fv")!=f.get("_fv"):   # 밴드 정의가 다른 구버전 기준일 → 밴드 전환 비교 생략(가짜 '변화' 방지)
         base={"d":base.get("d"),"f":{**(base.get("f") or {}),**{k:None for k in ("netliq_band","broad_band","vix_band","cccbb_band")}}}
     deltas=facts_delta(base.get("f"),f)
+    B=plain_brief(f,deltas,base.get("d"),base.get("f")); brief=brief_text(B,f,base.get("d"))   # v2.26.1 자연어 브리핑(모델 입력 + 폴백 재료)
     facts_txt=json.dumps(f,ensure_ascii=False)
-    val_txt=facts_txt+" "+" ".join(deltas)+" "+str(base.get("d"))+" "+today   # 인용 허용 숫자 풀 = 실측 + 변화목록(차이값 포함) + 기준일
+    val_txt=facts_txt+" "+" ".join(deltas)+" "+brief+" "+str(base.get("d"))+" "+today   # 인용 허용 숫자 풀 = 실측 + 변화목록 + 브리핑(거리값 포함) + 기준일
     geo_titles=[it["title"] for k in ("macro","flow") for it in (news or {}).get(k,[]) if it.get("geo")][:2]
-    delta_key=hashlib.sha1(("|".join(deltas)+"|"+str(base.get("d"))).encode("utf-8")).hexdigest()[:10]
+    delta_key=hashlib.sha1(("|".join(deltas)+"|"+str(base.get("d"))+"|pv"+str(SUM_PV)).encode("utf-8")).hexdigest()[:10]
     rk={k:f.get(k) for k in ("ew_st","hy_band","real_band","vix_band","move_band","curve_band","netliq_band","broad_band","gpu_excluded","obs_hits","stance_lv")}
-    regime_key=hashlib.sha1((json.dumps(rk,ensure_ascii=False,sort_keys=True)+today).encode("utf-8")).hexdigest()[:10]
+    regime_key=hashlib.sha1((json.dumps(rk,ensure_ascii=False,sort_keys=True)+today+"|pv"+str(SUM_PV)).encode("utf-8")).hexdigest()[:10]
     src=dict(ps.get("_src") or {}) if isinstance(ps.get("_src"),dict) else {}
-    change_txt=regime_txt=outlook_txt=stance_txt=None; val={}   # val = 행별 검증 실패 사유(data.json summary._val — Actions 로그 없이 관찰)
+    change_txt=regime_txt=outlook_txt=stance_txt=None; val={}; llm=ps.get("_llm")   # val = 행별 검증 실패 사유(data.json summary._val)
+    # v2.26.1: 재사용은 '모델 문장이 채택된 행'만 — 폴백(engine)된 행은 같은 키에서 최대 3회까지 다시 생성(이전: 하루 종일 엔진 문장 고정)
+    tk=delta_key+"|"+regime_key; tries=ps.get("_tries") if isinstance(ps.get("_tries"),dict) and ps["_tries"].get("k")==tk else {"k":tk,"n":0}
+    keep=lambda row: (not APIKEY) or src.get(row)=="claude" or tries["n"]>=3
     if not deltas:
-        change_txt="전일 대비 유의 변화 없음 (기준 "+str(base.get("d"))+")"; src["change"]="engine"
-    elif ps.get("_delta_key")==delta_key and ps.get("change"):
+        change_txt="어제와 비교해 눈에 띄는 변화는 없습니다 (기준 "+str(base.get("d"))+")"; src["change"]="engine"
+    elif ps.get("_delta_key")==delta_key and ps.get("change") and keep("change"):
         change_txt=ps["change"]                       # 같은 변화 집합 → 재생성 안 함(호출 절약·문장 안정)
-    if ps.get("_regime_key")==regime_key and ps.get("regime") and ps.get("outlook") and ps.get("stance"):
-        regime_txt,outlook_txt,stance_txt=ps["regime"],ps["outlook"],ps["stance"]   # 같은 레짐·스탠스·일자 → 재생성 안 함
-    if APIKEY and None in (change_txt,regime_txt,outlook_txt,stance_txt):
-        prompt=("당신은 시장 조기경보 대시보드 엔진의 해설자다. 아래 [엔진 실측]만 사실이다. 뉴스는 참고이며 언급하려면 반드시 '(뉴스 기준)'을 붙인다.\n"
-                "정확히 네 줄만 출력(라벨·번호·마크다운 금지). 숫자는 [엔진 실측]·[전일 대비 유의 변화]에 있는 값만 그대로(반올림·환산·새 계산 금지).\n"
-                "1행 = 변화 요약: [전일 대비 유의 변화] 항목만 근거로, 어떤 값이 얼마에서 얼마로 바뀌었는지 숫자를 그대로 인용해 한국어 60~100자. 목록에 없는 변화는 쓰지 말 것. 목록이 비면 '전일 대비 유의 변화 없음'이라고만 쓸 것.\n"
-                "2행 = 진단: [엔진 실측]의 grp(영역별 밴드)·drivers(위험 영역)·watch(주의)·calm(정상)을 근거로 지금이 어떤 국면인지 — 무엇이 주도하고 무엇이 아직 정상인지(신용 전이 여부 포함) 핵심 수치 2~4개를 인용해 한국어 80~140자. '정상' 영역에 악화·확대·경색 표현 금지.\n"
-                "3행 = 시나리오: 점예측 금지. '악화 조건: … / 완화 조건: …' 형식으로, 임계 거리(vix_to_danger·hy_to_danger_bp·real_to_danger·spy_to_sma50_pct·vix_to_warn)·조기경보 격상 조건(ew_strong_need)·klr(spx_to_hit·hy_to_hit_bp·left)만 근거로 한국어 80~160자. klr_n이 5 미만이면 끝에 '원장 n=값 결론 유보'를 반드시 포함. '확실·반드시' 같은 단정어 금지.\n"
-                "4행 = 스탠스 근거: 왜 '"+str(f.get("stance_lab"))+"' 스탠스인지 [엔진 실측]의 판정·밴드를 들어 근거 한 문장만 한국어 40~100자(라벨·골자·수식어는 엔진이 앞에 붙이므로 쓰지 말 것). 종목 언급·매매 지시(매수하라/매도하라)·권유 금지.\n\n"
-                "[전일 대비 유의 변화] (기준일 "+str(base.get("d"))+")\n"+("\n".join("- "+d for d in deltas) or "- 없음")+
-                "\n\n[스탠스 규칙 결과]\n- 라벨: "+str(f.get("stance_lab"))+"\n- 골자: "+STANCE_TXT.get(f.get("stance_lv") or 1,"")+"\n- 수식어: "+(" · ".join(f.get("stance_mods") or []) or "없음")+
-                "\n\n[엔진 실측]\n"+facts_txt+
-                ("\n\n[지정학 뉴스 제목(참고)]\n"+"\n".join("- "+t for t in geo_titles) if geo_titles else ""))
-        s=claude(prompt,max_tokens=700)
+    if ps.get("_regime_key")==regime_key:            # 같은 레짐·스탠스·일자 → 채택된 행은 재생성 안 함
+        if ps.get("regime") and keep("regime"): regime_txt=ps["regime"]
+        if ps.get("outlook") and keep("outlook"): outlook_txt=ps["outlook"]
+        if ps.get("stance") and keep("stance"): stance_txt=ps["stance"]
+    if APIKEY and None in (change_txt,regime_txt,outlook_txt,stance_txt) and tries["n"]<3:
+        tries={"k":tk,"n":tries["n"]+1}
+        s=claude(summary_prompt(f,brief,bool(deltas),geo_titles),max_tokens=900,effort="medium",timeout=90)
+        llm=dict(CLAUDE_LAST) or None
         if s:
-            lines=[nomd(l) for l in s.split("\n") if l.strip()]
+            lines=[_strip_row_label(nomd(l)) for l in s.split("\n") if l.strip()]
+            lines=[l for l in lines if l]
             if len(lines)>=4:
                 c_txt,r_txt,o_txt,s_txt=lines[:4]
+                s_txt=re.sub(r"^(?:스탠스|대응)\s*"+re.escape(str(f.get("stance_lab") or ""))+r"\s*[—–\-:：]*\s*","",s_txt)   # 모델이 라벨을 붙여 와도 이유만 취함
                 vc=validate_summary(c_txt,val_txt,f,require_num=bool(deltas)); vr=validate_summary(r_txt,val_txt,f,kind="diag")
-                s_txt=re.sub(r"^스탠스\s*"+re.escape(str(f.get("stance_lab") or ""))+r"\s*[—–\-:]*\s*","",s_txt)   # v2.25.1: 모델이 라벨을 붙여 와도 근거만 취함
                 vo=validate_summary(o_txt,val_txt,f,kind="outlook"); vs=validate_summary(s_txt,val_txt,f,kind="stance")
                 val={"change":vc,"regime":vr,"outlook":vo,"stance":vs}
                 if change_txt is None and vc is None: change_txt=c_txt; src["change"]="claude"
                 if regime_txt is None and vr is None: regime_txt=r_txt; src["regime"]="claude"
                 if outlook_txt is None and vo is None: outlook_txt=o_txt; src["outlook"]="claude"
-                if stance_txt is None and vs is None: stance_txt=stance_text(f)+" · "+s_txt; src["stance"]="claude"   # v2.25.1: 엔진 접두 + 모델 근거
+                if stance_txt is None and vs is None: stance_txt=stance_text(f,s_txt); src["stance"]="claude"
                 if vc or vr or vo or vs: print("[summary] 모델 출력 검증 실패 → 결정적 문장 폴백:",vc,"/",vr,"/",vo,"/",vs)
             else: print("[summary] 모델 출력 행 수 부족:",len(lines)); val={"lines":len(lines)}
+        elif llm: print("[summary] 모델 호출 실패 → 결정적 문장:",llm)
     if change_txt is None:
-        change_txt="전일("+str(base.get("d"))+") 대비: "+" · ".join(deltas[:6]); src["change"]="engine"
+        change_txt="전일("+str(base.get("d"))+") 대비 "+", ".join(B["chg"][:5])+"."; src["change"]="engine"
     if regime_txt is None:
-        regime_txt=diag_text(f); src["regime"]="engine"
+        regime_txt=diag_text(f,B); src["regime"]="engine"
     if outlook_txt is None:
-        outlook_txt=outlook_text(f); src["outlook"]="engine"
+        outlook_txt=outlook_text(f,B); src["outlook"]="engine"
     if stance_txt is None:
         stance_txt=stance_text(f); src["stance"]="engine"
     if geo_titles and "(뉴스 기준)" not in (change_txt+regime_txt):
-        regime_txt+=" · (뉴스 기준) "+(geo_titles[0] if len(geo_titles[0])<=80 else geo_titles[0][:79]+"…")
+        regime_txt+=" (뉴스 기준) "+(geo_titles[0] if len(geo_titles[0])<=80 else geo_titles[0][:79]+"…")
     by="claude" if "claude" in src.values() else "engine"
     return {"text":"\n".join((change_txt,regime_txt,outlook_txt,stance_txt)),"change":change_txt,"regime":regime_txt,"outlook":outlook_txt,"stance":stance_txt,
             "stance_lv":f.get("stance_lv"),"stance_lab":f.get("stance_lab"),"by":by,"base_d":base.get("d"),
-            "_base":base,"_today":tod,"_delta_key":delta_key,"_regime_key":regime_key,"_deltas":deltas[:12],"_src":src,"_val":val}
+            "_base":base,"_today":tod,"_delta_key":delta_key,"_regime_key":regime_key,"_deltas":deltas[:12],"_src":src,"_val":val,"_pv":SUM_PV,"_llm":llm,
+            "_tries":tries,"_val_last":({**{k:v for k,v in val.items() if v},"ts":datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")} if any(val.values()) else ps.get("_val_last"))}
 
 # ---- FRED 유동성·시스템 스트레스 (선행지표)
 FRED_SERIES = {
@@ -956,7 +1204,7 @@ def fetch_series_yahoo(sym, points=13):
     url=f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=3mo&interval=1d"
     try:
         j=json.loads(get(url)); res=j["chart"]["result"][0]
-        closes=[c for c in res["indicators"]["quote"][0]["close"] if c is not None]
+        closes=_yahoo_closes(res,res.get("meta") or {})   # v2.26.1: 마지막 봉 null 보정
         if not closes: return None
         if len(closes)<=points: return [round(c,2) for c in closes]
         step=len(closes)/points

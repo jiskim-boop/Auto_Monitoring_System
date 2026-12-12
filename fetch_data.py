@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.25.1"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.0"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -21,6 +21,7 @@ GC_TOKEN = os.environ.get("GOATCOUNTER_API_TOKEN", "").strip()
 GC_SITE = os.environ.get("GOATCOUNTER_SITE", "https://jiskim.goatcounter.com").strip()
 # 실러 CAPE 수동값 (자동 스크래이핑 실패 시 사용 — 월 1회 multpl.com 확인 후 갱신)
 CAPE_MANUAL = 42.7  # 2026-06 기준
+CAPE_MANUAL_REF_SPY = 743.0   # v2.26.0 T1: 수동값 기준월(2026-06) SPY 평균 종가(21일) — 가격조정 분모. 수동값 갱신 시 함께 갱신
 
 def get(url, headers=UA, timeout=25):
     req = urllib.request.Request(url, headers=headers)
@@ -278,6 +279,175 @@ def fetch_edgar(prev=None):
 # ---- 한 문장 요약 (AI 섹터 + 거시 통합)
 # ── 관찰 지표 (v2.24.0 · HANDOFF §11C/§4) — 외생충격·배관·실물 5종. 판정(calc_early·종합) 무영향 ──
 #   트리거는 '사전등록 후보'로 문서화만(판정 통합은 KLR 원장 n≥5 확정 후 제안). [제안]=이번 세션에서 수치화한 부분.
+# ── v2.26.0 AI v3 관찰 전용(판정 무영향 · HANDOFF §17.3) — 자금조달·수익화·버블·네오클라우드 바스켓·RunPod H100. 분기/일간 원천은 하루 1회만 네트워크.
+AI3_TRIG={
+  "fund":"하이퍼스케일러5 capex/OCF(TTM) ≥0.8 ∨ FCF 합계(TTM) <0[제안]",
+  "money":"capex yoy − 하이퍼 매출 yoy ≥ +40%p(투자가 수익화를 앞질러 괴리) ∨ NVDA 매출 yoy ≤0[제안]",
+  "bubble":"ECY ≤0 ∧ NVDA 시총/GDP ≥10%[제안]",
+  "neo":"자금조달 바스켓(CRWV·NBIS·SPCX·ANT) 고점대비 중앙값 ≤−50% ∧ 과반 ≤−50%[제안]",
+  "gpu":"RunPod H100 SXM 커뮤니티가 90d −20%[제안 · 앵커 미연결: 30일 누적 후 재검토]",
+}
+AI3_IPO_REF={"CRWV":(40.0,"2025-03-28"),"NBIS":(20.0,"2024-10-21"),"SPCX":(160.95,"2026-06-12"),"ANT":(97.17,"2026-11-19")}  # 첫 종가(야후 일봉) — 상장가 대비 기준
+AI3_HYPER=["MSFT","GOOGL","AMZN","META","ORCL"]
+AI3_MONEY=["NVDA","AVGO","TSM"]
+AI3_NEO=["CRWV","NBIS","SPCX","ANT"]
+def _qv(d,mod,key):
+    x=((d or {}).get(mod) or {}).get(key)
+    return x.get("raw") if isinstance(x,dict) else (x if isinstance(x,(int,float)) else None)
+def _yahoo_qs(sym,modules):
+    """야후 quoteSummary(v10) — crumb 필요(_yahoo_crumb 재사용). 실패 None."""
+    crumb,op=_yahoo_crumb()
+    if not crumb: return None
+    u=("https://query2.finance.yahoo.com/v10/finance/quoteSummary/"+urllib.parse.quote(sym)+"?modules="+modules+"&crumb="+urllib.parse.quote(crumb))
+    try:
+        j=json.loads(op.open(u,timeout=25).read())
+        return ((j.get("quoteSummary") or {}).get("result") or [None])[0]
+    except Exception as e:
+        print("[ai3] quoteSummary 실패",sym,repr(e)[:60]); return None
+def _yahoo_fts(sym,types,days=800):
+    """야후 fundamentals-timeseries(분기 재무, 무키) → {type:[(asOfDate,raw),…] 오름차순}. 최근 5분기만 응답. 실패 None."""
+    p2=int(time.time()); p1=p2-days*86400
+    u=("https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/"+urllib.parse.quote(sym)
+       +"?type="+",".join(types)+"&period1="+str(p1)+"&period2="+str(p2))
+    try:
+        j=json.loads(get(u,headers=BROWSER_UA,timeout=25))
+        out={}
+        for r in (j.get("timeseries") or {}).get("result") or []:
+            for k in r:
+                if k in types:
+                    out[k]=[(v.get("asOfDate"),(v.get("reportedValue") or {}).get("raw")) for v in r[k] if isinstance(v,dict) and (v.get("reportedValue") or {}).get("raw") is not None]
+        return out or None
+    except Exception as e:
+        print("[ai3] fundamentals-timeseries 실패",sym,repr(e)[:60]); return None
+def fetch_runpod_h100(prev_hist):
+    """RunPod 공개 GraphQL gpuTypes(무키) — H100 SXM/PCIe/NVL·H200·B200 커뮤니티/시큐어 시간당 리스트가. 일 1점 누적(최근 200일). 앵커(fetch_gpu_price) 미연결."""
+    q=json.dumps({"query":"{ gpuTypes { id displayName communityPrice securePrice } }"}).encode()
+    try:
+        req=urllib.request.Request("https://api.runpod.io/graphql",data=q,headers={"content-type":"application/json","User-Agent":BROWSER_UA["User-Agent"]})
+        with urllib.request.urlopen(req,timeout=20) as r: j=json.loads(r.read())
+    except Exception as e:
+        print("[ai3] runpod 실패",repr(e)[:60]); return None
+    px={}
+    for g in (j.get("data") or {}).get("gpuTypes") or []:
+        dn=g.get("displayName") or ""
+        if dn in ("H100 SXM","H100 PCIe","H100 NVL","H200 SXM","B200"): px[dn]={"comm":g.get("communityPrice"),"sec":g.get("securePrice")}
+    if not px.get("H100 SXM"): return None
+    today=datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    hist=[h for h in (prev_hist or []) if isinstance(h,dict) and h.get("d")!=today]
+    sx=px["H100 SXM"]; hist.append({"d":today,"c":sx.get("comm"),"s":sx.get("sec")}); hist=hist[-200:]
+    chg90=None
+    pts=[h for h in hist if h.get("c")]
+    if len(pts)>=2:
+        cut=(datetime.now(timezone.utc)-timedelta(days=90)).strftime("%Y-%m-%d")
+        base=next((h for h in pts if h["d"]>=cut),pts[0])
+        if base is not pts[-1] and base["c"]: chg90=round((pts[-1]["c"]/base["c"]-1)*100,1)
+    return {"px":px,"hist":hist,"chg90":chg90,"n":len(pts),"src":"runpod gpuTypes 리스트가(커뮤니티/시큐어) · 시장 중앙값 아님"}
+def fetch_ai3(prev,prices,fred,charts,fragility):
+    """AI v3 관찰 전용 5칸 — ①fund 자금(하이퍼5 capex/OCF/FCF/순부채·ORCL) ②money 수익화(NVDA·AVGO·TSM 매출yoy·GM·fwdPE·PEG, capex−매출 괴리)
+    ③bubble(ECY·CAPE조정·NVDA시총/GDP·RSP/SPY·마진/GDP) ④neo 자금조달 바스켓(고점·첫종가 대비) ⑤gpu RunPod H100.
+    daily(분기·일간 원천)는 UTC 하루 1회만 네트워크, 나머지 사이클은 prev 재사용(stale 표기 없음=동일 일자). 어떤 값도 종합/조기경보에 들어가지 않는다."""
+    P=prices or {}; pa=(prev or {}).get("ai3") if isinstance((prev or {}).get("ai3"),dict) else {}
+    today=datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    D=pa.get("daily") if (pa.get("daily_asof")==today and isinstance(pa.get("daily"),dict)) else None
+    if D is None:
+        pd_=pa.get("daily") if isinstance(pa.get("daily"),dict) else {}
+        D={"hyper":{},"money":{},"neo_ref":{},"gdp_bn":None,"runpod":None,"errors":[]}
+        for s in AI3_HYPER:
+            t=_yahoo_fts(s,["quarterlyCapitalExpenditure","quarterlyOperatingCashFlow","quarterlyFreeCashFlow","quarterlyNetDebt"]); time.sleep(0.4)
+            q=_yahoo_qs(s,"financialData"); time.sleep(0.4)
+            if not t: D["errors"].append(s); continue
+            def _v(k): return [x[1] for x in t.get(k,[])]
+            def _ttm(k):
+                v=_v(k); return sum(v[-4:]) if len(v)>=4 else None
+            def _yoy(k):
+                v=_v(k); return round((v[-1]/v[-5]-1)*100,1) if (len(v)>=5 and v[-5]) else None
+            cap,ocf,fcf,nd=_ttm("quarterlyCapitalExpenditure"),_ttm("quarterlyOperatingCashFlow"),_ttm("quarterlyFreeCashFlow"),_v("quarterlyNetDebt")
+            rg=_qv(q,"financialData","revenueGrowth")
+            D["hyper"][s]={"capex_bn":round(abs(cap)/1e9,1) if cap is not None else None,"ocf_bn":round(ocf/1e9,1) if ocf is not None else None,
+                           "fcf_bn":round(fcf/1e9,1) if fcf is not None else None,"capex_yoy":_yoy("quarterlyCapitalExpenditure"),
+                           "netdebt_bn":round(nd[-1]/1e9,1) if nd else None,"netdebt_chg_bn":round((nd[-1]-nd[-5])/1e9,1) if len(nd)>=5 else None,
+                           "asof":(t.get("quarterlyCapitalExpenditure") or [(None,None)])[-1][0],"rev_yoy":round(rg*100,1) if rg is not None else None}
+        for s in AI3_MONEY:
+            q=_yahoo_qs(s,"financialData,defaultKeyStatistics,price,summaryDetail"); time.sleep(0.4)
+            if not q: D["errors"].append(s); continue
+            rg=_qv(q,"financialData","revenueGrowth"); gm=_qv(q,"financialData","grossMargins")
+            fpe=_qv(q,"summaryDetail","forwardPE") or _qv(q,"defaultKeyStatistics","forwardPE"); mc=_qv(q,"price","marketCap")
+            D["money"][s]={"rev_yoy":round(rg*100,1) if rg is not None else None,"gm":round(gm*100,1) if gm is not None else None,
+                           "fwd_pe":round(fpe,1) if fpe is not None else None,"peg":_qv(q,"defaultKeyStatistics","pegRatio"),"mcap_bn":round(mc/1e9) if mc else None}
+        for s in AI3_NEO:
+            q=_yahoo_qs(s,"summaryDetail,price"); time.sleep(0.4)
+            if not q: D["errors"].append(s); continue
+            mc=_qv(q,"price","marketCap")
+            D["neo_ref"][s]={"hi52":_qv(q,"summaryDetail","fiftyTwoWeekHigh"),"mcap_bn":round(mc/1e9,1) if mc else None}
+        try:
+            g=fred_series_dated("GDP",limit=4) if FRED_KEY else None
+            D["gdp_bn"]=g[-1][1] if g else None; D["gdp_asof"]=g[-1][0] if g else None
+        except Exception: D["gdp_bn"]=None
+        D["runpod"]=fetch_runpod_h100(((pd_.get("runpod") or {}).get("hist")) if isinstance(pd_.get("runpod"),dict) else None) or (pd_.get("runpod") if isinstance(pd_.get("runpod"),dict) else None)
+        # 부분 실패 시 이전 일자 값으로 메움(결측 최소화) — 단 전부 실패면 prev 통째로 유지
+        for k in ("hyper","money","neo_ref"):
+            if not D[k] and isinstance(pd_.get(k),dict): D[k]=pd_[k]; D["errors"].append(k+":prev")
+        if D["gdp_bn"] is None and pd_.get("gdp_bn"): D["gdp_bn"]=pd_["gdp_bn"]; D["gdp_asof"]=pd_.get("gdp_asof")
+    o={"note":"AI v3 관찰 전용(v2.26.0) · 종합/조기경보 판정 무영향 · 트리거=사전등록 후보(문서화만)","trig":AI3_TRIG,"daily":D,"daily_asof":today}
+    def nz(*v): return all(x is not None for x in v)
+    def med(vals):
+        v=sorted(x for x in vals if x is not None)
+        return None if not v else (v[len(v)//2] if len(v)%2 else round((v[len(v)//2-1]+v[len(v)//2])/2,2))
+    H=D.get("hyper") or {}
+    def _sum(k):
+        v=[x.get(k) for x in H.values() if x.get(k) is not None]; return round(sum(v),1) if v else None
+    cap,ocf,fcf=_sum("capex_bn"),_sum("ocf_bn"),_sum("fcf_bn")
+    w=[(x["capex_bn"],x["capex_yoy"]) for x in H.values() if nz(x.get("capex_bn"),x.get("capex_yoy"))]
+    capex_yoy=round(sum(a*b for a,b in w)/sum(a for a,_ in w),1) if w and sum(a for a,_ in w) else None
+    f={"n":len(H),"capex_bn":cap,"ocf_bn":ocf,"capex_ocf":round(cap/ocf,2) if (cap and ocf) else None,"fcf_bn":fcf,"capex_yoy":capex_yoy,
+       "netdebt_bn":_sum("netdebt_bn"),"netdebt_chg_bn":_sum("netdebt_chg_bn"),"orcl_netdebt_bn":(H.get("ORCL") or {}).get("netdebt_bn"),
+       "asof":max([x.get("asof") or "" for x in H.values()] or [""]) or None}
+    f["hit"]=bool((f["capex_ocf"] is not None and f["capex_ocf"]>=0.8) or (fcf is not None and fcf<0))
+    f["missing"]=[s for s in AI3_HYPER if s not in H]
+    o["fund"]=f
+    M=D.get("money") or {}
+    rev_med=med([x.get("rev_yoy") for x in H.values()])
+    m={"hyper_rev_yoy":rev_med,"hyper_capex_yoy":capex_yoy,"gap_pp":round(capex_yoy-rev_med,1) if nz(capex_yoy,rev_med) else None}
+    for s in AI3_MONEY: m[s]=M.get(s)
+    nv=(M.get("NVDA") or {}).get("rev_yoy")
+    m["hit"]=bool((m["gap_pp"] is not None and m["gap_pp"]>=40) or (nv is not None and nv<=0))
+    m["missing"]=[s for s in AI3_MONEY if s not in M]+(["hyper_rev_yoy"] if rev_med is None else [])
+    o["money"]=m
+    Fd=fred if isinstance(fred,dict) else {}
+    rs=[x for x in ((charts or {}).get("rsp_spy") or []) if x is not None]
+    nvmc=(M.get("NVDA") or {}).get("mcap_bn"); gdp=D.get("gdp_bn")
+    b={"ecy":Fd.get("ecy"),"cape":Fd.get("cape"),"cape_raw":Fd.get("cape_raw"),"cape_adj_pct":Fd.get("cape_adj_pct"),"cape_manual":Fd.get("cape_manual"),
+       "nvda_mcap_bn":nvmc,"gdp_bn":gdp,"nvda_gdp_pct":round(nvmc/gdp*100,1) if nz(nvmc,gdp) and gdp else None,
+       "rsp_spy":rs[-1] if rs else None,"rsp_spy_chg_pct":round((rs[-1]/rs[0]-1)*100,1) if len(rs)>=2 and rs[0] else None,
+       "margin_gdp_pct":(fragility or {}).get("margin_gdp_pct")}
+    b["hit"]=bool(nz(b["ecy"],b["nvda_gdp_pct"]) and b["ecy"]<=0 and b["nvda_gdp_pct"]>=10)
+    b["missing"]=[k for k in ("ecy","cape","nvda_gdp_pct","rsp_spy","margin_gdp_pct") if b[k] is None]
+    o["bubble"]=b
+    R=D.get("neo_ref") or {}; rows={}
+    for s in AI3_NEO:
+        q=P.get(s) or {}; pr=q.get("price") if q.get("ok") else None
+        hi=(R.get(s) or {}).get("hi52"); ipo=AI3_IPO_REF[s][0]
+        rows[s]={"price":pr,"hi52":hi,"vs_hi":round((pr/hi-1)*100,1) if nz(pr,hi) and hi else None,"vs_ipo":round((pr/ipo-1)*100,1) if pr else None,
+                 "ipo":ipo,"ipo_d":AI3_IPO_REF[s][1],"mcap_bn":(R.get(s) or {}).get("mcap_bn")}
+    vh=[r["vs_hi"] for r in rows.values() if r["vs_hi"] is not None]
+    n50=sum(1 for v in vh if v<=-50)
+    e={"rows":rows,"med_vs_hi":med(vh),"n":len(vh),"n50":n50}
+    e["hit"]=bool(vh and e["med_vs_hi"]<=-50 and n50>len(vh)/2)
+    e["missing"]=[s for s in AI3_NEO if rows[s]["vs_hi"] is None]
+    o["neo"]=e
+    rp=D.get("runpod") or {}
+    px=rp.get("px") or {}
+    g={"sxm_comm":(px.get("H100 SXM") or {}).get("comm"),"sxm_sec":(px.get("H100 SXM") or {}).get("sec"),"pcie_comm":(px.get("H100 PCIe") or {}).get("comm"),
+       "h200_comm":(px.get("H200 SXM") or {}).get("comm"),"b200_comm":(px.get("B200") or {}).get("comm"),"chg90":rp.get("chg90"),"n":rp.get("n") or 0,
+       "last":((rp.get("hist") or [{}])[-1].get("d") if rp.get("hist") else None)}
+    g["hit"]=bool(g["chg90"] is not None and g["chg90"]<=-20)
+    g["missing"]=[k for k in ("sxm_comm",) if g[k] is None]
+    o["gpu"]=g
+    o["hits"]=[k for k in ("fund","money","bubble","neo","gpu") if o[k]["hit"]]
+    o["missing_n"]=sum(len(o[k]["missing"]) for k in ("fund","money","bubble","neo","gpu"))
+    o["errors"]=D.get("errors") or []
+    return o
+
 OBS_TRIG={
   "energy":"브렌트 +20%/20d ∨ OVX>50",
   "carry":"USDJPY −5%/20d ∧ VIX 5d 상승",
@@ -748,6 +918,19 @@ def fetch_g2_m2():
             "eu_t": round((en/1000.0)*xn/1000.0,2) if (en and xn) else None,
             "asof": anchor, "eu_asof": eu[0][0]}
 
+def cape_adjust(fred, prices):
+    """v2.26.0 T1: 수동 CAPE를 현재 주가로 조정 — CAPE ∝ 가격(분모 10년 실질이익은 월 단위로 느림). 스크래핑 성공(cape_manual=False)이면 원값 유지.
+    ECY(초과 CAPE 수익률, Shiller 2020) = 100/CAPE − 실질10Y [%p] — 음수면 주식 기대 실질수익이 무위험 실질금리보다 낮음(버블 수치화)."""
+    if not (isinstance(fred,dict) and fred.get("ok")): return
+    q=(prices or {}).get("SPY") or {}
+    spy=q.get("price") if q.get("ok") else None
+    if fred.get("cape_manual") and fred.get("cape") is not None and spy:
+        fred["cape_raw"]=fred["cape"]
+        fred["cape_adj_pct"]=round((spy/CAPE_MANUAL_REF_SPY-1)*100,1)
+        fred["cape"]=round(fred["cape"]*spy/CAPE_MANUAL_REF_SPY,1)
+    rr=(fred.get("realrate") or {}).get("value") if isinstance(fred.get("realrate"),dict) else None
+    fred["ecy"]=round(100/fred["cape"]-rr,2) if (fred.get("cape") and rr is not None) else None
+
 def fetch_fred():
     if not FRED_KEY:
         return {"ok":False,"note":"FRED_API_KEY 미설정"}
@@ -1092,6 +1275,79 @@ def _chain_status(p):
 CHAIN_ALL=["MSFT","GOOGL","AMZN","META","ORCL","NVDA","AVGO","AMD","TSM","ASML","MRVL",
            "MU","SNDK","STX","WDC","005930.KS","000660.KS","ANET","ALAB","CRDO","VRT","CIEN","COHR",
            "VST","CEG","NRG","TLN","GEV","PWR","FCX","SCCO","CPER","CCJ","URA","UEC"]
+
+# ── v2.26.0 종합 판정 PY 미러 — 판정 주체는 여전히 index.html(renderSignals). 여기 값은 ①이력 저장(history[].comp) ②그림자(제안 b) 병기 ③클라이언트 드리프트 검출용.
+#   현행(cur): 합산 0~6(안정<2≤주의<4≤경계<6≤위험) + F1b(신용∧거시 위험→위험) + F1(신용∨거시 위험→최소 경계)
+#   그림자(shadow, 제안 b · 판정 미적용): F1 승격을 '신용 위험' 단독 ∨ '거시 위험 ∧ 신용≥주의'로 제한 — 거시 단독 위험은 합산(≥4)으로만 경계.
+#   게이지(제안 a · 표시 전용): 레짐=실질·커브 / 스트레스=VIX·MOVE·순유동성·추세 — 거시 판정(6축)은 그대로.
+COMP_RULE="그림자(b): 경계 = 합산≥4 ∨ 신용 위험 ∨ (거시 위험 ∧ 신용≥주의) · 위험 = 합산≥6 ∨ 신용∧거시 위험 — 현행 F1(거시 단독 위험→경계) 제거"
+def _lv(b): return {"정상":"g","주의":"a","위험":"r"}.get(b)
+def _set_verd(states):
+    """JS setVerd(kind!='ai') 미러: 2축+ 위험=r · 1축 위험 또는 2축+ 주의=a · 그 외 g · 입력 없음 None"""
+    s=[x for x in states if x]
+    if not s: return None
+    r=s.count("r"); a=s.count("a")
+    return "r" if r>=2 else ("a" if (r==1 or a>=2) else "g")
+def _fred_family_status(fred):
+    """JS fredPanel 미러 — 가족 단위(①NFCI계열 ②HY ③단기자금): red 2가족=r · red 1가족 또는 amber 2가족=a"""
+    if not (isinstance(fred,dict) and fred.get("ok")): return None
+    FR={"g":0,"a":1,"r":2}; fam={"nfci":"g","hy":"g","sofr":"g"}; n=0
+    def up(k,st):
+        if FR[st]>FR[fam[k]]: fam[k]=st
+    v=(fred.get("nfci") or {}).get("value") if isinstance(fred.get("nfci"),dict) else None
+    if v is not None: up("nfci","r" if v>0.5 else "a" if v>0 else "g"); n+=1
+    v=(fred.get("nfcicredit") or {}).get("value") if isinstance(fred.get("nfcicredit"),dict) else None
+    if v is not None: up("nfci","r" if v>0.3 else "a" if v>0 else "g"); n+=1
+    v=(fred.get("hyoas") or {}).get("value") if isinstance(fred.get("hyoas"),dict) else None
+    if v is not None: up("hy","r" if v>=5.0 else "a" if v>=4.5 else "g"); n+=1
+    v=fred.get("sofr_iorb")
+    if v is not None: up("sofr","r" if v>=10 else "a" if v>0 else "g"); n+=1
+    if not n: return None
+    fs=list(fam.values()); red=fs.count("r"); amb=fs.count("a")
+    return "r" if red>=2 else ("a" if (red>=1 or amb>=2) else "g")
+def _gpu_status(gpu):
+    """JS renderGpu 미러: median 없음/S2 제외(excluded)→None('n') · hist 첫→끝 누적 −10%=r · −5%=a · 그 외 g"""
+    g=gpu or {}
+    if g.get("median") is None or g.get("excluded"): return None
+    hist=[h.get("v") for h in (g.get("hist") or []) if isinstance(h,dict) and h.get("v") is not None]
+    if len(hist)>=2 and hist[0]:
+        pct=(hist[-1]/hist[0]-1)*100
+        return "r" if pct<=-10 else "a" if pct<=-5 else "g"
+    return "g"
+def composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp):
+    """종합 위험도 PY 미러 → {"cur","shadow","credit","ai","sys","regime","stress","tot","axes",...}. 네트워크 없음·판정 무영향."""
+    try: f=engine_facts(prices,fred,charts,ew or {},klr,gpu,obs)
+    except Exception as e:
+        return {"cur":None,"shadow":None,"err":type(e).__name__+":"+str(e)[:60],"rule":COMP_RULE}
+    lv={k:_lv(f.get(k+"_band")) for k in ("vix","curve","broad","move","real","netliq")}
+    v_sys=_set_verd(list(lv.values()))
+    v_regime=_set_verd([lv["real"],lv["curve"]])
+    v_stress=_set_verd([lv["vix"],lv["move"],lv["netliq"],lv["broad"]])
+    s_fred=_fred_family_status(fred)
+    credit="r" if s_fred=="r" else "a" if s_fred=="a" else "g"
+    cb=[x for x in ((charts or {}).get("ccc_bb") or []) if x is not None]
+    if cb:
+        if cb[-1]>=15: credit="r"
+        elif cb[-1]>=12 and credit=="g": credit="a"
+    ez=(ebp or {}).get("z") if isinstance(ebp,dict) else None
+    if ez is not None:
+        if ez>=2: credit="r"
+        elif ez>=1 and credit=="g": credit="a"
+    s_gpu=_gpu_status(gpu); s_chain=_chain_status(prices or {})
+    ai="r" if s_gpu=="r" else "a" if s_gpu=="a" else "a" if s_chain=="r" else ("g" if s_chain else None)
+    PT={"g":0,"a":1,"r":2}
+    tot=sum(PT[v] for v in (credit,ai,v_sys) if v)
+    if ai is None and v_sys is None: cur=shadow=None          # JS: validCount(vAi,vSys)==0 → 데이터 대기
+    else:
+        base="위험" if tot>=6 else "경계" if tot>=4 else "주의" if tot>=2 else "안정"
+        cur=base
+        if credit=="r" and v_sys=="r": cur="위험"
+        elif (credit=="r" or v_sys=="r") and tot<4: cur="경계"
+        shadow=base
+        if credit=="r" and v_sys=="r": shadow="위험"
+        elif (credit=="r" or (v_sys=="r" and credit in ("a","r"))) and tot<4: shadow="경계"
+    return {"cur":cur,"shadow":shadow,"credit":credit,"ai":ai,"sys":v_sys,"regime":v_regime,"stress":v_stress,"tot":tot,
+            "axes":lv,"s_fred":s_fred,"s_gpu":s_gpu,"s_chain":s_chain,"cccbb":(cb[-1] if cb else None),"ebp_z":ez,"rule":COMP_RULE}
 
 def _breadth(p):
     """시장 폭: 추적 밸류체인 35종목 중 50일선 위 비율(%). (above_pct, n)"""
@@ -1590,6 +1846,7 @@ def main():
     news=fetch_news()
     prices=fetch_prices()
     fred=fetch_fred()
+    cape_adjust(fred,prices)                                          # v2.26.0 T1: 수동 CAPE 가격조정 + ECY (charts·버블·AI v3가 조정값 사용)
     # 피드 건강: 침묵 실패 방어 — 실패 종목·코어 생존 여부를 데이터에 동봉
     _failed=[k for k,v in prices.items() if not (isinstance(v,dict) and v.get("ok"))]
     _core_dead=[k for k in ("^VIX","SPY","QQQ","HYG") if k in _failed]
@@ -1632,6 +1889,11 @@ def main():
     elif _pg.get("excluded") and not gpu.get("excluded"):
         tg_send("✅ <b>GPU 시세 수집 복구</b>\nH100 $"+str(gpu.get("median"))+"/시간 · AI 앵커 판정 복귀")
     obs=fetch_obs(prices)                                              # v2.24.0 관찰전용 5종(판정 무영향)
+    comp=composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp)     # v2.26.0 종합 판정 PY 미러(현행+그림자 b+게이지 a) — 판정 주체는 index.html, 여기선 이력·병기·드리프트 검출
+    if history: history[-1]["comp"]={k:comp.get(k) for k in ("cur","shadow","credit","ai","sys","regime","stress","tot")}
+    try: ai3=fetch_ai3(prev,prices,fred,charts,fragility)             # v2.26.0 AI v3 관찰(판정 무영향) — 예외가 수집을 죽이지 않게
+    except Exception as _e:
+        print("[ai3] 예외 → 직전 유지:",type(_e).__name__,_e); ai3=(prev or {}).get("ai3") if isinstance((prev or {}).get("ai3"),dict) else None
     try: summary=summarize_engine(prev,prices,fred,charts,ew,klr,gpu,obs,news)   # v2.24.0 엔진 실측 접지 요약 · v2.25.0 4행(변화·진단·시나리오·스탠스)
     except Exception as _e:                                                         # 요약 예외가 전체 수집을 죽이지 않게 — 직전 요약 유지 + 오류 표기
         print("[summary] 예외 → 직전 요약 유지:",type(_e).__name__,_e)
@@ -1641,7 +1903,7 @@ def main():
     data={"updated":datetime.now(timezone.utc).isoformat(timespec="seconds"),"version":VERSION,
           "prices":prices,"news":news,"edgar":fetch_edgar(prev),"notify_log":dict(NOTIFY_LOG),
           "fred":fred,"charts":charts,"summary":summary,
-          "early":ew,"history":history,"events":merge_events(upcoming_events(), fetch_earnings_events()),"gpu":gpu,"visitors":visitors,"visit_hours":visit_hours,"feed":feed,"breadth":dict(zip(("pct50","n"),_breadth(prices))),"ipo_watch":ipo,"fragility":fragility,"ebp":ebp,"klr":klr,"obs":obs}
+          "early":ew,"history":history,"events":merge_events(upcoming_events(), fetch_earnings_events()),"gpu":gpu,"visitors":visitors,"visit_hours":visit_hours,"feed":feed,"breadth":dict(zip(("pct50","n"),_breadth(prices))),"ipo_watch":ipo,"fragility":fragility,"ebp":ebp,"klr":klr,"obs":obs,"comp":comp,"ai3":ai3}
     _gate=schema_gate(prev_exists,prev,ew,history,klr,ipo)   # R3 현관 검문
     if _gate:
         print("⛔ 스키마 게이트 차단:",_gate)

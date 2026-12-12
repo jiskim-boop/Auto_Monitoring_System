@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:12:23+00:00",
+ "updated": "2026-12-12T16:22:18+00:00",
  "version": "2.26.3",
  "prices": {
   "NVDA": {
@@ -1101,20 +1101,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48170.9,
-   "chg": 2.64,
+   "price": 48173.62,
+   "chg": 2.65,
    "chg5": 1.62,
    "chg20": -21.24,
-   "sma20": 53682.48,
-   "sma50": 65005.52,
-   "sma200": 70100.83,
+   "sma20": 53682.62,
+   "sma50": 65005.58,
+   "sma200": 70100.84,
    "high3m": 84011.97,
-   "reg": 48170.9,
+   "reg": 48173.62,
    "pre": null,
    "post": null,
-   "regClose": 48170.9,
+   "regClose": 48173.62,
    "sess": "reg",
-   "mt": 1797091906,
+   "mt": 1797092500,
    "ok": true
   },
   "USO": {
@@ -1408,14 +1408,6 @@
     "geo": false
    },
    {
-    "title": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT29DNnh6R1hNQnZ2QXN2RzR4ZS1aaEMtN213anc3eGMzdzhWMFZNSWxMc2kwYlgxSXZweU1xQjExVFVxYTM2dWptVDZMNWwwNzV3RkI1SUQ3Qy1BX2VWbWc4b1RZZmhuQzdZQkRvVnB4cEsxSzFBZ0VXYWZlX0ZiVGppSllVMHhMZWM3bE5XUDhlQXJvX0FqNTBFZVM?oc=5",
-    "pub": "Sat, 12 Dec 2026 14:50:02 GMT",
-    "src": "Yahoo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk1zQk90VHhfbXRxbVlORnRMMUJvZzBnYmZJQVpwck9DU2tWb1dNUVRPOWYxZFBuOWduX05DdVA1eElvRFNaNEVzMlRHTUQzVUIzcXZfS1FqMTZicHd0emF5Ylg4VHY5WGVCUHJQXzRhbHMtZndhWlhjdzRHNHJSSWhyWjVWdlpzeGZj?oc=5",
     "pub": "Sat, 12 Dec 2026 14:50:00 GMT",
@@ -1436,6 +1428,14 @@
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS2ZmdVpJd0JUdS14RHMwa0hiU3dWRWMtUWg4VS0zcWRUWElQWmhuV09OWGVvcy1WUWVYQmt1U1JpenVzd2VCRWpEeXZCV3YyWGVnUlhBbFJJWU14LWRNMWhjRHZwLWljRU1ka2VuTXQzNVgyMFJ4UDBtVFJUZHRWMg?oc=5",
     "pub": "Sat, 12 Dec 2026 14:12:00 GMT",
     "src": "IndraStra Global",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "SpaceX to launch Falcon 9 on secret Space Force mission at Vandenberg - Ventura County Star",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2V2aTBWZHVQRzdTSnNuV3kzTGlaNDBCcnNpQ1ExOWFpWW1GR3o2X00wOFA4TVAweU1tbEhyMUxGSlNpa20xUmtvbmlEZGRWWVNQSFU5b0FRc3d6YmVaZS01eU9VTm1KRnNONkZCQWlRUHpBZVp2RURmUVd1bWhiRmRUS1MwZ3hyNEhtZF9UTUxyaFFsSzVYQU5UbWZrTGJnRldBcHN5TGRiZ0hxWmUwdVdn?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:00:00 GMT",
+    "src": "Ventura County Star",
     "trig": false,
     "geo": false
    }
@@ -1837,7 +1837,7 @@
    64128.05,
    60094.09,
    59321.42,
-   48168.84
+   48191.62
   ],
   "vixts": [
    0.822,
@@ -3053,7 +3053,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T16:12:08+00:00",
+  "checked": "2026-12-12T16:22:02+00:00",
   "openai": {
    "found": false
   },
@@ -3084,7 +3084,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

@@ -1,298 +1,1247 @@
 {
- "updated": "2026-12-12T00:52:31+00:00",
- "version": "2.25.1",
+ "updated": "2026-12-12T01:03:18+00:00",
+ "version": "2.26.0",
  "prices": {
   "NVDA": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 127.53,
+   "chg": -3.98,
+   "chg5": -15.3,
+   "chg20": -26.59,
+   "sma20": 147.64,
+   "sma50": 186.9,
+   "sma200": 202.36,
+   "high3m": 239.24,
+   "reg": 127.53,
+   "pre": null,
+   "post": null,
+   "regClose": 125.57,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "AVGO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 350.8,
+   "chg": 10.88,
+   "chg5": 1.95,
+   "chg20": 1.62,
+   "sma20": 327.42,
+   "sma50": 334.46,
+   "sma200": 360.49,
+   "high3m": 376.51,
+   "reg": 350.8,
+   "pre": null,
+   "post": null,
+   "regClose": 322.66,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "AMD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 420.28,
+   "chg": -4.01,
+   "chg5": -14.3,
+   "chg20": -23.99,
+   "sma20": 462.59,
+   "sma50": 515.6,
+   "sma200": 516.56,
+   "high3m": 649.42,
+   "reg": 420.28,
+   "pre": null,
+   "post": null,
+   "regClose": 407.45,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "TSM": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 330.97,
+   "chg": -3.06,
+   "chg5": -11.99,
+   "chg20": -19.93,
+   "sma20": 358.61,
+   "sma50": 399.66,
+   "sma200": 416.11,
+   "high3m": 485.8,
+   "reg": 330.97,
+   "pre": null,
+   "post": null,
+   "regClose": 324.26,
+   "sess": "reg",
+   "mt": 1797022802,
+   "ok": true
   },
   "ASML": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 1313.11,
+   "chg": 0.3,
+   "chg5": -4.03,
+   "chg20": -14.42,
+   "sma20": 1350.98,
+   "sma50": 1525.82,
+   "sma200": 1663.33,
+   "high3m": 1867.31,
+   "reg": 1313.11,
+   "pre": null,
+   "post": null,
+   "regClose": 1247.01,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "MRVL": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 148.86,
+   "chg": -3.26,
+   "chg5": -7.8,
+   "chg20": -11.81,
+   "sma20": 146.39,
+   "sma50": 193.67,
+   "sma200": 218.17,
+   "high3m": 287.01,
+   "reg": 148.86,
+   "pre": null,
+   "post": null,
+   "regClose": 145.17,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "MU": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 756.75,
+   "chg": 2.39,
+   "chg5": -0.57,
+   "chg20": -6.72,
+   "sma20": 700.3,
+   "sma50": 825.81,
+   "sma200": 915.14,
+   "high3m": 1097.39,
+   "reg": 756.75,
+   "pre": null,
+   "post": null,
+   "regClose": 709.77,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "SNDK": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 85.59,
+   "chg": -8.38,
+   "chg5": -15.36,
+   "chg20": -29.97,
+   "sma20": 93.03,
+   "sma50": 135.93,
+   "sma200": 178.19,
+   "high3m": 235.88,
+   "reg": 85.59,
+   "pre": null,
+   "post": null,
+   "regClose": 85.43,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "STX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 509.54,
+   "chg": -5.28,
+   "chg5": -12.4,
+   "chg20": -7.65,
+   "sma20": 524.05,
+   "sma50": 615.65,
+   "sma200": 774.08,
+   "high3m": 945.57,
+   "reg": 509.54,
+   "pre": null,
+   "post": null,
+   "regClose": 504.57,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "WDC": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 303.89,
+   "chg": -3.56,
+   "chg5": -7.85,
+   "chg20": -3.01,
+   "sma20": 299.48,
+   "sma50": 337.15,
+   "sma200": 443.88,
+   "high3m": 473.69,
+   "reg": 303.89,
+   "pre": null,
+   "post": null,
+   "regClose": 296.74,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "005930.KS": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 175900.0,
+   "chg": -5.89,
+   "chg5": -6.83,
+   "chg20": -14.61,
+   "sma20": 186885.0,
+   "sma50": 210294.0,
+   "sma200": 249501.59,
+   "high3m": 285500.0,
+   "reg": 175900.0,
+   "pre": null,
+   "post": null,
+   "regClose": 175900.0,
+   "sess": "reg",
+   "mt": 1796970612,
+   "ok": true
   },
   "000660.KS": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 1165000.0,
+   "chg": -8.12,
+   "chg5": -7.02,
+   "chg20": -4.19,
+   "sma20": 1181900.0,
+   "sma50": 1311760.0,
+   "sma200": 1678277.78,
+   "high3m": 1868000.0,
+   "reg": 1165000.0,
+   "pre": null,
+   "post": null,
+   "regClose": 1165000.0,
+   "sess": "reg",
+   "mt": 1796970623,
+   "ok": true
   },
   "ANET": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 189.56,
+   "chg": -2.79,
+   "chg5": -5.76,
+   "chg20": -3.62,
+   "sma20": 187.8,
+   "sma50": 188.26,
+   "sma200": 186.11,
+   "high3m": 216.74,
+   "reg": 189.56,
+   "pre": null,
+   "post": null,
+   "regClose": 188.07,
+   "sess": "reg",
+   "mt": 1797022803,
+   "ok": true
   },
   "ALAB": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 187.07,
+   "chg": -2.66,
+   "chg5": -13.99,
+   "chg20": -18.99,
+   "sma20": 204.72,
+   "sma50": 253.04,
+   "sma200": 302.5,
+   "high3m": 389.8,
+   "reg": 187.07,
+   "pre": null,
+   "post": null,
+   "regClose": 179.5,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "CRDO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 88.39,
+   "chg": -6.21,
+   "chg5": -22.16,
+   "chg20": -37.49,
+   "sma20": 112.05,
+   "sma50": 147.75,
+   "sma200": 192.9,
+   "high3m": 220.83,
+   "reg": 88.39,
+   "pre": null,
+   "post": null,
+   "regClose": 86.78,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "VRT": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 172.29,
+   "chg": -6.89,
+   "chg5": -16.18,
+   "chg20": -16.57,
+   "sma20": 187.41,
+   "sma50": 207.5,
+   "sma200": 251.11,
+   "high3m": 253.62,
+   "reg": 172.29,
+   "pre": null,
+   "post": null,
+   "regClose": 170.46,
+   "sess": "reg",
+   "mt": 1797022803,
+   "ok": true
   },
   "CIEN": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 243.01,
+   "chg": -8.04,
+   "chg5": -17.17,
+   "chg20": -17.91,
+   "sma20": 266.55,
+   "sma50": 313.81,
+   "sma200": 364.35,
+   "high3m": 449.77,
+   "reg": 243.01,
+   "pre": null,
+   "post": null,
+   "regClose": 233.57,
+   "sess": "reg",
+   "mt": 1797022802,
+   "ok": true
   },
   "COHR": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 255.83,
+   "chg": 6.26,
+   "chg5": -5.26,
+   "chg20": 9.09,
+   "sma20": 227.22,
+   "sma50": 240.99,
+   "sma200": 285.62,
+   "high3m": 338.36,
+   "reg": 255.83,
+   "pre": null,
+   "post": null,
+   "regClose": 239.19,
+   "sess": "reg",
+   "mt": 1797022803,
+   "ok": true
   },
   "VST": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 125.45,
+   "chg": -8.46,
+   "chg5": -6.18,
+   "chg20": -5.99,
+   "sma20": 128.1,
+   "sma50": 137.77,
+   "sma200": 144.69,
+   "high3m": 166.72,
+   "reg": 125.45,
+   "pre": null,
+   "post": null,
+   "regClose": 131.62,
+   "sess": "reg",
+   "mt": 1797022803,
+   "ok": true
   },
   "CEG": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 225.93,
+   "chg": -6.76,
+   "chg5": -14.26,
+   "chg20": -17.76,
+   "sma20": 252.76,
+   "sma50": 262.21,
+   "sma200": 265.06,
+   "high3m": 300.4,
+   "reg": 225.93,
+   "pre": null,
+   "post": null,
+   "regClose": 233.16,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "NRG": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 96.77,
+   "chg": -4.61,
+   "chg5": -5.96,
+   "chg20": -0.75,
+   "sma20": 96.39,
+   "sma50": 97.25,
+   "sma200": 113.05,
+   "high3m": 108.61,
+   "reg": 96.77,
+   "pre": null,
+   "post": null,
+   "regClose": 98.23,
+   "sess": "reg",
+   "mt": 1797022802,
+   "ok": true
   },
   "TLN": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 360.81,
+   "chg": -4.69,
+   "chg5": -9.41,
+   "chg20": -4.73,
+   "sma20": 366.97,
+   "sma50": 357.01,
+   "sma200": 349.55,
+   "high3m": 398.27,
+   "reg": 360.81,
+   "pre": null,
+   "post": null,
+   "regClose": 357.98,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "GEV": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 684.93,
+   "chg": -7.63,
+   "chg5": -18.6,
+   "chg20": -15.26,
+   "sma20": 762.48,
+   "sma50": 847.4,
+   "sma200": 940.33,
+   "high3m": 1029.21,
+   "reg": 684.93,
+   "pre": null,
+   "post": null,
+   "regClose": 691.76,
+   "sess": "reg",
+   "mt": 1797022802,
+   "ok": true
   },
   "PWR": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 596.07,
+   "chg": -6.91,
+   "chg5": -12.38,
+   "chg20": -1.95,
+   "sma20": 611.63,
+   "sma50": 619.93,
+   "sma200": 641.52,
+   "high3m": 719.56,
+   "reg": 596.07,
+   "pre": null,
+   "post": null,
+   "regClose": 598.57,
+   "sess": "reg",
+   "mt": 1797022802,
+   "ok": true
   },
   "FCX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 51.04,
+   "chg": -5.29,
+   "chg5": -5.17,
+   "chg20": -17.84,
+   "sma20": 52.41,
+   "sma50": 61.19,
+   "sma200": 65.14,
+   "high3m": 74.35,
+   "reg": 51.04,
+   "pre": null,
+   "post": null,
+   "regClose": 51.36,
+   "sess": "reg",
+   "mt": 1797023008,
+   "ok": true
   },
   "SCCO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 143.75,
+   "chg": -5.4,
+   "chg5": -5.63,
+   "chg20": -16.72,
+   "sma20": 148.75,
+   "sma50": 173.35,
+   "sma200": 182.0,
+   "high3m": 207.14,
+   "reg": 143.75,
+   "pre": null,
+   "post": null,
+   "regClose": 144.25,
+   "sess": "reg",
+   "mt": 1797022802,
+   "ok": true
   },
   "CPER": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 32.49,
+   "chg": -3.79,
+   "chg5": -3.76,
+   "chg20": -13.89,
+   "sma20": 33.92,
+   "sma50": 37.14,
+   "sma200": 38.36,
+   "high3m": 41.43,
+   "reg": 32.49,
+   "pre": null,
+   "post": null,
+   "regClose": 32.74,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "CCJ": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 63.53,
+   "chg": -3.61,
+   "chg5": -6.67,
+   "chg20": -14.52,
+   "sma20": 64.71,
+   "sma50": 74.29,
+   "sma200": 87.38,
+   "high3m": 94.59,
+   "reg": 63.53,
+   "pre": null,
+   "post": null,
+   "regClose": 62.6,
+   "sess": "reg",
+   "mt": 1797022802,
+   "ok": true
   },
   "URA": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 28.67,
+   "chg": -4.66,
+   "chg5": -8.37,
+   "chg20": -14.77,
+   "sma20": 29.63,
+   "sma50": 33.34,
+   "sma200": 39.36,
+   "high3m": 43.74,
+   "reg": 28.67,
+   "pre": null,
+   "post": null,
+   "regClose": 28.47,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "UEC": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 5.16,
+   "chg": -14.0,
+   "chg5": -19.88,
+   "chg20": -28.63,
+   "sma20": 6.01,
+   "sma50": 7.26,
+   "sma200": 9.35,
+   "high3m": 10.33,
+   "reg": 5.16,
+   "pre": null,
+   "post": null,
+   "regClose": 5.05,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "MSFT": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 439.91,
+   "chg": -3.93,
+   "chg5": -5.82,
+   "chg20": -15.59,
+   "sma20": 486.24,
+   "sma50": 512.5,
+   "sma200": 474.12,
+   "high3m": 555.8,
+   "reg": 439.91,
+   "pre": null,
+   "post": null,
+   "regClose": 441.6,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "GOOGL": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 268.85,
+   "chg": -4.85,
+   "chg5": -7.84,
+   "chg20": -8.38,
+   "sma20": 283.93,
+   "sma50": 306.46,
+   "sma200": 331.77,
+   "high3m": 354.97,
+   "reg": 268.85,
+   "pre": null,
+   "post": null,
+   "regClose": 271.98,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "AMZN": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 252.39,
+   "chg": -2.0,
+   "chg5": -2.47,
+   "chg20": -5.18,
+   "sma20": 257.35,
+   "sma50": 256.41,
+   "sma200": 253.44,
+   "high3m": 270.87,
+   "reg": 252.39,
+   "pre": null,
+   "post": null,
+   "regClose": 249.89,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "META": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 687.34,
+   "chg": 5.55,
+   "chg5": 9.53,
+   "chg20": 9.32,
+   "sma20": 625.15,
+   "sma50": 655.27,
+   "sma200": 631.09,
+   "high3m": 777.59,
+   "reg": 687.34,
+   "pre": null,
+   "post": null,
+   "regClose": 649.34,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "ORCL": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 97.18,
+   "chg": -2.18,
+   "chg5": -9.76,
+   "chg20": -24.3,
+   "sma20": 108.33,
+   "sma50": 122.16,
+   "sma200": 136.22,
+   "high3m": 150.59,
+   "reg": 97.18,
+   "pre": null,
+   "post": null,
+   "regClose": 96.76,
+   "sess": "reg",
+   "mt": 1797023014,
+   "ok": true
   },
   "CRWV": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 40.75,
+   "chg": -13.19,
+   "chg5": -25.39,
+   "chg20": -32.94,
+   "sma20": 47.7,
+   "sma50": 58.17,
+   "sma200": 76.51,
+   "high3m": 91.72,
+   "reg": 40.75,
+   "pre": null,
+   "post": null,
+   "regClose": 43.93,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "NBIS": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 84.29,
+   "chg": -15.8,
+   "chg5": -26.61,
+   "chg20": -45.51,
+   "sma20": 99.84,
+   "sma50": 147.34,
+   "sma200": 192.94,
+   "high3m": 249.87,
+   "reg": 84.29,
+   "pre": null,
+   "post": null,
+   "regClose": 90.23,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "SPCX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 144.76,
+   "chg": 4.91,
+   "chg5": 4.34,
+   "chg20": 3.58,
+   "sma20": 135.73,
+   "sma50": 143.7,
+   "sma200": 143.59,
+   "high3m": 171.92,
+   "reg": 144.76,
+   "pre": null,
+   "post": null,
+   "regClose": 139.22,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "BIZD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 11.81,
+   "chg": -0.59,
+   "chg5": -4.14,
+   "chg20": -6.71,
+   "sma20": 12.2,
+   "sma50": 12.22,
+   "sma200": 12.61,
+   "high3m": 13.31,
+   "reg": 11.81,
+   "pre": null,
+   "post": null,
+   "regClose": 11.74,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "ARCC": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 18.45,
+   "chg": -0.65,
+   "chg5": -3.55,
+   "chg20": -5.19,
+   "sma20": 18.85,
+   "sma50": 18.86,
+   "sma200": 19.06,
+   "high3m": 19.8,
+   "reg": 18.45,
+   "pre": null,
+   "post": null,
+   "regClose": 18.29,
+   "sess": "reg",
+   "mt": 1797022801,
+   "ok": true
   },
   "OBDC": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 10.2,
+   "chg": -2.02,
+   "chg5": -6.51,
+   "chg20": -8.6,
+   "sma20": 10.76,
+   "sma50": 10.51,
+   "sma200": 10.86,
+   "high3m": 11.35,
+   "reg": 10.2,
+   "pre": null,
+   "post": null,
+   "regClose": 10.22,
+   "sess": "reg",
+   "mt": 1797022803,
+   "ok": true
   },
   "HYG": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 76.12,
+   "chg": -0.29,
+   "chg5": -0.28,
+   "chg20": -1.59,
+   "sma20": 76.47,
+   "sma50": 76.89,
+   "sma200": 78.37,
+   "high3m": 78.72,
+   "reg": 76.12,
+   "pre": null,
+   "post": null,
+   "regClose": 75.95,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "BKLN": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 20.49,
+   "chg": -0.1,
+   "chg5": -0.1,
+   "chg20": -0.29,
+   "sma20": 20.48,
+   "sma50": 20.45,
+   "sma200": 20.47,
+   "high3m": 20.68,
+   "reg": 20.49,
+   "pre": null,
+   "post": null,
+   "regClose": 20.45,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "SRLN": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 39.92,
+   "chg": -0.05,
+   "chg5": -0.08,
+   "chg20": -0.57,
+   "sma20": 40.04,
+   "sma50": 40.05,
+   "sma200": 40.28,
+   "high3m": 40.71,
+   "reg": 39.92,
+   "pre": null,
+   "post": null,
+   "regClose": 39.86,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "JBBB": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 46.7,
+   "chg": -0.04,
+   "chg5": 0.11,
+   "chg20": -0.15,
+   "sma20": 46.79,
+   "sma50": 46.94,
+   "sma200": 47.25,
+   "high3m": 47.73,
+   "reg": 46.7,
+   "pre": null,
+   "post": null,
+   "regClose": 46.64,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "^VIX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 23.25,
+   "chg": -11.36,
+   "chg5": 7.29,
+   "chg20": 20.47,
+   "sma20": 24.21,
+   "sma50": 20.63,
+   "sma200": 17.99,
+   "high3m": 35.89,
+   "reg": 23.25,
+   "pre": null,
+   "post": null,
+   "regClose": 23.25,
+   "sess": "reg",
+   "mt": 1797023701,
+   "ok": true
   },
   "^VIX3M": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 24.22,
+   "chg": -6.23,
+   "chg5": 7.45,
+   "chg20": 20.74,
+   "sma20": 23.86,
+   "sma50": 21.35,
+   "sma200": 19.95,
+   "high3m": 30.94,
+   "reg": 24.22,
+   "pre": null,
+   "post": null,
+   "regClose": 24.22,
+   "sess": "reg",
+   "mt": 1797023701,
+   "ok": true
   },
   "^VVIX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 106.25,
+   "chg": -8.02,
+   "chg5": 4.74,
+   "chg20": 9.86,
+   "sma20": 108.5,
+   "sma50": 102.29,
+   "sma200": 95.69,
+   "high3m": 138.03,
+   "reg": 106.25,
+   "pre": null,
+   "post": null,
+   "regClose": 106.25,
+   "sess": "reg",
+   "mt": 1797023701,
+   "ok": true
   },
   "^SKEW": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 140.92,
+   "chg": 0.58,
+   "chg5": -7.43,
+   "chg20": -6.15,
+   "sma20": 145.0,
+   "sma50": 149.09,
+   "sma200": 146.21,
+   "high3m": 168.59,
+   "reg": 140.92,
+   "pre": null,
+   "post": null,
+   "regClose": 140.92,
+   "sess": "reg",
+   "mt": 1797026446,
+   "ok": true
   },
   "^MOVE": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 87.59,
+   "chg": 1.75,
+   "chg5": -3.14,
+   "chg20": -11.01,
+   "sma20": 95.14,
+   "sma50": 98.24,
+   "sma200": 84.65,
+   "high3m": 113.6,
+   "reg": 87.59,
+   "pre": null,
+   "post": null,
+   "regClose": 87.59,
+   "sess": "reg",
+   "mt": 1797023850,
+   "ok": true
   },
   "DX-Y.NYB": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 105.49,
+   "chg": -0.17,
+   "chg5": 0.57,
+   "chg20": 2.25,
+   "sma20": 104.35,
+   "sma50": 102.98,
+   "sma200": 101.34,
+   "high3m": 105.67,
+   "reg": 105.49,
+   "pre": null,
+   "post": null,
+   "regClose": 105.49,
+   "sess": "reg",
+   "mt": 1797026399,
+   "ok": true
   },
   "^IRX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 4.25,
+   "chg": 0.12,
+   "chg5": 0.64,
+   "chg20": 2.83,
+   "sma20": 4.18,
+   "sma50": 4.1,
+   "sma200": 3.9,
+   "high3m": 4.25,
+   "reg": 4.25,
+   "pre": null,
+   "post": null,
+   "regClose": 4.24,
+   "sess": "reg",
+   "mt": 1797019195,
+   "ok": true
   },
   "LQD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 103.79,
+   "chg": 0.13,
+   "chg5": 0.8,
+   "chg20": -0.16,
+   "sma20": 103.36,
+   "sma50": 103.37,
+   "sma200": 105.25,
+   "high3m": 105.16,
+   "reg": 103.79,
+   "pre": null,
+   "post": null,
+   "regClose": 103.75,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "SPY": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 705.29,
+   "chg": -2.69,
+   "chg5": -4.58,
+   "chg20": -7.18,
+   "sma20": 727.88,
+   "sma50": 750.09,
+   "sma200": 754.13,
+   "high3m": 779.09,
+   "reg": 705.29,
+   "pre": null,
+   "post": null,
+   "regClose": 703.5,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "QQQ": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 640.57,
+   "chg": -2.01,
+   "chg5": -4.7,
+   "chg20": -7.21,
+   "sma20": 653.75,
+   "sma50": 690.73,
+   "sma200": 706.13,
+   "high3m": 759.66,
+   "reg": 640.57,
+   "pre": null,
+   "post": null,
+   "regClose": 632.6,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "^TNX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 4.88,
+   "chg": -0.93,
+   "chg5": -2.77,
+   "chg20": -4.31,
+   "sma20": 5.0,
+   "sma50": 5.04,
+   "sma200": 4.84,
+   "high3m": 5.31,
+   "reg": 4.88,
+   "pre": null,
+   "post": null,
+   "regClose": 4.88,
+   "sess": "reg",
+   "mt": 1797019195,
+   "ok": true
   },
   "^KS11": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 5064.32,
+   "chg": -3.74,
+   "chg5": -8.23,
+   "chg20": -5.21,
+   "sma20": 5112.63,
+   "sma50": 5572.56,
+   "sma200": 6524.48,
+   "high3m": 7080.92,
+   "reg": 5064.32,
+   "pre": null,
+   "post": null,
+   "regClose": 5351.09,
+   "sess": "reg",
+   "mt": 1796987140,
+   "ok": true
   },
   "^KQ11": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 707.88,
+   "chg": -2.31,
+   "chg5": -6.38,
+   "chg20": 1.63,
+   "sma20": 694.43,
+   "sma50": 742.25,
+   "sma200": 799.45,
+   "high3m": 919.92,
+   "reg": 707.88,
+   "pre": null,
+   "post": null,
+   "regClose": 733.78,
+   "sess": "reg",
+   "mt": 1796987140,
+   "ok": true
   },
   "GLD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 340.79,
+   "chg": -3.38,
+   "chg5": -0.59,
+   "chg20": -6.68,
+   "sma20": 340.25,
+   "sma50": 360.77,
+   "sma200": 378.02,
+   "high3m": 401.17,
+   "reg": 340.79,
+   "pre": null,
+   "post": null,
+   "regClose": 338.14,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "BTC-USD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 47194.53,
+   "chg": 0.68,
+   "chg5": 1.69,
+   "chg20": -21.47,
+   "sma20": 54345.24,
+   "sma50": 65668.87,
+   "sma200": 70222.11,
+   "high3m": 84011.97,
+   "reg": 47194.53,
+   "pre": null,
+   "post": null,
+   "regClose": 47194.53,
+   "sess": "reg",
+   "mt": 1797037341,
+   "ok": true
   },
   "USO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 128.87,
+   "chg": -6.09,
+   "chg5": -8.07,
+   "chg20": -8.91,
+   "sma20": 139.18,
+   "sma50": 148.32,
+   "sma200": 136.63,
+   "high3m": 169.53,
+   "reg": 128.87,
+   "pre": null,
+   "post": null,
+   "regClose": 136.33,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "JPY=X": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 161.37,
+   "chg": 0.17,
+   "chg5": 0.27,
+   "chg20": 0.94,
+   "sma20": 159.97,
+   "sma50": 158.85,
+   "sma200": 159.3,
+   "high3m": 161.56,
+   "reg": 161.37,
+   "pre": null,
+   "post": null,
+   "regClose": 161.56,
+   "sess": "reg",
+   "mt": 1797026387,
+   "ok": true
   },
   "KRW=X": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 1324.97,
+   "chg": 0.6,
+   "chg5": 0.65,
+   "chg20": -0.66,
+   "sma20": 1329.72,
+   "sma50": 1334.34,
+   "sma200": 1397.18,
+   "high3m": 1384.86,
+   "reg": 1324.97,
+   "pre": null,
+   "post": null,
+   "regClose": 1325.91,
+   "sess": "reg",
+   "mt": 1797027685,
+   "ok": true
   },
   "^OVX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 40.02,
+   "chg": 9.02,
+   "chg5": -3.45,
+   "chg20": -22.62,
+   "sma20": 45.17,
+   "sma50": 50.36,
+   "sma200": 51.78,
+   "high3m": 62.69,
+   "reg": 40.02,
+   "pre": null,
+   "post": null,
+   "regClose": 40.02,
+   "sess": "reg",
+   "mt": 1797022921,
+   "ok": true
   },
   "ES=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 7082.75,
+   "chg": 0.42,
+   "chg5": -3.04,
+   "chg20": -6.99,
+   "sma20": 7281.2,
+   "sma50": 7538.78,
+   "sma200": 7588.38,
+   "high3m": 7874.0,
+   "reg": 7082.75,
+   "pre": null,
+   "post": null,
+   "regClose": 7082.75,
+   "sess": "24h",
+   "mt": 1797026399,
+   "ok": true
   },
   "NQ=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 26348.5,
+   "chg": 1.28,
+   "chg5": -2.19,
+   "chg20": -7.17,
+   "sma20": 26819.08,
+   "sma50": 28433.33,
+   "sma200": 29139.58,
+   "high3m": 31483.25,
+   "reg": 26348.5,
+   "pre": null,
+   "post": null,
+   "regClose": 26348.5,
+   "sess": "24h",
+   "mt": 1797026399,
+   "ok": true
   },
   "YM=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 49102.0,
+   "chg": -0.17,
+   "chg5": -3.36,
+   "chg20": -6.28,
+   "sma20": 50445.35,
+   "sma50": 51503.24,
+   "sma200": 52227.18,
+   "high3m": 53503.0,
+   "reg": 49102.0,
+   "pre": null,
+   "post": null,
+   "regClose": 49102.0,
+   "sess": "24h",
+   "mt": 1797026397,
+   "ok": true
   },
   "GC=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 3753.4,
+   "chg": 0.2,
+   "chg5": -0.79,
+   "chg20": -3.39,
+   "sma20": 3717.25,
+   "sma50": 3940.2,
+   "sma200": 4146.34,
+   "high3m": 4424.9,
+   "reg": 3753.4,
+   "pre": null,
+   "post": null,
+   "regClose": 3753.4,
+   "sess": "24h",
+   "mt": 1797026395,
+   "ok": true
   },
   "CL=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 76.95,
+   "chg": -6.06,
+   "chg5": -7.46,
+   "chg20": -13.29,
+   "sma20": 83.39,
+   "sma50": 90.36,
+   "sma200": 86.54,
+   "high3m": 105.83,
+   "reg": 76.95,
+   "pre": null,
+   "post": null,
+   "regClose": 76.95,
+   "sess": "24h",
+   "mt": 1797026398,
+   "ok": true
   },
   "HG=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 5.49,
+   "chg": 0.26,
+   "chg5": -1.6,
+   "chg20": -11.22,
+   "sma20": 5.6,
+   "sma50": 6.13,
+   "sma200": 6.32,
+   "high3m": 6.76,
+   "reg": 5.49,
+   "pre": null,
+   "post": null,
+   "regClose": 5.49,
+   "sess": "24h",
+   "mt": 1797026398,
+   "ok": true
   },
   "ZN=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 106.66,
+   "chg": 0.07,
+   "chg5": 0.6,
+   "chg20": 1.14,
+   "sma20": 106.2,
+   "sma50": 105.89,
+   "sma200": 107.29,
+   "high3m": 107.33,
+   "reg": 106.66,
+   "pre": null,
+   "post": null,
+   "regClose": 106.66,
+   "sess": "24h",
+   "mt": 1797026398,
+   "ok": true
   },
   "EWY": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 142.39,
+   "chg": -5.61,
+   "chg5": -8.25,
+   "chg20": -3.67,
+   "sma20": 140.8,
+   "sma50": 152.55,
+   "sma200": 169.38,
+   "high3m": 192.62,
+   "reg": 142.39,
+   "pre": null,
+   "post": null,
+   "regClose": 142.93,
+   "sess": "reg",
+   "mt": 1797022800,
+   "ok": true
   },
   "BZ=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 82.74,
+   "chg": -8.25,
+   "chg5": -9.7,
+   "chg20": -13.65,
+   "sma20": 92.12,
+   "sma50": 99.91,
+   "sma200": 93.56,
+   "high3m": 117.64,
+   "reg": 82.74,
+   "pre": null,
+   "post": null,
+   "regClose": 82.74,
+   "sess": "24h",
+   "mt": 1797026373,
+   "ok": true
   }
  },
  "news": {
@@ -348,26 +1297,18 @@
   ],
   "fundamental": [
    {
-    "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says - Bloomberg",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2VBUjFVaV8yWVpsd3hUdm5rOFpCaUxKSUllcFhWRmZaMEgtaGZjREdHdUFfS2g4YmtJNGdPeWQtZ1lLbFhsZnh6ZGxpVGZib2VDVEVCc2hMb3h1cWFHdC1vM2o4ZW10cDBBTjQzX2F2RXRiOG5WUjBCenp5bFJHeFZGOXJwZzNhemxUV203S1EycENWX05femlJM3RjOW1nUXc?oc=5",
-    "pub": "Fri, 11 Dec 2026 23:53:57 GMT",
-    "src": "Bloomberg",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
-    "pub": "Fri, 11 Dec 2026 23:30:00 GMT",
-    "src": "WSJ",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "USSF-321 Mission - SpaceX",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5",
     "pub": "Fri, 11 Dec 2026 23:18:41 GMT",
     "src": "SpaceX",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Texas takes step toward sale of state park land to SpaceX - Texas Public Radio | TPR",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHRfb3NGNmpWTUtxZ0pqRjE2TVEtQkFoYkJwMktYdkQydnlfYldxSzREZ2s1U0xSNE5OdFdlOUVaLVp0aFZRbGhrRXdzVWxZRlY3SFhUZ1VoR3pUXzZDbWxIOGJrQUlEalhQUDR1bTJOdTNBYUdNc05admpFRVVRbjB6NDVpT1BFeWVYczlsT0JiaDZSTEg3WDVmVjZKcGFtTG1vV0QwX3ZQN1p1TnY0?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:07:00 GMT",
+    "src": "Texas Public Radio | TPR",
     "trig": false,
     "geo": false
    },
@@ -380,18 +1321,26 @@
     "geo": false
    },
    {
-    "title": "Even in the Worst Case, OpenAI Is a “$40 Billion Revenue Company” Doubling, per a Top VC. Microsoft Can Breathe - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMW94aGx4dnhjY2EwWldLMi14Uy11eGpWUUg0b2NKdndhTVdVdEowckh0N1ZhNnkwSXRyT1NuU2ZpcFVGREN6c01pNWJlcmxrZkhHYzJYclVtZUdHVl9YMGJEV1B0NVRpR2FHYlJaSWFPbGhRWmZ6MzZpOUhCQ0owdUJ4RUZQa1BTV2xUNmpxZjJQZG5LVjVPQVFQZi1uUS0xUGo4Wm94cGZaalJLa2I0ZGVlVnhuQm51WjNYMkNNdGc5TDdNeGt3aFVnNHotOTl2dVBtdzZmWVhSeHBJ?oc=5",
-    "pub": "Fri, 11 Dec 2026 21:33:45 GMT",
-    "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "GPT-6.3 Astra vs Grok 4.8: Only One Is Shipping Today - OrcaRouter",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WMDN2Qk1YZ050THJGNGpKMGlybVBXM2ZQTmlmaFMxcWgzUzEwZFQxTmxHcU40c0NIc1hZc2FBMWZrQmFSZmhWWVlnSGRyYjkwV29qdWNNcmwwRVVRWGVF?oc=5",
     "pub": "Fri, 11 Dec 2026 20:56:58 GMT",
     "src": "OrcaRouter",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Texas’ potential Boca Chica park sale to SpaceX advances despite Gina Hinojosa’s request for pause - The Texas Tribune",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSHRST2JXQXNkQjA3dlVvdGdVdEdGSkVOb0xpb1BncmdvTXpUVlRWdFdMRThIYTNCaHowZ045Nm1wM2xSTHlldkFhRkpNdnE0dkFxOXZ3SVBEYWFEXzlHOWhxbjFJX0JMaUdZOGp4UkkyRGxWTVVqOEtFcUZ2OS1ZbVdVWGltaGlQNGV6dE9YZUp4Zw?oc=5",
+    "pub": "Fri, 11 Dec 2026 20:25:45 GMT",
+    "src": "The Texas Tribune",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Where Will Micron Stock Be in 3 Years? - AOL.co.uk",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12LUFPX082Z3BIejhwcmNqMnBQLXBzd1dCMXQ2X3ZiNlRMQm5GMGIxaTBPWEJpcEsyRW1faWV4Q29OR2pkeS05RktvR2xsMUdnajlRVXhiMDlhUUtsbE1yZ2k2MjlIQ2h4V1VFNUstdEMteER4RzJFYkU5QUE?oc=5",
+    "pub": "Fri, 11 Dec 2026 20:02:01 GMT",
+    "src": "AOL.co.uk",
     "trig": false,
     "geo": false
    }
@@ -464,6 +1413,14 @@
     "geo": false
    },
    {
+    "title": "Sugar Prices Close Higher Despite the Plunge in Crude Oil Prices - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOG11d2hiM015X1pTV2l2NTk2NkZaNi12NDRHblE1VGZnVG9kdlZsS3owODhXZVB6b29iNEF0WlFRdUw0dHBPQ2tKREE2eGxDeFJvTnF5TGxXVFpZczl5S0U2akh4aFFHN0ZvakROQzFuaWlKTVJBN2stOVExLUF2UWhSN29BS0VadEFGdG5LYlBNWms?oc=5",
+    "pub": "Fri, 11 Dec 2026 22:01:00 GMT",
+    "src": "Nasdaq",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNzNjVmdWUF8wdU85SEhqbTYtMkw3RnAzRnR6cll2MzdvSjgyX25nX3llZ1c5cXNBY1czOFRTai1HZVllOW1sVGVUS0o5MzhUOVJMWDhMMlhfekNUWWFxQk82MVhXRHRqTTNQZDgzMjgxdHpjdjBqVzFxVTBxUzZvN3gxamxZUWtXS2VEbnhyME1WNEx6aFBHVGFqMGw0eVByNTNmTVoxVGNjTVVtU0xhQ24ydXQ1RGdwTkp1dUJKRzZ0aWxWRWxwbg?oc=5",
     "pub": "Fri, 11 Dec 2026 21:59:42 GMT",
@@ -476,14 +1433,6 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEYjdWMmdfSkgzSjFTcVlqbWhjb2tnOHpOeEJmcmk3dklteDZfUnFyUWc3MENBNVN4akhoWG9HLWMzWkVVZ0RyUXZCVDVQS1hlWWZVUjNrS2tmWlpvaFE0TGRwSTFTcHB2X2MxUkJuQQ?oc=5",
     "pub": "Fri, 11 Dec 2026 20:56:28 GMT",
     "src": "Startup Fortune",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "U.S. Oil Drilling Inches Up Just as Prices Crash - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUGVNM0lPeXg3T0RBM2ViX21UMHRtNUNqcHgzQzNnRmtwWXdZYS12YXp2RnY0eGg0amRtZ0VCQVhfSlFsSm1xWG50TE5WbnNncElIc2RmSEFXZy1lTWhFVkNpT2lQNkNUQlY3LTYzeld3YURHOTdTY0ZGU0JPd1A0RGJBeDFVOWNkT0lSVEVqcWxfQkNOWXBjWTlJUE1VWU5faHVjbNIBqgFBVV95cUxQTW5DRGVvNXIwMmw1anh6QWxlVEZfQVNjenFOek5rbDJVSFFnTzh1X2VkNXFMU2FCSVJfX29uYS1sdFJXNEtwdjhTUzJPWXZHYVFuRE1Tb2FOUXNZZ1dmZUFIT29zV1ZYNlRvRFZqZjFfcGpLTU42djVCRTUxelFyX1NKOVBJMW9BR3BrQ0Z0ZFdvRE5fN0NEOXpYZEVOZGhjLWFwdTVjVXRBQQ?oc=5",
-    "pub": "Fri, 11 Dec 2026 19:30:00 GMT",
-    "src": "Crude Oil Prices Today | OilPrice.com",
     "trig": false,
     "geo": false
    },
@@ -604,7 +1553,7 @@
    "chg": -0.01
   },
   "sofr_iorb": 0.0,
-  "cape": 42.7,
+  "cape": 40.5,
   "cape_manual": true,
   "netliq": {
    "value": 5875.3,
@@ -635,20 +1584,177 @@
    "eu_t": 18.53,
    "asof": "2026-11-02",
    "eu_asof": "2026-10-28"
-  }
+  },
+  "cape_raw": 42.7,
+  "cape_adj_pct": -5.1,
+  "ecy": -0.33
  },
  "charts": {
-  "vix": null,
-  "tnx": null,
-  "dxy": null,
-  "bizd": null,
-  "move": null,
-  "jpy": null,
-  "uso": null,
-  "cper": null,
-  "gld": null,
-  "btc": null,
-  "vixts": null,
+  "vix": [
+   15.84,
+   14.81,
+   14.87,
+   15.31,
+   14.84,
+   19.99,
+   19.45,
+   19.42,
+   25.64,
+   19.3,
+   35.89,
+   23.81,
+   23.25
+  ],
+  "tnx": [
+   4.97,
+   5.0,
+   5.18,
+   5.28,
+   5.24,
+   5.1,
+   4.99,
+   4.93,
+   4.86,
+   5.15,
+   4.91,
+   4.92,
+   4.88
+  ],
+  "dxy": [
+   99.12,
+   100.22,
+   100.97,
+   101.93,
+   102.21,
+   101.84,
+   101.81,
+   101.88,
+   102.3,
+   103.41,
+   103.81,
+   104.39,
+   105.49
+  ],
+  "bizd": [
+   13.08,
+   13.08,
+   12.91,
+   12.32,
+   12.08,
+   12.01,
+   11.93,
+   12.48,
+   12.56,
+   12.44,
+   12.06,
+   12.49,
+   11.74
+  ],
+  "move": [
+   83.9,
+   80.64,
+   96.0,
+   107.29,
+   98.47,
+   101.1,
+   103.31,
+   100.2,
+   92.77,
+   98.79,
+   106.31,
+   94.37,
+   87.59
+  ],
+  "jpy": [
+   153.42,
+   157.05,
+   157.46,
+   157.73,
+   158.2,
+   157.81,
+   156.83,
+   157.68,
+   158.29,
+   159.78,
+   158.93,
+   159.56,
+   161.56
+  ],
+  "uso": [
+   156.66,
+   153.82,
+   148.33,
+   147.37,
+   148.2,
+   161.76,
+   169.53,
+   168.19,
+   148.21,
+   146.07,
+   138.09,
+   137.77,
+   136.33
+  ],
+  "cper": [
+   38.26,
+   40.23,
+   40.61,
+   39.52,
+   40.31,
+   39.5,
+   39.06,
+   39.73,
+   37.36,
+   37.24,
+   33.76,
+   33.26,
+   32.74
+  ],
+  "gld": [
+   392.84,
+   401.17,
+   393.41,
+   380.14,
+   384.58,
+   382.01,
+   366.61,
+   368.57,
+   375.49,
+   354.89,
+   335.18,
+   334.4,
+   338.14
+  ],
+  "btc": [
+   77270.47,
+   81233.68,
+   84406.45,
+   84763.58,
+   82912.23,
+   81382.15,
+   80790.84,
+   77434.75,
+   75747.58,
+   64128.05,
+   60094.09,
+   59321.42,
+   47205.07
+  ],
+  "vixts": [
+   0.822,
+   0.812,
+   0.829,
+   0.85,
+   0.835,
+   0.975,
+   0.95,
+   0.935,
+   1.042,
+   0.936,
+   1.16,
+   1.052,
+   0.96
+  ],
   "hyoas": [
    2.83,
    2.7,
@@ -709,27 +1815,55 @@
    11.14,
    11.54
   ],
-  "rsp_spy": null,
-  "xlf_spy": null,
+  "rsp_spy": [
+   0.2826,
+   0.2787,
+   0.2737,
+   0.2725,
+   0.2736,
+   0.2805,
+   0.2849,
+   0.286,
+   0.2959,
+   0.2915,
+   0.2956,
+   0.2998,
+   0.3017
+  ],
+  "xlf_spy": [
+   0.075,
+   0.0733,
+   0.0711,
+   0.0695,
+   0.0703,
+   0.0727,
+   0.0736,
+   0.074,
+   0.0784,
+   0.0769,
+   0.0776,
+   0.0785,
+   0.0777
+  ],
   "cape": [
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7
+   40.5,
+   40.5,
+   40.5,
+   40.5,
+   40.5,
+   40.5,
+   40.5,
+   40.5
   ]
  },
  "summary": {
-  "text": "조기경보가 경계 2.5점에서 주의 1.0점으로 완화되었으나 입력 결측이 16종 발생했습니다.\n금리 위험(real 2.8)이 주도하고 신용 주의(cccbb 11.54, 확대 추세)가 뒤따르나 유동성 정상(netliq 5875.3bn)과 nfci 정상(-0.422)이 완충합니다.\n악화 조건: HY +124bp→5.0 위험선 · KLR 적중까지 SPX -4.26%p·HY +94bp(잔여 41td) / 완화 조건: 실질10Y -0.50→2.3 하회 시 위험 해제 / 원장 n=1 결론 유보\n스탠스 중립 — 신규는 분할, 손절·헤지 점검, 추가 매수 보류 (KLR 추적 중 19/60td) · 금리와 신용 위험 대립 속 데이터 결측 확대로 엔진 신뢰성이 저하되고 있습니다.",
-  "change": "조기경보가 경계 2.5점에서 주의 1.0점으로 완화되었으나 입력 결측이 16종 발생했습니다.",
-  "regime": "금리 위험(real 2.8)이 주도하고 신용 주의(cccbb 11.54, 확대 추세)가 뒤따르나 유동성 정상(netliq 5875.3bn)과 nfci 정상(-0.422)이 완충합니다.",
-  "outlook": "악화 조건: HY +124bp→5.0 위험선 · KLR 적중까지 SPX -4.26%p·HY +94bp(잔여 41td) / 완화 조건: 실질10Y -0.50→2.3 하회 시 위험 해제 / 원장 n=1 결론 유보",
-  "stance": "스탠스 중립 — 신규는 분할, 손절·헤지 점검, 추가 매수 보류 (KLR 추적 중 19/60td) · 금리와 신용 위험 대립 속 데이터 결측 확대로 엔진 신뢰성이 저하되고 있습니다.",
-  "stance_lv": 2,
-  "stance_lab": "중립",
+  "text": "조기경보 경계 2.5점에서 3.0점으로 상향, VIX 25.32에서 23.25로 하락, SPY 당일 -2.69% 급락.\n금리와 추세가 주도하는 위험 국면으로, 실질금리 2.8(위험), 고점 대비 -15.7% 조정이 진행 중. 신용(CCC-BB 11.54, 주의)과 변동성(VIX 주의)은 아직 통제 범위이며 신용 전이 미발생.\n악화 조건: SPX -4.02% 추가 낙(KLR), HY 94bp 도달 시 격상 필요 / 완화 조건: SPX -6.0% 반등, VIX 현 수준 유지 시 주의 완화 가능. 원장 n=1 결론 유보.\n스탠스 방어 — 비중 축소·레버리지 해제·분할 매도 검토, 반등은 비중 조절 기회 (신용 전이 미발생 · KLR 추적 중 19/60td)",
+  "change": "조기경보 경계 2.5점에서 3.0점으로 상향, VIX 25.32에서 23.25로 하락, SPY 당일 -2.69% 급락.",
+  "regime": "금리와 추세가 주도하는 위험 국면으로, 실질금리 2.8(위험), 고점 대비 -15.7% 조정이 진행 중. 신용(CCC-BB 11.54, 주의)과 변동성(VIX 주의)은 아직 통제 범위이며 신용 전이 미발생.",
+  "outlook": "악화 조건: SPX -4.02% 추가 낙(KLR), HY 94bp 도달 시 격상 필요 / 완화 조건: SPX -6.0% 반등, VIX 현 수준 유지 시 주의 완화 가능. 원장 n=1 결론 유보.",
+  "stance": "스탠스 방어 — 비중 축소·레버리지 해제·분할 매도 검토, 반등은 비중 조절 기회 (신용 전이 미발생 · KLR 추적 중 19/60td)",
+  "stance_lv": 3,
+  "stance_lab": "방어",
   "by": "claude",
   "base_d": "2026-12-11",
   "_base": {
@@ -800,33 +1934,20 @@
   "_today": {
    "d": "2026-12-12",
    "f": {
-    "ew_st": "주의",
-    "ew_score": 1.0,
-    "ew_axis": 0,
-    "ew_strong": 0,
+    "ew_st": "경계",
+    "ew_score": 3.0,
+    "ew_axis": 2,
+    "ew_strong": 2,
     "ew_hits": [
+     "사모대출 주가 급약세",
+     "시장 급락",
+     "AI 밸류체인 약세",
      "CCC-BB 확대(품질분산)",
      "HY 저점이탈(+30%)",
-     "CCC-BB 저점이탈(+30%)"
+     "CCC-BB 저점이탈(+30%)",
+     "조정 지속(고점 -15.7%)"
     ],
-    "ew_missing": [
-     "DX-Y.NYB",
-     "ES=F",
-     "GLD",
-     "HYG",
-     "NQ=F",
-     "QQQ",
-     "SPY",
-     "MOVE",
-     "SKEW",
-     "VIX",
-     "VIX3M",
-     "VVIX",
-     "차트:bizd",
-     "차트:rsp_spy",
-     "차트:vix",
-     "차트:xlf_spy"
-    ],
+    "ew_missing": [],
     "hy": 3.76,
     "hy_chg1": 0.11,
     "hy_chg20": 0.49,
@@ -838,30 +1959,30 @@
     "real": 2.8,
     "real_chg1": -0.01,
     "real_band": "위험",
-    "vix": null,
-    "vix_chg1": null,
-    "vix_band": null,
-    "vixts": null,
-    "move": null,
-    "move_chg1": null,
-    "move_band": null,
-    "tnx": null,
-    "curve": null,
-    "curve_band": null,
+    "vix": 23.25,
+    "vix_chg1": -11.36,
+    "vix_band": "주의",
+    "vixts": 0.96,
+    "move": 87.59,
+    "move_chg1": 1.75,
+    "move_band": "정상",
+    "tnx": 4.88,
+    "curve": 0.63,
+    "curve_band": "정상",
     "netliq_bn": 5875.3,
     "netliq_chg4w_bn": 31.0,
-    "spy": null,
-    "spy_chg1": null,
-    "spy_chg5": null,
-    "spy_chg20": null,
-    "spy_vs50": null,
-    "qqq_chg1": null,
+    "spy": 705.29,
+    "spy_chg1": -2.69,
+    "spy_chg5": -4.58,
+    "spy_chg20": -7.18,
+    "spy_vs50": -6.0,
+    "qqq_chg1": -2.01,
     "gpu_excluded": true,
     "gpu_median": 2.73,
     "obs_hits": [],
     "netliq_chg4w_pct": 0.53,
     "netliq_band": "정상",
-    "broad_band": null,
+    "broad_band": "위험",
     "cccbb_trend": "확대",
     "_fv": 2,
     "klr": {
@@ -871,98 +1992,91 @@
      "max_hy_bp": 57.0,
      "left": 41,
      "status": "추적중",
-     "spx_now": -5.74,
+     "spx_now": -5.98,
      "hy_now_bp": 56.0,
-     "spx_to_hit": -4.26,
+     "spx_to_hit": -4.02,
      "hy_to_hit_bp": 94
     },
     "grp": {
      "신용": "주의",
      "금리": "위험",
-     "변동성": null,
-     "추세": null,
+     "변동성": "주의",
+     "추세": "위험",
      "유동성": "정상"
     },
     "drivers": [
-     "금리"
+     "금리",
+     "추세"
     ],
     "watch": [
-     "신용"
+     "신용",
+     "변동성"
     ],
     "calm": [
      "유동성"
     ],
-    "vix_to_warn": null,
-    "vix_to_danger": null,
+    "vix_to_warn": -3.25,
+    "vix_to_danger": 2.75,
     "hy_to_warn_bp": 74,
     "hy_to_danger_bp": 124,
     "real_to_warn": -1.0,
     "real_to_danger": -0.5,
-    "move_to_warn": null,
-    "spy_to_sma50_pct": null,
-    "ew_strong_need": 3,
-    "ew_axis_need": 3,
+    "move_to_warn": 12.41,
+    "spy_to_sma50_pct": 6.0,
+    "ew_strong_need": 1,
+    "ew_axis_need": 1,
     "klr_n": 1,
     "klr_hit60": 0,
-    "stance_lv": 2,
-    "stance_lab": "중립",
+    "stance_lv": 3,
+    "stance_lab": "방어",
     "stance_mods": [
+     "신용 전이 미발생",
      "KLR 추적 중 19/60td"
     ]
    }
   },
-  "_delta_key": "910e9f2a91",
-  "_regime_key": "7409cd1add",
+  "_delta_key": "c8203054bd",
+  "_regime_key": "c8be0155f6",
   "_deltas": [
-   "조기경보 경계 2.5점→주의 1.0점",
-   "입력 결측 0→16종"
+   "조기경보 경계 2.5점→경계 3.0점",
+   "VIX 25.32→23.25(-2.07)",
+   "SPY 당일 -2.69%"
   ],
   "_src": {
    "change": "claude",
    "regime": "claude",
-   "stance": "claude",
-   "outlook": "engine"
+   "stance": "engine",
+   "outlook": "claude"
   },
   "_val": {
    "change": null,
    "regime": null,
-   "outlook": "실측 외 숫자 68,29",
-   "stance": null
+   "outlook": null,
+   "stance": "실측 외 숫자 500"
   }
  },
  "early": {
-  "score": 1.0,
-  "axisCount": 0,
-  "st": "a",
+  "score": 3.0,
+  "axisCount": 2,
+  "st": "r",
   "hits": [
+   "사모대출 주가 급약세",
+   "시장 급락",
+   "AI 밸류체인 약세",
    "CCC-BB 확대(품질분산)",
    "HY 저점이탈(+30%)",
-   "CCC-BB 저점이탈(+30%)"
+   "CCC-BB 저점이탈(+30%)",
+   "조정 지속(고점 -15.7%)"
   ],
-  "early": [],
-  "strong": 0,
+  "early": [
+   "기간구조 임박"
+  ],
+  "strong": 2,
   "risk": false,
   "inputs": {
    "total": 20,
-   "ok": 4,
-   "missing": [
-    "DX-Y.NYB",
-    "ES=F",
-    "GLD",
-    "HYG",
-    "NQ=F",
-    "QQQ",
-    "SPY",
-    "MOVE",
-    "SKEW",
-    "VIX",
-    "VIX3M",
-    "VVIX",
-    "차트:bizd",
-    "차트:rsp_spy",
-    "차트:vix",
-    "차트:xlf_spy"
-   ]
+   "ok": 20,
+   "missing": []
   }
  },
  "history": [
@@ -1445,23 +2559,55 @@
   },
   {
    "d": "2026-12-12",
-   "score": 1.0,
-   "st": "a",
-   "axis": 0,
+   "score": 3.0,
+   "st": "r",
+   "axis": 2,
    "risk": false,
    "hits": [
+    "사모대출 주가 급약세",
+    "시장 급락",
+    "AI 밸류체인 약세",
     "CCC-BB 확대(품질분산)",
     "HY 저점이탈(+30%)",
-    "CCC-BB 저점이탈(+30%)"
-   ]
+    "CCC-BB 저점이탈(+30%)",
+    "조정 지속(고점 -15.7%)"
+   ],
+   "comp": {
+    "cur": "경계",
+    "shadow": "주의",
+    "credit": "g",
+    "ai": "a",
+    "sys": "r",
+    "regime": "a",
+    "stress": "a",
+    "tot": 3
+   }
   }
  ],
  "events": [
+  {
+   "date": "2026-12-15",
+   "name": "ORCL 실적",
+   "at": "2026-12-14T21:00:00+00:00",
+   "dday": 2
+  },
+  {
+   "date": "2026-12-18",
+   "name": "MU 실적",
+   "at": "2026-12-17T21:00:00+00:00",
+   "dday": 5
+  },
   {
    "date": "2027-01-01",
    "name": "미 고용보고서(관례)",
    "at": "2027-01-01T13:30:00+00:00",
    "dday": 20
+  },
+  {
+   "date": "2027-01-14",
+   "name": "TSM 실적(예상)",
+   "at": "2027-01-14T13:30:00+00:00",
+   "dday": 33
   },
   {
    "date": "2027-02-05",
@@ -1670,7 +2816,7 @@
   "last_ok": "2026-07-09T15",
   "excluded": true
  },
- "visitors": 769,
+ "visitors": 772,
  "visit_hours": [
   20,
   13,
@@ -1681,7 +2827,7 @@
   28,
   66,
   49,
-  43,
+  46,
   34,
   51,
   33,
@@ -1698,36 +2844,26 @@
   28
  ],
  "feed": {
-  "fail": 73,
-  "failed": [
-   "NVDA",
-   "AVGO",
-   "AMD",
-   "TSM",
-   "ASML",
-   "MRVL",
-   "MU",
-   "SNDK",
-   "STX",
-   "WDC",
-   "005930.KS",
-   "000660.KS"
-  ],
-  "core_dead": [
-   "^VIX",
-   "SPY",
-   "QQQ",
-   "HYG"
-  ]
+  "fail": 0,
+  "failed": [],
+  "core_dead": []
  },
  "breadth": {
-  "pct50": null,
-  "n": 0
+  "pct50": 14,
+  "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T00:52:13+00:00",
-  "openai": null,
-  "anthropic": null,
+  "checked": "2026-12-12T01:02:45+00:00",
+  "openai": {
+   "found": false
+  },
+  "anthropic": {
+   "found": true,
+   "ticker": "ANT",
+   "name": "Anthropic, PBC",
+   "quoteType": "EQUITY",
+   "exchange": "NMS"
+  },
   "candidates": [
    {
     "ticker": "ANT",
@@ -1800,7 +2936,7 @@
     "min_spx_pct": -7.96,
     "max_hy_bp": 57.0,
     "status": "추적중",
-    "spx_now_pct": -5.74,
+    "spx_now_pct": -5.98,
     "hy_now_bp": 56.0
    }
   ],
@@ -1827,39 +2963,26 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": null,
-   "brent_chg20": null,
-   "ovx": null,
+   "brent": 82.74,
+   "brent_chg20": -13.65,
+   "ovx": 40.02,
    "hit": false,
-   "missing": [
-    "brent",
-    "brent_chg20",
-    "ovx"
-   ]
+   "missing": []
   },
   "carry": {
-   "usdjpy": null,
-   "usdjpy_chg20": null,
-   "vix_chg5": null,
+   "usdjpy": 161.37,
+   "usdjpy_chg20": 0.94,
+   "vix_chg5": 7.29,
    "hit": false,
-   "missing": [
-    "usdjpy",
-    "usdjpy_chg20",
-    "vix_chg5"
-   ]
+   "missing": []
   },
   "dollar": {
-   "dxy": null,
-   "dxy_chg20": null,
-   "usdkrw": null,
-   "usdkrw_chg20": null,
+   "dxy": 105.49,
+   "dxy_chg20": 2.25,
+   "usdkrw": 1324.97,
+   "usdkrw_chg20": -0.66,
    "hit": false,
-   "missing": [
-    "dxy",
-    "dxy_chg20",
-    "usdkrw",
-    "usdkrw_chg20"
-   ]
+   "missing": []
   },
   "plumbing": {
    "dw_bn": 8.86,
@@ -1879,6 +3002,296 @@
    "missing": []
   },
   "hits": [],
-  "missing_n": 10
+  "missing_n": 0
+ },
+ "comp": {
+  "cur": "경계",
+  "shadow": "주의",
+  "credit": "g",
+  "ai": "a",
+  "sys": "r",
+  "regime": "a",
+  "stress": "a",
+  "tot": 3,
+  "axes": {
+   "vix": "a",
+   "curve": "g",
+   "broad": "r",
+   "move": "g",
+   "real": "r",
+   "netliq": "g"
+  },
+  "s_fred": "g",
+  "s_gpu": null,
+  "s_chain": "r",
+  "cccbb": 11.54,
+  "ebp_z": -0.26,
+  "rule": "그림자(b): 경계 = 합산≥4 ∨ 신용 위험 ∨ (거시 위험 ∧ 신용≥주의) · 위험 = 합산≥6 ∨ 신용∧거시 위험 — 현행 F1(거시 단독 위험→경계) 제거"
+ },
+ "ai3": {
+  "note": "AI v3 관찰 전용(v2.26.0) · 종합/조기경보 판정 무영향 · 트리거=사전등록 후보(문서화만)",
+  "trig": {
+   "fund": "하이퍼스케일러5 capex/OCF(TTM) ≥0.8 ∨ FCF 합계(TTM) <0[제안]",
+   "money": "capex yoy − 하이퍼 매출 yoy ≥ +40%p(투자가 수익화를 앞질러 괴리) ∨ NVDA 매출 yoy ≤0[제안]",
+   "bubble": "ECY ≤0 ∧ NVDA 시총/GDP ≥10%[제안]",
+   "neo": "자금조달 바스켓(CRWV·NBIS·SPCX·ANT) 고점대비 중앙값 ≤−50% ∧ 과반 ≤−50%[제안]",
+   "gpu": "RunPod H100 SXM 커뮤니티가 90d −20%[제안 · 앵커 미연결: 30일 누적 후 재검토]"
+  },
+  "daily": {
+   "hyper": {
+    "MSFT": {
+     "capex_bn": 135.9,
+     "ocf_bn": 195.9,
+     "fcf_bn": 60.0,
+     "capex_yoy": 103.0,
+     "netdebt_bn": 15.2,
+     "netdebt_chg_bn": 0.8,
+     "asof": "2026-09-30",
+     "rev_yoy": 18.8
+    },
+    "GOOGL": {
+     "capex_bn": 159.8,
+     "ocf_bn": 179.6,
+     "fcf_bn": 19.7,
+     "capex_yoy": 114.4,
+     "netdebt_bn": 68.8,
+     "netdebt_chg_bn": 66.2,
+     "asof": "2026-09-30",
+     "rev_yoy": 24.7
+    },
+    "AMZN": {
+     "capex_bn": 196.1,
+     "ocf_bn": 158.4,
+     "fcf_bn": -37.6,
+     "capex_yoy": 140.1,
+     "netdebt_bn": 117.3,
+     "netdebt_chg_bn": null,
+     "asof": "2026-09-30",
+     "rev_yoy": 12.1
+    },
+    "META": {
+     "capex_bn": 104.4,
+     "ocf_bn": 133.1,
+     "fcf_bn": 28.6,
+     "capex_yoy": 80.3,
+     "netdebt_bn": 72.4,
+     "netdebt_chg_bn": 53.8,
+     "asof": "2026-09-30",
+     "rev_yoy": 26.1
+    },
+    "ORCL": {
+     "capex_bn": 75.7,
+     "ocf_bn": 46.9,
+     "fcf_bn": -28.7,
+     "capex_yoy": 235.2,
+     "netdebt_bn": 89.0,
+     "netdebt_chg_bn": 8.1,
+     "asof": "2026-08-31",
+     "rev_yoy": 29.6
+    }
+   },
+   "money": {
+    "NVDA": {
+     "rev_yoy": 103.2,
+     "gm": 74.9,
+     "fwd_pe": 7.7,
+     "peg": 0.15,
+     "mcap_bn": 3061
+    },
+    "AVGO": {
+     "rev_yoy": 96.7,
+     "gm": 74.1,
+     "fwd_pe": 18.2,
+     "peg": 0.94,
+     "mcap_bn": 1675
+    },
+    "TSM": {
+     "rev_yoy": 50.9,
+     "gm": 65.8,
+     "fwd_pe": 14.1,
+     "peg": 0.63,
+     "mcap_bn": 1717
+    }
+   },
+   "neo_ref": {
+    "CRWV": {
+     "hi52": 138.25,
+     "mcap_bn": 22.9
+    },
+    "NBIS": {
+     "hi52": 299.86,
+     "mcap_bn": 24.7
+    },
+    "SPCX": {
+     "hi52": 225.64,
+     "mcap_bn": 1966.0
+    },
+    "ANT": {
+     "hi52": 128.27,
+     "mcap_bn": 1625.9
+    }
+   },
+   "gdp_bn": 33056.203,
+   "runpod": {
+    "px": {
+     "B200": {
+      "comm": 5.98,
+      "sec": 8.99
+     },
+     "H100 SXM": {
+      "comm": 2.69,
+      "sec": 4.39
+     },
+     "H100 NVL": {
+      "comm": 2.59,
+      "sec": 3.19
+     },
+     "H100 PCIe": {
+      "comm": 1.99,
+      "sec": 2.89
+     },
+     "H200 SXM": {
+      "comm": 3.59,
+      "sec": 5.29
+     }
+    },
+    "hist": [
+     {
+      "d": "2026-12-12",
+      "c": 2.69,
+      "s": 4.39
+     }
+    ],
+    "chg90": null,
+    "n": 1,
+    "src": "runpod gpuTypes 리스트가(커뮤니티/시큐어) · 시장 중앙값 아님"
+   },
+   "errors": [],
+   "gdp_asof": "2026-07-01"
+  },
+  "daily_asof": "2026-12-12",
+  "fund": {
+   "n": 5,
+   "capex_bn": 671.9,
+   "ocf_bn": 713.9,
+   "capex_ocf": 0.94,
+   "fcf_bn": 42.0,
+   "capex_yoy": 127.9,
+   "netdebt_bn": 362.7,
+   "netdebt_chg_bn": 128.9,
+   "orcl_netdebt_bn": 89.0,
+   "asof": "2026-09-30",
+   "hit": true,
+   "missing": []
+  },
+  "money": {
+   "hyper_rev_yoy": 24.7,
+   "hyper_capex_yoy": 127.9,
+   "gap_pp": 103.2,
+   "NVDA": {
+    "rev_yoy": 103.2,
+    "gm": 74.9,
+    "fwd_pe": 7.7,
+    "peg": 0.15,
+    "mcap_bn": 3061
+   },
+   "AVGO": {
+    "rev_yoy": 96.7,
+    "gm": 74.1,
+    "fwd_pe": 18.2,
+    "peg": 0.94,
+    "mcap_bn": 1675
+   },
+   "TSM": {
+    "rev_yoy": 50.9,
+    "gm": 65.8,
+    "fwd_pe": 14.1,
+    "peg": 0.63,
+    "mcap_bn": 1717
+   },
+   "hit": true,
+   "missing": []
+  },
+  "bubble": {
+   "ecy": -0.33,
+   "cape": 40.5,
+   "cape_raw": 42.7,
+   "cape_adj_pct": -5.1,
+   "cape_manual": true,
+   "nvda_mcap_bn": 3061,
+   "gdp_bn": 33056.203,
+   "nvda_gdp_pct": 9.3,
+   "rsp_spy": 0.3017,
+   "rsp_spy_chg_pct": 6.8,
+   "margin_gdp_pct": 4.38,
+   "hit": false,
+   "missing": []
+  },
+  "neo": {
+   "rows": {
+    "CRWV": {
+     "price": 40.75,
+     "hi52": 138.25,
+     "vs_hi": -70.5,
+     "vs_ipo": 1.9,
+     "ipo": 40.0,
+     "ipo_d": "2025-03-28",
+     "mcap_bn": 22.9
+    },
+    "NBIS": {
+     "price": 84.29,
+     "hi52": 299.86,
+     "vs_hi": -71.9,
+     "vs_ipo": 321.4,
+     "ipo": 20.0,
+     "ipo_d": "2024-10-21",
+     "mcap_bn": 24.7
+    },
+    "SPCX": {
+     "price": 144.76,
+     "hi52": 225.64,
+     "vs_hi": -35.8,
+     "vs_ipo": -10.1,
+     "ipo": 160.95,
+     "ipo_d": "2026-06-12",
+     "mcap_bn": 1966.0
+    },
+    "ANT": {
+     "price": null,
+     "hi52": 128.27,
+     "vs_hi": null,
+     "vs_ipo": null,
+     "ipo": 97.17,
+     "ipo_d": "2026-11-19",
+     "mcap_bn": 1625.9
+    }
+   },
+   "med_vs_hi": -70.5,
+   "n": 3,
+   "n50": 2,
+   "hit": true,
+   "missing": [
+    "ANT"
+   ]
+  },
+  "gpu": {
+   "sxm_comm": 2.69,
+   "sxm_sec": 4.39,
+   "pcie_comm": 1.99,
+   "h200_comm": 3.59,
+   "b200_comm": 5.98,
+   "chg90": null,
+   "n": 1,
+   "last": "2026-12-12",
+   "hit": false,
+   "missing": []
+  },
+  "hits": [
+   "fund",
+   "money",
+   "neo"
+  ],
+  "missing_n": 1,
+  "errors": []
  }
 }

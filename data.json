@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:52:05+00:00",
+ "updated": "2026-12-12T12:03:24+00:00",
  "version": "2.26.2",
  "prices": {
   "NVDA": {
@@ -1006,20 +1006,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47696.58,
-   "chg": 1.63,
-   "chg5": 0.62,
-   "chg20": -22.02,
-   "sma20": 53658.77,
-   "sma50": 64996.04,
-   "sma200": 70098.25,
+   "price": 47658.18,
+   "chg": 1.55,
+   "chg5": 0.54,
+   "chg20": -22.08,
+   "sma20": 53656.85,
+   "sma50": 64995.27,
+   "sma200": 70098.04,
    "high3m": 84011.97,
-   "reg": 47696.58,
+   "reg": 47658.18,
    "pre": null,
    "post": null,
-   "regClose": 47696.58,
+   "regClose": 47658.18,
    "sess": "reg",
-   "mt": 1797076292,
+   "mt": 1797076964,
    "ok": true
   },
   "USO": {
@@ -1263,6 +1263,14 @@
     "geo": false
    },
    {
+    "title": "James - Global Custodian",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkFpMnJFVFNyTWFSWUs0QmxwQ28xNDVXYkxGaG44ckRtdVhVOXFzQWtwcnd6MExCRzAtdjNqaHBmLWNFSXdjUFFKVEdUcVk4MUROWkUwM3UxVEpjX2puQmxtUEdlMk1YLWNBSFJFcU1tak55YlhHbWt0STdZWVZLdl85Wk9wRVQxcWc3TkU4aXlORzFpVjVSeGx1YjNCNFdVTFozbUN5T1ItcldqRDE5R0pvUGRwMUVOTVE?oc=5",
+    "pub": "Fri, 11 Dec 2026 23:30:55 GMT",
+    "src": "Global Custodian",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave Targets $9 Billion in Prepayments for AI Infrastructure Expansion - ForkLog",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWZIZjRMOVVhNmhtc1RSQW5HTjhkYWR6Yjl2WmNQVzZqY1hOZ0QxSXYxelppa2tpT1FRV21tRFNyZ242dHlwZ0VZd3Vjb0VkR1FuU1hrbnRsa0lRemZmRnFBc21Vdk9DME15d1NPOGl1RlBONW04ZWdnUnBPSWFWMWVDY3FkSW55eWIxSmFRX01HMHdYUzU4aTg2Qmh2eG8?oc=5",
     "pub": "Fri, 11 Dec 2026 21:54:22 GMT",
@@ -1283,14 +1291,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ3NVSmxfbTQ0XzVlYzNJcy10Z1Y2YnNRVEdsdk42aWhqS0p5aHNyQnNqQUdzRlpuQzRVaHJsbC1ra1JXQ29WMzNxcVhMMndyMWdsZXJOcFIzTGY0NFU2M2NVUFRqMWZkU2FkYU44bnJlODlOckJpZ3Y2M214Q1dSNGZpaGthUmhaWHZEWnZTamJ4OVU5Zks0?oc=5",
     "pub": "Fri, 11 Dec 2026 18:55:00 GMT",
     "src": "Fortune",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "CNBC’s Khouw Says CoreWeave Bankruptcy Fears Are Overdone Despite $47 Billion Debt - PrimeXBT",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTNORUZrVHBRMlVlY21EVlZ5MmFxVnZuM3RPVjhSM0ZRRmlGc2lLLWNSOGFZek1oSDY3Uy04ajAwc0hiX1dWSzhwMEpGanFaaTgzMjktRng3YTdqWDVxVktmZ2RGUzk5c0hWYjRCSFdwSUxsaWEyVUVfSVBWZjhPejlUdklEb3AydkNfNDJfOFZkWWI1MlNiUm54U3BXWHdTRlZSOEh6d1dBU3M?oc=5",
-    "pub": "Fri, 11 Dec 2026 18:02:23 GMT",
-    "src": "PrimeXBT",
     "trig": false,
     "geo": false
    }
@@ -1738,7 +1738,7 @@
    64128.05,
    60094.09,
    59321.42,
-   47686.34
+   47657.3
   ],
   "vixts": [
    0.822,
@@ -2858,7 +2858,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T11:51:52+00:00",
+  "checked": "2026-12-12T12:03:06+00:00",
   "openai": {
    "found": false
   },
@@ -2889,7 +2889,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

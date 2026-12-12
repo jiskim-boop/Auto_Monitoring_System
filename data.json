@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:02:56+00:00",
+ "updated": "2026-12-12T14:12:18+00:00",
  "version": "2.26.3",
  "prices": {
   "NVDA": {
@@ -1101,20 +1101,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47951.01,
-   "chg": 2.17,
-   "chg5": 1.16,
-   "chg20": -21.6,
-   "sma20": 53671.49,
-   "sma50": 65001.13,
-   "sma200": 70099.63,
+   "price": 47938.75,
+   "chg": 2.15,
+   "chg5": 1.13,
+   "chg20": -21.62,
+   "sma20": 53670.88,
+   "sma50": 65000.88,
+   "sma200": 70099.57,
    "high3m": 84011.97,
-   "reg": 47951.01,
+   "reg": 47938.75,
    "pre": null,
    "post": null,
-   "regClose": 47951.01,
+   "regClose": 47938.75,
    "sess": "reg",
-   "mt": 1797084139,
+   "mt": 1797084703,
    "ok": true
   },
   "USO": {
@@ -1442,6 +1442,14 @@
   ],
   "macro": [
    {
+    "title": "Oil Slides to $84.77 as Iran War Hopes Grow, but Goldman Warns of $140: Is the Relief Short-Lived? - NiftyTrader",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rSE5jTGtNVXJZNWdoOUxsNUI1eU9odnYxc2hvSmN2bndlZ2hIOXlsWkFRY2ItQ0FwWkJnR2gzcTZ3Q0JMMmlkNkp0SnBWSUt0eFVQWGJDR2pYLTVTNWtwUjFUUmd6c2FGbHlUNTVDb215LUp0WWc?oc=5",
+    "pub": "Sat, 12 Dec 2026 12:49:46 GMT",
+    "src": "NiftyTrader",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - ANI News",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmx2REphRGxDR1dxTzhXTTgtNEtpLXkzckphckhHcjVmN1IzaWx0czhoVkt5eGtDMlAzc1B2R0xBSEdWMlN1VEdmeGZGU0ZEWXF0VWV4OGFBNjJ1XzlqckVPR0RwSDdNZnhDLXFrelhKVGlzMWxVV1UtRGliOEY4MnJrekRrWFdZWVUzaS05NjlMeWpENXgycVhIOFMtZTVVcVpUYmlWSmc1NE5BUkVtSXZxLVFMMG9kOHEzNC02dkdFYm9FUzUybmhBM1V6X0tsSk9ZY0FjSjN0MWhrZGZ5eTRvYW4?oc=5",
     "pub": "Sat, 12 Dec 2026 12:05:00 GMT",
@@ -1479,14 +1487,6 @@
     "pub": "Sat, 12 Dec 2026 06:38:11 GMT",
     "src": "Business Post Nigeria",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Oil prices plunge 6% to lowest level since August - Aaj English TV",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tUmxrbGMtUUVkemdFSDdWcUxzOUVacjFYdjFHLTUzV3F6TllqZVA3elFJaXVPUGplM0N2akZFVGhqSnMtRVBiX0wteE1IUjhpRHpz0gFTQVVfeXFMT21SbGtsYy1RRWR6Z0VIN1ZxTHM5RVpyMVh2MUctNTNXcXpOWWplUDd6UUlpdU9QamUzQ3ZqRkVUaGpKcy1FUGJfTC14TUhSOGlEenM?oc=5",
-    "pub": "Sat, 12 Dec 2026 04:25:30 GMT",
-    "src": "Aaj English TV",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1837,7 +1837,7 @@
    64128.05,
    60094.09,
    59321.42,
-   47915.47
+   47952.98
   ],
   "vixts": [
    0.822,
@@ -3016,7 +3016,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T14:02:44+00:00",
+  "checked": "2026-12-12T14:12:05+00:00",
   "openai": {
    "found": false
   },
@@ -3047,7 +3047,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

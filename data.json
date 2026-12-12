@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:42:30+00:00",
+ "updated": "2026-12-12T14:52:17+00:00",
  "version": "2.26.3",
  "prices": {
   "NVDA": {
@@ -1101,20 +1101,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48120.65,
-   "chg": 2.54,
-   "chg5": 1.51,
-   "chg20": -21.32,
-   "sma20": 53679.97,
-   "sma50": 65004.52,
-   "sma200": 70100.56,
+   "price": 48066.8,
+   "chg": 2.42,
+   "chg5": 1.4,
+   "chg20": -21.41,
+   "sma20": 53677.28,
+   "sma50": 65003.44,
+   "sma200": 70100.26,
    "high3m": 84011.97,
-   "reg": 48120.65,
+   "reg": 48066.8,
    "pre": null,
    "post": null,
-   "regClose": 48120.65,
+   "regClose": 48066.8,
    "sess": "reg",
-   "mt": 1797086508,
+   "mt": 1797087100,
    "ok": true
   },
   "USO": {
@@ -1442,10 +1442,18 @@
   ],
   "macro": [
    {
-    "title": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - ANI News",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmx2REphRGxDR1dxTzhXTTgtNEtpLXkzckphckhHcjVmN1IzaWx0czhoVkt5eGtDMlAzc1B2R0xBSEdWMlN1VEdmeGZGU0ZEWXF0VWV4OGFBNjJ1XzlqckVPR0RwSDdNZnhDLXFrelhKVGlzMWxVV1UtRGliOEY4MnJrekRrWFdZWVUzaS05NjlMeWpENXgycVhIOFMtZTVVcVpUYmlWSmc1NE5BUkVtSXZxLVFMMG9kOHEzNC02dkdFYm9FUzUybmhBM1V6X0tsSk9ZY0FjSjN0MWhrZGZ5eTRvYW4?oc=5",
-    "pub": "Sat, 12 Dec 2026 12:05:00 GMT",
-    "src": "ANI News",
+    "title": "Oil Slides to $84.77 as Iran War Hopes Grow, but Goldman Warns of $140: Is the Relief Short-Lived? - NiftyTrader",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rSE5jTGtNVXJZNWdoOUxsNUI1eU9odnYxc2hvSmN2bndlZ2hIOXlsWkFRY2ItQ0FwWkJnR2gzcTZ3Q0JMMmlkNkp0SnBWSUt0eFVQWGJDR2pYLTVTNWtwUjFUUmd6c2FGbHlUNTVDb215LUp0WWc?oc=5",
+    "pub": "Sat, 12 Dec 2026 12:49:46 GMT",
+    "src": "NiftyTrader",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - Lokmat Times",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLTM4bVdiTnk1RTVVNVVjTGtpMjl3YzdiUW9hd3ZBUjR3WnJhU1cyQ2xRSExlQXBDd0RoeEhNQTFFdDNQdXNDWURhNTFhYWtUYzFteXFvMXVoQmduX0ZkSVQ4X254RHNuUS1mZmIzTEs2MmtKblBXajBzVHNYY1VXVFRsVFZPMlZZOS1idmhvUlpXTDF3SEFmTTBMUUd3Umlsb05FQnVtT21nbHBOXzRRYTkxRU5MbzJUOEJhRDJSQVRSb1FUUkktOC1PTUk0NEc0NEJKb1FZRnZPOWthUlHSAeMBQVVfeXFMTTlEOGtHUXN5Mnp0TDJnV0JhM1VVejBCZmxBdGk2NERPQVJqdkdqNGZFeWVqb213WDhfeDdGRU5adUU5bkpKRkVaWHp1NklIQTRYbG9ZVy1GVWxmdlVObmFwOVpQbHpQckpIb2xkaENZRjZ0cUtqSUZGREJONzB6MnRoMGV0dEVya3M5Wm41T0RjWl9Cb2h3NFJxWVR1REcxSnA0TEJKbFVDcXB2bXpQcjlZSGRkczVpLWd6RDY5ZHJNcEI1aDkydUZ5NTFYSXBUbXE0RTA2WkY5cmVxb1h2alVsd2s?oc=5",
+    "pub": "Sat, 12 Dec 2026 12:20:13 GMT",
+    "src": "Lokmat Times",
     "trig": false,
     "geo": false
    },
@@ -1474,23 +1482,23 @@
     "geo": false
    },
    {
-    "title": "Crude Oil Falls Over 6% as US Vote Eases Iran War Fears - Business Post Nigeria",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSHp6bGVLNXc5SG1ZV1NmSHpuSXJ5NFRTV0ZJem9jUFFmRC1iQXVkS3dQc3FJcktjeUFGN29jSUI1SjVVUlJuYklUUm5nT05oOUJ2N3NkdlI0YjFHZWRWUlktdmk3d0JZR3FxeTBGRVQ4NDJianZIOU1tRy16SmN4WjJjR2NDbzRHb1BORFZyejE?oc=5",
-    "pub": "Sat, 12 Dec 2026 06:38:11 GMT",
-    "src": "Business Post Nigeria",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Crude oil prices dip 6%, hit lowest levels since August on hopes of de-escalation. Where are prices headed - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNVHk1OTh0WVhxbFQyeWEwSmRuc2x6Qk1zSGwycFNrZFpZTmhnLVRMQm5wZW9uM0JOcEY0TXpTbGVaSEE5NzhDVmhtdXhDOUswbTg1ZGFqX3dLbEl2Tk5aRjAyS1Y2eVRvRGxDQVNVRlFzeWZ6Y1EtYnE1RGtyNTg2VTB0bG9RcmhvZU9BVFRjR2duZmN2dXBTQzB6VVZVd29QUnBGX2w2X2lDSndVQmJKelRMQ0Q1aDl2LW1uMlB4dkVUcDNwbFBKTll1NmctSVBNNkdKdzV1QlVUNEpEZUxwZ2NaVTdUdlcxLXBwcUV4bkx0Tl9SSko1Ym04MWxQVWhDQTdiUGVPOGRFNS1Ua3dfbngzSDBnc2Z6R3pqY9IBogJBVV95cUxNZTViUFZOeGt5MmRud1ZXS3N3NVZtdHhxTTlScUJFeHhLd3BfVy1JZFlmTGNid0drV0JkXzhaR2k0Zlp1UTVuNThyS3J5VWp1Q05BanVqQ25mcFp2ZjdNRjFKV2lYNlU0VjFMdzRsTVNPUy1BVzZDZ1QwbElFZWF4Wl9LdHlsTXYxR2VtREFyTGcwREZCTTN2cUp4QVY1RDFrcFlnZUp5RFlYdklWbnBHUlZ2Y1h0dmJpdUoyOVl6QWg1VjJHYlUwTU9qNWJSVUhCZDlYTGhDMGlzeUZxSDY2cDE1V2xKazFHSG1rTlRLNkJIaG83NTBXTlRHSjYtUnVXNW1SdG9mSFQ1eEJZVm5ZMkVQNmhuRDZMNUV0ZzRsT0FCQQ?oc=5",
-    "pub": "Sat, 12 Dec 2026 04:42:23 GMT",
-    "src": "The Economic Times",
+    "title": "Janus Henderson’s John Lloyd Sees Bargains in AI Debt - AdvisorHub",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdzc0bmFhZHV1Uk4wSV9IQ0hGVkw5U21EMUVJSDBGdlFlQm54ODhyckdmTDZRdnFhZGpOUVhfQ3Zzd3F5YUl6bXBqcnRsdmtCUG8zWFF2UUZHUElKcE1uQ2N6Y3FLNW82V25JZDBsa0xXYXpqaFJidEI3VW1odWRKelBGdEdWNlk?oc=5",
+    "pub": "Sat, 12 Dec 2026 08:42:31 GMT",
+    "src": "AdvisorHub",
     "trig": false,
     "geo": false
    }
   ],
   "flow": [
+   {
+    "title": "Dollar Index dips from 21-month high as hawkish Fed keeps weekly winning streak intact - VT Markets",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSWdya2NQSzZabmREbjRHcllJOTZka0RvLUFOQXZRR2pULXNjRTZpdVZYQlhRRXJHY2N5UUJPRnhzUklmaEFISVlXRHFuQ05LLW5zMFVUdFlOX0hmeTFnQmNIYXNiMGFDaVBmbF9rT0Y5ajhxZkNxeVVLOEdFeVM1c3JzMi1IOU11NDEzeHpWUEdfc1YzaFVPMGVkQ0VzbUFERmhVcmdYRHo3OWVNaWNCaFdIUFlVY3BLcWdkRWJWZDhyYXNUM3V6Y1BCX2U?oc=5",
+    "pub": "Sat, 12 Dec 2026 13:38:04 GMT",
+    "src": "VT Markets",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Gold Prices in Pakistan Rise by Rs6,400 Per Tola - ARYnews.tv",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtcVBlRnJYalJvUEpINkgtREdFTkVicW1CR3lidGd6Q2FuRm14aXdCX2ZHekYwckR2RE55YlgyQzF4MGlZS2tEeWMzdzBNUi01YmpCUkpCSDluSkwxQW5TZFk1bDhydGFmMUh0WTJHOTlzVTA?oc=5",
@@ -1528,14 +1536,6 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVg4U0F6N2czTzhqM0tDMUY5UzVrSmhlWG5pbW1NNXFLcl9idDRiaGphcEdYSkRWeEd0bF9jVDNTSzBZeHlxQzVYN3ZiNGxEUlhwYTZhMUlDTlRsNFZPWjd2X0YwUWY2ZERFYnhpbjBTbThEdDRpRlE5UDVwbWt5dmNlVDVhUDNHdWs3S0U1MjJlQ1RBQ1oxSUsxdzcxcDNuTlVnYk9TdEpzcTdMUEFiclVFX21pcE1BZm15VWVKdXNDcll3S3p4T25MMk1wWGQ2WkhqRlpONm5PZw?oc=5",
     "pub": "Sat, 12 Dec 2026 02:53:28 GMT",
     "src": "The Hans India",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Oil Price (WTI) on Dec 15, 2026 - Robinhood",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODVwd01TYlpmSXpoaWlIMVh6clpJNWZPWWZBZk1zVWJIWGRkZnd2MWxKWHNfaFpfMHRzOElDSjdPQzNxNUN5a2FJa0NNUVVXWlBBZGp1U29Ta0c2OVBMZy1UcHZkcDdsMzdyc3hfZHRsS0QzRnRxdzh0Y0doMFBudWRqYkp2Y3VYRF91dEN3eTFNdkdUdXZrNXA5RE9VRnVOY3VseS15bEo?oc=5",
-    "pub": "Sat, 12 Dec 2026 00:39:17 GMT",
-    "src": "Robinhood",
     "trig": false,
     "geo": false
    }
@@ -1837,7 +1837,7 @@
    64128.05,
    60094.09,
    59321.42,
-   48108.1
+   48081.9
   ],
   "vixts": [
    0.822,
@@ -3016,7 +3016,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-12T14:42:10+00:00",
+  "checked": "2026-12-12T14:52:03+00:00",
   "openai": {
    "found": false
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:12:20+00:00",
+ "updated": "2026-12-13T09:22:06+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48232.74,
-   "chg": 1.32,
-   "chg5": 1.98,
-   "chg20": -21.2,
-   "sma20": 53005.13,
-   "sma50": 64342.99,
-   "sma200": 70014.53,
+   "price": 48252.0,
+   "chg": 1.37,
+   "chg5": 2.02,
+   "chg20": -21.17,
+   "sma20": 53006.09,
+   "sma50": 64343.37,
+   "sma200": 70014.63,
    "high3m": 84011.97,
-   "reg": 48232.74,
+   "reg": 48252.0,
    "pre": null,
    "post": null,
-   "regClose": 48232.74,
+   "regClose": 48252.0,
    "sess": "reg",
-   "mt": 1797153101,
+   "mt": 1797153698,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Samsung closes in on SK Hynix in race for HBM dominance - KED Global",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IQ2tNbHl0N0hFdG9sS3ZyeUlsVHR1M2c2dFNtS2hWZlVTU2U1RUMydjRHbUQ4MUdabVg1Ny1XbzB6eWhiTjlCY1pOVG1qYjRJaTlFYjlsMEJoTm4tOEVkUE5Tby0xZjVfT1BDQ3VZNzdHXzcyajR3?oc=5",
+    "pub": "Sun, 13 Dec 2026 09:15:23 GMT",
+    "src": "KED Global",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaGlmVWo5VXZaQUZQOTgyaEhSNkNQdGZlamkzWVEyYkwydEFrdzBvcUQ2Ynp5dFlNNTZqek1NMW9ZRFZYVUJ1VDRaZ213eVRJWjNmTkVJOGgyZEEzYTNIbUg1MGVZN3R0UkNnNmloR2M2enU5bExBTVUxdDNjckttZjdCNjlfS0tzbWpBTTVKLXdNODROSHhwb3Jmell5SWpGS1BnQVZENWhReEZqM051TDZKQ3Z5ZjJ0NTljZDdBNmZNcVlJTFNCTi1UU09LeXBleTBvbU5aNkFVckQwU0N3bmF2ZnJzMDFETmdkV1Rn?oc=5",
     "pub": "Sun, 13 Dec 2026 08:52:55 GMT",
@@ -1340,14 +1348,6 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3VPeVlDY0JpOUVWbG5rM3gwQ0VuZEJzd1V0TFdkQi10R1dMQ3VINU44MnlwODl0Uk1LdmZURmdjVVZ4NXphY1FqTEFhTlF4cHc0M25WaC1aYk9ZZUJPNkVLUEtKcmc0NDhqODYtTGZuRkNzb3hyaHNTeXF5LXhWZmJOZEhUVEZPZGRFVF9XSQ?oc=5",
     "pub": "Sun, 13 Dec 2026 06:15:00 GMT",
     "src": "Crypto Briefing",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Samsung closes in on SK Hynix in race for HBM dominance - KED Global",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IQ2tNbHl0N0hFdG9sS3ZyeUlsVHR1M2c2dFNtS2hWZlVTU2U1RUMydjRHbUQ4MUdabVg1Ny1XbzB6eWhiTjlCY1pOVG1qYjRJaTlFYjlsMEJoTm4tOEVkUE5Tby0xZjVfT1BDQ3VZNzdHXzcyajR3?oc=5",
-    "pub": "Sun, 13 Dec 2026 05:09:05 GMT",
-    "src": "KED Global",
     "trig": false,
     "geo": false
    },
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   48226.26
+   48252.97
   ],
   "vixts": [
    0.822,
@@ -3020,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T09:12:06+00:00",
+  "checked": "2026-12-13T09:21:59+00:00",
   "openai": {
    "found": false
   },
@@ -3051,7 +3051,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

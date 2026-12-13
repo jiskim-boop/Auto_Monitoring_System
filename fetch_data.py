@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.26.6"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.7"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -327,7 +327,7 @@ AI3_CRIT={
   "fund":{"a":"capex/OCF ≥ 0.8 ∨ 순부채 1년 증가 ≥ $50bn","r":"capex/OCF ≥ 1.0 ∨ FCF 합계 < 0"},
   "money":{"a":"capex 증가율 − 매출 증가율 ≥ +40%p ∨ NVDA 매출 yoy < +20%","r":"공급망 3사 중 2곳+ 매출 역성장 ∨ 하이퍼 매출 yoy 중앙값 ≤ +5%"},
   "neo":{"a":"고점 대비 중앙값 ≤ −30% ∨ 1종목+ 첫 종가 하회","r":"(중앙값 ≤ −50% ∧ 과반 ≤ −50%) ∨ 과반 첫 종가 하회"},
-  "gpu":{"a":"H100 임대가 90일 ≤ −10%","r":"H100 임대가 90일 ≤ −20%"},
+  "gpu":{"a":"H100 SXM 시큐어 정가 90일 ≤ −10%","r":"H100 SXM 시큐어 정가 90일 ≤ −20%"},
 }
 AI3_TRIG={k:"주의 "+v["a"]+" · 위험 "+v["r"]+" [제안]" for k,v in AI3_CRIT.items()}   # 구 필드명 호환
 AI3_STAGE=(("bubble","①","밸류 과열","fuel"),("fund","②","과잉 투자","fuel"),("money","③","수익화 지연","fuel"),
@@ -369,8 +369,10 @@ def ai3_levels(o):
         rs=([f"고점 대비 중앙값 {md:+.1f}% ≤ −30%"] if md is not None and md<=-30 else [])+([f"첫 종가 하회 {'·'.join(below)}"] if below else [])
         L("neo","a" if rs else "g"," · ".join(rs) if rs else _ok([("고점 대비 중앙값",md,"+.1f","%")]))
     g=o["gpu"]; ch=g.get("chg90")
-    if ch is None: L("gpu","n",f"90일 이력 부족({g.get('n') or 0}일 누적 · 90일째부터 판정)")
-    else: L("gpu","r" if ch<=-20 else "a" if ch<=-10 else "g",f"H100 90일 {ch:+.1f}%"+(" ≤ −20%" if ch<=-20 else " ≤ −10%" if ch<=-10 else " — 주의선 미달"))
+    if ch is None: L("gpu","n",f"90일 이력 부족({g.get('n') or 0}점 · 90일 전 관측부터 판정)")
+    else:
+        bs=f" ({str(g.get('chg90_base_d'))[5:]} ${g.get('chg90_base')} → ${g.get('sxm_sec')})" if g.get("chg90_base") is not None and g.get("sxm_sec") is not None else ""
+        L("gpu","r" if ch<=-20 else "a" if ch<=-10 else "g",f"H100 시큐어 90일 {ch:+.1f}%{bs}"+(" ≤ −20%" if ch<=-20 else " ≤ −10%" if ch<=-10 else " — 주의선 미달"))
     lv={k:o[k]["lv"] for k,*_ in AI3_STAGE}; nm={k:a+" "+b_ for k,a,b_,_ in AI3_STAGE}
     fuel=[k for k,*_,t in AI3_STAGE if t=="fuel"]; fire=[k for k,*_,t in AI3_STAGE if t=="fire"]
     fa=[k for k in fuel if lv[k] in ("a","r")]; fr=[k for k in fuel if lv[k]=="r"]; ta=[k for k in fire if lv[k] in ("a","r")]; tr=[k for k in fire if lv[k]=="r"]
@@ -446,6 +448,21 @@ def fetch_runpod_h100(prev_hist):
         # v2.26.3: 최초 점이 90일 이전일 때만 산출 — 이력 90일 미만이면 '첫 관측 대비 n일 변화'가 90d로 둔갑(계단 인하 1회로 충족)
         if base is not pts[-1] and base["c"] and pts[0]["d"]<=cut: chg90=round((pts[-1]["c"]/base["c"]-1)*100,1)
     return {"px":px,"hist":hist,"chg90":chg90,"n":len(pts),"src":"runpod gpuTypes 리스트가(커뮤니티/시큐어) · 시장 중앙값 아님"}
+# v2.26.7: H100 SXM 시큐어 클라우드 정가 과거값 — archive.org 스냅샷(runpod.io/pricing, H100 SXM 카드 '$x/hr' = FAQ 'on Secure Cloud' 값과 동일,
+#   12/12 스냅샷 4.39 = API securePrice 4.39 대조 확인) · 2026년 MMDD:가격 · 62점 2026-06-11~12-12 · 이력에 없는 날짜만 보충(src "wb")
+AI3_H100_SEED="0611:3.29,0615:3.29,0625:3.29,0626:3.29,0702:3.29,0711:2.99,0729:2.99,0803:2.99,0804:2.99,0810:2.99,0814:3.29,0822:3.29,0823:3.29,0825:3.29,0828:3.29,0831:3.29,0902:3.29,0911:3.49,0915:3.49,0921:3.49,0925:3.49,0927:3.49,0928:3.49,1003:3.49,1004:3.49,1005:3.49,1008:3.49,1009:3.99,1012:3.99,1013:3.99,1014:3.99,1015:3.99,1016:3.99,1018:3.99,1019:3.99,1022:3.99,1026:3.99,1028:3.99,1029:3.99,1031:3.99,1102:3.99,1105:3.99,1108:3.99,1109:3.99,1111:3.99,1112:3.99,1115:4.39,1116:4.39,1117:4.39,1118:4.39,1120:4.39,1122:4.39,1123:4.39,1125:4.39,1126:4.39,1127:4.39,1129:4.39,1130:4.39,1202:4.39,1207:4.39,1210:4.39,1212:4.39"
+def _h100_merge_seed(hist):
+    have={h.get("d") for h in hist if isinstance(h,dict)}
+    add=[{"d":"2026-"+x[:2]+"-"+x[2:4],"c":None,"s":float(x[5:]),"src":"wb"} for x in AI3_H100_SEED.split(",")]
+    return sorted([h for h in hist if isinstance(h,dict)]+[a for a in add if a["d"] not in have],key=lambda h:h["d"])[-400:]
+def _h100_chg90(hist, key, now=None):
+    """90일 변화(%) — 최초 점이 90일 이전일 때만 · 기준 = 90일 전 이후 첫 관측점. (chg, 기준일, 기준값) 또는 (None,None,None)."""
+    pts=[h for h in hist if h.get(key)]
+    cut=((now or datetime.now(timezone.utc))-timedelta(days=90)).strftime("%Y-%m-%d")
+    if len(pts)<2 or pts[0]["d"]>cut: return None,None,None
+    base=next((h for h in pts if h["d"]>=cut),None)
+    if base is None or base is pts[-1]: return None,None,None
+    return round((pts[-1][key]/base[key]-1)*100,1),base["d"],base[key]
 def fetch_ai3(prev,prices,fred,charts,fragility):
     """AI v3 관찰 전용 5칸 — ①fund 자금(하이퍼5 capex/OCF/FCF/순부채·ORCL) ②money 수익화(NVDA·AVGO·TSM 매출yoy·GM·fwdPE·PEG, capex−매출 괴리)
     ③bubble(ECY·CAPE조정·NVDA시총/GDP·RSP/SPY·마진/GDP) ④neo 자금조달 바스켓(고점·첫종가 대비) ⑤gpu RunPod H100.
@@ -546,12 +563,15 @@ def fetch_ai3(prev,prices,fred,charts,fragility):
     e["missing"]=[s for s in AI3_NEO if rows[s]["vs_hi"] is None]
     o["neo"]=e
     rp=D.get("runpod") or {}
+    if isinstance(rp,dict) and isinstance(rp.get("hist"),list): rp["hist"]=_h100_merge_seed(rp["hist"])   # v2.26.7: 매 사이클 보충(일 캐시와 무관하게 즉시 판정)
+    _cs,_bd,_bv=_h100_chg90(rp.get("hist") or [],"s"); _cc,_,_=_h100_chg90(rp.get("hist") or [],"c")
     px=rp.get("px") or {}
     g={"sxm_comm":(px.get("H100 SXM") or {}).get("comm"),"sxm_sec":(px.get("H100 SXM") or {}).get("sec"),"pcie_comm":(px.get("H100 PCIe") or {}).get("comm"),
-       "h200_comm":(px.get("H200 SXM") or {}).get("comm"),"b200_comm":(px.get("B200") or {}).get("comm"),"chg90":rp.get("chg90"),"n":rp.get("n") or 0,
+       "h200_comm":(px.get("H200 SXM") or {}).get("comm"),"b200_comm":(px.get("B200") or {}).get("comm"),"chg90":_cs,"chg90_base_d":_bd,"chg90_base":_bv,"chg90_comm":_cc,
+       "n":sum(1 for h in (rp.get("hist") or []) if h.get("s")),"n_wb":sum(1 for h in (rp.get("hist") or []) if h.get("src")=="wb"),"first":((rp.get("hist") or [{}])[0].get("d") if rp.get("hist") else None),
        "last":((rp.get("hist") or [{}])[-1].get("d") if rp.get("hist") else None)}
     g["hit"]=bool(g["chg90"] is not None and g["chg90"]<=-20)
-    g["missing"]=[k for k in ("sxm_comm",) if g[k] is None]
+    g["missing"]=[k for k in ("sxm_sec",) if g[k] is None]
     o["gpu"]=g
     ai3_levels(o)   # v2.26.6: 칸별 lv·why + 종합 verdict(hits = 위험 칸)
     o["missing_n"]=sum(len(o[k]["missing"]) for k in ("fund","money","bubble","neo","gpu"))

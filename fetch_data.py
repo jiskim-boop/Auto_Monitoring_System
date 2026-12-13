@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.26.5"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.6"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -319,13 +319,77 @@ def fetch_edgar(prev=None):
 # ── 관찰 지표 (v2.24.0 · HANDOFF §11C/§4) — 외생충격·배관·실물 5종. 판정(calc_early·종합) 무영향 ──
 #   트리거는 '사전등록 후보'로 문서화만(판정 통합은 KLR 원장 n≥5 확정 후 제안). [제안]=이번 세션에서 수치화한 부분.
 # ── v2.26.0 AI v3 관찰 전용(판정 무영향 · HANDOFF §17.3) — 자금조달·수익화·버블·네오클라우드 바스켓·RunPod H100. 분기/일간 원천은 하루 1회만 네트워크.
-AI3_TRIG={
-  "fund":"하이퍼스케일러5 capex/OCF(TTM) ≥0.8 ∨ FCF 합계(TTM) <0[제안]",
-  "money":"capex yoy − 하이퍼 매출 yoy ≥ +40%p(투자가 수익화를 앞질러 괴리) ∨ NVDA 매출 yoy ≤0[제안]",
-  "bubble":"ECY ≤0 ∧ NVDA 시총/GDP ≥10%[제안]",
-  "neo":"자금조달 바스켓(CRWV·NBIS·SPCX·ANT) 고점대비 중앙값 ≤−50% ∧ 과반 ≤−50%[제안]",
-  "gpu":"RunPod H100 SXM 커뮤니티가 90d −20%[제안 · 앵커 미연결: 30일 누적 후 재검토]",
+# v2.26.6: 칸별 위험도 기준[제안] — 버블이 꺼지는 순서로 5단계: ①밸류 과열 → ②과잉 투자 → ③수익화 지연 (연료: 느리게 쌓이는 구조적 과열)
+#   → ④자금조달 경색 → ⑤수요 둔화 (발화: 실현 신호). 종합(관찰 판정) = 연료 × 발화 — 연료만으로는 '주의'를 켜지 않음(§17.2 레짐 상시 점등 교훈).
+#   관찰 판정: 종합 위험도의 AI 점수(vAi = 주가 바스켓·H100 앵커)는 현행 유지(T3 동결) — 이력(history[].ai3)에 쌓아 n≥5 후 편입 검토.
+AI3_CRIT={
+  "bubble":{"a":"ECY ≤ +1%p ∨ NVDA 시총/GDP ≥ 7%","r":"ECY ≤ 0 ∧ NVDA 시총/GDP ≥ 10%"},
+  "fund":{"a":"capex/OCF ≥ 0.8 ∨ 순부채 1년 증가 ≥ $50bn","r":"capex/OCF ≥ 1.0 ∨ FCF 합계 < 0"},
+  "money":{"a":"capex 증가율 − 매출 증가율 ≥ +40%p ∨ NVDA 매출 yoy < +20%","r":"공급망 3사 중 2곳+ 매출 역성장 ∨ 하이퍼 매출 yoy 중앙값 ≤ +5%"},
+  "neo":{"a":"고점 대비 중앙값 ≤ −30% ∨ 1종목+ 첫 종가 하회","r":"(중앙값 ≤ −50% ∧ 과반 ≤ −50%) ∨ 과반 첫 종가 하회"},
+  "gpu":{"a":"H100 임대가 90일 ≤ −10%","r":"H100 임대가 90일 ≤ −20%"},
 }
+AI3_TRIG={k:"주의 "+v["a"]+" · 위험 "+v["r"]+" [제안]" for k,v in AI3_CRIT.items()}   # 구 필드명 호환
+AI3_STAGE=(("bubble","①","밸류 과열","fuel"),("fund","②","과잉 투자","fuel"),("money","③","수익화 지연","fuel"),
+           ("neo","④","자금조달 경색","fire"),("gpu","⑤","수요 둔화","fire"))
+def ai3_levels(o):
+    """v2.26.6 칸별 lv(g/a/r/n)·why + 종합 verdict — 표시·이력 전용(판정·알림 무영향). 결측 칸은 n(판정 제외)."""
+    def L(k,lv,why): o[k]["lv"]=lv; o[k]["why"]=why; o[k]["hit"]=(lv=="r")
+    def _ok(xs):   # 안정 근거 — 결측 값은 빼고 '이름 값' 나열
+        t=" · ".join(f"{n}{'' if n.endswith('$') else ' '}{format(v,fm)}{u}" for n,v,fm,u in xs if v is not None)
+        return (t+" — 주의선 미달") if t else "주의선 미달"
+    b=o["bubble"]; e,nv=b.get("ecy"),b.get("nvda_gdp_pct")
+    if e is None and nv is None: L("bubble","n","ECY·NVDA 시총/GDP 결측")
+    elif e is not None and nv is not None and e<=0 and nv>=10: L("bubble","r",f"ECY {e:+.2f}%p ≤ 0 이면서 NVDA 시총/GDP {nv:.1f}% ≥ 10%")
+    else:
+        rs=([f"ECY {e:+.2f}%p ≤ +1"] if e is not None and e<=1 else [])+([f"NVDA 시총/GDP {nv:.1f}% ≥ 7%"] if nv is not None and nv>=7 else [])
+        L("bubble","a" if rs else "g"," · ".join(rs) if rs else _ok([("ECY",e,"+.2f","%p"),("NVDA 시총/GDP",nv,".1f","%")]))
+    f=o["fund"]; c,fcf,nd=f.get("capex_ocf"),f.get("fcf_bn"),f.get("netdebt_chg_bn")
+    if (f.get("n") or 0)<3 or c is None: L("fund","n",f"하이퍼스케일러 {f.get('n') or 0}/5사만 집계 — 3사 미만이면 판정 제외")
+    elif c>=1.0 or (fcf is not None and fcf<0):
+        L("fund","r"," · ".join(([f"capex/OCF {c:.2f} ≥ 1.0"] if c>=1.0 else [])+([f"FCF 합계 ${fcf:.0f}bn < 0"] if fcf is not None and fcf<0 else [])))
+    else:
+        rs=([f"capex/OCF {c:.2f} ≥ 0.8"] if c>=0.8 else [])+([f"순부채 1년 +${nd:.0f}bn ≥ 50"] if nd is not None and nd>=50 else [])
+        L("fund","a" if rs else "g"," · ".join(rs) if rs else _ok([("capex/OCF",c,".2f",""),("FCF 합계 $",fcf,".0f","bn")]))
+    m=o["money"]; gap,hr=m.get("gap_pp"),m.get("hyper_rev_yoy")
+    rv={s:(m.get(s) or {}).get("rev_yoy") for s in AI3_MONEY}; nv=rv.get("NVDA"); neg=[s for s,v in rv.items() if v is not None and v<=0]
+    if gap is None and hr is None and all(v is None for v in rv.values()): L("money","n","매출·capex 증가율 결측")
+    elif len(neg)>=2 or (hr is not None and hr<=5):
+        L("money","r"," · ".join(([f"매출 역성장 {'·'.join(neg)}"] if len(neg)>=2 else [])+([f"하이퍼 매출 yoy {hr:+.1f}% ≤ +5%"] if hr is not None and hr<=5 else [])))
+    else:
+        rs=([f"capex−매출 괴리 {gap:+.1f}%p ≥ +40"] if gap is not None and gap>=40 else [])+([f"NVDA 매출 yoy {nv:+.1f}% < +20%"] if nv is not None and nv<20 else [])
+        L("money","a" if rs else "g"," · ".join(rs) if rs else _ok([("괴리",gap,"+.1f","%p"),("NVDA 매출 yoy",nv,"+.1f","%")]))
+    n_=o["neo"]; rows=n_.get("rows") or {}
+    vh=[r["vs_hi"] for r in rows.values() if r.get("vs_hi") is not None]; vi=[(s,r["vs_ipo"]) for s,r in rows.items() if r.get("vs_ipo") is not None]
+    below=[s for s,v in vi if v<0]; md=n_.get("med_vs_hi"); n50=n_.get("n50") or 0
+    if not vh and not vi: L("neo","n","자금조달 바스켓 시세 결측")
+    elif (md is not None and md<=-50 and n50>len(vh)/2) or (vi and len(below)>len(vi)/2):
+        L("neo","r"," · ".join(([f"고점 대비 중앙값 {md:+.1f}% · {n50}/{len(vh)}종목 −50% 이하"] if md is not None and md<=-50 and n50>len(vh)/2 else [])+([f"첫 종가 하회 {len(below)}/{len(vi)}({'·'.join(below)})"] if vi and len(below)>len(vi)/2 else [])))
+    else:
+        rs=([f"고점 대비 중앙값 {md:+.1f}% ≤ −30%"] if md is not None and md<=-30 else [])+([f"첫 종가 하회 {'·'.join(below)}"] if below else [])
+        L("neo","a" if rs else "g"," · ".join(rs) if rs else _ok([("고점 대비 중앙값",md,"+.1f","%")]))
+    g=o["gpu"]; ch=g.get("chg90")
+    if ch is None: L("gpu","n",f"90일 이력 부족({g.get('n') or 0}일 누적 · 90일째부터 판정)")
+    else: L("gpu","r" if ch<=-20 else "a" if ch<=-10 else "g",f"H100 90일 {ch:+.1f}%"+(" ≤ −20%" if ch<=-20 else " ≤ −10%" if ch<=-10 else " — 주의선 미달"))
+    lv={k:o[k]["lv"] for k,*_ in AI3_STAGE}; nm={k:a+" "+b_ for k,a,b_,_ in AI3_STAGE}
+    fuel=[k for k,*_,t in AI3_STAGE if t=="fuel"]; fire=[k for k,*_,t in AI3_STAGE if t=="fire"]
+    fa=[k for k in fuel if lv[k] in ("a","r")]; fr=[k for k in fuel if lv[k]=="r"]; ta=[k for k in fire if lv[k] in ("a","r")]; tr=[k for k in fire if lv[k]=="r"]
+    nr=sum(1 for v in lv.values() if v=="r"); n_ok=sum(1 for v in lv.values() if v!="n")
+    if n_ok<3: V="n"
+    elif (tr and len(fa)>=2) or nr>=3: V="r"
+    elif ta or len(fr)>=2: V="a"
+    else: V="g"
+    J=lambda ks:"·".join(nm[k] for k in ks)
+    fuel_t=(f"연료 {len(fa)}칸 누적({J(fa)})" if fa else "연료 쌓임 없음")
+    if V=="n": why=f"판정 가능 칸 {n_ok}/5 — 3칸 미만이라 대기"
+    elif V=="r": why=(f"발화 위험({J(tr)}) + {fuel_t}" if tr and len(fa)>=2 else f"위험 {nr}칸")
+    elif V=="a": why=(f"발화 신호({J(ta)}) · {fuel_t}" if ta else f"연료 위험 2칸+({J(fr)}) — 발화 신호는 없음")
+    else: why=(f"발화 신호 없음 · {fuel_t} — 과열은 쌓였지만 실현 신호 없음" if fa else "발화 신호 없음 · 연료 쌓임 없음")
+    lit=[i+1 for i,(k,*_) in enumerate(AI3_STAGE) if lv[k] in ("a","r")]
+    o["verdict"]={"lv":V,"why":why,"stage":max(lit) if lit else 0,"fuel_lit":fa,"fire_lit":ta,"n_ok":n_ok,"levels":lv,
+                  "rule":"위험 = 발화(④⑤) 위험 ∧ 연료(①~③) 주의+ 2칸 이상, 또는 위험 3칸+ · 주의 = 발화 주의+ 1칸, 또는 연료 위험 2칸 · 연료만 쌓이면 안정(누적 표시) · 판정 가능 칸 3 미만 = 대기"}
+    o["hits"]=[k for k in lv if lv[k]=="r"]
+    return o
 AI3_IPO_REF={"CRWV":(40.0,"2025-03-28"),"NBIS":(20.0,"2024-10-21"),"SPCX":(160.95,"2026-06-12"),"ANT":(97.17,"2026-11-19")}  # 첫 종가(야후 일봉) — 상장가 대비 기준
 AI3_HYPER=["MSFT","GOOGL","AMZN","META","ORCL"]
 AI3_MONEY=["NVDA","AVGO","TSM"]
@@ -434,7 +498,7 @@ def fetch_ai3(prev,prices,fred,charts,fragility):
             elif isinstance(pd_.get(k),dict):   # v2.26.3: 종목 단위 수집 실패 → 전일 값 보충(stale) — 합계 기준이 하루 5사→4사로 바뀌어 hit가 뒤집히던 결함
                 for s in [s for s in D["errors"] if s in pd_[k] and s not in D[k] and isinstance(pd_[k][s],dict)]: D[k][s]=dict(pd_[k][s],stale=True); D["errors"].append(s+":prev")
         if D["gdp_bn"] is None and pd_.get("gdp_bn"): D["gdp_bn"]=pd_["gdp_bn"]; D["gdp_asof"]=pd_.get("gdp_asof")
-    o={"note":"AI v3 관찰 전용(v2.26.0) · 종합/조기경보 판정 무영향 · 트리거=사전등록 후보(문서화만)","trig":AI3_TRIG,"daily":D,"daily_asof":today}
+    o={"note":"AI 관찰(v2.26.6 5단계 · 연료×발화) · 관찰 판정 — 종합 위험도의 AI 점수·조기경보 무영향 · 기준[제안]","trig":AI3_TRIG,"crit":AI3_CRIT,"daily":D,"daily_asof":today}
     def nz(*v): return all(x is not None for x in v)
     def med(vals):
         v=sorted(x for x in vals if x is not None)
@@ -489,7 +553,7 @@ def fetch_ai3(prev,prices,fred,charts,fragility):
     g["hit"]=bool(g["chg90"] is not None and g["chg90"]<=-20)
     g["missing"]=[k for k in ("sxm_comm",) if g[k] is None]
     o["gpu"]=g
-    o["hits"]=[k for k in ("fund","money","bubble","neo","gpu") if o[k]["hit"]]
+    ai3_levels(o)   # v2.26.6: 칸별 lv·why + 종합 verdict(hits = 위험 칸)
     o["missing_n"]=sum(len(o[k]["missing"]) for k in ("fund","money","bubble","neo","gpu"))
     o["errors"]=D.get("errors") or []
     return o
@@ -2468,6 +2532,7 @@ def main():
     try: ai3=fetch_ai3(prev,prices,fred,charts,fragility)             # v2.26.0 AI v3 관찰(판정 무영향) — 예외가 수집을 죽이지 않게
     except Exception as _e:
         print("[ai3] 예외 → 직전 유지:",type(_e).__name__,_e); ai3=(prev or {}).get("ai3") if isinstance((prev or {}).get("ai3"),dict) else None
+    if history and not _hist_frz and isinstance(ai3,dict) and isinstance(ai3.get("verdict"),dict): history[-1]["ai3"]=ai3["verdict"].get("lv")   # v2.26.6: AI 관찰 판정 이력(편입 검토용)
     try: summary=summarize_engine(prev,prices,fred,charts,ew,klr,gpu,obs,news)   # v2.24.0 엔진 실측 접지 요약 · v2.25.0 4행(변화·진단·시나리오·스탠스)
     except Exception as _e:                                                         # 요약 예외가 전체 수집을 죽이지 않게 — 직전 요약 유지 + 오류 표기
         print("[summary] 예외 → 직전 요약 유지:",type(_e).__name__,_e)

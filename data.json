@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:22:04+00:00",
+ "updated": "2026-12-13T02:32:41+00:00",
  "version": "2.26.6",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47866.06,
-   "chg": 1.99,
-   "chg5": 0.98,
-   "chg20": -21.74,
-   "sma20": 53667.24,
-   "sma50": 64999.43,
-   "sma200": 70135.0,
+   "price": 47906.73,
+   "chg": 2.08,
+   "chg5": 1.06,
+   "chg20": -21.67,
+   "sma20": 53669.28,
+   "sma50": 65000.24,
+   "sma200": 70135.22,
    "high3m": 84011.97,
-   "reg": 47866.06,
+   "reg": 47906.73,
    "pre": null,
    "post": null,
-   "regClose": 47866.06,
+   "regClose": 47906.73,
    "sess": "reg",
-   "mt": 1797128497,
+   "mt": 1797129124,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "SpaceX Starship Super Heavy Rocket arrives in Florida - WKMG",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUV9kUDJKZHBRNFZTdDRzMkp4cFFtNlJsTlJzNVdvMlZHS19SZW5wTjQzUEpqcnppX2NHYjExMGxFNFFSakdmVDlpSjM0SjVwa2RBSHYyX2w2VHJNa2ZSM2pBaG1UZDd2WWhzZkljTE9adFlDRk82THVDQ0JsX0x6Nk9pSUsyVGVyYlFvWnJEWjRsRkxNdVp3bTlpck5MU202S0lDRkpZdlo?oc=5",
+    "pub": "Sun, 13 Dec 2026 02:28:40 GMT",
+    "src": "WKMG",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Starship has arrived: Super Heavy booster in Florida before first launch - Florida Today",
     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOG1jX041a2tiWFA0NHUxaDNuUy1HckZlcnlQQkRBQnRlRGE3NVlhSzJldE5oNzRnYV9zMExTS2w4V3dpQmM3OUpRS0tpOHlMZ3BWd05MbUdRbTZGbFMzOG1OM0JGN2ZJZ25LVDM1Z2xTVl9lLW85eWM3TnNmR2kxZXo0eWJUSkktWDlpNXRRZzdKVUNpUU1mVE5DZ1NGenZwa1B3WWJZZmVsS3BncUFZbmNWbnZkR3B6RWFvemx0d2JtQ3hVckpWd0xWQ3oxZ19mbGdaZkthNzRFc05vVGZic3BNUmFJeGVxZjBsYmROVzg?oc=5",
     "pub": "Sun, 13 Dec 2026 00:02:00 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RdjZCaHRhN1FGMk5OZEZJUktabkpjOG8xdzk5T05mbjJhOTgydDlkWXZ4czdwNGtTRUZj?oc=5",
     "pub": "Sat, 12 Dec 2026 20:53:31 GMT",
     "src": "Howl.Link",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHNOOGJZZGtKR2YzbV9KbEsyWWE3bjk5SlpVUkwxS2J0R2w1RmR4a3dhb3cxdTFkTXBvN3ZaNVJSY0U1NktIeXoyNy1tRVV5a1g2UURtSTkxeE9Odk1uNUwtYzZZNndXTkVSZTIwaGlzV1Q5TFZRM1JtRHZLd0xqdUotd3FBUGdGc2dxQjFDWng0UEdNRFZERlZCYkN1bk1ZakY3dU92Ml9UX19jM2N5SWthQnhoeFkyUmc?oc=5",
-    "pub": "Sat, 12 Dec 2026 20:06:43 GMT",
-    "src": "TIKR.com",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47864.14
+   47902.44
   ],
   "vixts": [
    0.822,
@@ -3020,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T02:21:56+00:00",
+  "checked": "2026-12-13T02:32:28+00:00",
   "openai": {
    "found": false
   },
@@ -3051,7 +3051,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:03:06+00:00",
+ "updated": "2026-12-13T17:12:20+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47605.21,
-   "chg": 0.01,
-   "chg5": 0.65,
-   "chg20": -22.23,
-   "sma20": 52973.75,
-   "sma50": 64330.44,
-   "sma200": 70011.12,
+   "price": 47658.8,
+   "chg": 0.12,
+   "chg5": 0.76,
+   "chg20": -22.14,
+   "sma20": 52976.43,
+   "sma50": 64331.51,
+   "sma200": 70011.41,
    "high3m": 84011.97,
-   "reg": 47605.21,
+   "reg": 47658.8,
    "pre": null,
    "post": null,
-   "regClose": 47605.21,
+   "regClose": 47658.8,
    "sess": "reg",
-   "mt": 1797181353,
+   "mt": 1797181909,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Samsung closes in on SK Hynix in race for HBM dominance - KED Global",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5IQ2tNbHl0N0hFdG9sS3ZyeUlsVHR1M2c2dFNtS2hWZlVTU2U1RUMydjRHbUQ4MUdabVg1Ny1XbzB6eWhiTjlCY1pOVG1qYjRJaTlFYjlsMEJoTm4tOEVkUE5Tby0xZjVfT1BDQ3VZNzdHXzcyajR3?oc=5",
+    "pub": "Sun, 13 Dec 2026 17:09:07 GMT",
+    "src": "KED Global",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Biggest of them all: SpaceX Starship’s 1st Super Heavy booster arrives to Kennedy Space Center - Orlando Sentinel",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNEFXckVkaGNSd1dkcWZSSkIya3FWLWNBVi1OMWdPX19VLWZaWWV4bFdtTnc2MmpJY1E0UFhkRVpzUE5CbGFYOHh4XzJ6SVhRQ09OaVdVSlNXdFNIUkNxUFlrMkpTS3EteGFmRlhCREtPdm9GLVJxbkZZeVdzeERGdU9HSUZuLXJWc2lIYnk5VnE3UXd6Unp0eGtaLVljV3Izc1dQdE4yNVVIX21EbnluNTVreGIzX2ZLb2xOUFdKYVNpQTA2RV9WVE1xT2MwR01QZ1E?oc=5",
     "pub": "Sun, 13 Dec 2026 16:38:30 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHZOVHhPcE9VN3pwUG9OaUV0c3piSGotVUZYcXcxZmJ1LXgyVEktcUNza2FWMUt1ejMzLXRNVlpSRmtqdE1nWk1KYVJNcWFITnVSYWpiZGZjMkxFZ2tPS2xER19Ca0MtSk9XWnN3bnkzZWdnbGw4blZNbWVhd0Y5NUFlOEtHZEs5WTlpeEJDdUJCaGFVODUta2hjcXd0b003Z3JXLXV2ZmVHdzlGNFZXYWt1RjAwdFdia0FNVA?oc=5",
     "pub": "Sun, 13 Dec 2026 14:00:00 GMT",
     "src": "Ventura County Star",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX Starship Booster Florida: 33 Raptors Not Fitted - shattered.io",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3JOd2F5WWttV3RUbWx6a0c5NXVrWmFqZjcyVEppYjNQWkxkZFcwVWtvSEx6OGs1RUtTcWZVWTRxQTdDTFpIaXNKRHZsc3h3T1pkeU5mVFJfclVlTW1DR0Q2MERnYmhxV1RYNHk2RHFlaHRVVHpXakRrcWltakdObW03VGtVZ0Zvdy1nS0wxTHA4VmdISjZmc3lBY3ZpT2lZWFE?oc=5",
-    "pub": "Sun, 13 Dec 2026 13:16:08 GMT",
-    "src": "shattered.io",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47593.44
+   47644.2
   ],
   "vixts": [
    0.822,
@@ -3020,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T17:02:53+00:00",
+  "checked": "2026-12-13T17:12:10+00:00",
   "openai": {
    "found": false
   },
@@ -3051,7 +3051,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

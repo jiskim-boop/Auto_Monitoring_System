@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:03:07+00:00",
+ "updated": "2026-12-13T15:12:05+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48000.01,
-   "chg": 0.84,
-   "chg5": 1.49,
-   "chg20": -21.58,
-   "sma20": 52993.49,
-   "sma50": 64338.33,
-   "sma200": 70013.26,
+   "price": 47985.93,
+   "chg": 0.81,
+   "chg5": 1.46,
+   "chg20": -21.61,
+   "sma20": 52992.79,
+   "sma50": 64338.05,
+   "sma200": 70013.19,
    "high3m": 84011.97,
-   "reg": 48000.01,
+   "reg": 47985.93,
    "pre": null,
    "post": null,
-   "regClose": 48000.01,
+   "regClose": 47985.93,
    "sess": "reg",
-   "mt": 1797174148,
+   "mt": 1797174697,
    "ok": true
   },
   "USO": {
@@ -1444,6 +1444,14 @@
     "geo": false
    },
    {
+    "title": "Crude Oil - CME Group",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVRHbEdoMHdUQ29EU0s3Q21lX3RQVC1IZ0Q5YnpqOHlmckI4VzBLRnNZQ2g3bG5BUWduallMUEYzX2xSaG93eXc3UUUtcEdrYlZ6VWExTV9tc0FqY2hRNkcxVnppUHNhLXNQb0dJZ0hQbjJvaW5Scld3Wk1EOXc3S1FB?oc=5",
+    "pub": "Sun, 13 Dec 2026 00:00:00 GMT",
+    "src": "CME Group",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Price to earnings forward of Coyote Copper Mines Inc. – NEO:CCMM - TradingView",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWhCMEV1b09oN20zbHFVc3BqSGFBOWlSNDJuaTBQU3Vob2syU1pyQjVMQkJtTG12YTZtMUhXOU8yR2xUWlFKYTJRWXA1QnZ4TlVON2NUNXFWdjFGTkdHbGs3V1VTREdkQzFjY0oweVp2czZFRXNLNEg2Sk9aOVkwdFdjVXd5UWQ2X3cxYzMxWU8tc2N5YTdUbU1Bc19JUQ?oc=5",
     "pub": "Sat, 12 Dec 2026 21:40:47 GMT",
@@ -1456,14 +1464,6 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkdiTDhzOTVLT1R4Nk9YNWRGM1NmazhpUzZZTC1kRXZ4LUxZMFJkdHBGalRaeHVDN25DU2JtTkgzVm1GZFRoM3JnTDhaMHBMM0o1X0RXcHRPcjZGazk2R2lobVhsX1NSb05KVndhNlNlWDg2czgtOWV5NUdfd2VwNHB2V29oVUdzdmFEMUEzZzJlb2VRcDZQQmZGTTA1SnBMalk2dG9jVmZoVVpKR1o2LXdFdEo5UGJQMWsxSEZreVhLcXpZN2c2U2lsVzQ?oc=5",
     "pub": "Sat, 12 Dec 2026 18:15:08 GMT",
     "src": "VT Markets",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Gold Prices in Pakistan Rise by Rs6,400 Per Tola - ARYnews.tv",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtcVBlRnJYalJvUEpINkgtREdFTkVicW1CR3lidGd6Q2FuRm14aXdCX2ZHekYwckR2RE55YlgyQzF4MGlZS2tEeWMzdzBNUi01YmpCUkpCSDluSkwxQW5TZFk1bDhydGFmMUh0WTJHOTlzVTA?oc=5",
-    "pub": "Sat, 12 Dec 2026 12:20:48 GMT",
-    "src": "ARYnews.tv",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47995.72
+   47992.22
   ],
   "vixts": [
    0.822,
@@ -2124,10 +2124,7 @@
    "stance": "engine",
    "outlook": "claude"
   },
-  "_val": {
-   "regime": null,
-   "outlook": null
-  },
+  "_val": {},
   "_pv": 7,
   "_llm": {
    "model": "claude-haiku-5-5",
@@ -3023,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T15:02:48+00:00",
+  "checked": "2026-12-13T15:11:55+00:00",
   "openai": {
    "found": false
   },

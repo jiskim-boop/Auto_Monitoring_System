@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:22:06+00:00",
+ "updated": "2026-12-13T14:32:42+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47839.27,
-   "chg": 0.5,
-   "chg5": 1.15,
-   "chg20": -21.85,
-   "sma20": 52985.46,
-   "sma50": 64335.12,
-   "sma200": 70012.39,
+   "price": 47805.4,
+   "chg": 0.43,
+   "chg5": 1.07,
+   "chg20": -21.9,
+   "sma20": 52983.76,
+   "sma50": 64334.44,
+   "sma200": 70012.21,
    "high3m": 84011.97,
-   "reg": 47839.27,
+   "reg": 47805.4,
    "pre": null,
    "post": null,
-   "regClose": 47839.27,
+   "regClose": 47805.4,
    "sess": "reg",
-   "mt": 1797171694,
+   "mt": 1797172326,
    "ok": true
   },
   "USO": {
@@ -1270,10 +1270,26 @@
  "news": {
   "credit": [
    {
+    "title": "TSMC's employee shop sells brick models of five TSMC sites for NT$949 - MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTNKNWtoWV8yaF9Nbm12RS15SGpra1NSNUNmYlQtMlhiaXNqQ01vZ3h6eHFwdHBWT2tMS1ZRbS11UTVFM1ZjLWRiNDNLYkVwTVdKWVM3ZkJ5Nl9NcnFPTnRhZHJtN2tqeEtEV19nRFZHLU5zLUJqckxfcmxCX1NSeUFuMWJTNUFkTG9vNTgzU20wQQ?oc=5",
+    "pub": "Sun, 13 Dec 2026 14:26:15 GMT",
+    "src": "MLQ.ai",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Meta's $145 Billion AI Bet Faces Its Reckoning as Hyperscaler Debt Spigot Runs Dry - BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13amM1MXVJQWlrSWlKdXNoZ0Q3cm0yQ0Y2RXpBdEdrTkV4bEpjeVhmNUFYM1Y4dDRsWGp1S2VmZ3JQU04yMHFBd0M0T0VOeF9nLWUxemJoU29ZRlFHcUxxX0tHbG8wR3pGc2UzWGFZZUdnd2prb3c?oc=5",
     "pub": "Sun, 13 Dec 2026 13:35:00 GMT",
     "src": "BigGo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Setpoint lands about $330 million from Hg to take its lending AI to Europe - MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSThmYjhwTElydXNHZ0ZWTVFYOUtwZ21DeXZqc1BnWWpTOWY4bzhDRGFXRXlyalJaRWNZanZPcm01VkRzWTRIVDZiVVR3R0F3UktlZ1I1XzQ2QklGNnBHcTA0SzB4WXp3dDhNNUcyc1RXWkExZjBwckZFOWJqQUh2RDM0QkdJZTRpOUZsSHh5R2VvM2I5OGQ0WmhB?oc=5",
+    "pub": "Sun, 13 Dec 2026 08:27:38 GMT",
+    "src": "MLQ.ai",
     "trig": false,
     "geo": false
    },
@@ -1300,22 +1316,6 @@
     "src": "BigGo Finance",
     "trig": true,
     "geo": false
-   },
-   {
-    "title": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
-    "pub": "Sat, 12 Dec 2026 18:37:55 GMT",
-    "src": "DD News",
-    "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Higher Rates Slow Hyperscaler Debt Issuance as AI Spending Faces Pressure - www.tokenpost.com",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIRmUwaVB0eUdtUEpiWFFZS2ltM21UVFVfQy1aeUwtNnF0bENSYkIySVpBSTlQLVpKX1MtcmFnNmxiTUJGbXprMUpObXIyLW0yX25hSFBLSkc?oc=5",
-    "pub": "Sat, 12 Dec 2026 17:33:53 GMT",
-    "src": "www.tokenpost.com",
-    "trig": false,
-    "geo": false
    }
   ],
   "fundamental": [
@@ -1324,14 +1324,6 @@
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd3ZKYkluR3NGcGM1WFdCZGlFUUFneC1LUk13ZFJnT0lZaHVnNlZTVVdYN0VLU3JYNjl5c2dlSk1wZGFxWnJoUTM2eFVsT0xmemtVVjNwZkNEQ3NPeEtodzN5dDhZWVFxLXdCaDVScVBZN01MYVA3LTNHSXNWSjU5enQ2a2F0UnJ4WGwtcjJobndUbld1YUFzZzdZNTNOSHhtWXlsOE5fUEpmTTJNWjB1dzNRRjEyWEtydU16NGRIM1lMNHR0YXhoMmloR0VYX1Q4R3c1SkRHOUFxNktuWjl0ZmlSb2xSbU9lQVpSU3V0aUtfQQ?oc=5",
     "pub": "Sun, 13 Dec 2026 14:01:10 GMT",
     "src": "Florida Today",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX Falcon 9 to launch today at Vandenberg. Time, date, how to watch - Ventura County Star",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHZOVHhPcE9VN3pwUG9OaUV0c3piSGotVUZYcXcxZmJ1LXgyVEktcUNza2FWMUt1ejMzLXRNVlpSRmtqdE1nWk1KYVJNcWFITnVSYWpiZGZjMkxFZ2tPS2xER19Ca0MtSk9XWnN3bnkzZWdnbGw4blZNbWVhd0Y5NUFlOEtHZEs5WTlpeEJDdUJCaGFVODUta2hjcXd0b003Z3JXLXV2ZmVHdzlGNFZXYWt1RjAwdFdia0FNVA?oc=5",
-    "pub": "Sun, 13 Dec 2026 14:00:00 GMT",
-    "src": "Ventura County Star",
     "trig": false,
     "geo": false
    },
@@ -1366,14 +1358,22 @@
     "src": "Spaceflight Now",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2hYX1JxbEg2WGtNWndweUZKNTFDOVJXc01PV21TaXZwa2hGLTMyY3J4UUVQZVBFbUEtdlZZbWU4NnJXNXg3cVhzeDdpLTBqUDB0WjJuTmdacEh4QWpncE9GcmtyY18wdXpkZUZCMFhzSWdlMlNRdnRoOGpPMDZHYlBtbW1qNDhCaUp6a2dlMFV5NzB2enJTMzAwcVVIMXpHWEV2NVVpdDBMRmlueWs4UGJ1c1BRS0ZXRGc?oc=5",
+    "pub": "Sun, 13 Dec 2026 12:47:00 GMT",
+    "src": "24/7 Wall St.",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Livemint",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0czSVpLX2dPOG5xUGtNdWhmQlN5dG5TMGY0M2pjZDhxRWJCMDlCQm5NWndzVV9mTHZrek84LWFnTF9jbE5KUFNoX3ZRNlJoNmZyeDBuWWFuTjdQSDVwa25TZFpHbVVQTWVITGoyZWktOVZ2Rl85RjUxc2VRUVdEbEV6cEtuV0JKZm82eE40LXFvSURGMFZ6YWREZXpqTDZ1NnRSZ2FpTFRfNVVzN1dV0gG0AUFVX3lxTE9NZGFiNEVLNlhSV2dqS3NjeXJJMVBwbWRTdzRFZmxmc21ndFpSLUZVd2dOdWx5aUVPZlgzQlVJcndaTUlIVjlwZGVpOHA4amJiUDNneGVjbnV3alYwMi1lcHdFemx1YnM3Z05QcXVyTjA3czc0dHFjdEh2UHY1R0h4Q0lPaDJDcHlIYXgwakM1R1JRQk1nbGVsY09tRUtWSFJzX0VadHYxdnMwd19ZOFdCUHFjZg?oc=5",
-    "pub": "Sun, 13 Dec 2026 13:42:03 GMT",
-    "src": "Livemint",
+    "title": "Middle East latest: Scott Bessent says Iran using national holidays to mask 'economic malpractice' - The National",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5",
+    "pub": "Sun, 13 Dec 2026 13:36:33 GMT",
+    "src": "The National",
     "trig": false,
     "geo": false
    },
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47831.34
+   47801.48
   ],
   "vixts": [
    0.822,
@@ -3020,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T14:21:56+00:00",
+  "checked": "2026-12-13T14:32:28+00:00",
   "openai": {
    "found": false
   },
@@ -3051,7 +3051,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

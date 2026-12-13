@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:32:49+00:00",
+ "updated": "2026-12-13T15:42:18+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47867.64,
-   "chg": 0.56,
-   "chg5": 1.21,
-   "chg20": -21.8,
-   "sma20": 52986.88,
-   "sma50": 64335.68,
-   "sma200": 70012.54,
+   "price": 47880.45,
+   "chg": 0.58,
+   "chg5": 1.23,
+   "chg20": -21.78,
+   "sma20": 52987.52,
+   "sma50": 64335.94,
+   "sma200": 70012.61,
    "high3m": 84011.97,
-   "reg": 47867.64,
+   "reg": 47880.45,
    "pre": null,
    "post": null,
-   "regClose": 47867.64,
+   "regClose": 47880.45,
    "sess": "reg",
-   "mt": 1797175926,
+   "mt": 1797176503,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "SpaceX Starship Super Heavy booster rolls to Gigabay ahead of first launch - Florida Today",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOclRNb3VzdkRfN3pJVzJzaE04V1o2a09Hb1ktWXhpTFdjdENlbTBWV3BmV1QxMGpmb1FkeWJ3Xy1aTHZnbFJzMHFHOUdWZ3BCYll6WU1uM29Td3Atc2YzZHZOMWNZcGN4WjhKQW1SYkFpQ0VzNmptRFhSb1VYTDE4R1JTRG1ZWXcwOTd4bmZHOTBPQnIzdVFKNHBLV3dwLWFtUFVwVDFVYVRHdk5IbmUzYmxrQUJQWTVoLVFyNVU3empiOGhiRE5yLVFwMUxISWxtTm5NcFZlVDZLTXk5UXQzZGNGelA?oc=5",
+    "pub": "Sun, 13 Dec 2026 14:20:23 GMT",
+    "src": "Florida Today",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "SpaceX Starship Super Heavy rolls to Gigabay ahead of first Florida launch - Florida Today",
     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNd3ZKYkluR3NGcGM1WFdCZGlFUUFneC1LUk13ZFJnT0lZaHVnNlZTVVdYN0VLU3JYNjl5c2dlSk1wZGFxWnJoUTM2eFVsT0xmemtVVjNwZkNEQ3NPeEtodzN5dDhZWVFxLXdCaDVScVBZN01MYVA3LTNHSXNWSjU5enQ2a2F0UnJ4WGwtcjJobndUbld1YUFzZzdZNTNOSHhtWXlsOE5fUEpmTTJNWjB1dzNRRjEyWEtydU16NGRIM1lMNHR0YXhoMmloR0VYX1Q4R3c1SkRHOUFxNktuWjl0ZmlSb2xSbU9lQVpSU3V0aUtfQQ?oc=5",
     "pub": "Sun, 13 Dec 2026 14:00:23 GMT",
@@ -1332,14 +1340,6 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSHZOVHhPcE9VN3pwUG9OaUV0c3piSGotVUZYcXcxZmJ1LXgyVEktcUNza2FWMUt1ejMzLXRNVlpSRmtqdE1nWk1KYVJNcWFITnVSYWpiZGZjMkxFZ2tPS2xER19Ca0MtSk9XWnN3bnkzZWdnbGw4blZNbWVhd0Y5NUFlOEtHZEs5WTlpeEJDdUJCaGFVODUta2hjcXd0b003Z3JXLXV2ZmVHdzlGNFZXYWt1RjAwdFdia0FNVA?oc=5",
     "pub": "Sun, 13 Dec 2026 14:00:00 GMT",
     "src": "Ventura County Star",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX Falcon 9 to launch today at Vandenberg. Time, date, how to watch - The Desert Sun",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekt3TkFhUGpYazBCc0p2S0VPNm96YVFjNVRlMjI0Ukpzb0NRa0MwWGNaZmN5bTVBRjlEOGlqRnloNWRlY2tyc2JVVWFaT2VQVlNBTEtvOXltRm9rNkotUERxVzhfX2s5U0QyQ3JNNG5RQmxUWC1uYU1ybVVEcWdPdjgyNFJPY3h0RU01SlBieUx1Vm5vdGdJZ1JYUVlmb3lXTExuaUlRLTVOeVNmNU9WM3pNVTVNMk1reThoNElBMEU?oc=5",
-    "pub": "Sun, 13 Dec 2026 14:00:00 GMT",
-    "src": "The Desert Sun",
     "trig": false,
     "geo": false
    },
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47888.73
+   47902.46
   ],
   "vixts": [
    0.822,
@@ -2124,10 +2124,7 @@
    "stance": "engine",
    "outlook": "claude"
   },
-  "_val": {
-   "regime": null,
-   "outlook": null
-  },
+  "_val": {},
   "_pv": 7,
   "_llm": {
    "model": "claude-haiku-5-5",
@@ -3023,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T15:32:29+00:00",
+  "checked": "2026-12-13T15:42:07+00:00",
   "openai": {
    "found": false
   },
@@ -3054,7 +3051,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

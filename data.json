@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:12:16+00:00",
+ "updated": "2026-12-13T22:22:16+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -877,19 +877,19 @@
   },
   "DX-Y.NYB": {
    "price": 105.49,
-   "chg": -0.17,
-   "chg5": 0.57,
-   "chg20": 2.25,
-   "sma20": 104.35,
-   "sma50": 102.98,
-   "sma200": 101.37,
+   "chg": -0.02,
+   "chg5": 0.82,
+   "chg20": 2.01,
+   "sma20": 104.45,
+   "sma50": 103.05,
+   "sma200": 101.4,
    "high3m": 105.67,
    "reg": 105.49,
    "pre": null,
    "post": null,
-   "regClose": 105.51,
+   "regClose": 105.49,
    "sess": "reg",
-   "mt": 1797026399,
+   "mt": 1797199303,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47727.34,
-   "chg": 0.26,
-   "chg5": 0.91,
-   "chg20": -22.03,
-   "sma20": 52979.86,
-   "sma50": 64332.88,
-   "sma200": 70011.78,
+   "price": 47665.28,
+   "chg": 0.13,
+   "chg5": 0.78,
+   "chg20": -22.13,
+   "sma20": 52976.76,
+   "sma50": 64331.64,
+   "sma200": 70011.44,
    "high3m": 84011.97,
-   "reg": 47727.34,
+   "reg": 47665.28,
    "pre": null,
    "post": null,
-   "regClose": 47727.34,
+   "regClose": 47665.28,
    "sess": "reg",
-   "mt": 1797199905,
+   "mt": 1797200502,
    "ok": true
   },
   "USO": {
@@ -1066,7 +1066,7 @@
    "price": 161.32,
    "chg": -0.15,
    "chg5": 0.36,
-   "chg20": 0.96,
+   "chg20": 0.97,
    "sma20": 160.05,
    "sma50": 158.92,
    "sma200": 159.31,
@@ -1076,7 +1076,7 @@
    "post": null,
    "regClose": 161.32,
    "sess": "reg",
-   "mt": 1797199906,
+   "mt": 1797200502,
    "ok": true
   },
   "KRW=X": {
@@ -1270,6 +1270,22 @@
  "news": {
   "credit": [
    {
+    "title": "“No AI Company Is Too Big to Fail,” Says Sen. Adam Schiff. CoreWeave and Oracle Shouldn’t Count on Washington - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR01YSk95YnB5VkpXSFRlZl9QSHZLcHRYazN0VHQ0SmN4bXdFYzVkV0JmS29oamJkR2p0TmtlVG1sRmFvQ1U1b3gzTXBrMm1DSmtIX0VJYlI5WVFJbG9MNE5vQXBwZEZ6bkVhTUE3MU01WGh6b0pLVmlYcWw0dUVndElEb1Rid0JJc3R3VWwwbDJ4WkMzaUhlbzF2dHRITEZWQVptMW5LNVNxWkk0ckZ5Z2RBTXdtQlpiX0NwdTZKdGtfbTMxMkRDMW5qd2xRTktTT0xZM0E5bXRycHlRY1lWN2Rvc3l6MEdMOWdjUEM1ZW1mM2Jrd0VjX2NiZGI0NHM?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:10:34 GMT",
+    "src": "TIKR.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Private Markets Just Won the Retirement Channel. Who Funds the Exit When Redemptions Exceed the Gate? - HedgeCo.Net",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSkRhZURzaHhTcE1ibG5SdUx0UktEZW5pM3RFdGo5ZnNhMzg1NlZTM1h0ZGR5SDc0WHZaX2VwYzk0UzdHdFdBRDhObkpGSXpRcTBkOTdqV1lYMGswb0JLNklZLWdxOFFUc1lhcEFKd1pnQWpNWFJsRUE4OC1Sdmc5UmdHenFEbHR3WGdQdWZTN3NsVUF4MGdobURyQl9oSjJiSTFQTER4enBXVUpqb2pDQ2s3aXJpLTQ4M1ZieTBjWHQ1dmR1Nk4ta3ZYZ3h1WW84Yl8w?oc=5",
+    "pub": "Sun, 13 Dec 2026 21:45:00 GMT",
+    "src": "HedgeCo.Net",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "AI’s Leverage Sits “Outside of the Banking System This Time,” per Danny Moses. That Spares JPMorgan, Not CoreWeave - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY2dKOF9JTnY0MG9qbE4xR3U5azVkWlpDWk51T0tPWHk2Ym14VXM2cnN4RTE0d1pibFBjR204bmdnVndYNGdVOUdWUWdBYmNXNElPbnYwWXNmeUhtQWt1NllkNHdFRXN3bDViek5uWm1BamtEN0ZmcW5COFFSbTdaM3B2aC1MSWo4SldFSGxIa3Jla05zejJUVVVuamV1eklQc0RDZkJKU1lYSkp0d3l2RXpQSVNHM2FnUUQ5RmtEbEFQZ2p4Vmt6NFh5c2hiTmM?oc=5",
     "pub": "Sun, 13 Dec 2026 16:17:35 GMT",
@@ -1294,31 +1310,23 @@
     "geo": false
    },
    {
-    "title": "Setpoint lands about $330 million from Hg to take its lending AI to Europe - MLQ.ai",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSThmYjhwTElydXNHZ0ZWTVFYOUtwZ21DeXZqc1BnWWpTOWY4bzhDRGFXRXlyalJaRWNZanZPcm01VkRzWTRIVDZiVVR3R0F3UktlZ1I1XzQ2QklGNnBHcTA0SzB4WXp3dDhNNUcyc1RXWkExZjBwckZFOWJqQUh2RDM0QkdJZTRpOUZsSHh5R2VvM2I5OGQ0WmhB?oc=5",
-    "pub": "Sun, 13 Dec 2026 08:27:38 GMT",
-    "src": "MLQ.ai",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm? - Livemint",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZVJHQ2MwUUxlV3lhM1pGNTZkeE52bXR1TjFDaGszamtIRDBxZU1DVEdyUGkyRWdhX01RZzhBTDBWNGdTV2NnZUJMSF90RlNQTkpPelo2ZHgzczhTN1NYU1p3Z2hZRmV5OVJ3UGJ3YzlkbGxGMmZydjZDeGNuQ010azFkbVp3R1ppRG85WU14MDFtS3JzdXlKQkZiQ3FHMU4tMUE2ZHR0Rm5xa0MtUmQ1alNucHJUWHhtUW82dWU2UkxKRGJacmZranl0RjZLTkY2MngtS3dGU2EtRENuN1dYQ0l3Sm5kNm8wUVdiZlpB0gHzAUFVX3lxTE5TMzJyNTBEbTM2WHBtSWFDZUprT2otWXd0ODZEUzRaenUwQlByT3dDeWRoRlRvUGt5a1FSWkwtc0pWcnFtWWF6b1JMSm9jMTdKd1V6bnNpc3hIRV9nODZFNzUwZG40WHBnSnhYU3QxUTdjY3BfQjJjcTBRdTBCY2Y1RThFUGczdEVRSnRfQWltUVNSOEFkX2pUUnQzNWRWVS05ZHRDNHNreDBQUzRwR3R3bEtEb0o4QW5xeXE5QUctT19QaEQxb0tfU1lMZWhXYTNFM2EwRWtTVTRsZS1lTUxVVW9TQWVBbGdkVkMtSkhMWUhBRQ?oc=5",
     "pub": "Sun, 13 Dec 2026 02:30:38 GMT",
     "src": "Livemint",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Oracle Could Be “a Contagion for the Rest” of AI if Funding Tightens, per a Market Analyst. CoreWeave Is Next - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWF0aDVpRUF2UlFxakFmT0JYSmdJU1dQMlV2X19WazZGT2NWOURNWkQ2dFNqeU4zRTduaENBY2JHMHlzWEhTMFFYMVhWM3ZMZGNWQzc5UlYwM2pIV24xVVd1cHo2Ymx0WXQwSDVhc1lMR1oxRHpQczZnRmdlblFaM1BZNThyTkdTU2pRUUowSXZIQjdDazVRYnhRZy1BQjdkMVo2aElRZ0hmNXhPY0dYcU0zYVBuS3AwM2tJNXc5S3pIakdIbkFOdXh0TQ?oc=5",
-    "pub": "Sun, 13 Dec 2026 01:01:51 GMT",
-    "src": "TIKR.com",
-    "trig": false,
-    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "Oracle earnings are the most-important event next week as the market focuses on data center capex - investingLive",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMWhqZG0wb3RDS09vZ1NOanRZUTNLTGFlSURQU0R6dUszeGkyZXE2MGZxY0RiUVRSRE91R3BZS3NFcUJOTzNSeXVhSDhQNzdFYlR5Um8yMmxKRl9iS0x2UnlLM1Myb1pjSGd6NmFYZTNkZW1vZXRUMDdJeEVHUzYzY3k2R2xJWDQyaEZRaGltSWJCNjFSRlhtUlRvYkJSOHRfVm1GZGh3dVRxcHk0SlFDQ04zZGc2ZUNCR1dJWVI3U3RvMDBQNUdGQ3hVOA?oc=5",
+    "pub": "Sun, 13 Dec 2026 21:48:02 GMT",
+    "src": "investingLive",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "SpaceX Stock Faces Top IPO Risk As Elon Musk's First Florida Starship Booster Arrives - BeInCrypto",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zc1BUUFpPTXpybFdSTDl6czhhc0VCb1lJQm9HVkR6Tk95YUMtb2lXeHNBYVFfem5qNENxLVpOQWVMdG1oeDMtQW55NG1PY2VhNG1pMlpqeTlGQ0g2ZE9CTVo0T3dLdjFqZlVkWEV5SWIwQQ?oc=5",
@@ -1358,22 +1366,14 @@
     "src": "NASA (.gov)",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "F1 will finally lift the ban on GPU-accelerated CFD simulations in 2028 - VideoCardz.com",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWhBaDlkblRhbFhKZkRLNURZNmJuemdtRlBZZUgwM0d1RmVGVmU4Y1pHLTBVYWZJRnpfYWQ5QVR1dm9nR1A3NGNCOEU0SUdIcVVVQkpxTjdQWFNONjhXTkFnek0wckV3dVhFY0thTG1xVXI2a3k1VEs0MEgtemRXVnZGOFN6dy03dFZiMmJGNEFGcC1Nb1RkcDhsa0FwaEJE?oc=5",
-    "pub": "Sun, 13 Dec 2026 19:15:56 GMT",
-    "src": "VideoCardz.com",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "FOMC Summary of Economic Projections, December 2026 - Federal Reserve Bank of St. Louis",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVFsb2FrZ2JDYU02amR5YjltbjM2dFo4NVlKbkYtd3d1dEdQVThzY0ZFM3NMWG8yMjdCS2xnay10TkltWjJGSnVNRmFGN19veFVmRXk3TW0wU1VZVS10YVVRTjlPZExucWpoRDVOM1FYSlRLd0FaREZaYmN0Zy1ZQ3M5UlNpMEtvY2p1VVk0RnIwSVg1WFE?oc=5",
-    "pub": "Sun, 13 Dec 2026 18:25:37 GMT",
-    "src": "Federal Reserve Bank of St. Louis",
+    "title": "AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027 - Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFIxV1JCRm5LREJTT25ia3pGTll6R01HbGRwVTZQdVpaMHFiS3V4RlVieGlfM1hNbDhTYkJWOUNKa0JDY05mN1lmZnJIa0oyWjlGNGZKTEN6Q3l2REpRNElPVGhZVzcyajlIbVRiSW9WZ0xXc3FyNE1TWlNra1o2LWdDM01iSk1ub3dtODBOeHVORTBkRzJGeWpZVXRla1c5VWVMSlZWX2JYZS1KWEE?oc=5",
+    "pub": "Sun, 13 Dec 2026 22:00:17 GMT",
+    "src": "Bloomberg",
     "trig": false,
     "geo": false
    },
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47696.81
+   47659.63
   ],
   "vixts": [
    0.822,
@@ -3020,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T22:12:05+00:00",
+  "checked": "2026-12-13T22:22:04+00:00",
   "openai": {
    "found": false
   },
@@ -3171,14 +3171,14 @@
   },
   "carry": {
    "usdjpy": 161.32,
-   "usdjpy_chg20": 0.96,
+   "usdjpy_chg20": 0.97,
    "vix_chg5": 7.29,
    "hit": false,
    "missing": []
   },
   "dollar": {
    "dxy": 105.49,
-   "dxy_chg20": 2.25,
+   "dxy_chg20": 2.01,
    "usdkrw": 1324.97,
    "usdkrw_chg20": -0.62,
    "hit": false,

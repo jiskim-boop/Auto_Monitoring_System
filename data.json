@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:42:26+00:00",
+ "updated": "2026-12-13T00:52:21+00:00",
  "version": "2.26.4",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47681.89,
-   "chg": 1.6,
-   "chg5": 0.59,
-   "chg20": -22.04,
-   "sma20": 53658.03,
-   "sma50": 64995.74,
-   "sma200": 70133.99,
+   "price": 47714.7,
+   "chg": 1.67,
+   "chg5": 0.66,
+   "chg20": -21.99,
+   "sma20": 53659.67,
+   "sma50": 64996.4,
+   "sma200": 70134.17,
    "high3m": 84011.97,
-   "reg": 47681.89,
+   "reg": 47714.7,
    "pre": null,
    "post": null,
-   "regClose": 47681.89,
+   "regClose": 47714.7,
    "sess": "reg",
-   "mt": 1797122504,
+   "mt": 1797123106,
    "ok": true
   },
   "USO": {
@@ -1278,14 +1278,6 @@
     "geo": false
    },
    {
-    "title": "Oracle and CoreWeave default insurance doubles as Nscale halts a $45 billion Anthropic data center - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKaDhnNFVuU09oZkRYUGNUOFRLa0tOcHZDNFdKVUpLRWNKeUpzbWZNbHU3SktEeEE5UXhzOXVqSmp2VUZWRUFUQlBlRklUM1JYNC1oYXh4Nm5wUDA?oc=5",
-    "pub": "Sat, 12 Dec 2026 19:08:00 GMT",
-    "src": "BigGo Finance",
-    "trig": true,
-    "geo": false
-   },
-   {
     "title": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
     "pub": "Sat, 12 Dec 2026 18:37:55 GMT",
@@ -1314,6 +1306,14 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jQ243RFVHTmxwVjFKeHNSeTlFanlLT1d2ZEMxbWFJaVZ1TDZqSXZWM2NKTlJZU21WNTB3UmxmQ3dpY0Rvbk9FWEtjR3ZpTzhJTHJDQ2s4NDM0Zw?oc=5",
     "pub": "Sat, 12 Dec 2026 16:48:29 GMT",
     "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRTZDNFQ2aDJNQXEtVXBJTnpab1hqLWZseGNxYnBjbWJTNFhfX1l3WGoyV0dwWXlhT2ZBdUdXM3YwcEN0N3gyXzY0Ty1uYUdSVE5KcGRfbm1MZ0F2QklmMzFHQUU1Y3ViTGcxMGpqbWpqSHZzYVgyMWNydTBmcmZCdFFLcUhvYndfdTNHcXhiTkJFSkxVUGZYOFdjOURhZG5Bamo3YVRaZ2NlVDc4LVZ6STRjZ1BpeFcxNlZfU1pnMVo?oc=5",
+    "pub": "Sat, 12 Dec 2026 14:22:00 GMT",
+    "src": "24/7 Wall St.",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47686.69
+   47721.07
   ],
   "vixts": [
    0.822,
@@ -3007,7 +3007,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T00:42:12+00:00",
+  "checked": "2026-12-13T00:52:10+00:00",
   "openai": {
    "found": false
   },
@@ -3038,7 +3038,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.26.3"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.4"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -177,27 +177,9 @@ def fetch_quote(sym):
                         "sess":"reg","mt":r.get("regularMarketTime"),"ok":True,"degraded":True}
         except Exception: pass
         return {"ok":False,"err":str(e)[:120]}
-AI_EXT_SYMS=["NVDA","AVGO","AMD","TSM","MRVL","MU","MSFT","GOOGL","AMZN","META","CRWV","NBIS"]   # v2.26.3: JS aiNight aiSyms와 동일
-def fetch_ai_ext(out):
-    """v2.26.3: AI주 장외 보충 — v8 meta엔 pre/postMarketPrice 키가 없어 aiNight 장외평균이 사문 → v7 quote 배치 1콜(crumb) · 정규 체결보다 늦은 최근 장외 체결만 ext={sess,price,chg(장외분 %),t} 추가(price·chg·sess 불변) · 실패 시 무기록"""
-    try:
-        cr,op=_yahoo_crumb()
-        if not cr: return
-        j=json.loads(op.open("https://query2.finance.yahoo.com/v7/finance/quote?symbols="+",".join(AI_EXT_SYMS)+"&crumb="+urllib.parse.quote(cr),timeout=20).read().decode("utf-8","replace"))
-        for r in (j.get("quoteResponse") or {}).get("result") or []:
-            q=out.get(r.get("symbol")); rt=r.get("regularMarketTime")
-            if not (isinstance(q,dict) and q.get("ok")): continue
-            rt=rt if isinstance(rt,(int,float)) else 0; best=None
-            for ss in ("pre","post"):
-                p,c,t=r.get(ss+"MarketPrice"),r.get(ss+"MarketChangePercent"),r.get(ss+"MarketTime")
-                if all(isinstance(x,(int,float)) for x in (p,c,t)) and t>rt and (best is None or t>best["t"]): best={"sess":ss,"price":round(p,2),"chg":round(c,2),"t":t}
-            if best: q["ext"]=best
-    except Exception as e:
-        print("[ai-ext] 장외 시세 실패:",repr(e)[:80])
 def fetch_prices():
     out={}
     for s in PRICE_SYMBOLS: out[s.replace("%5E","^")]=fetch_quote(s); time.sleep(0.6)
-    fetch_ai_ext(out)   # v2.26.3: AI주 장외 등락 보충(ext 필드만 추가)
     return out
 
 # ---- 뉴스
@@ -1546,9 +1528,10 @@ def fetch_gpu_price(prev):
     if GPU_KEY: hdr["X-API-Key"]=GPU_KEY   # 키 있으면 한도 상향(없으면 무키 60회/시)
     # computeprices.com 공개 엔드포인트 — 재시도 2회
     done=False
-    for url in ("https://computeprices.com/api/v1/gpu-prices",
-                "https://computeprices.com/api/v1/prices"):
-        for attempt in range(2):
+    was_excl=bool(((prev or {}).get("gpu") or {}).get("excluded"))   # v2.26.4: S2 제외 중이면 1회만 시도(401 반복 호출 축소 · 복구 감지는 유지)
+    for url in (("https://computeprices.com/api/v1/gpu-prices",) if was_excl else ("https://computeprices.com/api/v1/gpu-prices",
+                "https://computeprices.com/api/v1/prices")):
+        for attempt in range(1 if was_excl else 2):
             try:
                 raw=get(url, headers=hdr, timeout=15)
                 j=json.loads(raw)
@@ -1567,7 +1550,8 @@ def fetch_gpu_price(prev):
                     median=round(prices[n//2] if n%2 else (prices[n//2-1]+prices[n//2])/2, 2)
                     done=True; break
             except Exception:
-                time.sleep(1); continue
+                if not was_excl: time.sleep(1)
+                continue
         if done: break
     # 실패 시 마지막 성공값 유지(빈칸 방지) — 일시적 장애·한도초과 흡수
     if median is None and hist:

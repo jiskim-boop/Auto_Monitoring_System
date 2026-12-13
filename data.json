@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:03:11+00:00",
+ "updated": "2026-12-13T08:12:06+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48556.82,
-   "chg": 2.01,
-   "chg5": 2.66,
-   "chg20": -20.67,
-   "sma20": 53021.33,
-   "sma50": 64349.47,
-   "sma200": 70016.29,
+   "price": 48514.45,
+   "chg": 1.92,
+   "chg5": 2.57,
+   "chg20": -20.74,
+   "sma20": 53019.22,
+   "sma50": 64348.62,
+   "sma200": 70016.06,
    "high3m": 84011.97,
-   "reg": 48556.82,
+   "reg": 48514.45,
    "pre": null,
    "post": null,
-   "regClose": 48556.82,
+   "regClose": 48514.45,
    "sess": "reg",
-   "mt": 1797148955,
+   "mt": 1797149496,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "US GDP Reaches Record $33.1 Trillion as AI Capex Boom Reshapes Growth — and Risk - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JQUhZaWRmYV9YTVJmQjRiVGswSmd0NnBHOGlTRUZfc2JYUnkxN1VkOUhZQjEzZkFMbFA4LWp1NlVwdGtCSC1uRG9hY0N3VUs1bTQ2andmTnJJTWM5RTN2d3czenVWdERsYzhtVkNCQlZVNTF0Q0E?oc=5",
+    "pub": "Sun, 13 Dec 2026 07:55:00 GMT",
+    "src": "BigGo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "AI-driven demand pushes computer prices to record highs: FT - Crypto Briefing",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3VPeVlDY0JpOUVWbG5rM3gwQ0VuZEJzd1V0TFdkQi10R1dMQ3VINU44MnlwODl0Uk1LdmZURmdjVVZ4NXphY1FqTEFhTlF4cHc0M25WaC1aYk9ZZUJPNkVLUEtKcmc0NDhqODYtTGZuRkNzb3hyaHNTeXF5LXhWZmJOZEhUVEZPZGRFVF9XSQ?oc=5",
     "pub": "Sun, 13 Dec 2026 06:15:00 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3h4UGRFdWpCVlFaUkFRejFUY3p5WGNjRXUzUkh2RHRUaFdOcUNRVEZKNWZMaHo4NHN4SzVkVUt1OElkVTI2OGFUaFA2SEIzdEVvWFl5bWViZTMtMzBRZHZQLW1FZWV6N2JURDJOamlQUFNXYkVzcnh5LURVVlJodzdSVUh2SEN5OUdLQ2F0YTBiVGJyQk9obDdnQkpneVg5UTZ4WUh0Zk8?oc=5",
     "pub": "Sun, 13 Dec 2026 02:34:09 GMT",
     "src": "WKMG",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Starship has arrived: Super Heavy booster in Florida before first launch - Florida Today",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOG1jX041a2tiWFA0NHUxaDNuUy1HckZlcnlQQkRBQnRlRGE3NVlhSzJldE5oNzRnYV9zMExTS2w4V3dpQmM3OUpRS0tpOHlMZ3BWd05MbUdRbTZGbFMzOG1OM0JGN2ZJZ25LVDM1Z2xTVl9lLW85eWM3TnNmR2kxZXo0eWJUSkktWDlpNXRRZzdKVUNpUU1mVE5DZ1NGenZwa1B3WWJZZmVsS3BncUFZbmNWbnZkR3B6RWFvemx0d2JtQ3hVckpWd0xWQ3oxZ19mbGdaZkthNzRFc05vVGZic3BNUmFJeGVxZjBsYmROVzg?oc=5",
-    "pub": "Sun, 13 Dec 2026 00:02:00 GMT",
-    "src": "Florida Today",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   48559.65
+   48503.81
   ],
   "vixts": [
    0.822,
@@ -3020,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T08:02:58+00:00",
+  "checked": "2026-12-13T08:11:56+00:00",
   "openai": {
    "found": false
   },
@@ -3051,7 +3051,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,

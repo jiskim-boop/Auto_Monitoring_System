@@ -90,7 +90,7 @@
 </head>
 <body>
   <h1 style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px">
-    <span>시장 조기경보 시스템 <span style="font-size:11px;color:#5f6878;font-weight:400;letter-spacing:0">v2.26.4</span></span>
+    <span>시장 조기경보 시스템 <span style="font-size:11px;color:#5f6878;font-weight:400;letter-spacing:0">v2.26.5</span></span>
     <span style="display:flex;flex-direction:column;align-items:flex-end;gap:3px">
       <span id="visit-count" style="font-size:10px;color:#5f6878;font-weight:400;letter-spacing:0;font-family:'Space Mono',monospace"></span>
       <span id="view-hours" title="오늘 시간대별 뷰" style="display:none;align-items:flex-end;gap:1px;height:11px"></span>
@@ -174,7 +174,7 @@
       <b style="color:#9aa3b3">선행약세〔점수만·축 미반영·합산 최대 1.0〕:</b> 지수추세약세·AI약세·VIX추세·HY추세·CCC-BB확대·시장폭악화·금융상대약세(지수정상시)·HY/CCC-BB저점이탈(+30%)·괴리·폭축소·조정지속(고점−4%↓)<br>
       <b style="color:#8a93a6">표시:</b> <span style="color:#8a93a6">구성(강한/보조/선행약세) · <b style="color:#9aa3b3">선행 클러스터(신용/폭/펀딩 — 어느 영역이 문제인지)</b> · 위험 판정 축별 매트릭스 · 임계 근접도(미점등 상위) 상시 — 같은 단계 안에서도 깊이·다음 후보 식별</span><br>
       <b style="color:#8a93a6">역할:</b> <span style="color:#8a93a6"><b style="color:#9aa3b3">선행</b> — 시장 거래 신호(사모ETF 주가 등)로 먼저 울림. 확정 지표(HY/NFCI)는 나중에 따라옴 → 그게 상단 종합위험도. <b style="color:#9aa3b3">조기경보가 종합보다 먼저 반응하는 게 정상</b> · 선행이라 거짓경보 가능 · 보조도구</span><br>
-      <b style="color:#8a93a6">평가(사전등록·KLR):</b> <span style="color:#8a93a6">'경계'+ 최초 진입(<b style="color:#9aa3b3">v2.26.3~ 마감 확정 후 EOD 상태·그날 SPY 종가</b> — 이전 2건은 장중 진입·채점 그대로, 종가 감사 병기) → <b style="color:#9aa3b3">60거래일</b> 내 신호일 대비 SPX 종가 <b style="color:#9aa3b3">−10%</b> 또는 HY OAS <b style="color:#9aa3b3">+150bp</b> = 적중 · 재점등 30거래일 쿨다운 · 민감도 40/90일 병기 · <b style="color:#9aa3b3">사건 n&lt;5 결론 유보</b> · NSR 집계 — 월간 아카이브로 산출 · <b style="color:#9aa3b3">게이트 개정 26.07.04</b>(경계 2.5&amp;2축&amp;강1 ∨ 강2 · 위험 강3 — 경계 미진입·시계 미가동 중 개정, 구게이트 병기: 경계 2.5&amp;(강1∨2축)∨강2 · 위험 강2) · <b style="color:#9aa3b3">리플레이 캘리브레이션 26.07.05</b>(in-sample '07~'26 · 실물코드 4,905거래일: 경계→60거래일 내 −10% <b style="color:#9aa3b3">25~28%</b> · −10% 사건 선행 포착 10/10 · 리드 중앙 ~23거래일 · NSR≤3.0(신용경로 차단 하한) · 저스프레드 레짐 '23.7~은 HY+150bp 경로 0/6 — <b style="color:#9aa3b3">문턱·게이트 무조정</b>, 전향 원장 n≥5까지 동결)</span>
+      <b style="color:#8a93a6">평가(사전등록·KLR):</b> <span style="color:#8a93a6">'경계'+ 최초 진입(<b style="color:#9aa3b3">v2.26.3~ 마감 확정 후 EOD 상태·그날 SPY 종가</b> — 이전 2건은 장중 진입·채점 그대로, 종가 감사 병기) → <b style="color:#9aa3b3">60거래일</b> 내 신호일 대비 SPX 종가 <b style="color:#9aa3b3">−10%</b> 또는 HY OAS <b style="color:#9aa3b3">+150bp</b> = 적중 · 재점등 30거래일 쿨다운 · 민감도 40/90일 병기 · <b style="color:#9aa3b3">사건 n&lt;5 결론 유보</b> · 기준율·aNSR 병기(리플레이 비교 기준 · 전향 원장 aNSR은 n≥5부터 판단) · <b style="color:#9aa3b3">게이트 개정 26.07.04</b>(경계 2.5&amp;2축&amp;강1 ∨ 강2 · 위험 강3 — 경계 미진입·시계 미가동 중 개정, 구게이트 병기: 경계 2.5&amp;(강1∨2축)∨강2 · 위험 강2) · <b style="color:#9aa3b3">리플레이 캘리브레이션 26.07.05</b>(in-sample '07~'26 · 실물코드 4,905거래일: 경계→60거래일 내 −10% <b style="color:#9aa3b3">25~28%</b> · −10% 사건 선행 포착 10/10 · 리드 중앙 ~23거래일 · NSR≤3.0(신용경로 차단 하한) · 저스프레드 레짐 '23.7~은 HY+150bp 경로 0/6 — <b style="color:#9aa3b3">문턱·게이트 무조정</b>, 전향 원장 n≥5까지 동결)</span>
       <div id="klr-ledger" style="margin-top:5px;font-size:9px;color:#8a93a6;line-height:1.6;border-top:1px dashed #232b38;padding-top:4px"></div>
     </div>
     </div>
@@ -184,7 +184,7 @@
   <!-- 급변·트리거 배너 (해당 시에만 표시) -->
   <div class="alert" id="alert"><div class="lbl">⚠ 시장 위험 감지</div><div class="txt" id="alert-txt"></div></div>
 
-  <!-- AI 해설 (v2.26.1): 오늘 바뀐 것(전일 대비) · 지금 시장(위험·주의 구간·신용 전이) · 앞으로 볼 것(조건부, 점예측 없음) · 대응(PY 규칙표 라벨·골자 + 이유) — 입력은 엔진 실측으로 만든 자연어 브리핑(fetch_data.plain_brief → summary_prompt), 행별 자동 검증 후 실패 행은 규칙 문장 -->
+  <!-- AI 해설 (v2.26.5): 오늘 바뀐 것 · 지금 시장 · 앞으로 볼 것 · 대응 — 숫자가 든 사실 문장은 엔진 템플릿(매 사이클 최신 실측), 그 뒤 파란 글씨 한 문장은 모델 해석(숫자 0개 · 자동 검증 · 실패 행은 사실 문장만) · 대응 행은 규칙표 결과(엔진 전용) -->
   <div class="summary"><div class="lbl">AI 해설</div><div class="txt" id="summary">—</div></div>
 
   <div class="colhead" id="hist-toggle" style="margin-bottom:6px;color:#7aa5d6;cursor:pointer;user-select:none;display:flex;justify-content:space-between;align-items:center">
@@ -1518,10 +1518,13 @@ function renderKLR(d){
   // KLR 원장(자동 집행) — 서버(update_klr)가 박제·채점한 원장을 그대로 표시. 클라이언트는 계산 안 함(원장 단일 진실원).
   const el=$('klr-ledger'); if(!el) return;
   const k=d.klr||{}, ents=k.entries||[];
+  // v2.26.5(T2 표시 전용): 비교 기준(리플레이 기준율·aNSR)과 전향 적중률·aNSR — 서버(KLR_REF·stats)가 계산, 여기선 표시만
+  const R=k.ref, s=k.stats||{};
+  const refl=R?`<div style="margin-top:3px">비교 기준 <span title="${String(R.src||'').replace(/"/g,'')}" style="color:#6f7888;cursor:help">ⓘ</span>: 아무 날이나 60거래일 안 S&amp;P500 −10% <b style="color:#9aa3b3">${R.base60}%</b>(2010년~ ${R.base60_2010}%) · 조기경보 경계+ 날 <b style="color:#9aa3b3">${R.sig60}%</b>(${R.sig60_2010}%) · 단순 규칙(63일 고점 −7%) ${R.rule60}% → aNSR <b style="color:#9aa3b3">${R.ansr}</b>(2010년~ ${R.ansr_2010}) <span style="color:#6f7888">— aNSR = 헛경보율÷적중률 · 1 미만이면 무작위보다 나음, 1이면 정보 없음</span></div>`
+    +`<div>전향 원장: ${s.n?`60거래일 적중 ${s.hit60||0}/${s.n} = ${s.prec60}% → aNSR ${s.ansr!=null?s.ansr:'∞(적중 0)'}`:'판정 확정 0건 → 적중률·aNSR 산출 전'}</div>`:'';   // n<5 유보는 머리줄(s.hold)에 이미 표시
   if(!ents.length){
-    el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b> · 사건 0건 — 경계+ 최초 진입 시(마감 확정 후 EOD 상태) 그날 SPY 종가·HY OAS 자동 박제 → 60거래일 종가 자동 채점 · 쿨다운 30거래일 · 40/90 병기 · SPY 결측 시 원장 동결 · HY 결측일 진입은 SPX 경로만 채점`;
+    el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b> · 사건 0건 — 경계+ 최초 진입 시(마감 확정 후 EOD 상태) 그날 SPY 종가·HY OAS 자동 박제 → 60거래일 종가 자동 채점 · 쿨다운 30거래일 · 40/90 병기 · SPY 결측 시 원장 동결 · HY 결측일 진입은 SPX 경로만 채점${refl}`;
     return;}
-  const s=k.stats||{};
   const rows=ents.slice(-4).reverse().map(e=>{
     const col=e.status==='적중'?'#ff6b6b':e.status==='미적중(종결)'?'#37d6a0':'#ffb454';
     const corr=e.td_corr?` <span title="${(e.td_corr.reason||'').replace(/"/g,'')}" style="color:#c2a35e;cursor:help">(td 보정 ${e.td_corr.delta>0?'+':''}${e.td_corr.delta})</span>`:'';   // v2.23.6: 시장일 역행 과다계수 1회 보정 — 감사 표기
@@ -1531,7 +1534,7 @@ function renderKLR(d){
     const tag=ob?` <span title="v2.26.3 이전 규칙 — 장중 10분 표본으로 진입·채점(사후조정 없음). 종가 값은 감사용 병기이며 판정·통계에 쓰지 않음" style="color:#c2a35e;cursor:help">[장중 진입${e.eod_state?'·그날 마감 '+e.eod_state:''}]</span>`:'';
     return `<div style="margin-top:2px">▸ ${e.entry_date} 진입(${e.tier})${tag} · 기준 SPY ${b0}${e.hy0!=null?' · HY '+e.hy0+'%':''} · ${e.td}거래일${corr} · 최저 SPX ${m0}${e.max_hy_bp?' · HY +'+e.max_hy_bp+'bp':''} → <b style="color:${col}">${e.status}</b>${e.hit_reason?` (${e.hit_reason}·${e.hit_td}일차${e.hit40?'·40일내':''})`:''}</div>`;}).join('');
   const bb=s.by_basis&&Object.keys(s.by_basis).length?` (${Object.entries(s.by_basis).map(([b,v])=>(b==='종가'?'종가 ':'장중 ')+v.n).join('·')})`:'';   // v2.26.3: n은 전체 — 진입 기준별 내역 병기
-  el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b>${k.basis?` <span style="color:#6f7888">(진입·채점 ${k.basis.entry_basis} 기준 ${k.basis.since}~)</span>`:''} — 판정확정 n=${s.n||0}${bb} · 적중60 ${s.hit60||0} · 미적중60 ${s.miss60||0}${s.near7?` · <span style="color:#ffb454">근접미달(−7%↓) ${s.near7}건</span>`:''}${s.open?` · 추적중 ${s.open}`:''}${s.hold?` · <b style="color:#ffb454">${s.hold}</b>`:''}${rows}`;
+  el.innerHTML=`<b style="color:#9aa3b3">KLR 원장(자동 집행)</b>${k.basis?` <span style="color:#6f7888">(진입·채점 ${k.basis.entry_basis} 기준 ${k.basis.since}~)</span>`:''} — 판정확정 n=${s.n||0}${bb} · 적중60 ${s.hit60||0} · 미적중60 ${s.miss60||0}${s.near7?` · <span style="color:#ffb454">근접미달(−7%↓) ${s.near7}건</span>`:''}${s.open?` · 추적중 ${s.open}`:''}${s.hold?` · <b style="color:#ffb454">${s.hold}</b>`:''}${refl}${rows}`;
 }
 function renderEWInputs(d){
   // R3 출석부: 서버(ew_inputs)가 매 사이클 점호한 결측 목록 표시 — 결측=신호 미평가=점수 하한 편향 경고
@@ -1580,12 +1583,14 @@ async function load(){
       const sm=d.summary, esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
       if(sm.change!=null&&sm.regime!=null){   // v2.26.1: 4행에 머리표(오늘 바뀐 것·지금 시장·앞으로 볼 것·대응) — 엔진 브리핑 접지 자연어 해설(summarize_engine)
         const noChg=/^(전일 대비 유의 변화 없음|어제와 비교해 눈에 띄는 변화는 없습니다)/.test(sm.change);
-        const row=(lab,txt,col,pre)=>`<div style="display:flex;gap:8px;align-items:baseline;margin-top:5px"><span style="flex:0 0 76px;font-size:10.5px;font-weight:700;color:#5aa0ff">${lab}</span><span style="flex:1;min-width:0;font-size:13px;font-weight:500;line-height:1.6;color:${col}">${pre||''}${esc(txt)}</span></div>`;
-        let hh=row('오늘 바뀐 것',sm.change,noChg?'#8a93a6':'#dbe7f5')+row('지금 시장',sm.regime,'#c9d3e2');
+        const E=sm._eng, I=sm._int||{};   // v2.26.5: 사실 문장(엔진) + 해석(모델, 숫자 없음)을 나눠 표시 — 구버전 data.json은 합친 문장 그대로
+        const body=(r,txt)=>E&&E[r]!=null?esc(E[r])+(I[r]?` <span title="AI 해석 — 숫자 없음 · 자동 검증 통과" style="color:#8fc1ff">${esc(I[r])}</span>`:'')+(r==='regime'&&sm._geo?esc(sm._geo):''):esc(txt);
+        const row=(lab,html,col,pre)=>`<div style="display:flex;gap:8px;align-items:baseline;margin-top:5px"><span style="flex:0 0 76px;font-size:10.5px;font-weight:700;color:#5aa0ff">${lab}</span><span style="flex:1;min-width:0;font-size:13px;font-weight:500;line-height:1.6;color:${col}">${pre||''}${html}</span></div>`;
+        let hh=row('오늘 바뀐 것',body('change',sm.change),noChg?'#8a93a6':'#dbe7f5')+row('지금 시장',body('regime',sm.regime),'#c9d3e2');
         if(sm.outlook!=null&&sm.stance!=null){   // 대응 배지 색 = 스탠스 규칙표 레벨(4 최대 방어·3 방어·2 중립·1 정상)
           const SC={4:'#ff3b6b',3:'#ff6b6b',2:'#ffb454',1:'#37d6a0'}, sc=SC[sm.stance_lv]||'#aab3c5';
-          hh+=row('앞으로 볼 것',sm.outlook,'#c9d3e2');
-          hh+=row('대응',String(sm.stance).replace(/^스탠스[^—]*—\s*/,''),'#dbe7f5',`<span style="display:inline-block;padding:0 7px;border-radius:9px;background:${sc};color:#0c1620;font-weight:700;margin-right:6px;font-size:11.5px">${esc(sm.stance_lab||'')}</span>`);
+          hh+=row('앞으로 볼 것',body('outlook',sm.outlook),'#c9d3e2');
+          hh+=row('대응',esc(String(sm.stance).replace(/^스탠스[^—]*—\s*/,'')),'#dbe7f5',`<span style="display:inline-block;padding:0 7px;border-radius:9px;background:${sc};color:#0c1620;font-weight:700;margin-right:6px;font-size:11.5px">${esc(sm.stance_lab||'')}</span>`);
         }
         $('summary').innerHTML=hh;
       } else { $('summary').textContent=sm.text; }   // 구버전 data.json 호환

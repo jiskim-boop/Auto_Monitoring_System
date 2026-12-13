@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T02:52:23+00:00",
- "version": "2.26.6",
+ "updated": "2026-12-13T03:02:51+00:00",
+ "version": "2.26.7",
  "prices": {
   "NVDA": {
    "price": 127.53,
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47893.04,
-   "chg": 2.05,
-   "chg5": 1.03,
-   "chg20": -21.69,
-   "sma20": 53668.59,
-   "sma50": 64999.97,
-   "sma200": 70135.14,
+   "price": 47960.93,
+   "chg": 2.2,
+   "chg5": 1.18,
+   "chg20": -21.58,
+   "sma20": 53671.99,
+   "sma50": 65001.33,
+   "sma200": 70135.52,
    "high3m": 84011.97,
-   "reg": 47893.04,
+   "reg": 47960.93,
    "pre": null,
    "post": null,
-   "regClose": 47893.04,
+   "regClose": 47960.93,
    "sess": "reg",
-   "mt": 1797130306,
+   "mt": 1797130938,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "AMD vs Nvidia Chart: 30% Claim vs 2x MLPerf Gain - shattered.io",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMG1zRFRXMkh0RlJOV2N4RlBnbWtRTnBBZjVWZzUtek5EaHVxeEp5S2tCeFJNLTBqeDNrVFRhQlF5SVBvY1lpQzk5R3B2OENTOUpBRW83azFNODhXai1BdFRESGR1RTc2NGNPU0xDaU00cHA5clJJNVk0UGlBeFZVZklTa18xVmJpMGZXdmZfVktPb1JnSzZ3NTlIX1o?oc=5",
+    "pub": "Sun, 13 Dec 2026 02:54:28 GMT",
+    "src": "shattered.io",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "SpaceX Starship Super Heavy Rocket arrives in Florida - WKMG",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3h4UGRFdWpCVlFaUkFRejFUY3p5WGNjRXUzUkh2RHRUaFdOcUNRVEZKNWZMaHo4NHN4SzVkVUt1OElkVTI2OGFUaFA2SEIzdEVvWFl5bWViZTMtMzBRZHZQLW1FZWV6N2JURDJOamlQUFNXYkVzcnh5LURVVlJodzdSVUh2SEN5OUdLQ2F0YTBiVGJyQk9obDdnQkpneVg5UTZ4WUh0Zk8?oc=5",
     "pub": "Sun, 13 Dec 2026 02:34:09 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQbnhhcGEtOXpqM09MZEJBQXZfZHhPeExQV0IxLTNTek04QjRpYjFDelVzMzNRb3lELTc5bmNlaElDaHhvS1JrcGsxeGtydTlpakVoWmNqTjRleUcwUlFYNFNuVmNfQnVlamlocF96VlhBNnBpdk1FcmlUY3BqUXFVZGlucFNDLUp5ekpCb3VSdzU4a3cyOURJQnZ4RjM5ZTdBVU1jTmozWlBVczQtWHduaXUteWl1SVRrSWJ5M2lmdllOQUJXMEdLSlJHWmRfbTdTWlBNaF9rbFh1TG82R2o2QVpnNlN4ZkhOemVScnpNZExsUDJKbndrYVFBeDltaFJiRGVqdW84WjdIQWJLTi1vcVhpS3FRd1FUVExZ?oc=5",
     "pub": "Sat, 12 Dec 2026 21:35:52 GMT",
     "src": "The Globe and Mail",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Older NVIDA GPU + 8GB VRAM + Intel/AMD GPU support for ACE Music V1 Flash · Pinokio - Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RdjZCaHRhN1FGMk5OZEZJUktabkpjOG8xdzk5T05mbjJhOTgydDlkWXZ4czdwNGtTRUZj?oc=5",
-    "pub": "Sat, 12 Dec 2026 20:53:31 GMT",
-    "src": "Howl.Link",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    65305.06,
    61161.91,
    59959.48,
-   47894.13
+   47960.93
   ],
   "vixts": [
    0.822,
@@ -2983,7 +2983,7 @@
   "last_ok": "2026-07-09T15",
   "excluded": true
  },
- "visitors": 787,
+ "visitors": 788,
  "visit_hours": [
   20,
   13,
@@ -2997,7 +2997,7 @@
   46,
   37,
   55,
-  35,
+  36,
   21,
   40,
   44,
@@ -3020,7 +3020,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-13T02:52:08+00:00",
+  "checked": "2026-12-13T03:02:40+00:00",
   "openai": {
    "found": false
   },
@@ -3235,7 +3235,7 @@
    "fund": "주의 capex/OCF ≥ 0.8 ∨ 순부채 1년 증가 ≥ $50bn · 위험 capex/OCF ≥ 1.0 ∨ FCF 합계 < 0 [제안]",
    "money": "주의 capex 증가율 − 매출 증가율 ≥ +40%p ∨ NVDA 매출 yoy < +20% · 위험 공급망 3사 중 2곳+ 매출 역성장 ∨ 하이퍼 매출 yoy 중앙값 ≤ +5% [제안]",
    "neo": "주의 고점 대비 중앙값 ≤ −30% ∨ 1종목+ 첫 종가 하회 · 위험 (중앙값 ≤ −50% ∧ 과반 ≤ −50%) ∨ 과반 첫 종가 하회 [제안]",
-   "gpu": "주의 H100 임대가 90일 ≤ −10% · 위험 H100 임대가 90일 ≤ −20% [제안]"
+   "gpu": "주의 H100 SXM 시큐어 정가 90일 ≤ −10% · 위험 H100 SXM 시큐어 정가 90일 ≤ −20% [제안]"
   },
   "crit": {
    "bubble": {
@@ -3255,8 +3255,8 @@
     "r": "(중앙값 ≤ −50% ∧ 과반 ≤ −50%) ∨ 과반 첫 종가 하회"
    },
    "gpu": {
-    "a": "H100 임대가 90일 ≤ −10%",
-    "r": "H100 임대가 90일 ≤ −20%"
+    "a": "H100 SXM 시큐어 정가 90일 ≤ −10%",
+    "r": "H100 SXM 시큐어 정가 90일 ≤ −20%"
    }
   },
   "daily": {
@@ -3378,6 +3378,372 @@
      }
     },
     "hist": [
+     {
+      "d": "2026-06-11",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-06-15",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-06-25",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-06-26",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-07-02",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-07-11",
+      "c": null,
+      "s": 2.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-07-29",
+      "c": null,
+      "s": 2.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-03",
+      "c": null,
+      "s": 2.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-04",
+      "c": null,
+      "s": 2.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-10",
+      "c": null,
+      "s": 2.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-14",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-22",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-23",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-25",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-28",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-08-31",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-09-02",
+      "c": null,
+      "s": 3.29,
+      "src": "wb"
+     },
+     {
+      "d": "2026-09-11",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-09-15",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-09-21",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-09-25",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-09-27",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-09-28",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-03",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-04",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-05",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-08",
+      "c": null,
+      "s": 3.49,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-09",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-12",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-13",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-14",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-15",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-16",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-18",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-19",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-22",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-26",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-28",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-29",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-10-31",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-02",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-05",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-08",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-09",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-11",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-12",
+      "c": null,
+      "s": 3.99,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-15",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-16",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-17",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-18",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-20",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-22",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-23",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-25",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-26",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-27",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-29",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-11-30",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-12-02",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-12-07",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
+     {
+      "d": "2026-12-10",
+      "c": null,
+      "s": 4.39,
+      "src": "wb"
+     },
      {
       "d": "2026-12-12",
       "c": 2.69,
@@ -3515,13 +3881,18 @@
    "pcie_comm": 1.99,
    "h200_comm": 3.59,
    "b200_comm": 5.98,
-   "chg90": null,
-   "n": 2,
+   "chg90": 25.8,
+   "chg90_base_d": "2026-09-15",
+   "chg90_base": 3.49,
+   "chg90_comm": null,
+   "n": 63,
+   "n_wb": 61,
+   "first": "2026-06-11",
    "last": "2026-12-13",
    "hit": false,
    "missing": [],
-   "lv": "n",
-   "why": "90일 이력 부족(2일 누적 · 90일째부터 판정)"
+   "lv": "g",
+   "why": "H100 시큐어 90일 +25.8% (09-15 $3.49 → $4.39) — 주의선 미달"
   },
   "verdict": {
    "lv": "a",
@@ -3535,13 +3906,13 @@
    "fire_lit": [
     "neo"
    ],
-   "n_ok": 4,
+   "n_ok": 5,
    "levels": {
     "bubble": "a",
     "fund": "a",
     "money": "a",
     "neo": "a",
-    "gpu": "n"
+    "gpu": "g"
    },
    "rule": "위험 = 발화(④⑤) 위험 ∧ 연료(①~③) 주의+ 2칸 이상, 또는 위험 3칸+ · 주의 = 발화 주의+ 1칸, 또는 연료 위험 2칸 · 연료만 쌓이면 안정(누적 표시) · 판정 가능 칸 3 미만 = 대기"
   },

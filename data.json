@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:45:42+00:00",
+ "updated": "2026-12-14T22:47:39+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 105.9,
    "sess": "reg",
-   "mt": 1797287697,
+   "mt": 1797287824,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 45625.52,
-   "chg": -4.12,
-   "chg5": -9.51,
-   "chg20": -23.64,
-   "sma20": 52266.67,
-   "sma50": 63642.08,
-   "sma200": 69908.86,
+   "price": 45377.61,
+   "chg": -4.64,
+   "chg5": -10.0,
+   "chg20": -24.05,
+   "sma20": 52254.27,
+   "sma50": 63637.12,
+   "sma200": 69907.51,
    "high3m": 84011.97,
-   "reg": 45625.52,
+   "reg": 45377.61,
    "pre": null,
    "post": null,
-   "regClose": 45625.52,
+   "regClose": 45377.61,
    "sess": "reg",
-   "mt": 1797288303,
+   "mt": 1797288429,
    "ok": true
   },
   "USO": {
@@ -1076,11 +1076,11 @@
    "post": null,
    "regClose": 161.72,
    "sess": "reg",
-   "mt": 1797288304,
+   "mt": 1797288430,
    "ok": true
   },
   "KRW=X": {
-   "price": 1324.06,
+   "price": 1324.01,
    "chg": -0.14,
    "chg5": 0.62,
    "chg20": -0.69,
@@ -1088,12 +1088,12 @@
    "sma50": 1333.97,
    "sma200": 1395.71,
    "high3m": 1384.86,
-   "reg": 1324.06,
+   "reg": 1324.01,
    "pre": null,
    "post": null,
-   "regClose": 1324.06,
+   "regClose": 1324.01,
    "sess": "reg",
-   "mt": 1797288306,
+   "mt": 1797288431,
    "ok": true
   },
   "^OVX": {
@@ -1270,38 +1270,202 @@
  "news": {
   "credit": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Janus Henderson and Bitwise partner on ETF for AI buildouts - Asset Securitization Report",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGtUa0NuRlRkQ3hUUF9qcEJydUxtODN3MEMxZFI2emdYekpXV0pDazlwYnJ1WkNna0tuOXk4aFZRbEtjMnNhVjU4aXlQRGQxNEhrN3Z2Q3pCNDJPdWM4X3lpVG4tWnZjaEE2c0tyNTBSOXBmV0l5UEgyN2ZfSGZhSWpWQ3NiUUhKTnlabjdEcS1tYTBCNWhZbmF2aThVMEY5WlE?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:04:39 GMT",
+    "src": "Asset Securitization Report",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave signs $4.35 billion credit facility to fund GPU cluster buildout - MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM05JZENTSHo4YW82M3d3Uk90RVdqWHh4c3pkZlJ5M0Q1Z0ltN3JvbjdTUnhyT19XNmE0TXREWEpVSFRKS2pRRzNVNzl0WXZ5QTd2Z05tMm5DZnZBXzZFbWxLNmlwcVV4b2NxQi1kak9OZUdCYVNDY1NGanZQN0tSSlM0ZnVGMnZIcWlmTjNEaDktVWZSX21OVGpZNUwzaFRGMkt3bGNMbmxmekxxOWxIQllWWXBUTU9L?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:21:59 GMT",
+    "src": "MLQ.ai",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Absci to Announce Interim Data from the Phase 1/2a HEADLINE™ Trial of ABS-201 for Pattern Hair Loss on Tuesday, December 15 - The Manila Times",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQczhtYlVHdE9WaU1mTEdsWkk0TVZadWRITllkLXNJcVVBNXNha3haWXBWWTRJS2RnMV9idHFHcHpWSEdLWnpwcUs4Z3FudHlueVdydUF5QnQ4QlpwUnZYMGgwM2x4b2k2MHRYazY1VC16Q3JQN09ISUdPV0Rnbm5GVENoLTVvSURycGxSTWQzQXl1ZEF5YnJxMlJrci03ZzAzajN0eDJxR2RYYTdVNEdnRmpWa2tmdW9mRzhPWVdKRXVsV1MxekU5NkpJclQ1dVFBcEtpV2lId3Zpa192LW5LNjJVVEpOdWxWOHhRaFVmUUF1V1o0di1MbnlNbURIakE4NzlFRmVxaFJicTd2Y2pDWTY1OU1CVF9QMVNXaUIxTdIBpAJBVV95cUxQRHY1OFd1dVFXUXlmWkpuVWtBX1JWM1pMRjFYT3dGOC1SSnZpcVdqMkNlc2c1TTB6cGwwVnRBR1JvRURJT0xhVXBJVXdRS1BEaXNzbHhoYk1qT1h1RzZrNHdZdWtvdUc5Vm9tdWhLdHBkLXViTkZuNmxhanlTbTNxMEY3UThKTnRqNy1QdG1UTFFCcjc0QURMU1lWaVFnYWxIRk92RXQzb1kwVVdlanVOSWd5Y04zclNXUTQxX3lQdnpac3JnYmdjM0JrWXc5RFllWS1jU1pUZFlReHIxZHREN0xWUV9tb0tZVllSWEVjQ2hoMkN6U2Z1VmZHNGlBU29BUDd1MEtxRDYtTFRKbHYydE1TcUd0eHJvWm4tQXpSdl9jcE5X?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:16:16 GMT",
+    "src": "The Manila Times",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave Closes $4.3B Loan Rated A- | 7.4% Yield On Facility Debt - Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQbVJzZjd5Sklob2lEUjdkNVF3aVhtVXQ1eXlteEhoMTZGcmFkLWJhLUZ3c2JramNtMGU4?oc=5",
+    "pub": "Mon, 14 Dec 2026 19:07:53 GMT",
+    "src": "Howl.Link",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave Closes $4.3B Delayed-Draw Term Loan to Expand AI Infrastructure - Unite.AI",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObXUxZEpnV20zeXZpeVFLWFdrQWVCaGc2VkhKTXBRMEN3VjhueUduenUzN3JKUlhwMVNaRE5abExEZk1peG9SZ0FEYVZ3RzdRWnRsWHVUZjFiUzZ3aGVkZTZyYWdsUXJCRmNWV2t6MVpmajRSV0hOLUFENmRRREt1OHdISWdhNVltVHNCcjV5WFdLZzVpVmtUaXBR?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:54:05 GMT",
+    "src": "Unite.AI",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Wison New Energies obtains AiP for floating power data center - Offshore Magazine",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRG9iajNZMEtQYnN6MmNlOWtRNkxOY0lTVDhxRGdvaWhVTmk2UEhFQ240ZUNrM3k0bUhId0hDVzh6UndEYkFtMmtBVjhFdlZoR2N4RjZIVHFEQXd4ZG9vS1Brb1BCRHA3eGM4VlFVX1JOdGc4UVVpNEdyMEVaVnlSRTlpQmYzSTVCYk9LdFZEWFdYcTdJZ0VjcVZOMFhpdXFDaDFaTUZGa190SzZ1aUIyZ2FmWVlGY3NreUhrcVB2djd3TUlXanlrVGNlQ3Z3eGpDZ0p4c3gtVHZYQQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:48:45 GMT",
+    "src": "Offshore Magazine",
+    "trig": false,
+    "geo": false
    }
   ],
   "fundamental": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Hyperscaler Cash Flow Turns Negative as AI Spending Doubles, and Lance Roberts Sees a 2028 Recovery - Energy News Beat",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMktwSjIzclRRRmc4OEI2NjFhN0RGMWtjY2lHQmxtNnhxdjRhaDFXaFF0SVpfVDBpdkdnRHFJelFKdmRuQktxWUNiak1WdmtuT2YzS21WMzJOV3E4LVJRNHlSWWFFYnRHcDF5cnRCNGdGUkw5TmtDbFM4LUIwZDBXUFB3ZXMyREZ0aTNZUlJBOUFkNkI5ODlTWlpWOUhVbXFwdUNTcXF2azBuWTBkOXZEMnpSaWpHT2dqWmFWNTFxTlJMOWV6cFQ4?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:30:00 GMT",
+    "src": "Energy News Beat",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "OpenAI could price near Anthropic's valuation, says Neostellar's Willy Lee - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUtpYWthdmdaNTVoX3hDY2xlcmhJcjZ4dkJ2dFM5WnVSSFNFWDBYOFJIWHR4SjJ2MmVaLThSeDlTVTNPd1plUWFxVlNXNmVlOGlNcDIyblR4YWktYll5Z1ZQQTBjTWdaNmhMZjF2WGJjblJrNkNzbXd3VFpQMmtpTGhrY2E0SV95VUI3aWJvM0w3OEQwZ2J5UDdSRklGNlRkLUxtUHVhZ3h5aGJpdXFwMTZPdEo?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:12:25 GMT",
+    "src": "CNBC",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oracle Raises Quarterly Capex to $30.8 Billion as AI Buildout Expands - www.tokenpost.com",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pb0hlb3hzdmdON0VROE5URDZ4cFRSOGVTUjlVTkhtN1BpbkxDYmVWZHFPSzFsVkpkMTZRcjVTdXNqV3l4U3htMTZfVGVnSWxOSVJMVWgzQWo?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:53:04 GMT",
+    "src": "www.tokenpost.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oracle’s quarterly capex hits $30.8 billion, far above analyst estimates - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95Q3B1YWhXN01rNWxteXBFd3V3cTlLbldyWEk2c0ZyZEd6ME54S3ZPSnJVR1ZuWWh0X0I1aXdRdWpLNXFmMlJGOXdxeG5ZaHZvai1MeUs0dW9EVXZURXRkVFlnaG5PWlZYUkhYRjdQLVNoZENSVGhBUw?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:44:45 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "USSF-491 Mission - SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:44:16 GMT",
+    "src": "SpaceX",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oracle Spent $1.40 on Capex per $1 of Revenue, Up From $0.75 - FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUGp5UkZqOTAyZmw2YzdGZHpTLVJINWZ1WGVXdUlxcERyakp5RGtGWXhMY1pjWXpPeV94Ui10ZVZGVkdPSEpKUXJWY1M0VTB6ak80X0VlUnVweXV2aTB1NS1KN2VkelVzT1VrVEhhS3lrcllRbXlfaXluYzRycUtnSlR4SEx5UGxjR3BaNQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:43:13 GMT",
+    "src": "FourWeekMBA",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Dow and S&P 500 fall into correction territory as megacap tech leads the selloff - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV1EyV3ZXX2xKTHBacVZQMFlTcVVrUHJGTUZYUk9lb25iWEVLc3MyZFp6MlNRZ3NRT1JKc0VNdmo1NUlqa3N2TklPakRLSkFZYU9NbC1aVFZpQUdpbDV0enJYMjFQeXVVU3FMTTZNRFRFWFhEczJESDlQV0NTQ3VLeVFBS3EyR2dYUGlqelAwQXdVNFdnamlSRUdRSVBzcHlJVC1KLUYxMWVnUnlaT1ZMMjRNVktYQ0h3b2ljVHZjc05TQ1dWNVU5T3RQSm1wblhqV05Mek5jTzhoVzRYbHc?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:46:38 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "The Iran war a threat to Middle East oil dominance - Troy Media",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTNLUlVXS0RlY21KSUl6ODBpa3RsMnJBeXIweGJKcEZkU1BhQjZKdlhIYk9ld0dOTlhyWUszaHFVV3RTb0RqNU1QQmlkUG9fUjFRdF9xLTViQ3ZJYjJGakVOeVhfNW5KX01pYVBwM0J4OTN2Q2tEX0dySm5fb0twTC1od0Nxd0ZubUE?oc=5",
+    "pub": "Mon, 14 Dec 2026 20:53:49 GMT",
+    "src": "Troy Media",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Weekly market commentary - BlackRock",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+    "pub": "Mon, 14 Dec 2026 19:30:14 GMT",
+    "src": "BlackRock",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil edges higher from 4-month lows on worries about Middle East supply - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+    "pub": "Mon, 14 Dec 2026 18:22:52 GMT",
+    "src": "Reuters",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "VIX Rises 5.55% to 24.54 as Fed Concerns Lift Volatility - ad-hoc-news.de",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSUtMOFZxRlN3REdPMXFTUjc2dHpGWFR0YTVQZE1Gb2djLUpyX1JVQmY4QjJCMjJRTmxLd3Q0d19iRkMwa2lYWGg3QUhSUXVaTWdpMW1QRzRzUklmM0Nxb0RPbzBzdDkzRW9NdUpqTzBWaTRNcXdNRi12ck9TdHlETUF6eS1ZSFV5SzJhWDBtbklnNTlnbGpDLU1Ra2xBbnpGRVhGWTFzXy1nUG9lNWVPMXBtUnhKNVlPUzQ4VVFIa2RXSnc?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:49:14 GMT",
+    "src": "ad-hoc-news.de",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Is Housing About To Break The Labor Market? - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ18xZXhQSTNLVVhFczlmZC1ROXVVVFFLM2E4WUtiazgzdHNNRXdjbDVxRktrZVNtZjlzbGEyQTd5U0h3al85SVhzQXllSUwtQzU0X2t1MTA0VFEydFNZOGRNMEc5Um5LQ25TdmZPUGtoVmpMV3UtRHFNVVJQU1dTMENRd3gxQQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 17:39:25 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
    }
   ],
   "flow": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Copper Price News: A $4 Billion Reason to Watch Rio Tinto Stock Closely Today - Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX1FqeHRYNFlEM25VUEZkRDFXbUpMdzJfcm5RUmJKakVucXd1WGtqemFFbG84TU9Ocnlvb3UtQ0lUcm1Xd29mYkc4ZVRZMFVBVEJmdEdzUVhWSGVQbjR1VzVSbjlUNUpPRTB2TFd2U0VNbkdpc1AtZGNfVnhrak5YZ2VSckNvLTBOT1ViNEwxV2g4dlNkcW92QXFCanpCOWVlNnNabXhMRGc5dWtxdDdMLTJiS3ZvVWtwLWlN?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:14:13 GMT",
+    "src": "Barchart.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Crude Prices Move Higher as Saudi Oil Production Declines - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLW8xdERUZzlTX2xjeWoyb0RoX2cwVWdqd1JaY3VzelBMemZDLXJkaU83S1dvcGh2QlpQeE95V2Y0T0VqbTJ2emtnZzRtZXc3dTI3VnFZR0kyQm9weF82bHdQOFh4SnhqbUw3M1RkUEwyVXh1VXlPVHAzcl85UTNKcU84am5rOWZuXzViMXhTMzM2QQ?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:47:00 GMT",
+    "src": "Nasdaq",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "U.S. Dollar Index Today – Dec. 14, 2026, 2 PM ET - STL.News",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xbGpIX1UwUHFUVmN2aU5lNnFrVHRfeVdBaTd0U0laQUR6cDRXQkY5bUd1cktVYzhSUHN5bHNPcTFMSmlrRk1ZZ3ZValNRT3dzNmpRVFN5YldlYWx6QVpXc2NDeXgtamI4NFlLOWlFTXlSMkpIT0Nz?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:24:48 GMT",
+    "src": "STL.News",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Copper miners on course for worst quarter since 2022 as price touches year low - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcDZ3Zmh4ODA5dy1QZkpmWUpJMXY0cHgzYUQ1RFdnQVN6eE4yODl5VGJUVGMzNHJfNHRCSU1FU0E3Sk56dTFEZFFEVG1udGl4TXRuekdlZlNjZVZPNUh2U1BVVVptNTc4cTNRUW1Wd3FQWFJLZU1FZE1vdXVtVklreEtmTzF2aTdWZktybTRBbjY5YzN1NHgwT3AtWWl1RFlYRmV1OA?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:16:39 GMT",
+    "src": "Mining.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "USD/JPY Price Forecast — USDJPY (161.87) 163.00 Upside Target on 275 bp Rate Gap Ahead of BoJ 1.50% Hike - TradingNEWS",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2lhenZtTkRIR05FZml2V3lWX3l0c3FUMzZwNUtVWkZvT0FfV0FGajZBRnRFaTZsejdIMWFVS2JQVzk4N05oWURuZHZxT05hYkpTc2QyZ2dKQjIzLXJBbkw3UDJkcDc5N1VYV3VlVlFsX3gzN3h6TEtDUHRsXzRjS2NGdko4ZkJWOW1PckpXY0N2eDRrQWE2bWNsZlBPTDBvQW5zUjJzMzkxazRKUVVVZ09IT1lVSVJPRlE?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:06:38 GMT",
+    "src": "TradingNEWS",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "“Will Buying Now Make Money?” ... Superweak Yen at a 19-Year Low: A PB’s Advice [PB Recipe] - 파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtVktfX2lfNWo4cUt4anFlbXlfem9xRldQS2dYT2ZPVHFidFBzUk1za3hRd0gzeE9GMWJ0S2lKTWc5ZlNpaTN3aWNTMkJGbnNvSjlNRmVWaHk?oc=5",
+    "pub": "Mon, 14 Dec 2026 21:00:00 GMT",
+    "src": "파이낸셜뉴스",
+    "trig": false,
+    "geo": false
    }
   ]
  },
@@ -1601,7 +1765,7 @@
    64855.84,
    61210.98,
    59535.66,
-   45655.13
+   45273.17
   ],
   "vixts": [
    0.883,
@@ -2883,7 +3047,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-14T22:45:26+00:00",
+  "checked": "2026-12-14T22:47:28+00:00",
   "openai": {
    "found": false
   },
@@ -3042,7 +3206,7 @@
   "dollar": {
    "dxy": 105.91,
    "dxy_chg20": 2.41,
-   "usdkrw": 1324.06,
+   "usdkrw": 1324.01,
    "usdkrw_chg20": -0.69,
    "hit": false,
    "missing": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:12:20+00:00",
+ "updated": "2026-12-14T22:22:13+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -842,20 +842,20 @@
    "ok": true
   },
   "^SKEW": {
-   "price": 140.92,
-   "chg": 0.58,
-   "chg5": -7.43,
-   "chg20": -6.15,
-   "sma20": 145.0,
-   "sma50": 149.09,
-   "sma200": 146.24,
+   "price": 143.61,
+   "chg": 1.91,
+   "chg5": -2.26,
+   "chg20": -2.4,
+   "sma20": 144.82,
+   "sma50": 149.06,
+   "sma200": 146.22,
    "high3m": 168.59,
-   "reg": 140.92,
+   "reg": 143.61,
    "pre": null,
    "post": null,
-   "regClose": 140.92,
+   "regClose": 143.61,
    "sess": "reg",
-   "mt": 1797026446,
+   "mt": 1797285618,
    "ok": true
   },
   "^MOVE": {
@@ -879,7 +879,7 @@
    "price": 105.91,
    "chg": 0.38,
    "chg5": 1.21,
-   "chg20": 2.42,
+   "chg20": 2.41,
    "sma20": 104.47,
    "sma50": 103.06,
    "sma200": 101.4,
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 105.91,
    "sess": "reg",
-   "mt": 1797285697,
+   "mt": 1797286296,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46396.07,
-   "chg": -2.5,
-   "chg5": -7.98,
-   "chg20": -22.35,
-   "sma20": 52305.2,
-   "sma50": 63657.49,
-   "sma200": 69913.05,
+   "price": 46342.19,
+   "chg": -2.61,
+   "chg5": -8.09,
+   "chg20": -22.44,
+   "sma20": 52302.5,
+   "sma50": 63656.41,
+   "sma200": 69912.76,
    "high3m": 84011.97,
-   "reg": 46396.07,
+   "reg": 46342.19,
    "pre": null,
    "post": null,
-   "regClose": 46396.07,
+   "regClose": 46342.19,
    "sess": "reg",
-   "mt": 1797286304,
+   "mt": 1797286901,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.71,
-   "chg": 0.09,
-   "chg5": 0.6,
+   "price": 161.72,
+   "chg": 0.1,
+   "chg5": 0.61,
    "chg20": 1.21,
    "sma20": 160.07,
    "sma50": 158.93,
    "sma200": 159.31,
-   "high3m": 161.71,
-   "reg": 161.71,
+   "high3m": 161.72,
+   "reg": 161.72,
    "pre": null,
    "post": null,
-   "regClose": 161.71,
+   "regClose": 161.72,
    "sess": "reg",
-   "mt": 1797286306,
+   "mt": 1797286899,
    "ok": true
   },
   "KRW=X": {
-   "price": 1324.38,
+   "price": 1324.35,
    "chg": -0.12,
    "chg5": 0.64,
    "chg20": -0.67,
-   "sma20": 1329.28,
+   "sma20": 1329.27,
    "sma50": 1333.97,
    "sma200": 1395.71,
    "high3m": 1384.86,
-   "reg": 1324.38,
+   "reg": 1324.35,
    "pre": null,
    "post": null,
-   "regClose": 1324.38,
+   "regClose": 1324.35,
    "sess": "reg",
-   "mt": 1797286309,
+   "mt": 1797286734,
    "ok": true
   },
   "^OVX": {
@@ -1270,6 +1270,14 @@
  "news": {
   "credit": [
    {
+    "title": "Janus Henderson and Bitwise partner on ETF for AI buildouts - Asset Securitization Report",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGtUa0NuRlRkQ3hUUF9qcEJydUxtODN3MEMxZFI2emdYekpXV0pDazlwYnJ1WkNna0tuOXk4aFZRbEtjMnNhVjU4aXlQRGQxNEhrN3Z2Q3pCNDJPdWM4X3lpVG4tWnZjaEE2c0tyNTBSOXBmV0l5UEgyN2ZfSGZhSWpWQ3NiUUhKTnlabjdEcS1tYTBCNWhZbmF2aThVMEY5WlE?oc=5",
+    "pub": "Mon, 14 Dec 2026 22:04:39 GMT",
+    "src": "Asset Securitization Report",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave signs $4.35 billion credit facility to fund GPU cluster buildout - MLQ.ai",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM05JZENTSHo4YW82M3d3Uk90RVdqWHh4c3pkZlJ5M0Q1Z0ltN3JvbjdTUnhyT19XNmE0TXREWEpVSFRKS2pRRzNVNzl0WXZ5QTd2Z05tMm5DZnZBXzZFbWxLNmlwcVV4b2NxQi1kak9OZUdCYVNDY1NGanZQN0tSSlM0ZnVGMnZIcWlmTjNEaDktVWZSX21OVGpZNUwzaFRGMkt3bGNMbmxmekxxOWxIQllWWXBUTU9L?oc=5",
     "pub": "Mon, 14 Dec 2026 21:21:59 GMT",
@@ -1306,14 +1314,6 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRG9iajNZMEtQYnN6MmNlOWtRNkxOY0lTVDhxRGdvaWhVTmk2UEhFQ240ZUNrM3k0bUhId0hDVzh6UndEYkFtMmtBVjhFdlZoR2N4RjZIVHFEQXd4ZG9vS1Brb1BCRHA3eGM4VlFVX1JOdGc4UVVpNEdyMEVaVnlSRTlpQmYzSTVCYk9LdFZEWFdYcTdJZ0VjcVZOMFhpdXFDaDFaTUZGa190SzZ1aUIyZ2FmWVlGY3NreUhrcVB2djd3TUlXanlrVGNlQ3Z3eGpDZ0p4c3gtVHZYQQ?oc=5",
     "pub": "Mon, 14 Dec 2026 17:48:45 GMT",
     "src": "Offshore Magazine",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "FS funds to merge into $4B private-credit giant on NYSE - Dealroom",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV3dYY0F2YzNwNE1GbEFyRldLR3F2OFNkUV9VSHpwa1RaNG8tZ3FReHAtdjVvTkV2V0VWT2pjdDNRYXladHdaMkFHQU9Dd1hidk9MVi1xa2RKX1hrMWpQN1FOZ3NES2tNdFhTdW1UWWlENGtUQkFlREZTOTQ4R0VaaWlXR3g5ZFZSNWtJTGVHclJwUQ?oc=5",
-    "pub": "Mon, 14 Dec 2026 17:30:54 GMT",
-    "src": "Dealroom",
     "trig": false,
     "geo": false
    }
@@ -1705,7 +1705,7 @@
    159.78,
    158.93,
    159.56,
-   161.71
+   161.72
   ],
   "uso": [
    161.86,
@@ -1765,7 +1765,7 @@
    64855.84,
    61210.98,
    59535.66,
-   46374.85
+   46338.63
   ],
   "vixts": [
    0.883,
@@ -3047,7 +3047,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-14T22:12:10+00:00",
+  "checked": "2026-12-14T22:22:00+00:00",
   "openai": {
    "found": false
   },
@@ -3078,7 +3078,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 14,
   "curve_inverted": false,
@@ -3197,7 +3197,7 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.71,
+   "usdjpy": 161.72,
    "usdjpy_chg20": 1.21,
    "vix_chg5": 5.8,
    "hit": false,
@@ -3205,8 +3205,8 @@
   },
   "dollar": {
    "dxy": 105.91,
-   "dxy_chg20": 2.42,
-   "usdkrw": 1324.38,
+   "dxy_chg20": 2.41,
+   "usdkrw": 1324.35,
    "usdkrw_chg20": -0.67,
    "hit": false,
    "missing": []

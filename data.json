@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:32:24+00:00",
+ "updated": "2026-12-15T22:42:03+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -876,7 +876,7 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 105.79,
+   "price": 105.8,
    "chg": -0.12,
    "chg5": 1.01,
    "chg20": 2.17,
@@ -884,12 +884,12 @@
    "sma50": 103.13,
    "sma200": 101.44,
    "high3m": 105.92,
-   "reg": 105.79,
+   "reg": 105.8,
    "pre": null,
    "post": null,
-   "regClose": 105.79,
+   "regClose": 105.8,
    "sess": "reg",
-   "mt": 1797373300,
+   "mt": 1797373888,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 45228.76,
-   "chg": -1.02,
-   "chg5": -3.52,
-   "chg20": -25.09,
-   "sma20": 51512.75,
-   "sma50": 62947.94,
-   "sma200": 69797.93,
+   "price": 44971.9,
+   "chg": -1.59,
+   "chg5": -4.06,
+   "chg20": -25.52,
+   "sma20": 51499.91,
+   "sma50": 62942.8,
+   "sma200": 69796.54,
    "high3m": 84011.97,
-   "reg": 45228.76,
+   "reg": 44971.9,
    "pre": null,
    "post": null,
-   "regClose": 45228.76,
+   "regClose": 44971.9,
    "sess": "reg",
-   "mt": 1797373908,
+   "mt": 1797374495,
    "ok": true
   },
   "USO": {
@@ -1063,20 +1063,20 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.77,
+   "price": 161.76,
    "chg": 0.22,
-   "chg5": 0.9,
-   "chg20": 1.41,
+   "chg5": 0.89,
+   "chg20": 1.4,
    "sma20": 160.17,
    "sma50": 159.0,
    "sma200": 159.33,
-   "high3m": 161.77,
-   "reg": 161.77,
+   "high3m": 161.76,
+   "reg": 161.76,
    "pre": null,
    "post": null,
-   "regClose": 161.77,
+   "regClose": 161.76,
    "sess": "reg",
-   "mt": 1797373909,
+   "mt": 1797374495,
    "ok": true
   },
   "KRW=X": {
@@ -1093,7 +1093,7 @@
    "post": null,
    "regClose": 1340.16,
    "sess": "reg",
-   "mt": 1797373890,
+   "mt": 1797374351,
    "ok": true
   },
   "^OVX": {
@@ -1436,6 +1436,14 @@
     "geo": false
    },
    {
+    "title": "The RBA just skewered the idea that gold is a safe haven - AFR",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUGdvenFnelJQOGxFMHEwenBURlpOSVhNRlJrWThBRlVhWXoyaEJtOTN0dl9CSjhidGx5SThyeHBqZTVwNjFEeUNlQ1RQbXhTdzZXaFY3cWNFREozeXMzQWRXOThYbHdpcjV3M2tKem5OcEhKa0dxT1ExbTA4SEYxOEJyTFRHSEp3bWs1XzREMHJXa3VzMy15WjF2YkVOLVI0dVJOeXpvQmFjSmozRFRaM08td21INkRSTlU3aG53?oc=5",
+    "pub": "Tue, 15 Dec 2026 21:08:00 GMT",
+    "src": "AFR",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "USD/JPY Price Forecast — USDJPY (162.06) 163.00 Upside Target as Fed Hikes Outrun a 96.8%-Priced BoJ Move - TradingNEWS",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlNWQmJNZ0lUaXQwVzFPRnN4YVJpVFhJSzB1NzN4MXRBNDVMUU9xS0Y1YXY1Z0RLREc1WlBZSUY0M1doWVYyY1VWbC1sZjJlaHR4SGd3M3h1RUpCRmFFOXBvY2xsbExZdTNxSTFnZG1hNERRN04wYW1DVmFGQUJpRlhYTG5MMVVIQ1I5X0JpUVJFSWZGR2xleElZYW1ORV9XZlFtVzhjdzR1a1ZoMkg5RzE2RGtkZWdJZFJvOWNoSQ?oc=5",
     "pub": "Tue, 15 Dec 2026 21:05:07 GMT",
@@ -1456,14 +1464,6 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGs0aFBES0U4MEIyMEFDSDJhdFFra1ZTRzZsYkVGV1F1QkhCMDNiZmloeThzOXNwV0lJdjREN1YyV3pBNVhJWnUycDdYaXpNSE8yRmhnUHhJOGtacUJtYjNSdm92QzNsbFhoTFkxYkhhXzY3Z2lmRzlTUDFUV1huU09PQmFiWHpFLW9naFhQZldzb3RKWmlZTzlKdnBwLU9DSklqb21aVnhMQXljUVZoamtiUDNNSmFOTkFqSkFuTHNJRGJjTUF1V0NIY2RJc3M?oc=5",
     "pub": "Tue, 15 Dec 2026 19:37:57 GMT",
     "src": "NewsBreak: Local News & Alerts",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Bitcoin and Ethereum Prices Fall as U.S. Dollar Surges to 21-Month High - Gadget Review",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXVWOGcybUd6cDJHMEFTVFU2Y3ZCdXlrZXpCQlVCSHZmNnhGdHN1QnBwR3JyUjlycGxLVjY5d0NoZDkxY2ZuUkNWSGs4NkZzWnd4c1ljUEV2dmNDdGVyV3dEOW9UZ2lBX0VDVUZOZkRsUkdsb2lCclhfdEdSeERGM1hrNDhlRWJzZ2d3cTN6bjhWVV84R01nSWFpRF90Y3RG?oc=5",
-    "pub": "Tue, 15 Dec 2026 19:37:43 GMT",
-    "src": "Gadget Review",
     "trig": false,
     "geo": false
    }
@@ -1660,7 +1660,7 @@
    103.49,
    103.81,
    104.84,
-   105.79
+   105.8
   ],
   "bizd": [
    13.1,
@@ -1705,7 +1705,7 @@
    159.52,
    159.01,
    159.61,
-   161.77
+   161.75
   ],
   "uso": [
    156.17,
@@ -1765,7 +1765,7 @@
    64893.95,
    59747.77,
    59621.58,
-   45201.9
+   44977.07
   ],
   "vixts": [
    0.872,
@@ -3072,7 +3072,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-15T22:32:11+00:00",
+  "checked": "2026-12-15T22:41:54+00:00",
   "openai": {
    "found": false
   },
@@ -3164,7 +3164,7 @@
     "entry_basis": "장중(구 규칙)",
     "eod_state": "주의",
     "spx0_close": 754.37,
-    "min_close_pct": -8.56
+    "min_close_pct": -8.72
    }
   ],
   "since_last_td": 21,
@@ -3193,7 +3193,7 @@
    "ver": "v2.26.3",
    "rule": "진입 = 마감 확정(17:40 ET) 후 첫 사이클의 EOD 조기경보 경계+ · 박제 = 그날 SPY 일봉 종가 · SPX 채점 = 일봉 종가만 · HY +150bp 경로 불변 · 이전 진입은 장중(구 규칙) 채점 유지"
   },
-  "eod_mkt": "2026-12-14",
+  "eod_mkt": "2026-12-15",
   "ref": {
    "base60": 14.7,
    "base60_2010": 11.4,
@@ -3222,14 +3222,14 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.77,
-   "usdjpy_chg20": 1.41,
+   "usdjpy": 161.76,
+   "usdjpy_chg20": 1.4,
    "vix_chg5": 16.35,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 105.79,
+   "dxy": 105.8,
    "dxy_chg20": 2.17,
    "usdkrw": 1340.16,
    "usdkrw_chg20": 0.34,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:32:31+00:00",
+ "updated": "2026-12-16T00:42:09+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -173,37 +173,37 @@
    "ok": true
   },
   "005930.KS": {
-   "price": 167100.0,
-   "chg": -2.68,
-   "chg5": -8.39,
-   "chg20": -14.18,
-   "sma20": 183510.0,
-   "sma50": 204100.0,
-   "sma200": 245976.19,
+   "price": 167500.0,
+   "chg": -2.45,
+   "chg5": -8.17,
+   "chg20": -13.97,
+   "sma20": 183530.0,
+   "sma50": 204108.0,
+   "sma200": 245979.37,
    "high3m": 285500.0,
-   "reg": 167100.0,
+   "reg": 167500.0,
    "pre": null,
    "post": null,
-   "regClose": 167100.0,
+   "regClose": 167500.0,
    "sess": "reg",
-   "mt": 1797379869,
+   "mt": 1797380456,
    "ok": true
   },
   "000660.KS": {
-   "price": 1106000.0,
-   "chg": -4.24,
-   "chg5": -10.01,
-   "chg20": -3.32,
-   "sma20": 1186400.0,
-   "sma50": 1271860.0,
-   "sma200": 1653777.78,
+   "price": 1115000.0,
+   "chg": -3.46,
+   "chg5": -9.28,
+   "chg20": -2.53,
+   "sma20": 1186850.0,
+   "sma50": 1272040.0,
+   "sma200": 1653849.21,
    "high3m": 1868000.0,
-   "reg": 1106000.0,
+   "reg": 1115000.0,
    "pre": null,
    "post": null,
-   "regClose": 1106000.0,
+   "regClose": 1115000.0,
    "sess": "reg",
-   "mt": 1797379869,
+   "mt": 1797380458,
    "ok": true
   },
   "ANET": {
@@ -825,108 +825,446 @@
    "ok": true
   },
   "^VVIX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 105.82,
+   "chg": 0.69,
+   "chg5": 5.0,
+   "chg20": -7.36,
+   "sma20": 108.26,
+   "sma50": 103.06,
+   "sma200": 95.93,
+   "high3m": 138.03,
+   "reg": 105.82,
+   "pre": null,
+   "post": null,
+   "regClose": 105.82,
+   "sess": "reg",
+   "mt": 1797369301,
+   "ok": true
   },
   "^SKEW": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 135.63,
+   "chg": -5.56,
+   "chg5": -6.64,
+   "chg20": -7.31,
+   "sma20": 144.29,
+   "sma50": 148.92,
+   "sma200": 146.15,
+   "high3m": 168.59,
+   "reg": 135.63,
+   "pre": null,
+   "post": null,
+   "regClose": 135.63,
+   "sess": "reg",
+   "mt": 1797372019,
+   "ok": true
   },
   "^MOVE": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 92.6,
+   "chg": 0.26,
+   "chg5": -0.97,
+   "chg20": -8.57,
+   "sma20": 94.38,
+   "sma50": 97.57,
+   "sma200": 85.02,
+   "high3m": 113.6,
+   "reg": 92.6,
+   "pre": null,
+   "post": null,
+   "regClose": 92.6,
+   "sess": "reg",
+   "mt": 1797369435,
+   "ok": true
   },
   "DX-Y.NYB": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 105.81,
+   "chg": -0.11,
+   "chg5": 1.02,
+   "chg20": 2.18,
+   "sma20": 104.58,
+   "sma50": 103.13,
+   "sma200": 101.44,
+   "high3m": 105.92,
+   "reg": 105.81,
+   "pre": null,
+   "post": null,
+   "regClose": 105.81,
+   "sess": "reg",
+   "mt": 1797375899,
+   "ok": true
   },
   "^IRX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 4.27,
+   "chg": 0.21,
+   "chg5": 0.59,
+   "chg20": 3.56,
+   "sma20": 4.2,
+   "sma50": 4.11,
+   "sma200": 3.91,
+   "high3m": 4.27,
+   "reg": 4.27,
+   "pre": null,
+   "post": null,
+   "regClose": 4.27,
+   "sess": "reg",
+   "mt": 1797364794,
+   "ok": true
   },
   "LQD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 104.07,
+   "chg": 0.07,
+   "chg5": 0.81,
+   "chg20": 1.66,
+   "sma20": 103.32,
+   "sma50": 103.0,
+   "sma200": 103.87,
+   "high3m": 104.23,
+   "reg": 104.07,
+   "pre": null,
+   "post": null,
+   "regClose": 104.07,
+   "sess": "reg",
+   "mt": 1797368400,
+   "ok": true
   },
   "SPY": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 688.57,
+   "chg": -1.27,
+   "chg5": -4.94,
+   "chg20": -6.94,
+   "sma20": 719.88,
+   "sma50": 745.75,
+   "sma200": 752.89,
+   "high3m": 779.09,
+   "reg": 688.57,
+   "pre": null,
+   "post": null,
+   "regClose": 688.57,
+   "sess": "reg",
+   "mt": 1797368400,
+   "ok": true
   },
   "QQQ": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 626.53,
+   "chg": -0.83,
+   "chg5": -3.57,
+   "chg20": -5.32,
+   "sma20": 647.2,
+   "sma50": 683.75,
+   "sma200": 704.3,
+   "high3m": 759.66,
+   "reg": 626.53,
+   "pre": null,
+   "post": null,
+   "regClose": 626.53,
+   "sess": "reg",
+   "mt": 1797368401,
+   "ok": true
   },
   "^TNX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 4.84,
+   "chg": -0.41,
+   "chg5": -3.3,
+   "chg20": -5.51,
+   "sma20": 4.97,
+   "sma50": 5.02,
+   "sma200": 4.84,
+   "high3m": 5.31,
+   "reg": 4.84,
+   "pre": null,
+   "post": null,
+   "regClose": 4.84,
+   "sess": "reg",
+   "mt": 1797364794,
+   "ok": true
   },
   "^KS11": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 4886.36,
+   "chg": -4.77,
+   "chg5": -8.3,
+   "chg20": -1.65,
+   "sma20": 5098.75,
+   "sma50": 5457.93,
+   "sma200": 6449.67,
+   "high3m": 7080.92,
+   "reg": 4886.36,
+   "pre": null,
+   "post": null,
+   "regClose": 4886.36,
+   "sess": "reg",
+   "mt": 1797380490,
+   "ok": true
   },
   "^KQ11": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 729.49,
+   "chg": -0.64,
+   "chg5": -0.01,
+   "chg20": 12.22,
+   "sma20": 702.24,
+   "sma50": 732.81,
+   "sma200": 792.34,
+   "high3m": 919.92,
+   "reg": 729.49,
+   "pre": null,
+   "post": null,
+   "regClose": 729.49,
+   "sess": "reg",
+   "mt": 1797380490,
+   "ok": true
   },
   "GLD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 339.13,
+   "chg": 1.12,
+   "chg5": -1.59,
+   "chg20": -3.91,
+   "sma20": 337.85,
+   "sma50": 358.23,
+   "sma200": 377.03,
+   "high3m": 401.17,
+   "reg": 339.13,
+   "pre": null,
+   "post": null,
+   "regClose": 339.13,
+   "sess": "reg",
+   "mt": 1797368400,
+   "ok": true
   },
   "BTC-USD": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 44530.31,
+   "chg": -2.55,
+   "chg5": -5.01,
+   "chg20": -26.25,
+   "sma20": 51477.83,
+   "sma50": 62933.97,
+   "sma200": 69813.29,
+   "high3m": 84011.97,
+   "reg": 44530.31,
+   "pre": null,
+   "post": null,
+   "regClose": 44530.31,
+   "sess": "reg",
+   "mt": 1797381692,
+   "ok": true
   },
   "USO": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 127.39,
+   "chg": -1.68,
+   "chg5": -7.13,
+   "chg20": -9.03,
+   "sma20": 136.89,
+   "sma50": 147.21,
+   "sma200": 136.53,
+   "high3m": 169.53,
+   "reg": 127.39,
+   "pre": null,
+   "post": null,
+   "regClose": 127.39,
+   "sess": "reg",
+   "mt": 1797368400,
+   "ok": true
   },
   "JPY=X": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 161.84,
+   "chg": 0.05,
+   "chg5": 0.69,
+   "chg20": 1.47,
+   "sma20": 160.28,
+   "sma50": 159.07,
+   "sma200": 159.34,
+   "high3m": 161.84,
+   "reg": 161.84,
+   "pre": null,
+   "post": null,
+   "regClose": 161.84,
+   "sess": "reg",
+   "mt": 1797381695,
+   "ok": true
   },
   "KRW=X": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 1351.88,
+   "chg": 2.16,
+   "chg5": 2.63,
+   "chg20": 1.42,
+   "sma20": 1329.55,
+   "sma50": 1333.78,
+   "sma200": 1393.96,
+   "high3m": 1384.86,
+   "reg": 1351.88,
+   "pre": null,
+   "post": null,
+   "regClose": 1351.88,
+   "sess": "reg",
+   "mt": 1797381694,
+   "ok": true
   },
   "^OVX": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 40.45,
+   "chg": 0.85,
+   "chg5": 4.66,
+   "chg20": -18.43,
+   "sma20": 44.2,
+   "sma50": 49.98,
+   "sma200": 51.62,
+   "high3m": 62.69,
+   "reg": 40.45,
+   "pre": null,
+   "post": null,
+   "regClose": 40.45,
+   "sess": "reg",
+   "mt": 1797368521,
+   "ok": true
   },
   "ES=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 6939.75,
+   "chg": -0.74,
+   "chg5": -4.43,
+   "chg20": -6.71,
+   "sma20": 7225.98,
+   "sma50": 7505.06,
+   "sma200": 7581.25,
+   "high3m": 7874.0,
+   "reg": 6939.75,
+   "pre": null,
+   "post": null,
+   "regClose": 6939.75,
+   "sess": "24h",
+   "mt": 1797381096,
+   "ok": true
   },
   "NQ=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 25904.25,
+   "chg": -0.32,
+   "chg5": -3.03,
+   "chg20": -5.06,
+   "sma20": 26646.4,
+   "sma50": 28223.05,
+   "sma200": 29082.85,
+   "high3m": 31483.25,
+   "reg": 25904.25,
+   "pre": null,
+   "post": null,
+   "regClose": 25904.25,
+   "sess": "24h",
+   "mt": 1797381096,
+   "ok": true
   },
   "YM=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 48003.0,
+   "chg": -1.14,
+   "chg5": -5.47,
+   "chg20": -7.1,
+   "sma20": 50065.5,
+   "sma50": 51372.36,
+   "sma200": 52183.34,
+   "high3m": 53503.0,
+   "reg": 48003.0,
+   "pre": null,
+   "post": null,
+   "regClose": 48003.0,
+   "sess": "24h",
+   "mt": 1797381096,
+   "ok": true
   },
   "GC=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 3715.8,
+   "chg": 0.71,
+   "chg5": -2.14,
+   "chg20": -3.56,
+   "sma20": 3700.07,
+   "sma50": 3921.73,
+   "sma200": 4138.87,
+   "high3m": 4424.9,
+   "reg": 3715.8,
+   "pre": null,
+   "post": null,
+   "regClose": 3715.8,
+   "sess": "24h",
+   "mt": 1797381080,
+   "ok": true
   },
   "CL=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 75.93,
+   "chg": -2.05,
+   "chg5": -7.73,
+   "chg20": -11.42,
+   "sma20": 82.36,
+   "sma50": 89.82,
+   "sma200": 86.39,
+   "high3m": 104.12,
+   "reg": 75.93,
+   "pre": null,
+   "post": null,
+   "regClose": 75.93,
+   "sess": "24h",
+   "mt": 1797381080,
+   "ok": true
   },
   "HG=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 5.3,
+   "chg": 1.25,
+   "chg5": -3.67,
+   "chg20": -11.62,
+   "sma20": 5.51,
+   "sma50": 6.08,
+   "sma200": 6.3,
+   "high3m": 6.76,
+   "reg": 5.3,
+   "pre": null,
+   "post": null,
+   "regClose": 5.3,
+   "sess": "24h",
+   "mt": 1797381090,
+   "ok": true
   },
   "ZN=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 107.2,
+   "chg": 0.18,
+   "chg5": 1.02,
+   "chg20": 1.67,
+   "sma20": 106.39,
+   "sma50": 106.01,
+   "sma200": 107.25,
+   "high3m": 107.33,
+   "reg": 107.2,
+   "pre": null,
+   "post": null,
+   "regClose": 107.2,
+   "sess": "24h",
+   "mt": 1797381101,
+   "ok": true
   },
   "EWY": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 119.32,
+   "chg": -14.45,
+   "chg5": -18.57,
+   "chg20": -12.62,
+   "sma20": 139.62,
+   "sma50": 149.18,
+   "sma200": 168.32,
+   "high3m": 192.62,
+   "reg": 119.32,
+   "pre": null,
+   "post": null,
+   "regClose": 119.32,
+   "sess": "reg",
+   "mt": 1797368400,
+   "ok": true
   },
   "BZ=F": {
-   "ok": false,
-   "err": "HTTP Error 429: Too Many Requests"
+   "price": 81.76,
+   "chg": -3.56,
+   "chg5": -9.91,
+   "chg20": -11.55,
+   "sma20": 91.13,
+   "sma50": 99.23,
+   "sma200": 93.49,
+   "high3m": 117.64,
+   "reg": 81.76,
+   "pre": null,
+   "post": null,
+   "regClose": 81.76,
+   "sess": "24h",
+   "mt": 1797380977,
+   "ok": true
   }
  },
  "news": {
@@ -1082,6 +1420,14 @@
   ],
   "flow": [
    {
+    "title": "Yen Slides to 162 as BOJ Prepares Rate Hike to 31-Year High - finance.biggo.com",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1VjJwNmhkNW5JNTZ2VGpoekFHQmhqc3Z5MVZ0VHdmX3pKYXZOSV9JdG9ka0w1TXBBYi1ycm9XcFphN296SWg1Y1haTi16bDdHR2UzaUlTd3RnNWtoM1ZjbXk3LXhBY2dkdG9IRVh5dU9JTlNZYVE?oc=5",
+    "pub": "Wed, 16 Dec 2026 00:35:00 GMT",
+    "src": "finance.biggo.com",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Copper Base Price Falls to ¥1.96 Million, Lowest in Nine Months; AI Trade Correction Hits Nonferrous Stocks - BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90QnpJU3djUFpiTnNwd09rNS1ETE9tVGd1SmMtcXRBZ190QjI4WDdzUDVpWDRteHFpTE82cjNNcHRMY01QRXZjOGNUaWJzZHkxVmp1bHM4RmVDMmd6RWNCM1YwdFB1MURRUXhHUGhlMnJvYkVVelE?oc=5",
     "pub": "Wed, 16 Dec 2026 00:05:00 GMT",
@@ -1098,34 +1444,26 @@
     "geo": false
    },
    {
+    "title": "Rio Tinto bets on Mongolia's Oyu Tolgoi to meet data-centre copper demand - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUxyUHhybFlLM1FhTHEwbTh1SHB3Sk5oM3ZpUEV5SDJRM3BhbVl0NkY5T1RReU5YS0FvZXZiVzVjbk1kbm9rNElZODJFZVg5aTc5ejNEVGlxSHZtbFBEN2NrUHlXRG5DNWlEdk1zNi11c3ZCbmtLX1BGeHVZc2hQNzFhOTE4TDg4ZFU1cXRYczhGYlVxUU80WFFtR25xak0?oc=5",
+    "pub": "Tue, 15 Dec 2026 23:21:27 GMT",
+    "src": "Yahoo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Canada's Imperial Oil forecasts higher 2027 output despite weaker crude price outlook - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1pzeUY4ZkpRRjBXXy1pN1NUN2RJazlDQS16Y3VPVWpONW1VbnJCVWJsZUJQMUc3UW5HOVZYZ3Rqa3pJX1JiTUpvOFJ3NkRGbF9hWXRMMU9MaDZGQlZ1S2lYMUhRbUVfMlhYS0JLYWhJbXVBaDl6ZFJJN3NSRG9sQ3I0d0Y0c0FTN19kNFUwdU5iSk9rOXJBdVp5NWYzQU05dlJkb2ZlbFlxbmhmZlNGNg?oc=5",
+    "pub": "Tue, 15 Dec 2026 22:33:36 GMT",
+    "src": "Reuters",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "US Crude Oil Inventories Drop Despite Expected Build - Crude Oil Prices Today | OilPrice.com",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTNZa19sZ3pDTGo1ZUQ1cjdlQXE4T2Y3TWVPTFQySTI4UENWUlBoOFZvS2lBM0FIR0ZuSjg3aTJOdVhwdkpjb1F2VEUteHVOMy1tb3puVjJYemJBZXlJYVdKb3ctYUxkWmpqVVFQZENKdXNSVVJrUWViWVVSbFJDcUlUYWV0bklwVUtiX2xOQWNPNEF6MnNLSWljdGtWZEZkbmE0NUotZWVRWGs10gGyAUFVX3lxTE9ubHpnOU5sMDNrcG16SUFJZDRGRS1EWEhrV3JxTDh4V3VZaG5xek8ybFctZFE0Qlp1T1NVMFBGeUQ5amdnM2NRdlVPNUdWZWVJdkZVVlFzcnhxbDBYbTFVQWZVVW05R0NXdXpIRnZZVFpqaENuNzFSeDNZR2pEVF81bVoyamFqN2gzSGVtYnBIVVdlTGtMX0lsM3lrejRaaWZ5VkI1YmM2RFpJQ2RvRmlHaGc?oc=5",
     "pub": "Tue, 15 Dec 2026 21:58:31 GMT",
     "src": "Crude Oil Prices Today | OilPrice.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "FX weekly: Dollar rally pressures global currencies - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdWllZS1jcmlCTlRFLV9XWVFQS0N5RVJTSGJyVzhORDhsRC1vcjhLRVBVM0pMaUZJenFmT09MMHJtb21wNDFwMTJZUVBnMmFoai1zWG12UEl4QVltOUczUnAtMm5TanQyaDFtb05sc2phWTlFY21RMUtzVEYwcE95SUdFbHRKNHVYcGxmVVhobFVfWmExSy1LMjBicXpEdXhVZjNULTNHaDI2a19QMGFsS2ZPNA?oc=5",
-    "pub": "Tue, 15 Dec 2026 21:15:46 GMT",
-    "src": "TradingView",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "The RBA just skewered the idea that gold is a safe haven - AFR",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUGdvenFnelJQOGxFMHEwenBURlpOSVhNRlJrWThBRlVhWXoyaEJtOTN0dl9CSjhidGx5SThyeHBqZTVwNjFEeUNlQ1RQbXhTdzZXaFY3cWNFREozeXMzQWRXOThYbHdpcjV3M2tKem5OcEhKa0dxT1ExbTA4SEYxOEJyTFRHSEp3bWs1XzREMHJXa3VzMy15WjF2YkVOLVI0dVJOeXpvQmFjSmozRFRaM08td21INkRSTlU3aG53?oc=5",
-    "pub": "Tue, 15 Dec 2026 21:08:00 GMT",
-    "src": "AFR",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "USD/JPY Price Forecast — USDJPY (162.06) 163.00 Upside Target as Fed Hikes Outrun a 96.8%-Priced BoJ Move - TradingNEWS",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZlNWQmJNZ0lUaXQwVzFPRnN4YVJpVFhJSzB1NzN4MXRBNDVMUU9xS0Y1YXY1Z0RLREc1WlBZSUY0M1doWVYyY1VWbC1sZjJlaHR4SGd3M3h1RUpCRmFFOXBvY2xsbExZdTNxSTFnZG1hNERRN04wYW1DVmFGQUJpRlhYTG5MMVVIQ1I5X0JpUVJFSWZGR2xleElZYW1ORV9XZlFtVzhjdzR1a1ZoMkg5RzE2RGtkZWdJZFJvOWNoSQ?oc=5",
-    "pub": "Tue, 15 Dec 2026 21:05:07 GMT",
-    "src": "TradingNEWS",
     "trig": false,
     "geo": false
    }
@@ -1238,7 +1576,7 @@
    "chg": -0.01
   },
   "sofr_iorb": -1.0,
-  "cape": 42.7,
+  "cape": 37.5,
   "cape_manual": true,
   "netliq": {
    "value": 5875.3,
@@ -1273,20 +1611,177 @@
   "cape_asof": "2026-06-04",
   "cape_age_d": 195,
   "cape_stale": true,
-  "ecy": -0.44
+  "cape_raw": 42.7,
+  "cape_adj_pct": -9.1,
+  "cape_e10_pct": 3.7,
+  "ecy": -0.11
  },
  "charts": {
-  "vix": null,
-  "tnx": null,
-  "dxy": null,
-  "bizd": null,
-  "move": null,
-  "jpy": null,
-  "uso": null,
-  "cper": null,
-  "gld": null,
-  "btc": null,
-  "vixts": null,
+  "vix": [
+   17.2,
+   14.21,
+   16.04,
+   15.01,
+   15.27,
+   17.31,
+   17.52,
+   20.83,
+   19.46,
+   25.46,
+   26.36,
+   19.26,
+   25.4
+  ],
+  "tnx": [
+   5.0,
+   4.97,
+   5.26,
+   5.27,
+   5.22,
+   5.12,
+   4.99,
+   4.95,
+   4.98,
+   5.1,
+   4.9,
+   5.08,
+   4.84
+  ],
+  "dxy": [
+   99.65,
+   100.6,
+   101.37,
+   101.83,
+   102.18,
+   101.73,
+   102.32,
+   101.87,
+   102.23,
+   103.49,
+   103.81,
+   104.84,
+   105.81
+  ],
+  "bizd": [
+   13.1,
+   13.1,
+   12.97,
+   12.13,
+   12.02,
+   11.82,
+   12.09,
+   12.4,
+   12.69,
+   12.18,
+   12.21,
+   12.3,
+   11.69
+  ],
+  "move": [
+   80.73,
+   78.56,
+   106.6,
+   105.2,
+   99.06,
+   101.7,
+   97.87,
+   99.97,
+   92.43,
+   101.88,
+   98.84,
+   89.43,
+   92.6
+  ],
+  "jpy": [
+   155.27,
+   157.46,
+   157.4,
+   158.3,
+   158.32,
+   158.27,
+   157.99,
+   158.47,
+   158.71,
+   159.5,
+   159.26,
+   160.71,
+   161.83
+  ],
+  "uso": [
+   156.17,
+   144.08,
+   143.35,
+   144.91,
+   153.09,
+   160.61,
+   163.88,
+   158.17,
+   141.45,
+   140.24,
+   135.43,
+   145.46,
+   127.39
+  ],
+  "cper": [
+   38.59,
+   41.43,
+   39.93,
+   40.03,
+   40.45,
+   39.75,
+   40.05,
+   38.51,
+   37.74,
+   35.99,
+   32.5,
+   33.65,
+   31.52
+  ],
+  "gld": [
+   391.74,
+   400.07,
+   382.89,
+   382.27,
+   381.67,
+   377.65,
+   372.28,
+   359.26,
+   369.36,
+   352.48,
+   325.45,
+   335.41,
+   339.13
+  ],
+  "btc": [
+   76150.32,
+   84383.01,
+   83553.85,
+   83275.93,
+   81562.49,
+   84011.97,
+   81267.59,
+   80405.29,
+   73964.47,
+   62987.27,
+   60378.2,
+   58867.99,
+   44496.25
+  ],
+  "vixts": [
+   0.872,
+   0.807,
+   0.887,
+   0.851,
+   0.85,
+   0.912,
+   0.895,
+   0.979,
+   0.943,
+   1.019,
+   1.035,
+   0.951,
+   0.983
+  ],
   "hyoas": [
    2.75,
    2.69,
@@ -1347,39 +1842,67 @@
    11.48,
    11.38
   ],
-  "rsp_spy": null,
-  "xlf_spy": null,
+  "rsp_spy": [
+   0.2815,
+   0.2752,
+   0.2741,
+   0.2725,
+   0.2742,
+   0.2807,
+   0.2826,
+   0.2907,
+   0.2945,
+   0.2946,
+   0.2977,
+   0.2972,
+   0.3013
+  ],
+  "xlf_spy": [
+   0.0742,
+   0.0709,
+   0.0707,
+   0.0693,
+   0.0705,
+   0.0725,
+   0.0726,
+   0.0758,
+   0.0777,
+   0.0779,
+   0.0781,
+   0.0774,
+   0.0767
+  ],
   "cape": [
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7,
-   42.7
+   37.5,
+   37.5,
+   37.5,
+   37.5,
+   37.5,
+   37.5,
+   37.5,
+   37.5
   ]
  },
  "summary": {
-  "text": "어제와 비교하면 수집에 실패한 지표가 0개에서 13개로 늘었습니다. 2026-11-13에 켜진 급락 전조 신호를 21거래일째 지켜보는 중입니다. 그 사이 S&P500은 그날보다 최대 7.97% 내려갔습니다. (기준 2026-12-15) 수집이 끊긴 지표가 늘었고 급락 전조 신호 이후 주가 낙폭도 이어지고 있어, 오늘의 변화는 전반적으로 불리한 쪽입니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.78%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.38%p), 공포지수(25.40)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 주가 흐름과 변동성에 부담이 몰려 있고 금리 부담도 겹쳐 있지만, 하이일드 신용시장은 아직 정상 범위에서 버티고 있습니다.\n공포지수가 26을 넘으면 시장 불안이 '위험' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 공포지수가 20 아래로 내려가면 시장 불안이 평소 수준으로 돌아옵니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 시장 불안이 더 커질지 가라앉을지, 그리고 하이일드 스프레드가 주의선을 넘는지가 다음 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 21/60거래일)",
-  "change": "어제와 비교하면 수집에 실패한 지표가 0개에서 13개로 늘었습니다. 2026-11-13에 켜진 급락 전조 신호를 21거래일째 지켜보는 중입니다. 그 사이 S&P500은 그날보다 최대 7.97% 내려갔습니다. (기준 2026-12-15) 수집이 끊긴 지표가 늘었고 급락 전조 신호 이후 주가 낙폭도 이어지고 있어, 오늘의 변화는 전반적으로 불리한 쪽입니다.",
-  "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.78%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.38%p), 공포지수(25.40)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 주가 흐름과 변동성에 부담이 몰려 있고 금리 부담도 겹쳐 있지만, 하이일드 신용시장은 아직 정상 범위에서 버티고 있습니다.",
-  "outlook": "공포지수가 26을 넘으면 시장 불안이 '위험' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 공포지수가 20 아래로 내려가면 시장 불안이 평소 수준으로 돌아옵니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 시장 불안이 더 커질지 가라앉을지, 그리고 하이일드 스프레드가 주의선을 넘는지가 다음 갈림길입니다.",
-  "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 21/60거래일)",
-  "stance_lv": 2,
-  "stance_lab": "중립",
+  "text": "어제와 비교하면 S&P500은 하루 사이 1.27% 떨어졌습니다. 2026-11-13에 켜진 급락 전조 신호를 21거래일째 지켜보는 중입니다. 그 사이 S&P500은 그날보다 최대 7.97% 내려갔습니다. (기준 2026-12-15) 주가는 하루 사이 다시 밀리고 전조 신호 이후 낙폭도 커져 전체적으로는 나빠지는 쪽이지만, 신용 지표는 아직 제자리에 있습니다.\n금리·주가 추세가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 S&P500(50일 평균선보다 7.7% 아래), 실질금리(2.78%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.38%p), 공포지수(25.40), 장단기 금리차(+0.46%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 부담은 주가 추세와 실질금리, 공포지수 쪽에 몰려 있고, 신용시장과 시중 유동성은 아직 버티고 있는 조정 국면입니다.\n공포지수가 26을 넘으면 시장 불안이 '위험' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 8.3% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 공포지수가 20 아래로 내려가면 시장 불안이 평소 수준으로 돌아옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 공포지수가 높아지는지와 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지가 앞으로 가장 먼저 확인할 갈림길입니다.\n비중 축소·레버리지 해제·분할 매도 검토, 반등은 비중 조절 기회. 주가가 50일 평균선 아래로 크게 밀렸고(위험 구간) 공포지수도 높은 편(주의 구간 이상)이기 때문입니다. (신용시장 전이 없음 · 급락 전조 신호 추적 21/60거래일)",
+  "change": "어제와 비교하면 S&P500은 하루 사이 1.27% 떨어졌습니다. 2026-11-13에 켜진 급락 전조 신호를 21거래일째 지켜보는 중입니다. 그 사이 S&P500은 그날보다 최대 7.97% 내려갔습니다. (기준 2026-12-15) 주가는 하루 사이 다시 밀리고 전조 신호 이후 낙폭도 커져 전체적으로는 나빠지는 쪽이지만, 신용 지표는 아직 제자리에 있습니다.",
+  "regime": "금리·주가 추세가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 S&P500(50일 평균선보다 7.7% 아래), 실질금리(2.78%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.38%p), 공포지수(25.40), 장단기 금리차(+0.46%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 부담은 주가 추세와 실질금리, 공포지수 쪽에 몰려 있고, 신용시장과 시중 유동성은 아직 버티고 있는 조정 국면입니다.",
+  "outlook": "공포지수가 26을 넘으면 시장 불안이 '위험' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 8.3% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 공포지수가 20 아래로 내려가면 시장 불안이 평소 수준으로 돌아옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 공포지수가 높아지는지와 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지가 앞으로 가장 먼저 확인할 갈림길입니다.",
+  "stance": "비중 축소·레버리지 해제·분할 매도 검토, 반등은 비중 조절 기회. 주가가 50일 평균선 아래로 크게 밀렸고(위험 구간) 공포지수도 높은 편(주의 구간 이상)이기 때문입니다. (신용시장 전이 없음 · 급락 전조 신호 추적 21/60거래일)",
+  "stance_lv": 3,
+  "stance_lab": "방어",
   "by": "claude",
   "base_d": "2026-12-15",
   "_eng": {
-   "change": "어제와 비교하면 수집에 실패한 지표가 0개에서 13개로 늘었습니다. 2026-11-13에 켜진 급락 전조 신호를 21거래일째 지켜보는 중입니다. 그 사이 S&P500은 그날보다 최대 7.97% 내려갔습니다. (기준 2026-12-15)",
-   "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.78%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.38%p), 공포지수(25.40)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다.",
-   "outlook": "공포지수가 26을 넘으면 시장 불안이 '위험' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 공포지수가 20 아래로 내려가면 시장 불안이 평소 수준으로 돌아옵니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다.",
-   "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 21/60거래일)"
+   "change": "어제와 비교하면 S&P500은 하루 사이 1.27% 떨어졌습니다. 2026-11-13에 켜진 급락 전조 신호를 21거래일째 지켜보는 중입니다. 그 사이 S&P500은 그날보다 최대 7.97% 내려갔습니다. (기준 2026-12-15)",
+   "regime": "금리·주가 추세가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 S&P500(50일 평균선보다 7.7% 아래), 실질금리(2.78%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.38%p), 공포지수(25.40), 장단기 금리차(+0.46%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다.",
+   "outlook": "공포지수가 26을 넘으면 시장 불안이 '위험' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 8.3% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 공포지수가 20 아래로 내려가면 시장 불안이 평소 수준으로 돌아옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다.",
+   "stance": "비중 축소·레버리지 해제·분할 매도 검토, 반등은 비중 조절 기회. 주가가 50일 평균선 아래로 크게 밀렸고(위험 구간) 공포지수도 높은 편(주의 구간 이상)이기 때문입니다. (신용시장 전이 없음 · 급락 전조 신호 추적 21/60거래일)"
   },
   "_int": {
-   "change": "수집이 끊긴 지표가 늘었고 급락 전조 신호 이후 주가 낙폭도 이어지고 있어, 오늘의 변화는 전반적으로 불리한 쪽입니다.",
-   "regime": "주가 흐름과 변동성에 부담이 몰려 있고 금리 부담도 겹쳐 있지만, 하이일드 신용시장은 아직 정상 범위에서 버티고 있습니다.",
-   "outlook": "시장 불안이 더 커질지 가라앉을지, 그리고 하이일드 스프레드가 주의선을 넘는지가 다음 갈림길입니다."
+   "change": "주가는 하루 사이 다시 밀리고 전조 신호 이후 낙폭도 커져 전체적으로는 나빠지는 쪽이지만, 신용 지표는 아직 제자리에 있습니다.",
+   "regime": "부담은 주가 추세와 실질금리, 공포지수 쪽에 몰려 있고, 신용시장과 시중 유동성은 아직 버티고 있는 조정 국면입니다.",
+   "outlook": "공포지수가 높아지는지와 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지가 앞으로 가장 먼저 확인할 갈림길입니다."
   },
   "_geo": "",
   "_base": {
@@ -1534,7 +2057,7 @@
     "gpu_excluded": true,
     "gpu_median": 2.73,
     "obs_hits": [],
-    "obs_brent_chg20": -11.58,
+    "obs_brent_chg20": -11.55,
     "netliq_chg4w_pct": 0.53,
     "netliq_band": "정상",
     "broad_band": "위험",
@@ -1590,10 +2113,10 @@
     ]
    }
   },
-  "_delta_key": "3e96203d8b",
-  "_regime_key": "78ad05f4fe",
+  "_delta_key": "ec91c41158",
+  "_regime_key": "596ef7923b",
   "_deltas": [
-   "입력 결측 0→13종",
+   "SPY 당일 -1.27%",
    "KLR 2026-11-13건 21td 최저 -7.97%"
   ],
   "_src": {
@@ -1614,7 +2137,7 @@
    "err": null
   },
   "_tries": {
-   "k": "3e96203d8b|78ad05f4fe",
+   "k": "ec91c41158|596ef7923b",
    "n": 1
   },
   "_val_last": null
@@ -1625,9 +2148,11 @@
   "st": "a",
   "hits": [
    "사모대출 주가 급약세",
+   "지수 추세 약세",
    "AI 밸류체인 약세",
    "HY 저점이탈(+30%)",
-   "CCC-BB 저점이탈(+30%)"
+   "CCC-BB 저점이탈(+30%)",
+   "조정 지속(고점 -17.5%)"
   ],
   "early": [
    "기간구조 임박"
@@ -1636,22 +2161,8 @@
   "risk": false,
   "inputs": {
    "total": 22,
-   "ok": 9,
-   "missing": [
-    "DX-Y.NYB",
-    "ES=F",
-    "GLD",
-    "NQ=F",
-    "QQQ",
-    "SPY",
-    "MOVE",
-    "SKEW",
-    "VVIX",
-    "차트:bizd",
-    "차트:rsp_spy",
-    "차트:vix",
-    "차트:xlf_spy"
-   ],
+   "ok": 22,
+   "missing": [],
    "cov": {
     "사모대출": "7/7",
     "AI체인": "6/6그룹·35/35종"
@@ -2270,6 +2781,12 @@
  ],
  "events": [
   {
+   "date": "2026-12-18",
+   "name": "MU 실적",
+   "at": "2026-12-17T21:00:00+00:00",
+   "dday": 1
+  },
+  {
    "date": "2027-01-08",
    "name": "미 고용보고서",
    "at": "2027-01-08T13:30:00+00:00",
@@ -2282,9 +2799,39 @@
    "dday": 28
   },
   {
+   "date": "2027-01-14",
+   "name": "TSM 실적(예상)",
+   "at": "2027-01-14T13:30:00+00:00",
+   "dday": 29
+  },
+  {
+   "date": "2027-01-27",
+   "name": "005930 실적(예상)",
+   "at": "2027-01-27T10:00:00+00:00",
+   "dday": 42
+  },
+  {
+   "date": "2027-01-27",
+   "name": "000660 실적(예상)",
+   "at": "2027-01-27T10:00:00+00:00",
+   "dday": 42
+  },
+  {
    "date": "2027-01-27",
    "name": "FOMC 금리결정",
    "at": "2027-01-27T19:00:00+00:00",
+   "dday": 42
+  },
+  {
+   "date": "2027-01-28",
+   "name": "MSFT 실적(예상)",
+   "at": "2027-01-27T21:00:00+00:00",
+   "dday": 42
+  },
+  {
+   "date": "2027-01-28",
+   "name": "META 실적(예상)",
+   "at": "2027-01-27T21:00:00+00:00",
    "dday": 42
   },
   {
@@ -2316,42 +2863,6 @@
    "name": "FOMC 금리결정",
    "at": "2027-03-17T18:00:00+00:00",
    "dday": 91
-  },
-  {
-   "date": "2027-04-02",
-   "name": "미 고용보고서",
-   "at": "2027-04-02T12:30:00+00:00",
-   "dday": 107
-  },
-  {
-   "date": "2027-04-13",
-   "name": "미 CPI(3월)",
-   "at": "2027-04-13T12:30:00+00:00",
-   "dday": 118
-  },
-  {
-   "date": "2027-04-28",
-   "name": "FOMC 금리결정",
-   "at": "2027-04-28T18:00:00+00:00",
-   "dday": 133
-  },
-  {
-   "date": "2027-05-07",
-   "name": "미 고용보고서",
-   "at": "2027-05-07T12:30:00+00:00",
-   "dday": 142
-  },
-  {
-   "date": "2027-05-12",
-   "name": "미 CPI(4월)",
-   "at": "2027-05-12T12:30:00+00:00",
-   "dday": 147
-  },
-  {
-   "date": "2027-06-04",
-   "name": "미 고용보고서",
-   "at": "2027-06-04T12:30:00+00:00",
-   "dday": 170
   }
  ],
  "gpu": {
@@ -2582,34 +3093,26 @@
   28
  ],
  "feed": {
-  "fail": 26,
-  "failed": [
-   "^VVIX",
-   "^SKEW",
-   "^MOVE",
-   "DX-Y.NYB",
-   "^IRX",
-   "LQD",
-   "SPY",
-   "QQQ",
-   "^TNX",
-   "^KS11",
-   "^KQ11",
-   "GLD"
-  ],
-  "core_dead": [
-   "SPY",
-   "QQQ"
-  ]
+  "fail": 0,
+  "failed": [],
+  "core_dead": []
  },
  "breadth": {
   "pct50": 17,
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-16T00:32:14+00:00",
-  "openai": null,
-  "anthropic": null,
+  "checked": "2026-12-16T00:41:52+00:00",
+  "openai": {
+   "found": false
+  },
+  "anthropic": {
+   "found": true,
+   "ticker": "ANT",
+   "name": "Anthropic, PBC",
+   "quoteType": "EQUITY",
+   "exchange": "NMS"
+  },
   "candidates": [
    {
     "ticker": "ANT",
@@ -2742,38 +3245,26 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": null,
-   "brent_chg20": null,
-   "ovx": null,
+   "brent": 81.76,
+   "brent_chg20": -11.55,
+   "ovx": 40.45,
    "hit": false,
-   "missing": [
-    "brent",
-    "brent_chg20",
-    "ovx"
-   ]
+   "missing": []
   },
   "carry": {
-   "usdjpy": null,
-   "usdjpy_chg20": null,
+   "usdjpy": 161.84,
+   "usdjpy_chg20": 1.47,
    "vix_chg5": 16.35,
    "hit": false,
-   "missing": [
-    "usdjpy",
-    "usdjpy_chg20"
-   ]
+   "missing": []
   },
   "dollar": {
-   "dxy": null,
-   "dxy_chg20": null,
-   "usdkrw": null,
-   "usdkrw_chg20": null,
+   "dxy": 105.81,
+   "dxy_chg20": 2.18,
+   "usdkrw": 1351.88,
+   "usdkrw_chg20": 1.42,
    "hit": false,
-   "missing": [
-    "dxy",
-    "dxy_chg20",
-    "usdkrw",
-    "usdkrw_chg20"
-   ]
+   "missing": []
   },
   "plumbing": {
    "dw_bn": 8.86,
@@ -2793,22 +3284,22 @@
    "missing": []
   },
   "hits": [],
-  "missing_n": 9
+  "missing_n": 0
  },
  "comp": {
-  "cur": "주의",
+  "cur": "경계",
   "shadow": "주의",
   "credit": "g",
   "ai": "a",
-  "sys": "a",
+  "sys": "r",
   "regime": "a",
-  "stress": "g",
-  "tot": 2,
+  "stress": "a",
+  "tot": 3,
   "axes": {
    "vix": "a",
-   "curve": null,
-   "broad": null,
-   "move": null,
+   "curve": "a",
+   "broad": "r",
+   "move": "g",
    "real": "r",
    "netliq": "g"
   },
@@ -3418,23 +3909,21 @@
    "why": "capex−매출 괴리 +98.2%p ≥ +40"
   },
   "bubble": {
-   "ecy": -0.44,
-   "cape": 42.7,
-   "cape_raw": null,
-   "cape_adj_pct": null,
+   "ecy": -0.11,
+   "cape": 37.5,
+   "cape_raw": 42.7,
+   "cape_adj_pct": -9.1,
    "cape_manual": true,
    "nvda_mcap_bn": 2861,
    "gdp_bn": 33056.203,
    "nvda_gdp_pct": 8.7,
-   "rsp_spy": null,
-   "rsp_spy_chg_pct": null,
+   "rsp_spy": 0.3013,
+   "rsp_spy_chg_pct": 7.0,
    "margin_gdp_pct": 4.38,
    "hit": false,
-   "missing": [
-    "rsp_spy"
-   ],
+   "missing": [],
    "lv": "a",
-   "why": "ECY -0.44%p ≤ +1 · NVDA 시총/GDP 8.7% ≥ 7%"
+   "why": "ECY -0.11%p ≤ +1 · NVDA 시총/GDP 8.7% ≥ 7%"
   },
   "neo": {
    "rows": {
@@ -3525,7 +4014,7 @@
    "rule": "위험 = 발화(④⑤) 위험 ∧ 연료(①~③) 주의+ 2칸 이상, 또는 위험 3칸+ · 주의 = 발화 주의+ 1칸, 또는 연료 위험 2칸 · 연료만 쌓이면 안정(누적 표시) · 판정 가능 칸 3 미만 = 대기"
   },
   "hits": [],
-  "missing_n": 2,
+  "missing_n": 1,
   "errors": []
  }
 }

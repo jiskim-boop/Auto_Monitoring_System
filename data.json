@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:35:07+00:00",
+ "updated": "2026-12-16T22:36:57+00:00",
  "version": "2.26.8",
  "prices": {
   "NVDA": {
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 106.56,
    "sess": "reg",
-   "mt": 1797459869,
+   "mt": 1797459983,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 44172.6,
+   "price": 44172.66,
    "chg": -0.14,
    "chg5": -5.88,
    "chg20": -26.98,
    "sma20": 50646.93,
-   "sma50": 62195.4,
+   "sma50": 62195.41,
    "sma200": 69672.33,
    "high3m": 84011.97,
-   "reg": 44172.6,
+   "reg": 44172.66,
    "pre": null,
    "post": null,
-   "regClose": 44172.6,
+   "regClose": 44172.66,
    "sess": "reg",
-   "mt": 1797460474,
+   "mt": 1797460588,
    "ok": true
   },
   "USO": {
@@ -1064,8 +1064,8 @@
   },
   "JPY=X": {
    "price": 162.14,
-   "chg": 0.24,
-   "chg5": 0.88,
+   "chg": 0.23,
+   "chg5": 0.87,
    "chg20": 1.65,
    "sma20": 160.3,
    "sma50": 159.07,
@@ -1076,24 +1076,24 @@
    "post": null,
    "regClose": 162.14,
    "sess": "reg",
-   "mt": 1797460464,
+   "mt": 1797460588,
    "ok": true
   },
   "KRW=X": {
-   "price": 1354.94,
-   "chg": 2.4,
+   "price": 1354.93,
+   "chg": 2.39,
    "chg5": 2.86,
-   "chg20": 1.65,
+   "chg20": 1.64,
    "sma20": 1329.7,
    "sma50": 1333.85,
    "sma200": 1393.98,
    "high3m": 1384.86,
-   "reg": 1354.94,
+   "reg": 1354.93,
    "pre": null,
    "post": null,
-   "regClose": 1354.94,
+   "regClose": 1354.93,
    "sess": "reg",
-   "mt": 1797460478,
+   "mt": 1797460590,
    "ok": true
   },
   "^OVX": {
@@ -1270,38 +1270,202 @@
  "news": {
   "credit": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "The SEC Loosened the Rules for Data Center Bonds. More Debt Is Coming for Oracle and CoreWeave - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc0ZldG1tcGp5OGxZVm9oLU83dS1PYXRxNmdLTmJBa0V2TVEzeTJLNjFzbTh3dU1uNmh6WkZoWFZtZ2dzUWF4c2ZUZ1BSMkVWdkY1NV9MaXdvTGkzeDJiUHdiZFJBb09vWC1UcDJSSEIxNTg3Mzl5cGxUMTJSd25Ob2xlOUFuSGdySnF6V1RrVjhQejN2WTFHa2xZVWFnemN4S0dkS040akYwTV93dG4yVnNRX2VjM1BNU1Jz?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:46:54 GMT",
+    "src": "TIKR.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Fees From Data Center Debt Are Wall Street's New Cash Cow - Bisnow",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYlhwSUprbklRQXFNRFVETHlWVkRSTUN5X2VHaXBNNGJHWDg1cnFrckQzVGFoeHNqaEpwQTVTR2drM0tRdFlNMW5zNzdpQURmUWtiTEU3WHh4enRMUWhRcjYybzN1MUlvM2Q5OHJYOTZjVjRUTkxQMTZjTkRiTkp4a0E2cXRQTGptb0NTbDlzOWFCaFhsTW8xWHIwLUJPRXA3czdDZXNiNFVfMXF4b0hLci1QbmsxQlh2b1pSNUUzUkxpWFpYemI3WUlqMWdCTUk4dHhEOA?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:29:35 GMT",
+    "src": "Bisnow",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave Soars 12% as Jabil’s AI Beat Sparks Rebound in Battered AI Stocks - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSXRIZ0ppTGFiZUNzTXNtU1NOT1ZpR19wbldzNjc1VERIdGxrRk1qUi11M0w3Sms3UmZUeGdSUmZYLTBKVkpJdnVZeGl3SVpydVB0ZFV6TlNENmE2MVR1NThOYW9RdzV5R3lZMWk4SklxVi1XZ05BdUNNbFNqMURfcXU5ZUM1bGZxd1Fmc1JxZkRpY2I1dTl2NnBLN0hCVlVO?oc=5",
+    "pub": "Wed, 16 Dec 2026 20:22:47 GMT",
+    "src": "TIKR.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "BDCs Crashed In 2026, But Private Credit Outperformed: Why 2027 Could Be Their Year - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEV3RTlTbERGa1U2dHFmeHpFRmhVZ2ZMalZ4aG1mNUxoMGt5YkM4dkdvR1E5V01GWDJiWFJzelIxZEF6a2ZfM2k5RHpTNTJZNmtPdmVTSjlYejRfNGVwbzN3WDV1a2RMX1dsQjV2c2NsaTJtYWtQQk1GVVlsRjFKSkFTejhCQnJCcTdINzBQU1ROMm9UQkF3enRmSjI3aElDam5Iemg3M0t4Tk9mSDk3aDY2dUtVWmptR1FmZ1JIMA?oc=5",
+    "pub": "Wed, 16 Dec 2026 20:17:06 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "ABS establishes classification requirements for floating data centers - WorkBoat",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjlYZ1lLYUd1eFVBNHNXM1Y0SXZwQ0F6Rk4xUjlLem9MT2NjUmJmNmdwTHBHdEplX3BjM2dFMjg4UFRvazdSRV9sbGdFVGZFUlZyZnhGMU9Gc25HajlLNXU5a3FFUE1KZkZmLWlxeXBqVXNISGFiRnJQS2ZXRU9Pb0t3NzRsWjUzeFVVTFlSeVUzclB0aTRfcnF3?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:53:44 GMT",
+    "src": "WorkBoat",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Investing In The AI Economy - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmFFVWN6cTBEeXdxQ0pzQkRCS2JKTWd0YTF3RWR5N3RKUFQ4SG44ZWF3R2lRVF9RaHhfRzY0QUNhWW1Id0dNZVlwaGkybUk5Qk5rQUd1emVlWEk5NlFnUkdKM0h6NXdoOUZ3OWR5Qnd5bDlsVE1zVFhWbk5sR3hwYWNvV1lKX0N1UXgyTkhVYw?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:41:00 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
    }
   ],
   "fundamental": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "USSF-491 Mission - SpaceX",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
+    "pub": "Wed, 16 Dec 2026 22:11:07 GMT",
+    "src": "SpaceX",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "OpenAI Weighs February Filing to Launch Spring IPO - PYMNTS.com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnlIRFFXMm0xZ0hwcDVzS1lUOC1fU2NBSFN5MGJtdHdNTE4wNHNBZlYyU08tWm1vR3RoeHc2ZXk4WnlCX3gzcE8yR2ZFWEZxMW9qSERNamRfM2VtS1Q0VEZ5dVJCeHI1LXNQeW9ZYWZlRTA3R3pGek05aEpOamxhSTZ0RUtjcFhoRVlwek1uX3hTQm1UTFQ0dXBaUk5fc0Z3Zkp1d05Vdw?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:21:57 GMT",
+    "src": "PYMNTS.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "More plaintiffs emerge in Grok child sexual abuse material suit - Mashable",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jdDJYWUEzc0FjRGUwVGREaDdGNHkxb0lpUVl2Y1JiMzZMQnN0MEJvSTY5TTNYX1F6VUxZMmdPZG9vaGVxaVhWWVE1eUdmN0htaXRiLUwwc2lVXzJ2N0RmT0ROS2NYYWhlRWRyY3pRTQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:19:17 GMT",
+    "src": "Mashable",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:10:09 GMT",
+    "src": "The New York Times",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Anthropic IPO docs reportedly reveal over $40 billion in losses last year - Mashable",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QZU1lRnpwckFTb1poMGtMOHdYTXUwYUFaT0p4ZVYtazU4S296UW9QNHN5ako0QlFNVFdBc0NRaGxTeGlQMGlYSlNlck1WOWl3ZWJ3RkZadTZCOWMyM1dOR2I4TS11RHNBNkRj?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:05:07 GMT",
+    "src": "Mashable",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Judge moves Florida’s lawsuit against OpenAI, ChatGPT out of small, rural county - Miami Herald",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGF0eTRqdlVJeExneXRRbVdVVm9GX0NUQTZtaEhRQmtDSlhiY25sd0wyTXJpRjhzNmt2b3FUS2RPdjBaZWN1SGMzZGVVNWdSMktlSFVMYW5uLTlYTHV2NzZNOTNDTmxiY3hpTjgzc2Y5d3J2dkMtdnpzQm16RVVCZ0VudllyOEV3WjBTVDZBREFzTnfSAZMBQVVfeXFMT2d2VjVJNTZ1OGwyUkdmTUloVDZXeW44Nm15dy1ETmFwTmdJY1dTMlBFaFo5dmlueXREM1R5dzYzMkNyd2tkLVA1bGdQN01JcDJpNlJjZmJCWXNFc3RqUHY4WUtja0hGUWg3cTE2eG5pbWI3NmFVRVhmVWl1NUNKSzItV3RZb3lHYlpxUGp3d2pkTDRz?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:04:00 GMT",
+    "src": "Miami Herald",
+    "trig": true,
+    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Credit spreads rise as bond markets signal economic slowdown risk - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmV0Y2JUM29Xd1lSbFp6dDBzM0Zna3M1SXdZWHF6VnhnRXpZZ29DTzgyc2hIRXZvUDJnbEVQeHZoamMybGUtTkhfWjdrRmRndWFQcDIwQkxDekNGVDFsWDV4Ym1XTnJMcW15U2ZGNDU0bmlUT3UzUHZOdndLNDZtcHh1VkhNQWM0WmUwUWZqUnFWakJFYVV2Yw?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:54:23 GMT",
+    "src": "Crypto Briefing",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "U.S. bank stocks post record losing streak as sector enters bear marke… - Rich Picks Daily",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeGRuS3RRaXFva2lOMkVuTlJfR0M3MTZfZ240S2dLdkFmM04ybVI5Y21fYTVTa29nQVRxM3pTbkNEeVdzWld3SDdCQ3VkVUllQTJLckpmMFZQRnNpTlI5R3VhYTVLS1hEVlZyNEdZNkJRa2hPSUc1YllYTVl3VDBOUGZSSm9EcnYtTWR0WGduakViNXNld2lz?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:00:00 GMT",
+    "src": "Rich Picks Daily",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "pub": "Wed, 16 Dec 2026 20:34:16 GMT",
+    "src": "Reuters",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Bond-market warnings of an economic slowdown grow louder as credit spreads widen - PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXEzZ1NVWUxId2tLSGRwcW9EMzRsS3FBcDJpRkxBMkpPaW5pXzJzZTZKb2lRVFZqQUxvNm5wcFg2ZEE4RzM1RG1pNTE1M3R1NXE1cmI5SzBKWWEtblo4M0k1b3BTeHdxaDAyVVNlX3VuM1I3dmhmZUNWc0YzaXk2OTNfam1FYnRYN0FZWktia3BQN1JLb1hUN3c3MjVvai1wdG01T1BqQm1GeEE?oc=5",
+    "pub": "Wed, 16 Dec 2026 19:02:11 GMT",
+    "src": "PrimeXBT",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84OTN5d3plM0laZGk5cnhTNWpLaTgwbVUwVVgtaDZ3THlpek1YczA2OXYtM0UtYTdMWWJB?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:49:31 GMT",
+    "src": "Howl.Link",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Bond-market warnings about an economic slowdown are growing louder by the day - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd05EX1I2dnk0QjhJOGxsZENBUkZjNzU2Y3dUdTNUek9oSmNLbTVzQk92MGc2c3diV280YXVxcE4wV2t3blhIa3FSNlQ2ZUxxREhQX3JGeV9Hd19hWUJqakpLc0RGZkJIVFQ2SDFuRFgzOEVWTzV5ZG1rcmptRXFINlIzaWxPYlR3RHRKU1pFSmxjUFlfa0p3aWdUa2ZzTlV2eUpkYUdsRU5sc3hqYWZVaWNHME5vRFJMTkxQQw?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:49:00 GMT",
+    "src": "MarketWatch",
+    "trig": true,
+    "geo": false
    }
   ],
   "flow": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "The 'Big Short' investor who bet against the 2008 housing market questions Bitcoin's safe-haven promise: B - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPQ0dGeUxpSDZfYjRqQnB3RXdYdVIyQ3hMQU9sVW9vdzlsb1ctNmxFeV9YeWExSVBLb19peTE4YzZUQWhESjh6SWV4SU12NmN4SHdTLU9lMWlTbWFDVTdjb3d3OEo5M09aR1ZUSC1LU2kwQjkzSG83TmNseEIxWDNGTWtKVzFTbGljaG56dG1YZjVBMWdIZ245bGo3bXY1UllzZTZnd2VXTmJua3Fra01uS3NCRnhJMmZJQUpoR2dOSFRfZnJzc3k3cU1qSTRNM0hvYmlVbjJsVUY4dURPWkhQcVNBRzRPTGVFOHkwazVzaGFUWWNIY3A5anJDcHJtNy01LW8xSVhkclVtd3REOGgzb2psRU5UUnl2VTdOTW0yZnJZd013Q1Zta3RHWlhucmVyVW9zcjRWM0JmZ1BqLVI4V3I4LVVBaHd2cDBRSHJpaXlhdnRvZEdFTVJkMjFtdzIxQ2RRcWFKRXXSAe4CQVVfeXFMUDZMTEZDUGtBT0NQR3FfejVNd2pxTmVGbUFFY2VrcVNlVUoyX1dRaDZkclpSMENxcVVuU0RhLUVyekwzYTViZGx1ZElKOEpBLWRsdE1Wa0ZIQVRJTXFVcFk3NFN5MnItaUlYdTgwVWxvLU5kYXlqSUdtVEpyTVNfQjJJNEVaczN4X1JqV0draFZwOV9jQjJJOUtqQXhMU1N3ZG8zOWFoaHNJMW5mdGluVzl3cmdxVHpGaWhwWkhZVTVHX0VJZmxtTjh5U1FDT2hfc2w5MXVEQ2RoMVpNbmhnUkVyTDF2bFhIdjNMUVdFNV94aV9PTUl1bDZKQ2VKd25YdHBKNzlTVjdOTTFEb1BmZTVLdERmVlBZRk52TERVaW5JVS1zdHd0ajJ3ME5ORXVaT3AyR3JvNVZJX0F6U25yS3AxanROcjU0cGcwZllTMHRBWkNySjJpX2ozVjM0Q1hFcEZvNVR5NUwwU1JWNjJn?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:09:24 GMT",
+    "src": "The Economic Times",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "USD/JPY Price Forecast — USDJPY (162.03) 162.90 Upside Target on Fed-BoJ Gap Ahead of 1.50% BoJ Hike - TradingNEWS",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdzZHcVlOQngxRGgxbExfRGk2Tk93ekExYTUzV0VmelFudFRTOHJaX2xFV0RyVU85bktKNlN4YTZqeFJBeDIxRnVFUWJCeTVqbDZIbUxvSTBuYU5tRFdpR0dpODA1SEU5TkFSZFlKcmt2RjN6Ui16RGtqekV6Mmh2X1NSampxTXZnZVhKdzFnYzBzQXdMUVpoQlpiMEZmNHp6LVBHVGFnMGFHMGJBOV93?oc=5",
+    "pub": "Wed, 16 Dec 2026 21:07:48 GMT",
+    "src": "TradingNEWS",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Copper Mine Acquisitions: Prices, Costs and Shareholder Returns - News and Statistics - IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFduYzh3WW9ETHB4cjFBSFNsZDE5OXpjblc4ZU13SVN1dU5HUmwxWFJYUmtfanR6LU9LUGpudjlOUjR4T0luektsNFJJaXFpUFFxSlA5aGs2eEt5ek1qUnpkUXdULVFzTzhRek5PVzY0VHJBZl9Uc1NvejRrSE1hSGtJa3ZyTlJGMUljYg?oc=5",
+    "pub": "Wed, 16 Dec 2026 19:32:47 GMT",
+    "src": "IndexBox",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Copper Price December 17 2026 - Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVFMNlhZS21HQk5haS1HZ1g3SFRkbFlIM01MUVp4cUVHa0ZEZWY1RDUyeEVKQ0xESExtTzBBY2ZwWEZPVzQ1bW83U01zQzFtVTU4TjhOZElQb3FoeHFqRnpaWkd6TlgzcTRVZ1NWRVkybWd2WEZnQjVadWgwUUNlYXFqNzkwVmNDbFB2T0tJZmg5NjVfd19SU2prZmplUFhLTVBheVdn?oc=5",
+    "pub": "Wed, 16 Dec 2026 19:32:06 GMT",
+    "src": "Robinhood",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkFocDkxOWNiZ1BOSXhoSDhGMEtGaHgzWFluQ01rMTFhMjZBTGV3X1JKOE05LWZmRUhvLUcwWHFDejlVenlrTU10VVRlRmFxWGotbEVyU1hORGpUWDdTX0VwR0hzeVNPemZselZyakQ4SEhrOXZLMUJKSElUa1dDdThwV1ZjYmNlQVZqUTZwdEFYaWF5ODZxZVAybkVIdzA4ZlVNS1dQbw?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:29:23 GMT",
+    "src": "Mining.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns - Oil & Gas 360",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOXR4S2FhVnBkVVZocE1HTERYVExWN2s1QXZHV3ZaT0xQaTNBX01pajlaQ3FtTzNDaGtxLTlXMVhTSFE2VTFucmNGaUwzajdXX0hvNlEyVTBkM2h2OW9LQXFPVThBNld3S3hHenQ4UmxFRzNSbGloODlvRjJJeHRYUjFaYUJxamJ0UktHbmJrUnlkOUt2ZXVyNEM2UmQ4dWotZjRvSmtJeU4zMG9aZ0ZVLVExUU0tNk1ONC1iTVlIeXhKSzY3a2x5b3ZGSk5Eb1ZWTl9fOWRYc3JfNDQ?oc=5",
+    "pub": "Wed, 16 Dec 2026 18:25:47 GMT",
+    "src": "Oil & Gas 360",
+    "trig": false,
+    "geo": false
    }
   ]
  },
@@ -1543,7 +1707,7 @@
    159.5,
    159.26,
    160.71,
-   162.15
+   162.14
   ],
   "uso": [
    155.31,
@@ -1603,7 +1767,7 @@
    62987.27,
    60378.2,
    58867.99,
-   44171.26
+   44186.07
   ],
   "vixts": [
    0.955,
@@ -2941,7 +3105,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-16T22:34:55+00:00",
+  "checked": "2026-12-16T22:36:49+00:00",
   "openai": {
    "found": false
   },
@@ -3100,8 +3264,8 @@
   "dollar": {
    "dxy": 106.56,
    "dxy_chg20": 2.96,
-   "usdkrw": 1354.94,
-   "usdkrw_chg20": 1.65,
+   "usdkrw": 1354.93,
+   "usdkrw_chg20": 1.64,
    "hit": false,
    "missing": []
   },

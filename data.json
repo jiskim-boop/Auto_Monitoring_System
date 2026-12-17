@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:52:06+00:00",
+ "updated": "2026-12-17T23:02:49+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -879,7 +879,7 @@
    "price": 106.06,
    "chg": -0.53,
    "chg5": 0.37,
-   "chg20": 2.11,
+   "chg20": 2.12,
    "sma20": 104.85,
    "sma50": 103.3,
    "sma200": 101.54,
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 106.06,
    "sess": "reg",
-   "mt": 1797547290,
+   "mt": 1797547929,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 45767.73,
-   "chg": 4.04,
-   "chg5": -3.85,
-   "chg20": -23.55,
-   "sma20": 49932.8,
-   "sma50": 61481.73,
-   "sma200": 69563.54,
+   "price": 45509.58,
+   "chg": 3.46,
+   "chg5": -4.4,
+   "chg20": -23.98,
+   "sma20": 49919.89,
+   "sma50": 61476.56,
+   "sma200": 69562.14,
    "high3m": 84011.97,
-   "reg": 45767.73,
+   "reg": 45509.58,
    "pre": null,
    "post": null,
-   "regClose": 45767.73,
+   "regClose": 45509.58,
    "sess": "reg",
-   "mt": 1797547875,
+   "mt": 1797548536,
    "ok": true
   },
   "USO": {
@@ -1063,24 +1063,24 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.49,
+   "price": 161.48,
    "chg": -0.19,
-   "chg5": 0.25,
+   "chg5": 0.24,
    "chg20": 1.32,
    "sma20": 160.39,
    "sma50": 159.14,
    "sma200": 159.35,
    "high3m": 161.79,
-   "reg": 161.49,
+   "reg": 161.48,
    "pre": null,
    "post": null,
-   "regClose": 161.49,
+   "regClose": 161.48,
    "sess": "reg",
-   "mt": 1797547898,
+   "mt": 1797548541,
    "ok": true
   },
   "KRW=X": {
-   "price": 1339.88,
+   "price": 1339.87,
    "chg": -0.08,
    "chg5": 1.73,
    "chg20": 0.71,
@@ -1088,12 +1088,12 @@
    "sma50": 1333.58,
    "sma200": 1392.56,
    "high3m": 1373.68,
-   "reg": 1339.88,
+   "reg": 1339.87,
    "pre": null,
    "post": null,
-   "regClose": 1339.88,
+   "regClose": 1339.87,
    "sess": "reg",
-   "mt": 1797547900,
+   "mt": 1797548540,
    "ok": true
   },
   "^OVX": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Nvidia considers $5 hourly revenue share in overseas GPU leasing plan - JournalArta",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2VmVzg1RnI2MGpacUtRNVI1UnJqVm5JeFBFYUhLejd4UGRIR0RicDRjR0xWc0JYM0h6QjNMSDBVZW1CcThwdDJxRWtRS0Qxel9ULVJTLUF6eTJ3Q2dIbm1lOEdycXBwcVlQTk9GbEtRSXFjVlNUX2JwckswaDVKYnkzaGt6QXMxOExaQXhMVVJHTXQ0eWFxSVNKd2RHSWFOcEJ1cGhqQzJRVkU?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:48:00 GMT",
+    "src": "JournalArta",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Newsweek files class-action suit against OpenAI over scraping of its journalism - The Washington Post",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU09PYnBneHhZOXJBUFlqTGFFeWtCYVVjcXMzbTVlWDZWZkpsUkhqdGt6QldlU1Q4Z25VZUpZMHhkdUZlTnFjck1zdmgzMFNybGs4ZTVLSHNhNm1YTkQ3M2R2NWNBVHVhWnBlSjByd01XOFNUb0t2UDlUQUV0TzQ1TWRqTmRQQkJtUEpkM1JLdEkzS2c4bG9LenRmcmE1WnJ5RTVKWkVNSlljamc4bExSODZxVmVOaXNVTERpSUdR?oc=5",
     "pub": "Thu, 17 Dec 2026 22:42:17 GMT",
@@ -1352,31 +1360,15 @@
     "geo": false
    },
    {
-    "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants - SiliconANGLE",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
-    "pub": "Thu, 17 Dec 2026 22:29:00 GMT",
-    "src": "SiliconANGLE",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Musk’s Grok Accused in Suit of Coaching User’s Betting, Suicide - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbEJHZWlTNFZIMUE4V0xZckZTZ0xRUWtwUUN2MDVnSnFPX29TMktITEJ6MjJ0dzR2VHVYMFlpb201bmdEOG1XT24xUnhCSnV2Y0VpYjlIaGJUWmtldkVEN0lBRzdUNi1rVXZoQ1JhLTFjT2V6VDRmM2thdWU1MkFXUUk5M1JjRWpWTDlyY0RFZUF5dXJlcnJYY2oyTmF0R1RaUnJ6Nkh6NzlJTnRoUVhsbUR3MA?oc=5",
-    "pub": "Thu, 17 Dec 2026 22:13:50 GMT",
-    "src": "Bloomberg.com",
+    "title": "SpaceX gears up for first Florida launch of giant Starship-Super Heavy rocket - CBS News",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPako4Umh3d3ZnR0dXSy0yUFAybTNVdG96NWJqZU55VnQxbFA1Zl90NDdVU1BqWG1HRnZaajc3d0xYYk1GN0U4Ull2blZDSTlpeUlUZjNWSS0xVTU3NzAzYnNadndFRGhqSDJUUkx5cERNVVRKQUhrbnlGVF9PcmgyM3BacUw1Z2Y2U2ZDMGNDQmNEYlplM2RFZkhMMVJSVnczZEp0T1I4SEFReGs?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:34:56 GMT",
+    "src": "CBS News",
     "trig": false,
     "geo": false
    }
   ],
   "macro": [
-   {
-    "title": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1RFdHRncFppdTRnRHJXUnFxNXRSTzM5UEZCWUgwRTZTQThJU0FLX0JFcGE2bEdENEhIYjd3ZWVDWUVUTl9kZ1NfMmRYc0VmVDdTZHFnS3VnVGlXbWd1eXJzb3RUaS1BZldWalFZSlBoXzktTVdVallOSmZLSVVGX21ZSmdnQ3kzdzlOazRmdkFXSW1uaGtpSF9RYnphZldiX19icGo3WQ?oc=5",
-    "pub": "Thu, 17 Dec 2026 20:33:00 GMT",
-    "src": "WSJ",
-    "trig": false,
-    "geo": false
-   },
    {
     "title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTZxSkNCTllPT3cxNEpPRTdJdkNwQ3JHeVNVTVVkRXhhVGlWVDVvMlVVd242NmFyaDhrSm5fVmlzVXg4Tkl6NE03aGVCb3Z6UDZXcmRpaEIzdUJVTjdDbm9kaFNiNXM5SGQ1N1hZMVFCcF9VazhRX0lWcW1VNlJVRlFkMmROR3BqNGlaQ3pELU5LZXdBN0F5RjJ5WGxuWlRjMnhVdWdBMWJxWmcyQ3h4MnRB?oc=5",
@@ -1389,14 +1381,6 @@
     "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
     "pub": "Thu, 17 Dec 2026 20:01:35 GMT",
-    "src": "Reuters",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Stocks rally with AI-linked shares, euro up after ECB hike - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-    "pub": "Thu, 17 Dec 2026 18:03:18 GMT",
     "src": "Reuters",
     "trig": false,
     "geo": false
@@ -1416,6 +1400,22 @@
     "src": "Morningstar",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
+    "pub": "Thu, 17 Dec 2026 16:04:38 GMT",
+    "src": "CNBC",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw?oc=5",
+    "pub": "Thu, 17 Dec 2026 16:01:54 GMT",
+    "src": "Bloomberg.com",
+    "trig": false,
+    "geo": false
    }
   ],
   "flow": [
@@ -1424,22 +1424,6 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd1JTT0poNlF3TDRsZVotc1lrVXBzUk90X2dTRGw5M0dUOVhDeHJ3V09hMjAzWHZqcDdicXFKTVBIS0R2djVyUkNIWG5tdDhPUmNxVEZKZmx3T3F6VzNyVXpXTi1sY1NmQUYwUUFXc0JnUnUxcXNCT2JFYjJ3RXRTal91N1E?oc=5",
     "pub": "Thu, 17 Dec 2026 21:25:43 GMT",
     "src": "Mining.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "USD/JPY Price Forecast — USDJPY (161.22) 162.50 Upside Target on BoJ 1.5% Hike and Intervention Risk - TradingNEWS",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLV91aGtIUzJCeXUzOXNYWDRvMHh5UzVJbEZWT3R3a25zVzd5ellhSVFabngteXo4bjZsdVREaDdrTndFZHVtdG9fYk1ZWE56dVlOV2l2NEdIZlJRNVFqTm9KQ1lmQUREb1IyWVVpWE9HZFIyNk1EVE1uWl8tdFJUSldleDh6WFBzODdEMENWQjNqMzZBUXhOc1ZGZTRyUEk5YWdCQ003RmJrMmFPNmNiYnBIa0tCRWNvMWlpX3VLemVyeFBsbWlLUTJmRm1MdElBaEs4Mw?oc=5",
-    "pub": "Thu, 17 Dec 2026 21:08:52 GMT",
-    "src": "TradingNEWS",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUhhWEM5RHpoNm5mSTVNMndUMFBnODlDQlh5MllRVmdoUmIwRHFvWkpkYjY1LTJkTENtN1BBcHRTRHVzLTN2bGNqMjB1ckVQYUo5M2J2eDhFN21mNmlXajJOTTBXWVFYTUQxV01LZjdpcWkwY0puWVdfazMtRXFHemlYYUVEcWI1cHRTdVREcmR4eTZLWGpocTI5Tm4zTUpBc1ZtLVI2OTFaUlk?oc=5",
-    "pub": "Thu, 17 Dec 2026 20:31:44 GMT",
-    "src": "Bloomberg.com",
     "trig": false,
     "geo": false
    },
@@ -1460,10 +1444,26 @@
     "geo": false
    },
    {
-    "title": "Gold edges higher as US dollar eases, but Fed tightening outlook caps bullion near $3,700 - VT Markets",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMVcybWl1ZlJLSlJ6d1V1UlVmcGJDbFlMVVlVSVFJbE5GVW5sa1lSWTFBc0VSZURlSnVVVGZITFZaQVVXWFptOHh5RmxkVHpxcndraWF0YTEtZldfSkhfRGYxT3NWRXFaRXl4YXhzeXRPblRJSUJfMUtUYmlDVDd6cEJENlYwTVVIbkg0bHFLOTFiaEppS3ZWQmQzVnM5M0RqaDh0THRQeURnQ2dDRDZTS0ZwaFdNZS1RSTBwc3pvWkNOMnMzNFJhaHBYQ3Y?oc=5",
-    "pub": "Thu, 17 Dec 2026 18:05:19 GMT",
-    "src": "VT Markets",
+    "title": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnVqU0l0ZWV5YzNhZ3FIQTVVT0ZnTk1EVW9mX1pGSTdMX0prMldqNXAyWGVhRjFEdWZjbGxhLXpaNU9DMUo5SFl6VXU1Wi1JMUVobEJkbFllblZIV3B4UUFmVEUwV2QyOGJhTzd6UndpZmYxOVU3WXpraEZ1VW5PVXVSMmxyZXQwTXJzUXdsNWw5NmduTVhHRXNxdUlWVkcwb2pj?oc=5",
+    "pub": "Thu, 17 Dec 2026 17:44:45 GMT",
+    "src": "Mining.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Ranked: The Countries Most Exposed to Copper Supply Risk - Visual Capitalist",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVc4RjBuNFRXVmNVbWhWU3BsZVB0eHBIV3owSU1pNXRmX241amlfaTZyLU84bl8wVnZkM210QjR0c1FpaVlhbzlRZ2piSlhqYnFoZVg1Ny1HcGhRVlNlRFljMkFXRF9mVTRCd2FMVWUxdURuQUlVVEhRSGdYaTFUbjFQd0prbFFKTWY1N3pKNA?oc=5",
+    "pub": "Thu, 17 Dec 2026 17:44:00 GMT",
+    "src": "Visual Capitalist",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "US receives first direct bulk copper shipment from Angola - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWVBUV09VTjNaYWRyMUJjcTgwQUNmdVR3SzFDQzktUlhFYVZUQ3JiY2JjRnVLQTBQUmMzSkNSeU1oZlV1eThKcVVTRURoNFh3MXV2LVNYZThUTUFwREV2VjN5Nl9HdjhVSC05STdKSTZ3bHl2M3NiUkMxR0lKTkNNTENDc2FQSy1PTFRvSC1B?oc=5",
+    "pub": "Thu, 17 Dec 2026 17:14:26 GMT",
+    "src": "Mining.com",
     "trig": false,
     "geo": false
    }
@@ -1707,7 +1707,7 @@
    159.38,
    159.21,
    160.58,
-   161.46
+   161.49
   ],
   "uso": [
    153.82,
@@ -1767,7 +1767,7 @@
    61901.82,
    60494.71,
    52760.89,
-   45767.73
+   45511.14
   ],
   "vixts": [
    0.846,
@@ -3119,7 +3119,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-17T22:51:55+00:00",
+  "checked": "2026-12-17T23:02:37+00:00",
   "openai": {
    "found": false
   },
@@ -3269,7 +3269,7 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.49,
+   "usdjpy": 161.48,
    "usdjpy_chg20": 1.32,
    "vix_chg5": -22.3,
    "hit": false,
@@ -3277,8 +3277,8 @@
   },
   "dollar": {
    "dxy": 106.06,
-   "dxy_chg20": 2.11,
-   "usdkrw": 1339.88,
+   "dxy_chg20": 2.12,
+   "usdkrw": 1339.87,
    "usdkrw_chg20": 0.71,
    "hit": false,
    "missing": []

@@ -7,7 +7,7 @@ AI 사이클 모니터 — 데이터 수집기 (v3)
 import json, os, urllib.request, urllib.parse, re, time, html, gzip, hashlib
 from datetime import datetime, timezone, timedelta
 
-VERSION = "2.26.8"   # index.html 헤더 · data.json.version 과 단일 유지
+VERSION = "2.26.9"   # index.html 헤더 · data.json.version 과 단일 유지
 UA = {"User-Agent": "ai-cycle-monitor/1.0 (personal research)"}
 SEC_UA = {"User-Agent": "ai-cycle-monitor jiskim.boop@gmail.com", "Accept-Encoding": "gzip, deflate"}
 # 구글 뉴스 RSS는 봇 UA에 503(Service Unavailable)을 자주 반환 → 실제 브라우저 UA 사용
@@ -321,7 +321,7 @@ def fetch_edgar(prev=None):
 # ── v2.26.0 AI v3 관찰 전용(판정 무영향 · HANDOFF §17.3) — 자금조달·수익화·버블·네오클라우드 바스켓·RunPod H100. 분기/일간 원천은 하루 1회만 네트워크.
 # v2.26.6: 칸별 위험도 기준[제안] — 버블이 꺼지는 순서로 5단계: ①밸류 과열 → ②과잉 투자 → ③수익화 지연 (연료: 느리게 쌓이는 구조적 과열)
 #   → ④자금조달 경색 → ⑤수요 둔화 (발화: 실현 신호). 종합(관찰 판정) = 연료 × 발화 — 연료만으로는 '주의'를 켜지 않음(§17.2 레짐 상시 점등 교훈).
-#   관찰 판정: 종합 위험도의 AI 점수(vAi = 주가 바스켓·H100 앵커)는 현행 유지(T3 동결) — 이력(history[].ai3)에 쌓아 n≥5 후 편입 검토.
+#   v2.26.9(12/18 사용자 결정): 종합 위험도의 AI 칸(vAi) = 이 판정(verdict.lv) · 대기(n) 시 기존 규칙(H100 앵커·주가 바스켓) 대체 — T3 동결의 승인 예외.
 AI3_CRIT={
   "bubble":{"a":"ECY ≤ +1%p ∨ NVDA 시총/GDP ≥ 7%","r":"ECY ≤ 0 ∧ NVDA 시총/GDP ≥ 10%"},
   "fund":{"a":"capex/OCF ≥ 0.8 ∨ 순부채 1년 증가 ≥ $50bn","r":"capex/OCF ≥ 1.0 ∨ FCF 합계 < 0"},
@@ -1808,7 +1808,7 @@ def _gpu_status(gpu):
         pct=(hist[-1]/hist[0]-1)*100
         return "r" if pct<=-10 else "a" if pct<=-5 else "g"
     return "g"
-def composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp):
+def composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp,ai3=None):
     """종합 위험도 PY 미러 → {"cur","shadow","credit","ai","sys","regime","stress","tot","axes",...}. 네트워크 없음·판정 무영향."""
     try: f=engine_facts(prices,fred,charts,ew or {},klr,gpu,obs)
     except Exception as e:
@@ -1830,6 +1830,9 @@ def composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp):
     if s_fred is None and not cb and ez is None: credit=None   # v2.26.3: FRED·CCC-BB·EBP 전부 결측 → 신용 미평가(JS credit1='n') — 합산 제외·'안정' 오표기 차단
     s_gpu=_gpu_status(gpu); s_chain=_chain_status(prices or {})
     ai="r" if s_gpu=="r" else "a" if s_gpu=="a" else "a" if s_chain=="r" else ("g" if s_chain else None)
+    _a3=((ai3 or {}).get("verdict") or {}).get("lv") if isinstance(ai3,dict) else None
+    ai_src="basket"
+    if _a3 in ("g","a","r"): ai,ai_src=_a3,"ai3"     # v2.26.9 사용자 결정: AI 칸 = AI 관찰 5단계 판정(대기·부재 시 위 기존 규칙)
     PT={"g":0,"a":1,"r":2}
     tot=sum(PT[v] for v in (credit,ai,v_sys) if v)
     if ai is None and v_sys is None: cur=shadow=None          # JS: validCount(vAi,vSys)==0 → 데이터 대기
@@ -1841,7 +1844,7 @@ def composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp):
         shadow=base
         if credit=="r" and v_sys=="r": shadow="위험"
         elif (credit=="r" or (v_sys=="r" and credit in ("a","r"))) and tot<4: shadow="경계"
-    return {"cur":cur,"shadow":shadow,"credit":credit,"ai":ai,"sys":v_sys,"regime":v_regime,"stress":v_stress,"tot":tot,
+    return {"cur":cur,"shadow":shadow,"credit":credit,"ai":ai,"sys":v_sys,"regime":v_regime,"stress":v_stress,"tot":tot,"ai_src":ai_src,
             "axes":lv,"s_fred":s_fred,"s_gpu":s_gpu,"s_chain":s_chain,"cccbb":(cb[-1] if cb else None),"ebp_z":ez,"rule":COMP_RULE}
 
 def _breadth(p):
@@ -2547,12 +2550,12 @@ def main():
     elif _pg.get("excluded") and not gpu.get("excluded"):
         tg_send("✅ <b>GPU 시세 수집 복구</b>\nH100 $"+str(gpu.get("median"))+"/시간 · AI 앵커 판정 복귀")
     obs=fetch_obs(prices)                                              # v2.24.0 관찰전용 5종(판정 무영향)
-    comp=composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp)     # v2.26.0 종합 판정 PY 미러(현행+그림자 b+게이지 a) — 판정 주체는 index.html, 여기선 이력·병기·드리프트 검출
-    if history and not _hist_frz: history[-1]["comp"]={k:comp.get(k) for k in ("cur","shadow","credit","ai","sys","regime","stress","tot")}
-    try: ai3=fetch_ai3(prev,prices,fred,charts,fragility)             # v2.26.0 AI v3 관찰(판정 무영향) — 예외가 수집을 죽이지 않게
+    try: ai3=fetch_ai3(prev,prices,fred,charts,fragility)             # v2.26.0 AI v3 관찰 · v2.26.9 종합 AI 칸 입력 — 예외가 수집을 죽이지 않게
     except Exception as _e:
         print("[ai3] 예외 → 직전 유지:",type(_e).__name__,_e); ai3=(prev or {}).get("ai3") if isinstance((prev or {}).get("ai3"),dict) else None
     if history and not _hist_frz and isinstance(ai3,dict) and isinstance(ai3.get("verdict"),dict): history[-1]["ai3"]=ai3["verdict"].get("lv")   # v2.26.6: AI 관찰 판정 이력(편입 검토용)
+    comp=composite_verdict(prices,fred,charts,ew,klr,gpu,obs,ebp,ai3)     # v2.26.9: ai3 뒤로 이동(AI 칸 입력) · v2.26.0 종합 판정 PY 미러(현행+그림자 b+게이지 a) — 판정 주체는 index.html, 여기선 이력·병기·드리프트 검출
+    if history and not _hist_frz: history[-1]["comp"]={k:comp.get(k) for k in ("cur","shadow","credit","ai","sys","regime","stress","tot")}
     try: summary=summarize_engine(prev,prices,fred,charts,ew,klr,gpu,obs,news)   # v2.24.0 엔진 실측 접지 요약 · v2.25.0 4행(변화·진단·시나리오·스탠스)
     except Exception as _e:                                                         # 요약 예외가 전체 수집을 죽이지 않게 — 직전 요약 유지 + 오류 표기
         print("[summary] 예외 → 직전 요약 유지:",type(_e).__name__,_e)

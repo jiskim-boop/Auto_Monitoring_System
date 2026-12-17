@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:12:01+00:00",
+ "updated": "2026-12-17T22:22:02+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -842,20 +842,20 @@
    "ok": true
   },
   "^SKEW": {
-   "price": 139.52,
-   "chg": 2.87,
-   "chg5": 1.82,
-   "chg20": -3.85,
-   "sma20": 144.01,
-   "sma50": 148.88,
-   "sma200": 146.15,
+   "price": 141.01,
+   "chg": 1.07,
+   "chg5": 0.64,
+   "chg20": -1.28,
+   "sma20": 143.92,
+   "sma50": 148.87,
+   "sma200": 146.11,
    "high3m": 168.59,
-   "reg": 139.52,
+   "reg": 141.01,
    "pre": null,
    "post": null,
-   "regClose": 139.52,
+   "regClose": 141.01,
    "sess": "reg",
-   "mt": 1797458419,
+   "mt": 1797544819,
    "ok": true
   },
   "^MOVE": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 106.08,
-   "chg": -0.51,
-   "chg5": 0.39,
-   "chg20": 2.14,
+   "price": 106.09,
+   "chg": -0.49,
+   "chg5": 0.4,
+   "chg20": 2.15,
    "sma20": 104.85,
    "sma50": 103.3,
    "sma200": 101.54,
    "high3m": 106.62,
-   "reg": 106.08,
+   "reg": 106.09,
    "pre": null,
    "post": null,
-   "regClose": 106.08,
+   "regClose": 106.09,
    "sess": "reg",
-   "mt": 1797544883,
+   "mt": 1797545487,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 45762.27,
-   "chg": 4.03,
-   "chg5": -3.86,
-   "chg20": -23.56,
-   "sma20": 49932.52,
-   "sma50": 61481.62,
-   "sma200": 69563.51,
+   "price": 45650.66,
+   "chg": 3.78,
+   "chg5": -4.1,
+   "chg20": -23.75,
+   "sma20": 49926.94,
+   "sma50": 61479.38,
+   "sma200": 69562.91,
    "high3m": 84011.97,
-   "reg": 45762.27,
+   "reg": 45650.66,
    "pre": null,
    "post": null,
-   "regClose": 45762.27,
+   "regClose": 45650.66,
    "sess": "reg",
-   "mt": 1797545491,
+   "mt": 1797546094,
    "ok": true
   },
   "USO": {
@@ -1063,7 +1063,7 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.52,
+   "price": 161.51,
    "chg": -0.17,
    "chg5": 0.26,
    "chg20": 1.34,
@@ -1071,16 +1071,16 @@
    "sma50": 159.14,
    "sma200": 159.35,
    "high3m": 161.79,
-   "reg": 161.52,
+   "reg": 161.51,
    "pre": null,
    "post": null,
-   "regClose": 161.52,
+   "regClose": 161.51,
    "sess": "reg",
-   "mt": 1797545492,
+   "mt": 1797546096,
    "ok": true
   },
   "KRW=X": {
-   "price": 1340.08,
+   "price": 1340.06,
    "chg": -0.06,
    "chg5": 1.74,
    "chg20": 0.73,
@@ -1088,12 +1088,12 @@
    "sma50": 1333.58,
    "sma200": 1392.56,
    "high3m": 1373.68,
-   "reg": 1340.08,
+   "reg": 1340.06,
    "pre": null,
    "post": null,
-   "regClose": 1340.08,
+   "regClose": 1340.06,
    "sess": "reg",
-   "mt": 1797545490,
+   "mt": 1797545969,
    "ok": true
   },
   "^OVX": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Newsweek files class-action suit against OpenAI over scraping of its journalism - The Washington Post",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU09PYnBneHhZOXJBUFlqTGFFeWtCYVVjcXMzbTVlWDZWZkpsUkhqdGt6QldlU1Q4Z25VZUpZMHhkdUZlTnFjck1zdmgzMFNybGs4ZTVLSHNhNm1YTkQ3M2R2NWNBVHVhWnBlSjByd01XOFNUb0t2UDlUQUV0TzQ1TWRqTmRQQkJtUEpkM1JLdEkzS2c4bG9LenRmcmE1WnJ5RTVKWkVNSlljamc4bExSODZxVmVOaXNVTERpSUdR?oc=5",
+    "pub": "Thu, 17 Dec 2026 22:13:04 GMT",
+    "src": "The Washington Post",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Family Sues xAI, Alleging Grok Led a Man Into Betting Debt - FourWeekMBA",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWxfZkxiNTNjM0h2ZHc1a1pybTlJMzdDZFN5Sl9uTXd1eHVlLTVFSkNqT0tZWXRQVjhwbWRnRXdwRC1KWDFVQmF0ZU9teDl6RkNTU29GdDhqWnFQRDZKS2dLVW9BeW5EZnUwM1BmVWcxak5GbUo3NTNYUXBuTk9TNkw1dUFTaDg0dWp4b3ZB?oc=5",
     "pub": "Thu, 17 Dec 2026 21:57:48 GMT",
@@ -1352,31 +1360,15 @@
     "geo": false
    },
    {
-    "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand - The Mighty 790 KFGO",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjJCLUljVTROWGtQb2s2bUhmMGVhUTlpOWgyVkhCMW1YNVhjX0tFdWpkMXBodWp4QzZnc25wMkljSm9lcWk4MzZxb1lXYWlWM2NsUzZjM2xTSC1Sa2F2aEZsTFVFbVUwSlFnQ0loSDZaWnczd0NRWWxUQk45QVVJeThXX3hFR1dHcWpqTEJIX0J4WTFUZFE0ajdGdlBUR1Vab0VxNjY5QzNwSmRPN1ppbm5iMA?oc=5",
-    "pub": "Thu, 17 Dec 2026 21:21:37 GMT",
-    "src": "The Mighty 790 KFGO",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Very early morning SpaceX rocket launch in Florida: What time is liftoff? - Florida Today",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQnVvS1RsX2Vld1RKY19sREpUaTJXU1BPcTA2TzU0eHBXUlMxSVhBZVNreTg2T2xScFdJSDVPUzhrYy1IQkFMZDVNbUxxQkhhczd1MjhHZEF4WkttTE8xenNjekdNWlh4UmhmNVNUME9FWlNUX0pUeGd2b0lNZjFMdVNjZXdlWkdwQTVaMGdQVHBnMmtLU2wtOFFORlZKZ3ZwTGdkOElxVFRqRTI1WTQ4SFpoN1g1TW5BM2NOajZlRnNoX2JHaGxhY3hzbjk4cVpnelZZTnRIa2hEalZiOWpqOEtFN20?oc=5",
-    "pub": "Thu, 17 Dec 2026 21:17:00 GMT",
-    "src": "Florida Today",
+    "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+    "pub": "Thu, 17 Dec 2026 21:21:49 GMT",
+    "src": "Reuters",
     "trig": false,
     "geo": false
    }
   ],
   "macro": [
-   {
-    "title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTZxSkNCTllPT3cxNEpPRTdJdkNwQ3JHeVNVTVVkRXhhVGlWVDVvMlVVd242NmFyaDhrSm5fVmlzVXg4Tkl6NE03aGVCb3Z6UDZXcmRpaEIzdUJVTjdDbm9kaFNiNXM5SGQ1N1hZMVFCcF9VazhRX0lWcW1VNlJVRlFkMmROR3BqNGlaQ3pELU5LZXdBN0F5RjJ5WGxuWlRjMnhVdWdBMWJxWmcyQ3h4MnRB?oc=5",
-    "pub": "Thu, 17 Dec 2026 20:14:02 GMT",
-    "src": "scanx.trade",
-    "trig": false,
-    "geo": false
-   },
    {
     "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
@@ -1414,6 +1406,14 @@
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
     "pub": "Thu, 17 Dec 2026 16:04:38 GMT",
     "src": "CNBC",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil Holds Gain as Iran Tanker Attacks Dampen Supply Optimism - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw?oc=5",
+    "pub": "Thu, 17 Dec 2026 16:01:54 GMT",
+    "src": "Bloomberg.com",
     "trig": false,
     "geo": false
    }
@@ -1662,7 +1662,7 @@
    103.9,
    104.01,
    104.9,
-   106.08
+   106.09
   ],
   "bizd": [
    13.08,
@@ -1707,7 +1707,7 @@
    159.38,
    159.21,
    160.58,
-   161.52
+   161.51
   ],
   "uso": [
    153.82,
@@ -1767,7 +1767,7 @@
    61901.82,
    60494.71,
    52760.89,
-   45752.35
+   45626.06
   ],
   "vixts": [
    0.846,
@@ -3119,7 +3119,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-17T22:11:51+00:00",
+  "checked": "2026-12-17T22:21:53+00:00",
   "openai": {
    "found": false
   },
@@ -3150,7 +3150,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 18,
   "curve_inverted": false,
@@ -3269,16 +3269,16 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.52,
+   "usdjpy": 161.51,
    "usdjpy_chg20": 1.34,
    "vix_chg5": -22.3,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 106.08,
-   "dxy_chg20": 2.14,
-   "usdkrw": 1340.08,
+   "dxy": 106.09,
+   "dxy_chg20": 2.15,
+   "usdkrw": 1340.06,
    "usdkrw_chg20": 0.73,
    "hit": false,
    "missing": []

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:17:02+00:00",
+ "updated": "2026-12-19T06:22:04+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46948.07,
-   "chg": 4.86,
-   "chg5": -1.34,
-   "chg20": -20.86,
-   "sma20": 49264.37,
-   "sma50": 60845.28,
-   "sma200": 69499.07,
+   "price": 46882.14,
+   "chg": 4.71,
+   "chg5": -1.48,
+   "chg20": -20.97,
+   "sma20": 49261.07,
+   "sma50": 60843.96,
+   "sma200": 69498.71,
    "high3m": 84011.97,
-   "reg": 46948.07,
+   "reg": 46882.14,
    "pre": null,
    "post": null,
-   "regClose": 46948.07,
+   "regClose": 46882.14,
    "sess": "reg",
-   "mt": 1797660988,
+   "mt": 1797661295,
    "ok": true
   },
   "USO": {
@@ -1378,14 +1378,6 @@
     "geo": false
    },
    {
-    "title": "Oil markets are becoming harder to control as supply resilience challenges geopolitical risk - IOL",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1lvSDN5emc1YUNfc2FmMHFUaGxuMVlMUjUwTmFEYjR0elZoeWlBTkZOZTBNOXV4UmdNM0Rsd2RaMjJuVmlvOWQxSzY0aDZ5VGhTLWx0WTJKSkNmbVpKcGNKd01WbUJnTjRUcmlVZXJXVEp1dUdoS1YxbS1YVEJvTk1QeGRpVjFqVC1mS1lHS2cwLWlWQkNIWGw3ZjJsTXBFM00wcWxua1VyaFZJV091RFM0Yk9QRjZfcUxBM18ycjlXcmFNNVJHbUc0aWdZQQ?oc=5",
-    "pub": "Sat, 19 Dec 2026 04:59:38 GMT",
-    "src": "IOL",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Geopolitical Risk Brief: December 2026 - S&P Global",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2Rac25vU3VmX3ZWQVZVVXRzZ3NQNlJvMy0yQWt2QU45TUJZYWRGMVN0akhmLUtaRjlRNTQ3X0dvS1JpaUdmV3JQQ2lTMkxBOFFNSmI3VkVPQjJqVjFEek0ydWIyUlZ2R0JybzBpTVNTRFZZb0VxTW5zTGFJTi1zS211SWY4REgybDJqbEduenBrMEdMZlBoYnZCc2pJb3ptRVBFRndXdkpMOTRaWmJzUG15NE92TjA?oc=5",
     "pub": "Sat, 19 Dec 2026 01:04:06 GMT",
@@ -1414,6 +1406,14 @@
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rTnNQcEhkZXFHc0REcVVyWGlXNGJaTTE3ckRPVDlpbkx2R01yNmgwWXpOZXlnb1JBWHlrZ0FlZEpkQW5CRjlKU00wRk04ZmdEWEhxNW1CYkRvUQ?oc=5",
     "pub": "Fri, 18 Dec 2026 21:20:20 GMT",
     "src": "www.tokenpost.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Global LNG prices fall, oil market also forecast to see sharp decline - Daily Bonik Barta",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vbVZUaWdrQmZOZW0tSzhqbGNqVTRMdVNsNGh1MDFnYkdIRHFXZGNndHFkUnpKT3pHR2lUNVk5YWJhdkNtOUo3MExNY3d4NUNJS2oxZFJ0NFhORmZWeTdVYw?oc=5",
+    "pub": "Fri, 18 Dec 2026 20:10:48 GMT",
+    "src": "Daily Bonik Barta",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    60094.09,
    59321.42,
    43018.34,
-   46959.53
+   46866.13
   ],
   "vixts": [
    0.819,
@@ -3174,7 +3174,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T06:16:51+00:00",
+  "checked": "2026-12-19T06:21:55+00:00",
   "openai": {
    "found": false
   },
@@ -3205,7 +3205,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

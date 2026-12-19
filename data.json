@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:42:25+00:00",
+ "updated": "2026-12-19T17:52:07+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1042,7 +1042,7 @@
    "post": null,
    "regClose": 47159.99,
    "sess": "reg",
-   "mt": 1797702109,
+   "mt": 1797702694,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) - Space",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3pKbWNxWFpqNlFDMHUtNDN6OUtHSVZETS1RMFdXdlNJRXJHMnZCU3lSOTljZ0lUUFppS3dHMjU2THU1YkdrY1h6cjVtRTc2cGt4d29uOVZRZ1JQZG5PSEZXRXcwRGg2RmhNbm5OQXFUMDRGR0FxRlBiVUxtV2VkMGZyYnVGY3ZyM2sxS1plZjR0UW1BNmYtejN3M2w0TV8zdm9FalNOUFcyUEVnVGNmWWticnoxcFFxRVEzTlNEWHZ4WTdORS16LXR1TXR5WkRaNnUzNVJQQQ?oc=5",
+    "pub": "Sat, 19 Dec 2026 17:45:09 GMT",
+    "src": "Space",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "SpaceX launch's 'space jelly fish' visible in the sky - FOX 5 Atlanta",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CbXNkcm90OEpSOHNzNThVU3NlaF9mMWRVd2ZvUjFYY3QyNVRqXzFrQ2JOdl9wUXRpNkpzczJHdURJY05qb1B1VzBvYTJsR3JHbjdrMEkyYVBGMWtURTVfMXV2UHLSAWpBVV95cUxOb0JWeHBsYjgtT0NqLUN3ck5DSkQzRlRpOXd5Z1hvSFRvYmxMQlozTHBIUXcyMVpxdE1zaXN4TUwtSzI2aXR1OG5HeXR3c2Jta0lBcnVvMGFhdmVKTUZPLXRLZndSbmRoQXZR?oc=5",
     "pub": "Sat, 19 Dec 2026 17:24:20 GMT",
@@ -1355,14 +1363,6 @@
     "title": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZDJ6ajV2VVpSRjJIdndQOTlwc3o1TjUzVlU1emh6eV9hTUwzYXd2bXl5b2hVSUgzUDlMRlVWOGJJb2hHVnBkd1RfRWswZTZidUZsRktxbU0yc1B3NllKajBDM2paVUdJdWgyazNYRmxQS2JUc3BMQkJoUFZkWTBPU2RoSDdfWG5zVkZnamJicExOR0w4dFpQa0VlT0prNjdqcW9LU2tzWGhFYWJNajRMRnlWa3VZdWNMcHBVeU8tZUpBVDFPYXEyODY0UkRtT0xubzhpUjJaRFQxZ2RCMnFQODVxaHdhMEd5c2ZKbVBwUE1fSUE?oc=5",
     "pub": "Sat, 19 Dec 2026 15:45:00 GMT",
-    "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Opinion: “99% of the Population” Will Barely Feel AI, per Elad Gil. So Who Pays for Microsoft’s Build? - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX09sM19TTG1CbXlRN3A2XzhpRWJXODhfWUxVXzd3REg3RGdRdDJLR29lTTZUZmFVRkNIQ01IWUpRcUhwdDkzRHpmelNLRm53ajUxSGJ4ZGJBZFFQS1l0aDhwUU91cEVQVGh1bHFaZ1I2TWhZN0VaQ2ZTWE52UFRnUzFB?oc=5",
-    "pub": "Sat, 19 Dec 2026 15:31:32 GMT",
     "src": "TIKR.com",
     "trig": false,
     "geo": false
@@ -3171,7 +3171,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T17:42:13+00:00",
+  "checked": "2026-12-19T17:51:56+00:00",
   "openai": {
    "found": false
   },
@@ -3202,7 +3202,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:12:38+00:00",
+ "updated": "2026-12-19T12:22:15+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47129.26,
-   "chg": 3.12,
-   "chg5": 3.14,
-   "chg20": -21.4,
-   "sma20": 48560.59,
-   "sma50": 60219.0,
-   "sma200": 69370.73,
+   "price": 47163.64,
+   "chg": 3.2,
+   "chg5": 3.21,
+   "chg20": -21.34,
+   "sma20": 48562.31,
+   "sma50": 60219.69,
+   "sma200": 69370.91,
    "high3m": 84011.97,
-   "reg": 47129.26,
+   "reg": 47163.64,
    "pre": null,
    "post": null,
-   "regClose": 47129.26,
+   "regClose": 47163.64,
    "sess": "reg",
-   "mt": 1797682299,
+   "mt": 1797682891,
    "ok": true
   },
   "USO": {
@@ -1320,14 +1320,6 @@
   ],
   "fundamental": [
    {
-    "title": "Starship flight 16: SpaceX will try again for a historic double catch - ABC News - Breaking News, Latest News and Videos",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVkNnaExTQ2JwbUZqbExsQ0E1RXd6UTJCNnd3aHpFVjV4eTVjeWJDYTVwbFJReVlMX0xMRUxSR3dLcW94dXBMc0VQTll6ckNPT0Q5SnoySkxnRzFvUHY1azcyaFllNDB4N3poNUx3dFBHNS0tY1VfRzVpMWpZZ05CTVFrT0lXWU9rVm9pSzJ6YThtYzjSAZgBQVVfeXFMTXVZRXMzVklLdS1fd0hXdDNXSm1Kdk45WGE4VzU4SFBXQmRwRDEwQUktV2g2VVpoSDd2ODB1SHdKcFVGWWpDYnBwRWxMUHFwclRFTHB5N194RzZRYWtLNlJhWDA2SjZweHdiVVFCR1dzTlpCN0xfN1FwSW9WSEFwaTRLaW1QWEZZdlJHYkhnd3Y2MFZhQVYzTnY?oc=5",
-    "pub": "Sat, 19 Dec 2026 11:41:06 GMT",
-    "src": "ABC News - Breaking News, Latest News and Videos",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more - Endpoints News",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
     "pub": "Sat, 19 Dec 2026 11:00:00 GMT",
@@ -1364,6 +1356,14 @@
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM1p3NmV1VVNWb21OU1IzM2ZZYzRIQkNtZHA3VENFWFJPM05PLVNvbThXMzhIckVrMWZWYUlpRnllZ0R6Mk56WnkzYm1RZU5lMzEzX1plOEdCaEw5cE4tUkE3LTZubnpoYllyRDdpZTFLNmpsdS0ybVhSR1Vxd0FPdFEzcDBRN2lXSm5TdThRclhsNGM2alI2Tk1PZDk4dURDMWVKTVVpYXBiRHdMdnEyM2dLUUhXVm1wSjJMZ21iTENHdUd4QXBVbVNQaUlLWlJ0V0VrQ01qNmpSa19PTDBJcGg3Z1VQTVpUTFJLRlN6a0hYNFhTZElURA?oc=5",
     "pub": "Sat, 19 Dec 2026 08:46:35 GMT",
     "src": "GameGPU",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Memory Stocks Face a 'Guilty Until Proven Innocent' Reckoning as 2027 Doubts Mount - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhLS1EZmJsUG9URnItZGhrV1dlSjdMbVNWOHVXMi03NmhXRFlDenBIa1p4RVpPelNzaGxSdkZlTkpQLVBVNmN3cDF0REZPWjNDdkZEdjJDNWlDNDZ6MTl2Q1lreWZKOVk5Rno4MkN4TFdtdkUxSWc?oc=5",
+    "pub": "Sat, 19 Dec 2026 08:35:00 GMT",
+    "src": "BigGo Finance",
     "trig": false,
     "geo": false
    }
@@ -1583,7 +1583,31 @@
    "chg4w": 65.6,
    "asof": "2026-12-16"
   },
-  "gm2": null,
+  "gm2": {
+   "value": 42.02,
+   "series": [
+    42.21,
+    42.35,
+    42.41,
+    42.39,
+    42.47,
+    42.42,
+    42.15,
+    42.06,
+    42.02,
+    41.94,
+    41.99,
+    41.82,
+    42.02
+   ],
+   "chg13w": -0.17,
+   "us_chg13w": 1.39,
+   "eu_chg13w": 0.6,
+   "us_t": 23.49,
+   "eu_t": 18.53,
+   "asof": "2026-11-02",
+   "eu_asof": "2026-10-28"
+  },
   "cape_asof": "2026-06-04",
   "cape_age_d": 198,
   "cape_stale": true,
@@ -1741,7 +1765,7 @@
    60094.09,
    59321.42,
    43018.34,
-   47133.02
+   47166.57
   ],
   "vixts": [
    0.819,
@@ -3150,7 +3174,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T12:12:28+00:00",
+  "checked": "2026-12-19T12:22:03+00:00",
   "openai": {
    "found": false
   },
@@ -3181,7 +3205,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

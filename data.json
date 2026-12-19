@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:54:30+00:00",
+ "updated": "2026-12-19T12:56:24+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47189.14,
-   "chg": 3.25,
-   "chg5": 3.27,
-   "chg20": -21.3,
-   "sma20": 48563.59,
-   "sma50": 60220.2,
-   "sma200": 69371.05,
+   "price": 47165.99,
+   "chg": 3.2,
+   "chg5": 3.22,
+   "chg20": -21.34,
+   "sma20": 48562.43,
+   "sma50": 60219.73,
+   "sma200": 69370.93,
    "high3m": 84011.97,
-   "reg": 47189.14,
+   "reg": 47165.99,
    "pre": null,
    "post": null,
-   "regClose": 47189.14,
+   "regClose": 47165.99,
    "sess": "reg",
-   "mt": 1797684827,
+   "mt": 1797684952,
    "ok": true
   },
   "USO": {
@@ -1270,44 +1270,184 @@
  "news": {
   "credit": [
    {
-    "title": "[수집 실패] HTTP Error 429: Too Many Requests",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "CoreWeave secured $4.3 billion in financing, wh... - Pluang",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3B1UzA5Z3JPYXluLUY1bV9RZWJSdnpUOU9GSWp2T2s2b3RsZ0wzZ0xqRVFabVA5aGtVMUxUVUdtVWk2WUdGQXNZaGVvc21BNV9xSHBqSk5hS1Z4SUo4c2wzbC0tVEZkeDNDZnNHZTluanNTZGt5ZmhYclk2d1hyY3h1c1VNbWVmNmg4M3J3?oc=5",
+    "pub": "Sat, 19 Dec 2026 08:57:08 GMT",
+    "src": "Pluang",
+    "trig": false,
+    "geo": false
    },
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Blue Owl’s Marc Lipschultz on data centers: “Most of it isn’t AI” - Digg",
+    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0b0ZZT1ZfeEhlUnhxRTF4cFZJY2hGV3p0QUJ3d2ZLOVZwUHRQOEdfUk9NNlZEQmpIZDQ4QXJEUEVvZw?oc=5",
+    "pub": "Sat, 19 Dec 2026 08:45:18 GMT",
+    "src": "Digg",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave: Burning Cash But Borrowing Smarter - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVZLVnoxZlNTWkFzWEcxQjFXSnRTNnNnTjVEWWNjUFppenFhYjVjaFJBR2Fmb09kUmxkaHVkN0UzSGZia090aE1XTUhqNHZvclZ6dTY5SjFUcUxnVUp2cGhNQ3pidE1uM3R3NGtNUjdSaWw1WmNfbDVjQzBMT0dYOEpYYUVKTkxaVjRlYWln?oc=5",
+    "pub": "Sat, 19 Dec 2026 08:27:47 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Goldman Sachs Private Credit Corp - Nav Per Share As Of November 30, 2026 Class I $24.43, Class S $24.43, Class D $24.43 - SEC Filing - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRkprdEozVmtwMGdrbFN6N1FfMDVlRExaYkhudDdJNWs4YmtWMnhtT18wcXppek9RZ3lpdVBMQnVXU1NlU2VyUGFjN3Vyd2ZkZUxkRU1Na3JUU1hSQy04Zi1xU3ZOUW9mY2V3QkwwbGJWajRMcy03eWpaNnJyTm9ReVN2bW53bkpPQ3JOSVFYLXhadnFMYWc0OTJSZWt4WENtaEl2Q0hwbkRQYTV6Ul91Y0o4VTJCVVZ0Ui05RTUwdl80Qk9ja09HZjRmLUtBZFMyOXFDWnRUY2ZBSkQwdUctQXl0dW5yNFBOdm9zUUJoTGpRNFVZNlRJSGFqLU5mWGVXNWhTUFFaaFF4NEduMTBocWhLMXlOVjUyazlzQUlB?oc=5",
+    "pub": "Fri, 18 Dec 2026 23:24:48 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "PIMCO Closed-End Fund Declares Supplemental Year-End Distribution - Quantisnow",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXNnRXhLYjRqb3V0Y2lmU1daSl83dWVDT1dqWmdIVGY5TW02emdidDktZlItTG9kbTZDUmgyWmcxeVJBbW9uTHdmWFNQN3dOcUNyX0xEUWd1SGNwS1lxeTc1dlRjVW9ZV2NkemF4Qm9QREQ4ZXB3aW1Yam9JZDY3b29xN18xbkhJb3owTU01QWFPRUZFaHd4YWwtODVEOW5waHdINXRtZkp2UDc1?oc=5",
+    "pub": "Fri, 18 Dec 2026 21:41:09 GMT",
+    "src": "Quantisnow",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Opinion: “I Could See CoreWeave Defaulting,” and Nebius and IREN Too, per Ed Elson. Shareholders Rank Last - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbnU2QUw5U3BsQjgyWnNXWGRzZkJNWG9pQVdfa2treU9TRlh4NGpUVzYtMXlTN2hQZGtUS25ELXltVWNUN1NjcDRKOThROTZpTjlfT1RPa0JkRUNyWnVTbTJxMWxkZmUxU2VDYkxsNS1Sd0pKdFpfRkhxZUVRUS1WZUNIaVF5dERUZlZSUDI0TjlMeUVybElPX0VRTzE0RHJVOHN1WDZITGpaUDdHT2x2c2pvb1ZsVlpDb3JiS3RMd1pfY2Rl?oc=5",
+    "pub": "Fri, 18 Dec 2026 21:22:30 GMT",
+    "src": "TIKR.com",
+    "trig": false,
+    "geo": false
    }
   ],
   "fundamental": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Billionaire Musk's SpaceX may spend $40bn in Mississippi - Billionaires.Africa",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWldsSEZTNFZBYUNtY0ZLc3YyUW04SU9qNzF0TUFYVEhtdWZNc05uUVhZYVMwMXJjcXR1cEF1QWpkbUh5M190UUloM3IzSEI5UkpjMG1wZDF0emJOVG1UNjlGanpndWpsMjlEVUpycHdkT3pUbGxkdjkxWGNSMDVqWDV2QTVsQjRyVVROaDJkN3JnNER3VWlFanNpeG9mRlhhQ3Q3UWpFT0ZPbmRUN3JWRl9lTzFQUENJUnJLRW9LUFN4UlFMV1hPV2twMWRRZw?oc=5",
+    "pub": "Sat, 19 Dec 2026 12:51:53 GMT",
+    "src": "Billionaires.Africa",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Billionaire Elon Musk's xAI sued by fired safety engineer - Billionaires.Africa",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQm1pZDVSMjVMZUZpRC1icks4amc4eDJLYmY2M1VKS05JSm5RMDVXckxJUzVPMG5tVGtmLXRZdE1SUzF0WVV3MmFXX0VfaGhiSHY4b3laR1lJX1lUUGxOUk9oM1RpN1BISVlhMkliQk1lMUM2MWdUcDBSQXVnOWVGYndPZG51TVFQdGdEMlhJOUZSdGc1bFBWSFhPZ1lJYnQ4TWJIV0c0c0JHZ2xqc1cxdTMwbTZldzM2aUR3T0RaMmYwQQ?oc=5",
+    "pub": "Sat, 19 Dec 2026 12:51:50 GMT",
+    "src": "Billionaires.Africa",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more - Endpoints News",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+    "pub": "Sat, 19 Dec 2026 11:00:00 GMT",
+    "src": "Endpoints News",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+    "pub": "Sat, 19 Dec 2026 10:46:56 GMT",
+    "src": "ABC News - Breaking News, Latest News and Videos",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+    "pub": "Sat, 19 Dec 2026 10:00:00 GMT",
+    "src": "NPR",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVNkamJZZ1VpeVRXQVZLcTV6ejZGeVYwYkg0QXhZYkVzQ1gxWUxfSVFLSFFRMzFpcm8wWUMtRWhsWFR3RXhrR1BweHNKQlNlT0JZeS1JM1FMM0phbTFxSkxLOVh5OEcwbVI4eUk0T0V6aENqT1lrN0k5cDVNbEl5UWYxNEFBY3JkX0E4Tm82VjVUQUx3SEE?oc=5",
+    "pub": "Sat, 19 Dec 2026 09:59:35 GMT",
+    "src": "Yahoo Finance",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Oil markets are becoming harder to control as supply resilience challenges geopolitical risk - IOL",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1lvSDN5emc1YUNfc2FmMHFUaGxuMVlMUjUwTmFEYjR0elZoeWlBTkZOZTBNOXV4UmdNM0Rsd2RaMjJuVmlvOWQxSzY0aDZ5VGhTLWx0WTJKSkNmbVpKcGNKd01WbUJnTjRUcmlVZXJXVEp1dUdoS1YxbS1YVEJvTk1QeGRpVjFqVC1mS1lHS2cwLWlWQkNIWGw3ZjJsTXBFM00wcWxua1VyaFZJV091RFM0Yk9QRjZfcUxBM18ycjlXcmFNNVJHbUc0aWdZQQ?oc=5",
+    "pub": "Sat, 19 Dec 2026 05:54:53 GMT",
+    "src": "IOL",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "3 Big Questions Shaping Global Markets In 2027 - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVVCbFVqQWpvUFp6V0Qwbng3UTdia3l5S0c0SjZScVpjdlJNUUFsMzBUZDlHblI5Vk1zX0N6SVR1NElSSXRjUmdEcHFON3dqVE9iNHR2Z0Y1Tjd1OWdVM0pTcmZqUUtIcWFCcnpSX00tdnpKX1VUTVl3cDVRQVVGXzJMbmZIeFI4enI1ZHRoa3o?oc=5",
+    "pub": "Sat, 19 Dec 2026 05:30:00 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "China and India seek flexible 2027 oil supply contracts - News and Statistics - IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYURsYVJlVW5Idy13Z250eXhZMDFRVndXWFVjbjd0WmRIanE2QW9tMjkzazlOVEVSVi0tVkRTdTZyRG5NOW1PQmhsM1JCd2FDNVZyaEFjS2hEUzBFcVA4Rm91QTVXdGo2d1hWOTdBSnIwLUtucThBUWJycER4Z25fRGhuWnZZck02aDl2djItX09nSi1VZXNWTHRUQVVFLUVzbW1z?oc=5",
+    "pub": "Sat, 19 Dec 2026 01:31:31 GMT",
+    "src": "IndexBox",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Geopolitical Risk Brief: December 2026 - S&P Global",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2Rac25vU3VmX3ZWQVZVVXRzZ3NQNlJvMy0yQWt2QU45TUJZYWRGMVN0akhmLUtaRjlRNTQ3X0dvS1JpaUdmV3JQQ2lTMkxBOFFNSmI3VkVPQjJqVjFEek0ydWIyUlZ2R0JybzBpTVNTRFZZb0VxTW5zTGFJTi1zS211SWY4REgybDJqbEduenBrMEdMZlBoYnZCc2pJb3ptRVBFRndXdkpMOTRaWmJzUG15NE92TjA?oc=5",
+    "pub": "Sat, 19 Dec 2026 01:04:06 GMT",
+    "src": "S&P Global",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil prices mixed Friday after ending week higher on Middle East attacks (USO:NYSEARCA) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanNwVGhpb3hFbjZjT1dpV2E1M2NfaVdnSEF4Rk91aGtPWUs2S2wzaXdPR29xX0xLaWtQNHdqTzhDRzFMNXk2c0VQV2NtdWtUQWVlZXF3a3hpaEluTEEtaElvNGFjeHEwUmpCRWVTRm9pWWhQMFgtdjUtc1VKMGpSRm5QR0twdV94TFNpemlQUEltZTBTYXZRR0RmZldhWi1Rbmx3UzdESENkSnNfZ3c?oc=5",
+    "pub": "Sat, 19 Dec 2026 00:40:09 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade? - PBS",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjdlX0twN3Nla2ExOTNDZVRlT3EwZTBiLXd2ZHhMRmVTS05CWTdvbE0wY0gwZk12aV81VUNVdXRiTUxwcmVCYThocHdVRFZpWHBhLWhaMll6bU5XaEZ0bUdNdTdLXzJzSVh0MFViS0E4bnBYVjVsR1NfSzFkYzM3LXYzaUQwTk5HUHJBZllzMW44OXN3VEZIZjZwbGQzc0xrMjhha25HLTZmanhrTU9qN1F2WnVCOUdSanpNVEdB?oc=5",
+    "pub": "Fri, 18 Dec 2026 23:42:52 GMT",
+    "src": "PBS",
+    "trig": false,
+    "geo": true
    }
   ],
   "flow": [
+   {
+    "title": "Copper Price December 21 2026 - Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5",
+    "pub": "Sat, 19 Dec 2026 08:46:41 GMT",
+    "src": "Robinhood",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Brent crude oil price on Dec 21, 2026 at 5:00 PM EST - Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaDVIOVh5aEstNXVOTE9vNF9pN0RkVVV3NVFIY1lMZzVaY2h2RU1hWWpOY28zMFJUME5COUFOQmVlWjZ3V0JpOEF5N29XRTVNRURJSGl5QUs5bWNaUmt6LXdBUUR1a1VWT1pLajFyUXFNbUx2c1owT0hPT0YybUZha3UwZWJpSWZXdU5QZHgtbGh6blhqTjNta19tR1RYMklYQWxraUZ2YkZHYlJEZE13YkhpVlVQUmt4SU1scFVfZUlqS1doVUpsWUZR?oc=5",
+    "pub": "Sat, 19 Dec 2026 08:46:40 GMT",
+    "src": "Robinhood",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Gold Prices Unlikely to See Major Gains Over the Next 3-5 Years, Says Yes Securities - LiveChennai",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwM3RKdGtwYlZHUDlEUDlmZkxweWJrWXhQZzE4SVFydlA1Y3h6RlZVZXppSFM4X2l0SVVBYWNMNWpYSEdJMlRTcHNWbTVMb1ZILVdka296TGxScHQ2TTdfazRXczBLZC11blp4czF1OGdSYWFSR2VJcUZn?oc=5",
     "pub": "Sat, 19 Dec 2026 06:32:07 GMT",
     "src": "LiveChennai",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "bitcoin crosses $45k amid japan’s rate hike - NewzTodays",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEdXFKUjlqWHMwUjNPaS1mS2NQdFBUX0M4Y19EWVE3WFYxX2MyX2h4LS1BcGcxWjFyeXdWZ2k3QmY3cHowR1U4cU1kYnpfX3F2UUJ1eE5TcFNST0syOVk3Tnl2SWVCSjJ2b2NqY0lMRWFYVFk?oc=5",
+    "pub": "Sat, 19 Dec 2026 05:42:10 GMT",
+    "src": "NewzTodays",
     "trig": false,
     "geo": false
    },
@@ -1324,30 +1464,6 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlI4QmE4LWpuXzl0R2lwcDZ3OXEtTnpjQzhCN2MzdlpQQnp2bnRRejRQa3ZQNW1ZRVI4bm5NOGd3UFY5X3lfckpMTFdLeGR4QXR3Vm81V1lXZ1BrY0RiSjJEbXJwV2p0dndUVHZWZmw3WHZRdnllWHlET2V3VFFCZHp4Q0hJeGh6R29yMFdBbk55d01ORG1hVjF3VFNZM3JUd3ZF?oc=5",
     "pub": "Sat, 19 Dec 2026 02:57:10 GMT",
     "src": "Laodong.vn",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Federal Reserve stance keeps gold subdued, as stronger US Dollar challenges safe-haven channels - Traders Union",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa19WNFo3a2EwLWh3UEJ0NzBfLVpqX1NGMmh1MUw2djcxWnFDV3RlR2lhblNJTVdJQzFPOTlZakJHV2txbG5QQTE5N0hCMzBYeEdYNnJVb0RuOFVYYzZ5YzR3X2dvVVU4MDBoV25ncUkwejFfblV6MGQtZVIyWVNKWVNkZzU1dnRMZXJxaHh1dw?oc=5",
-    "pub": "Fri, 18 Dec 2026 17:07:38 GMT",
-    "src": "Traders Union",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Gold and Safe-Haven Demand Respond to Inflation, Rates and Geopolitical Uncertainty - kalkine.ca",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmpBNXFkeDdiQkQyLW5VOS1nc1E4WHg0cjEyVnMycXhUN25JbTkyREZaSDhJR2xTQXlFZHlCak9aY2dCc1ZFUVd0eGMyNzJock1oejJyMlJ0MzlINVZ5S1N5XzVhVENYSGFOSmVYZmhSZTFyajgzM21JWUFrZ3RPZklJdWZQNXhtbUdRa1ZZRUMtNnFLNE1zOG0yaFFrNjBHMmtnT25qTnNJR2JaZkpHZ3R0aWRibDY0QTdodQ?oc=5",
-    "pub": "Fri, 18 Dec 2026 14:58:00 GMT",
-    "src": "kalkine.ca",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Gold Prices Drop as Hawkish Fed Signals and Dollar Strength Persist - Azat TV",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKTjN5YkhMVy0tSUh1enpIQXgtVjFzdDBwRWo4b1dqVnlSVTdFQ2NWeHdxZzFaZ0hOclViVW5lX3J2bnlvdVUtXzI3bkNzTXhmRTR0MnJyd3JHV0tHNXg0enl1cWo3R2kzNFBv?oc=5",
-    "pub": "Fri, 18 Dec 2026 14:00:00 GMT",
-    "src": "Azat TV",
     "trig": false,
     "geo": false
    }
@@ -1649,7 +1765,7 @@
    60094.09,
    59321.42,
    43018.34,
-   47169.26
+   47154.38
   ],
   "vixts": [
    0.819,
@@ -1768,9 +1884,9 @@
   ]
  },
  "summary": {
-  "text": "어제와 비교하면 S&P500은 하루 사이 1.15% 올랐습니다. 공포지수는 20.05에서 17.39로 내려 '주의' 구간에서 '정상' 구간으로 나아졌습니다. 하이일드 스프레드는 3.89%에서 3.71%로 내렸습니다. (기준 2026-12-18) 주가는 오르고 공포지수는 정상 범위로 내려왔으며 신용 스프레드도 좁아져 전반적으로 나아지는 쪽입니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.32%p), S&P500(50일 평균선보다 2.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁고 주가 추세가 그 뒤를 잇지만, 신용시장과 변동성은 아직 정상 범위에서 버티는 국면입니다.\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 2.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 주식 불안이 신용시장으로 번질지는 하이일드 스프레드가 주의선을 넘어 벌어지는지에 달려 있고, 금리 부담은 실질금리가 낮아지는지가 가를 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 24/60거래일)",
+  "text": "어제와 비교하면 S&P500은 하루 사이 1.15% 올랐습니다. 공포지수는 20.05에서 17.39로 내려 '주의' 구간에서 '정상' 구간으로 나아졌습니다. 하이일드 스프레드는 3.89%에서 3.71%로 내렸습니다. (기준 2026-12-18) 주가는 오르고 공포지수는 정상 범위로 내려왔으며 신용 스프레드도 좁아져 전반적으로 나아지는 쪽입니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.32%p), S&P500(50일 평균선보다 2.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁고 주가 추세가 그 뒤를 잇지만, 신용시장과 변동성은 아직 정상 범위에서 버티는 국면입니다. (뉴스 기준) As Trump administration rhetoric against Cuba rises, how likely is the U.S. to …\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 2.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 주식 불안이 신용시장으로 번질지는 하이일드 스프레드가 주의선을 넘어 벌어지는지에 달려 있고, 금리 부담은 실질금리가 낮아지는지가 가를 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 24/60거래일)",
   "change": "어제와 비교하면 S&P500은 하루 사이 1.15% 올랐습니다. 공포지수는 20.05에서 17.39로 내려 '주의' 구간에서 '정상' 구간으로 나아졌습니다. 하이일드 스프레드는 3.89%에서 3.71%로 내렸습니다. (기준 2026-12-18) 주가는 오르고 공포지수는 정상 범위로 내려왔으며 신용 스프레드도 좁아져 전반적으로 나아지는 쪽입니다.",
-  "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.32%p), S&P500(50일 평균선보다 2.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁고 주가 추세가 그 뒤를 잇지만, 신용시장과 변동성은 아직 정상 범위에서 버티는 국면입니다.",
+  "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.32%p), S&P500(50일 평균선보다 2.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁고 주가 추세가 그 뒤를 잇지만, 신용시장과 변동성은 아직 정상 범위에서 버티는 국면입니다. (뉴스 기준) As Trump administration rhetoric against Cuba rises, how likely is the U.S. to …",
   "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 2.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 주식 불안이 신용시장으로 번질지는 하이일드 스프레드가 주의선을 넘어 벌어지는지에 달려 있고, 금리 부담은 실질금리가 낮아지는지가 가를 갈림길입니다.",
   "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 24/60거래일)",
   "stance_lv": 2,
@@ -1788,7 +1904,7 @@
    "regime": "실질금리 부담이 가장 무겁고 주가 추세가 그 뒤를 잇지만, 신용시장과 변동성은 아직 정상 범위에서 버티는 국면입니다.",
    "outlook": "주식 불안이 신용시장으로 번질지는 하이일드 스프레드가 주의선을 넘어 벌어지는지에 달려 있고, 금리 부담은 실질금리가 낮아지는지가 가를 갈림길입니다."
   },
-  "_geo": "",
+  "_geo": " (뉴스 기준) As Trump administration rhetoric against Cuba rises, how likely is the U.S. to …",
   "_base": {
    "d": "2026-12-18",
    "f": {
@@ -3058,7 +3174,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T12:54:20+00:00",
+  "checked": "2026-12-19T12:56:16+00:00",
   "openai": {
    "found": false
   },

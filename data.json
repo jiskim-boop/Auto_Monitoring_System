@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:02:30+00:00",
+ "updated": "2026-12-19T21:12:10+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46948.3,
-   "chg": 2.73,
-   "chg5": 2.74,
-   "chg20": -21.7,
-   "sma20": 48551.55,
-   "sma50": 60215.38,
-   "sma200": 69369.74,
+   "price": 47233.69,
+   "chg": 3.35,
+   "chg5": 3.36,
+   "chg20": -21.22,
+   "sma20": 48565.82,
+   "sma50": 60221.09,
+   "sma200": 69371.29,
    "high3m": 84011.97,
-   "reg": 46948.3,
+   "reg": 47233.69,
    "pre": null,
    "post": null,
-   "regClose": 46948.3,
+   "regClose": 47233.69,
    "sess": "reg",
-   "mt": 1797714115,
+   "mt": 1797714692,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Microsoft’s Capex Rose Nearly 6x Since 2023; Sales Rose 75% - FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUFEyZGt0dHNWdG1tVEtYMU5jMU1zS1FYRWxFMWpJdTZuYzJJZVV0OVpBRFE3VUkxSW1mei1wbE1FR3BZcjZNcDgzRXRWdjBkYkFjLXJ6aEdlekx1dzBIN2cwcHJRQ2ZuNzdYeWRweGwwcjNISGhrbWNWdnJLdDJnY3pYbHd4ODU5U0Q3dg?oc=5",
+    "pub": "Sat, 19 Dec 2026 21:06:54 GMT",
+    "src": "FourWeekMBA",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter - Futurism",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlVvZDlDRGtqamZ2VGdDOVk1VklqYlJpSTJ6VU5CNWlEMVdSclM5NXd2T0QxS1BVZWlxdGtuTU90QTVBSGltdEY3NDBIa0JZa29jMjJkeVJPOWc4am9OYnlkVTMyQzIyZkN4UkhRaF9UQjVPcDA2eHZ3Y25aRGo5U1EyZFprVmVVZktaU08yNXU?oc=5",
     "pub": "Sat, 19 Dec 2026 19:50:00 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWDJNTkFUVXRoa0tXT015NGlFNHJjckZMa1VDNnU2S2JaNG5hbVVGTk8yMGo5cjBIQTlrZGE0Q3hIWnYxSHc3TEZwNmJMSmFfR3VGZkRJWkVtX1h2TS1lcnNXQVhySzE4MzdyN0VOTFdYc2l5OGNQX29QdWtleERxZEtzR1dJZ2NaRDR3UmFZbURjSmxrZmdzOVV0REphQzk0M0NPek1kRFNDc3NmSk1VU3VmX0w0bWNEZWRwWUZlY1FDR3A5bnlfa3d3?oc=5",
     "pub": "Sat, 19 Dec 2026 17:26:15 GMT",
     "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX launch's 'space jelly fish' visible in the sky - FOX 5 Atlanta",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CbXNkcm90OEpSOHNzNThVU3NlaF9mMWRVd2ZvUjFYY3QyNVRqXzFrQ2JOdl9wUXRpNkpzczJHdURJY05qb1B1VzBvYTJsR3JHbjdrMEkyYVBGMWtURTVfMXV2UHLSAWpBVV95cUxOb0JWeHBsYjgtT0NqLUN3ck5DSkQzRlRpOXd5Z1hvSFRvYmxMQlozTHBIUXcyMVpxdE1zaXN4TUwtSzI2aXR1OG5HeXR3c2Jta0lBcnVvMGFhdmVKTUZPLXRLZndSbmRoQXZR?oc=5",
-    "pub": "Sat, 19 Dec 2026 17:24:20 GMT",
-    "src": "FOX 5 Atlanta",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    60094.09,
    59321.42,
    43018.34,
-   46961.29
+   47212.47
   ],
   "vixts": [
    0.819,
@@ -3171,7 +3171,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T21:02:19+00:00",
+  "checked": "2026-12-19T21:11:56+00:00",
   "openai": {
    "found": false
   },

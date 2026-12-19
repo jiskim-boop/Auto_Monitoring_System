@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:41:59+00:00",
+ "updated": "2026-12-19T07:52:15+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47163.65,
-   "chg": 3.2,
-   "chg5": 3.21,
-   "chg20": -21.34,
-   "sma20": 48562.31,
-   "sma50": 60219.69,
-   "sma200": 69370.91,
+   "price": 47228.13,
+   "chg": 3.34,
+   "chg5": 3.35,
+   "chg20": -21.23,
+   "sma20": 48565.54,
+   "sma50": 60220.98,
+   "sma200": 69371.26,
    "high3m": 84011.97,
-   "reg": 47163.65,
+   "reg": 47228.13,
    "pre": null,
    "post": null,
-   "regClose": 47163.65,
+   "regClose": 47228.13,
    "sess": "reg",
-   "mt": 1797666088,
+   "mt": 1797666709,
    "ok": true
   },
   "USO": {
@@ -1336,6 +1336,14 @@
     "geo": false
    },
    {
+    "title": "Open-source UnhobbleX mod brings multithreaded CPU PhysX to classic PC games, outperforming GPU acceleration in select tests - TweakTown",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLWVfck52NXBkcXh3YVNGWS1BRk9HQVBDM3BTV3B3RGlOdkxfejd2RFhTcG1WajhxX0FKeUZMNzRPRzROVTBVdFJqTWN3SnN2dDRSZTkzZ2F1TmpFX25aVzFuQ2FBMDlQbzUxRUpQMDZkcG41dUh2RDROVVdCWmg0eXAtXzlTWXpYS3p4MnB6OTNLRjQ4VDl6dzFLVnJILVNadHBJeklmcVBVMUgxSk9YdnFOVnRKa1hlb09vVkxjZjJJSk11S0l4akFMQ1RTdUdvXy1MRHVuS0g2UUhPSHQwNVdVMkVMa2MzYmJWLTEyelZMd2tYSWMyOFBCbEdlMHg0T0E?oc=5",
+    "pub": "Sat, 19 Dec 2026 05:00:03 GMT",
+    "src": "TweakTown",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Nebius Stock: Baird's Rating Cut and a $40 Billion Capex Question Loom Over the AI Cloud Rally - AD HOC NEWS",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdVlFMFJHLUtOc2NxWjZwLVktQUxGMU5OakY4SjJ4VXQ4YUNYZXgwV1pnbEQ3b3dwUXl2VjJGd2RpSFVncHg0c1NQSEt1TlBUMlRQMEdQOHR6dDJfMzJRSGZMYWVtSHRSc0EtX3drQnRSTjlhX2JRYzl4ZTc1UE85ODlTUGlDT2xaQTNueTQxSENyd3RicjAtaU9rdHlORFNTcElldDFFZUJDZFhFZFZMdUl0TjAtSkExOGJsTmk3aDJScF93aHc4UDhXU2RTc3pIQ0dnYVdqUURtWkt4dHBNaFVVck5yMlpsOEpnemxZbG5xbmt2eHk4?oc=5",
     "pub": "Sat, 19 Dec 2026 04:31:59 GMT",
@@ -1357,14 +1365,6 @@
     "pub": "Sat, 19 Dec 2026 01:45:19 GMT",
     "src": "Anthropic",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Newsweek files proposed class action lawsuit against ChatGPT developer - TheDesk.net",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE9pdFlrVWlxQzQ1U2haS0p3TXVOaXZHVGRUOWxfWTlMbU8yaGxSelplaWpoVWoxYVU2YlE4RGRFelRBU3J3TktnYnp6TThYY0NzWFVnbk9oMUt5UUxWUmJCaHpXZmRPNmJ2WmtIbVFrc0I0YXVJenhIb01fVG9qVWt3VEFBQnNLUmFWOGZ5Q3ZDQQ?oc=5",
-    "pub": "Sat, 19 Dec 2026 00:04:55 GMT",
-    "src": "TheDesk.net",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1765,7 +1765,7 @@
    60094.09,
    59321.42,
    43018.34,
-   47147.13
+   47211.79
   ],
   "vixts": [
    0.819,
@@ -3174,7 +3174,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T07:41:49+00:00",
+  "checked": "2026-12-19T07:52:07+00:00",
   "openai": {
    "found": false
   },
@@ -3205,7 +3205,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

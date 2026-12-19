@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:32:18+00:00",
+ "updated": "2026-12-19T04:42:32+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46985.14,
-   "chg": 4.94,
-   "chg5": -1.26,
-   "chg20": -20.8,
-   "sma20": 49266.22,
-   "sma50": 60846.02,
-   "sma200": 69499.27,
+   "price": 46975.3,
+   "chg": 4.92,
+   "chg5": -1.28,
+   "chg20": -20.81,
+   "sma20": 49265.73,
+   "sma50": 60845.83,
+   "sma200": 69499.22,
    "high3m": 84011.97,
-   "reg": 46985.14,
+   "reg": 46975.3,
    "pre": null,
    "post": null,
-   "regClose": 46985.14,
+   "regClose": 46975.3,
    "sess": "reg",
-   "mt": 1797654698,
+   "mt": 1797655295,
    "ok": true
   },
   "USO": {
@@ -1320,10 +1320,26 @@
   ],
   "fundamental": [
    {
+    "title": "Nebius Stock: Baird's Rating Cut and a $40 Billion Capex Question Loom Over the AI Cloud Rally - AD HOC NEWS",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdVlFMFJHLUtOc2NxWjZwLVktQUxGMU5OakY4SjJ4VXQ4YUNYZXgwV1pnbEQ3b3dwUXl2VjJGd2RpSFVncHg0c1NQSEt1TlBUMlRQMEdQOHR6dDJfMzJRSGZMYWVtSHRSc0EtX3drQnRSTjlhX2JRYzl4ZTc1UE85ODlTUGlDT2xaQTNueTQxSENyd3RicjAtaU9rdHlORFNTcElldDFFZUJDZFhFZFZMdUl0TjAtSkExOGJsTmk3aDJScF93aHc4UDhXU2RTc3pIQ0dnYVdqUURtWkt4dHBNaFVVck5yMlpsOEpnemxZbG5xbmt2eHk4?oc=5",
+    "pub": "Sat, 19 Dec 2026 04:31:59 GMT",
+    "src": "AD HOC NEWS",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "Anthropic expands Claude safeguards on AI research - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
     "pub": "Sat, 19 Dec 2026 03:28:00 GMT",
     "src": "Reuters",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "This time it’s different, just like the last time: What history tells us about the AI boom - T. Rowe Price",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmI1Z3FrN0t6VVViZUV2THpUU2dDcG5CUUwxeGpNaVJPYTZvNHlZNnpucDFLdml1bDBjSURqUkxEbk9sZnFlb2ZpUHgzRzhxYWdHcUdDaWZGMHY5M0tIbW5EQjJjZGMyRllLSEtKU1VjSEtyRjRKRjhGYkpVV0RheE84ZU9yaUZUa3M4RWowcXJBbnp3bmE3dGpSWFI3SW1uRjdtMw?oc=5",
+    "pub": "Sat, 19 Dec 2026 02:16:26 GMT",
+    "src": "T. Rowe Price",
     "trig": false,
     "geo": false
    },
@@ -1348,22 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Jjck0tYnpJYV82aXUxWVl3ZVdTeTViblNfam9GcjFhS2kzX1V2NHU2WXJEdnNRcVc0UjlaVFEzaVBFQXVOdDByTFpGZEVQbVNFNUNZaHF2M0hmNVU4bHBKbkYyc3B1M1lZVkVhWXBkbTZlVjg4Vk9aLXo4ZzdpYlZNVmQyVE9NMXU2LUxUSFBWYWlwOUN0TV95UldIZw?oc=5",
     "pub": "Fri, 18 Dec 2026 23:29:38 GMT",
     "src": "Beinsure",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida - Spaceflight Now",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
-    "pub": "Fri, 18 Dec 2026 22:46:37 GMT",
-    "src": "Spaceflight Now",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUd5bWtodEZvYjVRU3dDbnl3YW5XdlIwekpTdHQ1Q0o1T2J6SS1fV0NvSFpMeHhkNW5Va3BPaWs0dnJrZnF2SlVrWDM0RUlTN1FOM3g4a3RLMDF1UExKVmlSNXFHSDFnYjdpdmxUYjhndDlnTzRVX0pjTVhhaEpnS1RlcjM2bEJMMTZGckRjTy14UGg2WmRMb05sYWNURjhfUU5zOHBlUkE?oc=5",
-    "pub": "Fri, 18 Dec 2026 22:20:00 GMT",
-    "src": "Nasdaq",
     "trig": false,
     "geo": false
    }
@@ -1583,31 +1583,7 @@
    "chg4w": 65.6,
    "asof": "2026-12-16"
   },
-  "gm2": {
-   "value": 42.02,
-   "series": [
-    42.21,
-    42.35,
-    42.41,
-    42.39,
-    42.47,
-    42.42,
-    42.15,
-    42.06,
-    42.02,
-    41.94,
-    41.99,
-    41.82,
-    42.02
-   ],
-   "chg13w": -0.17,
-   "us_chg13w": 1.39,
-   "eu_chg13w": 0.6,
-   "us_t": 23.49,
-   "eu_t": 18.53,
-   "asof": "2026-11-02",
-   "eu_asof": "2026-10-28"
-  },
+  "gm2": null,
   "cape_asof": "2026-06-04",
   "cape_age_d": 198,
   "cape_stale": true,
@@ -1765,7 +1741,7 @@
    60094.09,
    59321.42,
    43018.34,
-   46991.24
+   46979.01
   ],
   "vixts": [
    0.822,
@@ -3174,7 +3150,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T04:32:06+00:00",
+  "checked": "2026-12-19T04:42:19+00:00",
   "openai": {
    "found": false
   },

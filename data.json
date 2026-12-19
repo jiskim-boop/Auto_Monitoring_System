@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:22:19+00:00",
+ "updated": "2026-12-19T17:32:23+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1042,7 +1042,7 @@
    "post": null,
    "regClose": 47159.99,
    "sess": "reg",
-   "mt": 1797700894,
+   "mt": 1797701494,
    "ok": true
   },
   "USO": {
@@ -1420,6 +1420,14 @@
   ],
   "flow": [
    {
+    "title": "USD/JPY Forecast: Tokyo Inflation and BoJ Rate Hikes - Equiti Global",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWXQ5MmpGNGw1N2R1NW9ZMmozaUpwZjFyQjdaN2VzdzRvZndTSHNBeGNtcWFORGFnRUVoclFucGhDaW9wVFhReXhaZ2U3LVhBMlVMd0RrYkt2UkhEZlk1Uk9MaFNRMjFheENKZVhBN2ttZWUxNmdBdDc1ZDFTbzVvZ2EtSFFfdmdEUzhZa3ZCaWxxTWM1Z21MTVYyYWxUdVk?oc=5",
+    "pub": "Sat, 19 Dec 2026 16:37:07 GMT",
+    "src": "Equiti Global",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Copper Price December 21 2026 - Robinhood",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3dlWmw4eHJVYmY3ZVd4clk0aEpRT29vaWZDRDUxeFBIWXd0OVluRklKeFh1UXpHa2FZS2h4WWZMa3JWZC1rbkZhemdOQ1Rud3k5aWdkdHdsMGNFQWZjUTNMUlpQY0lxakppampYdXBnQ3BCY09JRHQwaHpOcFNUMHlLWlpHVkJwZHBVSDZ0dUZmcGhYZ0NreGpBWmpmcERBTTZaSmVB?oc=5",
     "pub": "Sat, 19 Dec 2026 08:46:41 GMT",
@@ -1455,14 +1463,6 @@
     "title": "Gold prices face major challenges as the USD hits a 21-month high - Laodong.vn",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdUgwU1RBOUQxeVFBZDFlYlhUVTBBTWxrcDlHdWlFcmZ3clVKTDhNTTR4UmQxWXhHMkNvaDZLWnVnUmZkZXNQVzFCUFQ4c2NYU2JHbGdDdTlPMFd5cTF1NDlxQVBpWV9RbkwwSURZV0x5RXk2RjNYZWVab0xuS253ZHVTZ2xIbzRDVk9uYTdGYUN4SHBBeW9WXzU0YUNoSDBzMGE5a0NrbTJKb1R0al82LUtEQQ?oc=5",
     "pub": "Sat, 19 Dec 2026 04:00:00 GMT",
-    "src": "Laodong.vn",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Experts predict unexpected gold prices for the week 21-25.12 - Laodong.vn",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlI4QmE4LWpuXzl0R2lwcDZ3OXEtTnpjQzhCN2MzdlpQQnp2bnRRejRQa3ZQNW1ZRVI4bm5NOGd3UFY5X3lfckpMTFdLeGR4QXR3Vm81V1lXZ1BrY0RiSjJEbXJwV2p0dndUVHZWZmw3WHZRdnllWHlET2V3VFFCZHp4Q0hJeGh6R29yMFdBbk55d01ORG1hVjF3VFNZM3JUd3ZF?oc=5",
-    "pub": "Sat, 19 Dec 2026 02:57:10 GMT",
     "src": "Laodong.vn",
     "trig": false,
     "geo": false
@@ -3171,7 +3171,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T17:22:10+00:00",
+  "checked": "2026-12-19T17:32:13+00:00",
   "openai": {
    "found": false
   },
@@ -3202,7 +3202,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

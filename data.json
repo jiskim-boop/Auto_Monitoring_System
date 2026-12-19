@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:02:31+00:00",
+ "updated": "2026-12-19T02:12:16+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46895.01,
-   "chg": 4.74,
-   "chg5": -1.45,
-   "chg20": -20.95,
-   "sma20": 49261.71,
-   "sma50": 60844.22,
-   "sma200": 69498.78,
+   "price": 47047.78,
+   "chg": 5.08,
+   "chg5": -1.13,
+   "chg20": -20.69,
+   "sma20": 49269.35,
+   "sma50": 60847.28,
+   "sma200": 69499.61,
    "high3m": 84011.97,
-   "reg": 46895.01,
+   "reg": 47047.78,
    "pre": null,
    "post": null,
-   "regClose": 46895.01,
+   "regClose": 47047.78,
    "sess": "reg",
-   "mt": 1797645718,
+   "mt": 1797646301,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Anthropic expands Claude safeguards, to block pretraining research - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+    "pub": "Sat, 19 Dec 2026 02:01:43 GMT",
+    "src": "Reuters",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Newsweek files proposed class action lawsuit against ChatGPT developer - TheDesk.net",
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE9pdFlrVWlxQzQ1U2haS0p3TXVOaXZHVGRUOWxfWTlMbU8yaGxSelplaWpoVWoxYVU2YlE4RGRFelRBU3J3TktnYnp6TThYY0NzWFVnbk9oMUt5UUxWUmJCaHpXZmRPNmJ2WmtIbVFrc0I0YXVJenhIb01fVG9qVWt3VEFBQnNLUmFWOGZ5Q3ZDQQ?oc=5",
     "pub": "Sat, 19 Dec 2026 00:04:55 GMT",
@@ -1358,17 +1366,25 @@
     "src": "TIKR.com",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet? - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUUpLdjFQUEoxR1U2RkxDUElSanNzQ3lBc3VqRVg1UVEyU2NuV21fTEpESmFnYWk2eC14N1pEWjdfQ3ZJNWhlM2VpMXR0VXdPbTBDY2Z2dWZ6bEJSU2ZKR0NmTXBYeDAxNXBpSlMteVV3UHRZdkFFYk9tcFpDQXV4Z2dxSDlHYXh6Y1d6LUhMUVUySGhsQXFUcnU1cm9QYm01T1BSWkdkVFI0SVlYZXdhem90dVZsUEZaQ21NVDExT1Z4M3hUbGljVXdva3IxZktFdWlSbzJGR3pMUVFOZDBDaHBhbw?oc=5",
-    "pub": "Fri, 18 Dec 2026 21:22:30 GMT",
-    "src": "TIKR.com",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5",
+    "pub": "Sat, 19 Dec 2026 02:01:32 GMT",
+    "src": "WSJ",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Geopolitical Risk Brief: December 2026 - S&P Global",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2Rac25vU3VmX3ZWQVZVVXRzZ3NQNlJvMy0yQWt2QU45TUJZYWRGMVN0akhmLUtaRjlRNTQ3X0dvS1JpaUdmV3JQQ2lTMkxBOFFNSmI3VkVPQjJqVjFEek0ydWIyUlZ2R0JybzBpTVNTRFZZb0VxTW5zTGFJTi1zS211SWY4REgybDJqbEduenBrMEdMZlBoYnZCc2pJb3ptRVBFRndXdkpMOTRaWmJzUG15NE92TjA?oc=5",
+    "pub": "Sat, 19 Dec 2026 01:04:06 GMT",
+    "src": "S&P Global",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Oil prices mixed Friday after ending week higher on Middle East attacks (USO:NYSEARCA) - Seeking Alpha",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanNwVGhpb3hFbjZjT1dpV2E1M2NfaVdnSEF4Rk91aGtPWUs2S2wzaXdPR29xX0xLaWtQNHdqTzhDRzFMNXk2c0VQV2NtdWtUQWVlZXF3a3hpaEluTEEtaElvNGFjeHEwUmpCRWVTRm9pWWhQMFgtdjUtc1VKMGpSRm5QR0twdV94TFNpemlQUEltZTBTYXZRR0RmZldhWi1Rbmx3UzdESENkSnNfZ3c?oc=5",
@@ -1386,14 +1402,6 @@
     "geo": false
    },
    {
-    "title": "Weekly Graphic: Oil Price Fluctuations - Geopolitical Futures",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3LXBHbXdCTGxMVkZlRXhaNTZRdmtMZXhzSDRQdnpXR244YVJXemszRUx6UURxWkY5ZXpuSF9HSUVESklIdkhHWXZIMDZKWklPcVRCWVpMQ1FHLTlFdDNDZEhTLTJoS1RNTV9KYU5Nc2dXa2FwVFBIN1d3?oc=5",
-    "pub": "Fri, 18 Dec 2026 21:11:11 GMT",
-    "src": "Geopolitical Futures",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Global LNG prices fall, oil market also forecast to see sharp decline - Daily Bonik Barta",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vbVZUaWdrQmZOZW0tSzhqbGNqVTRMdVNsNGh1MDFnYkdIRHFXZGNndHFkUnpKT3pHR2lUNVk5YWJhdkNtOUo3MExNY3d4NUNJS2oxZFJ0NFhORmZWeTdVYw?oc=5",
     "pub": "Fri, 18 Dec 2026 20:10:48 GMT",
@@ -1407,14 +1415,6 @@
     "pub": "Fri, 18 Dec 2026 20:05:51 GMT",
     "src": "Bloomberg",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Goldman Sachs warns Middle East war keeps oil tanker rates high - Dosya Haber",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkxLOHZydXBLMmZ6U0ZhY3JfS0FFUEdIdUJBWDl2dWJWOVIxRXlMNjBYU3hNcjF3NUVDQkNUbk5BT0h5c1A3NE5yM1gxdndoWWFXdXU2TkJJZTB1THF6QjBJcGZLbF9jeEJ5ZWNkSGE1bjBFRzNKMXRjeTBTQVM3RFZKMUFQVEk5LTZrWGhCLVg2VTg5OVNITld3V3ZCZGRseWE1QW5JYTN6Zw?oc=5",
-    "pub": "Fri, 18 Dec 2026 18:16:05 GMT",
-    "src": "Dosya Haber",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1765,7 +1765,7 @@
    60094.09,
    59321.42,
    43018.34,
-   46923.17
+   47066.99
   ],
   "vixts": [
    0.819,
@@ -3174,7 +3174,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T02:02:21+00:00",
+  "checked": "2026-12-19T02:12:05+00:00",
   "openai": {
    "found": false
   },
@@ -3205,7 +3205,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

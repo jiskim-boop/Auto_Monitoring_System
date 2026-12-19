@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:42:03+00:00",
+ "updated": "2026-12-19T15:52:10+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47345.8,
-   "chg": 3.59,
-   "chg5": 3.61,
-   "chg20": -21.04,
-   "sma20": 48571.42,
-   "sma50": 60223.33,
-   "sma200": 69371.9,
+   "price": 47341.01,
+   "chg": 3.58,
+   "chg5": 3.6,
+   "chg20": -21.05,
+   "sma20": 48571.18,
+   "sma50": 60223.23,
+   "sma200": 69371.88,
    "high3m": 84011.97,
-   "reg": 47345.8,
+   "reg": 47341.01,
    "pre": null,
    "post": null,
-   "regClose": 47345.8,
+   "regClose": 47341.01,
    "sess": "reg",
-   "mt": 1797694887,
+   "mt": 1797695499,
    "ok": true
   },
   "USO": {
@@ -1370,6 +1370,14 @@
   ],
   "macro": [
    {
+    "title": "UTWO: Bet On A Recession Via This ETF (NASDAQ:UTWO) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVgtemRXeTFZTlFMSkFZdmZ3SUQ2Qk9YcmNpNnQtSno4VWNoOTFMZF9xS2dLSFZkel8yTTZ0QktJV19IRG9ZX3BKbWQzR0ZRRnVFWHQ3SzhOWncxVld5b0pXeFMxT1FZYWJKOWlnNDZ4MHNXeGFOV3duX1VEWGx6bXFWdw?oc=5",
+    "pub": "Sat, 19 Dec 2026 15:39:07 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "The Market Correction Is Pricing A Slowdown, Not A Recession - Real Investment Advice",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd2RkdUNmLW9pZFo0SVBjOW11YU0zT3JfdnBrbzNhZUtQdkRkZFVsbldyWWg3Y2lOQXdiUW5DcUtQM0o2WUk5Szh1bmR5ZUFLcjh1cEN2eGpDU0pGRV80bXlYc0otcm12MnFpY250aDNHTktXaFFwbm1xbElwS2RIZjhFSmhUOUo5RkJVYU52eW92eUNsdE9tQWhUSGtILXMwMGVFS0JiNm1iMUFC?oc=5",
     "pub": "Sat, 19 Dec 2026 13:59:05 GMT",
@@ -1406,14 +1414,6 @@
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1lvSDN5emc1YUNfc2FmMHFUaGxuMVlMUjUwTmFEYjR0elZoeWlBTkZOZTBNOXV4UmdNM0Rsd2RaMjJuVmlvOWQxSzY0aDZ5VGhTLWx0WTJKSkNmbVpKcGNKd01WbUJnTjRUcmlVZXJXVEp1dUdoS1YxbS1YVEJvTk1QeGRpVjFqVC1mS1lHS2cwLWlWQkNIWGw3ZjJsTXBFM00wcWxua1VyaFZJV091RFM0Yk9QRjZfcUxBM18ycjlXcmFNNVJHbUc0aWdZQQ?oc=5",
     "pub": "Sat, 19 Dec 2026 05:54:53 GMT",
     "src": "IOL",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Companies say geopolitical risks are costing them money, yet few have anyone monitoring them - Escudo Digital",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeWhEY0hxZ0FGdEVITEkyMk5teTVYcVdhYTluTWN3OW40dV93NDBtRS1aM2JaUmVVTHZ4bWVXbjN0c1gzU19WVVBMWkRUN21DREN1MkNxRXVoM0FNSnFvZ1pfVFlQSHM3M1RjNHpIUTctaVpMYndlMDBLR2wyaW5xZ09PbFhMdWVOTEt6V21Ra0o5VGJGd2dNNTZtaDA1R0FkSWhadWsxUVlaZUY1LXdhWGtpNFQ5ckdCTVBKVWNYRUVkNy1kNWZremhFLXRlQlI5V3ZQajRVRGRuN3dEbnc?oc=5",
-    "pub": "Sat, 19 Dec 2026 05:15:01 GMT",
-    "src": "Escudo Digital",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    60094.09,
    59321.42,
    43018.34,
-   47345.36
+   47340.8
   ],
   "vixts": [
    0.819,
@@ -3171,7 +3171,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-19T15:41:54+00:00",
+  "checked": "2026-12-19T15:52:01+00:00",
   "openai": {
    "found": false
   },
@@ -3202,7 +3202,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

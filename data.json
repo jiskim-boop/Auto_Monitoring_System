@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:22:29+00:00",
+ "updated": "2026-12-20T18:32:22+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46741.49,
-   "chg": -0.65,
-   "chg5": 5.67,
-   "chg20": -21.49,
-   "sma20": 47916.76,
-   "sma50": 59603.48,
-   "sma200": 69278.98,
+   "price": 46696.69,
+   "chg": -0.74,
+   "chg5": 5.57,
+   "chg20": -21.57,
+   "sma20": 47914.53,
+   "sma50": 59602.59,
+   "sma200": 69278.73,
    "high3m": 84011.97,
-   "reg": 46741.49,
+   "reg": 46696.69,
    "pre": null,
    "post": null,
-   "regClose": 46741.49,
+   "regClose": 46696.69,
    "sess": "reg",
-   "mt": 1797790901,
+   "mt": 1797791508,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+    "pub": "Sun, 20 Dec 2026 18:14:56 GMT",
+    "src": "CNBC",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Ex-xAI Engineer Sues Musk’s Firm And SpaceX, Claims Grok Safety Warnings Got Him Fired - NDTV Profit",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRmlyNEVWcXZqVFRNQXRrbnZCeFFCMENDV3ZzaEtKeEJlYmdxajB6Q2lkN3Y2Y2k0SFV3bVF3NVgtVFlWRzZrTndyeUpnTndPOV9ZY3pkczA1bDRieGJQV1ZnSFBmNm5fd0ZXVm5sS2hDUEVPTXVlUlV2QXBpOG91dVFqSWRIS09POXZzUENQUEh6dTdyTER4WWh4eWpXbjJXT2JkX3dMdy05dDZRR1R6WFpWUzFBZU9uNmUyeTN0cm9OaEtpS3h3c3VWZjE?oc=5",
     "pub": "Sun, 20 Dec 2026 17:14:27 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWEVOMDZBTzJTb2RjRkdIdHZjU0NyTTZNX2RxNGEyZDB4WGpXWDRQdkhGeExfZ21tX0RfcXFnaGd3Wmp1RnNqZnhBRFM4WVNhUWpTdFdDd25MX3lsdzhxcHRMeVZ3Wk9lVUYyS3NVZ3V4WVJpSEZuTmJvUXdodk8tT0dIamdBd3EyNkd2Z0VvUklmQVBCaWtDeFJxWE1TSVZPUjczSzh3VjlfcTlkRGxXZHFkQTFYMldGczV5Y0tOZ3RockhKZHRfSUZKVQ?oc=5",
     "pub": "Sun, 20 Dec 2026 15:54:39 GMT",
     "src": "Space",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself - Axios",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw?oc=5",
-    "pub": "Sun, 20 Dec 2026 15:39:22 GMT",
-    "src": "Axios",
     "trig": false,
     "geo": false
    }
@@ -1422,7 +1422,7 @@
    {
     "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeXU0ZUpsOXluc09yc0dSUmd6amJJVWU2VEF2MmUzR05GUVV5TWVQUFJhUm9ycXFxNkVmdklScVlzTDhlYmtDbFd3SE56dXp5OURGbEtJS0c0dWVlbWRfWUYtU2ZOY00yVFFkOGpwei1vTm5sUGh4UVVDdi15azgwenlnSFIwdHFJeVVsbldWNHB5aFpjc0phMThPR1dwNmxSMmdLU212UFdGNmF4RTdNMnU1QnFEODB5aklrTQ?oc=5",
-    "pub": "Sun, 20 Dec 2026 17:40:49 GMT",
+    "pub": "Sun, 20 Dec 2026 17:40:36 GMT",
     "src": "Mining.com",
     "trig": false,
     "geo": false
@@ -1765,7 +1765,7 @@
    61161.91,
    59959.48,
    46408.95,
-   46753.99
+   46699.99
   ],
   "vixts": [
    0.819,
@@ -3196,7 +3196,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-20T18:22:11+00:00",
+  "checked": "2026-12-20T18:32:10+00:00",
   "openai": {
    "found": false
   },

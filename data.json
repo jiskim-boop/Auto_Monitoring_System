@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:03:08+00:00",
+ "updated": "2026-12-20T15:12:17+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46239.57,
-   "chg": -1.72,
-   "chg5": 4.53,
-   "chg20": -22.33,
-   "sma20": 47891.67,
-   "sma50": 59593.45,
-   "sma200": 69276.25,
+   "price": 46163.26,
+   "chg": -1.88,
+   "chg5": 4.36,
+   "chg20": -22.46,
+   "sma20": 47887.85,
+   "sma50": 59591.92,
+   "sma200": 69275.84,
    "high3m": 84011.97,
-   "reg": 46239.57,
+   "reg": 46163.26,
    "pre": null,
    "post": null,
-   "regClose": 46239.57,
+   "regClose": 46163.26,
    "sess": "reg",
-   "mt": 1797778942,
+   "mt": 1797779499,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16 - Spaceflight Now",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV3FZd0Zxa01BME9GNEdBR0dhcHVYRDhjbUk4YmlDcTdvb2VKWThFcXJWZ2ZzMDAtdjNCWExWY2NyNWswTDljaVRvdnNIM1RZaURFYmdXcW9tUzktaE1EU0huSVlfTjFHZElQREZjbEVYUlhrd0ZLQmluUHZab2lOLXV0c0wtWWRPZnpTS25xQXF3TDR4d0E1OVRIQnl4S1FqZUVZUlBCNS1CTmk3emxRUm40cw?oc=5",
+    "pub": "Sun, 20 Dec 2026 14:24:25 GMT",
+    "src": "Spaceflight Now",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUFWX1Znel85U3RldW9UZFU4cnc0OHZKUkU2b0JhMEF0WUNDWmM0YzU1N2tjVUJHUmZkOFd0Q1oxQTRRYVZqWHBIVnFhUVFsZmp2eW1UZ3NvaG5TNVVBd1BDQjZCb0RfSDdLMUNRb0lINjNWQk9DRExXQ3RLVmRGM0I0MFBhNlc4QXJ5WGVVX09OVTVRRmNCVlUzYVhZOTY4UXNpbnlIcW5oY0NlczFmZDNEbHZRdWQ2SG9NYkxMczJPUmVzekNnMzljMA?oc=5",
     "pub": "Sun, 20 Dec 2026 14:19:30 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNkdTVDRsR3VHNEI1VmR2RnpDbzJ4cFRSakFwTlFNcHNkbEh3a1M5S1NsM3lTRS1pQTkxWjhYQ3VFWHpIcGx2dnlrMTIzV3g5OUFPSGxmMFhXbzZpOVF0bkhvQkpkeVNENGt0UFZ3el9KZGgzZE9tYXpXb2VMaGlNREM0RFV1Q241UWlVYV9MTEhmaGE2YktZS1RtSXg2bjMxNjZ5a2FqNEdqeWJjcFk2SERwLU04bXdvckNGUU9CWjVmWmR4bEtZNmREVkZhODJkaTdXNHNPWE1fWHRzeUZFSjE3TlA0UmV1R3VfYlVBQmFybjJlUkZ3?oc=5",
     "pub": "Sun, 20 Dec 2026 13:48:00 GMT",
     "src": "Florida Today",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "GeForce owner RTX 4090 Installed Thermal Grizzly WireBalance cable to protect the 12VHPWR connector. - GameGPU",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQXRJWGh1ZHJ6a1I5MUVsR0VYcjFUd0hpMnBWVDRaeUtsUUhYX3BKZURPd0xWcHNwbHY2RWJFUm1oeDY2TzdFamYwV3RSd3hPRDllYzc4eWNOUlZHQkpnemtDdHh0S2ZyNTdzT2I2eE4xRmowUTJpYWpfUy1PaTdDb1ZGRERCR2pmRFM5cUpaU29sN2p6TXEwV1VjUzZuUUhWbWVYcmpBU21MVTZHMUtway0yWE9rSE5xcE12X3JFekhDR3NZU2RvZDdSRzRxTzAzQnc?oc=5",
-    "pub": "Sun, 20 Dec 2026 13:30:05 GMT",
-    "src": "GameGPU",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    61161.91,
    59959.48,
    46408.95,
-   46247.64
+   46177.6
   ],
   "vixts": [
    0.819,
@@ -2120,11 +2120,7 @@
    "stance": "engine",
    "outlook": "claude"
   },
-  "_val": {
-   "change": null,
-   "regime": null,
-   "outlook": null
-  },
+  "_val": {},
   "_pv": 7,
   "_llm": {
    "model": "claude-haiku-5-5",
@@ -3200,7 +3196,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-20T15:02:49+00:00",
+  "checked": "2026-12-20T15:12:04+00:00",
   "openai": {
    "found": false
   },

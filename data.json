@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:12:12+00:00",
+ "updated": "2026-12-20T17:22:24+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46754.46,
-   "chg": -0.62,
-   "chg5": 5.7,
-   "chg20": -21.47,
-   "sma20": 47917.41,
-   "sma50": 59603.74,
-   "sma200": 69279.05,
+   "price": 46725.9,
+   "chg": -0.68,
+   "chg5": 5.63,
+   "chg20": -21.52,
+   "sma20": 47915.99,
+   "sma50": 59603.17,
+   "sma200": 69278.89,
    "high3m": 84011.97,
-   "reg": 46754.46,
+   "reg": 46725.9,
    "pre": null,
    "post": null,
-   "regClose": 46754.46,
+   "regClose": 46725.9,
    "sess": "reg",
-   "mt": 1797786694,
+   "mt": 1797787305,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "SpaceX set for 1 more Texas Starship launch before Florida debut - Orlando Sentinel",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1Y4Mkt0cWVfT2I1ajFURmE1VS1LU1R2eTVWbUZwOUFnc0xKVXFEZ05ydEZzUE1XZjY5bGQ1Qmdjb1c3UU5ZOW51a1J6VUdIVGZzWHh0UDljS0pyQjBweXdGOHBpVk1zRDFOWlBHMnlJckhEM3NzR1lmTDYxVmw2alRERDltTmhzYlBSNkZGaXd0NWg4ZFZaSHljVE53V2xpdDhFYXkwbWVfdGxG?oc=5",
+    "pub": "Sun, 20 Dec 2026 17:12:52 GMT",
+    "src": "Orlando Sentinel",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) - Space",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
     "pub": "Sun, 20 Dec 2026 16:10:44 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZUFWX1Znel85U3RldW9UZFU4cnc0OHZKUkU2b0JhMEF0WUNDWmM0YzU1N2tjVUJHUmZkOFd0Q1oxQTRRYVZqWHBIVnFhUVFsZmp2eW1UZ3NvaG5TNVVBd1BDQjZCb0RfSDdLMUNRb0lINjNWQk9DRExXQ3RLVmRGM0I0MFBhNlc4QXJ5WGVVX09OVTVRRmNCVlUzYVhZOTY4UXNpbnlIcW5oY0NlczFmZDNEbHZRdWQ2SG9NYkxMczJPUmVzekNnMzljMA?oc=5",
     "pub": "Sun, 20 Dec 2026 14:19:30 GMT",
     "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test. - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmN5R19naEQ3MHZlaEdpQWNqNFo2clVZU0s5SDdxVGhZeUJrcEhFdnR0a1lvU095d25lQXdrSnpFenlEZTdqODdIdDVZRVRHb0FxYWVNTUU0Rks5UGJrRWZNN0V0eXo3UHgwc3JOcThzNnBRLXFMY0JjQ2ZhTVVyN3lfZW9zekVlcTZRWEROcHI3eGhMRDJSdXBHM25NS05mQVhSRFZyZlpOUFVXZHJRcnh0VE1PSWtteGJwNA?oc=5",
-    "pub": "Sun, 20 Dec 2026 14:18:02 GMT",
-    "src": "The Motley Fool",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    61161.91,
    59959.48,
    46408.95,
-   46747.0
+   46735.91
   ],
   "vixts": [
    0.819,
@@ -3196,7 +3196,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-20T17:11:58+00:00",
+  "checked": "2026-12-20T17:22:12+00:00",
   "openai": {
    "found": false
   },

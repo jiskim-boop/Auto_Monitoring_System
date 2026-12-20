@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:32:34+00:00",
+ "updated": "2026-12-20T09:42:08+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 46469.57,
-   "chg": -1.23,
-   "chg5": 5.05,
-   "chg20": -21.95,
-   "sma20": 47903.17,
-   "sma50": 59598.05,
-   "sma200": 69277.5,
+   "price": 46543.79,
+   "chg": -1.07,
+   "chg5": 5.22,
+   "chg20": -21.82,
+   "sma20": 47906.88,
+   "sma50": 59599.53,
+   "sma200": 69277.9,
    "high3m": 84011.97,
-   "reg": 46469.57,
+   "reg": 46543.79,
    "pre": null,
    "post": null,
-   "regClose": 46469.57,
+   "regClose": 46543.79,
    "sess": "reg",
-   "mt": 1797759122,
+   "mt": 1797759699,
    "ok": true
   },
   "USO": {
@@ -1765,7 +1765,7 @@
    61161.91,
    59959.48,
    46408.95,
-   46469.64
+   46533.4
   ],
   "vixts": [
    0.819,
@@ -3196,7 +3196,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-20T09:32:21+00:00",
+  "checked": "2026-12-20T09:42:00+00:00",
   "openai": {
    "found": false
   },
@@ -3227,7 +3227,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 17,
   "curve_inverted": false,

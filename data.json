@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:22:24+00:00",
+ "updated": "2026-12-22T22:32:56+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 106.13,
-   "chg": -0.03,
+   "price": 106.14,
+   "chg": -0.02,
    "chg5": 0.39,
    "chg20": 1.74,
    "sma20": 105.17,
    "sma50": 103.53,
    "sma200": 101.67,
    "high3m": 106.62,
-   "reg": 106.13,
+   "reg": 106.14,
    "pre": null,
    "post": null,
-   "regClose": 106.13,
+   "regClose": 106.14,
    "sess": "reg",
-   "mt": 1797977498,
+   "mt": 1797978121,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48777.08,
-   "chg": 8.43,
-   "chg5": 8.94,
-   "chg20": -17.14,
-   "sma20": 46663.6,
-   "sma50": 58373.49,
-   "sma200": 69093.92,
+   "price": 48415.31,
+   "chg": 7.63,
+   "chg5": 8.14,
+   "chg20": -17.76,
+   "sma20": 46645.51,
+   "sma50": 58366.26,
+   "sma200": 69091.95,
    "high3m": 84011.97,
-   "reg": 48777.08,
+   "reg": 48415.31,
    "pre": null,
    "post": null,
-   "regClose": 48777.08,
+   "regClose": 48415.31,
    "sess": "reg",
-   "mt": 1797978104,
+   "mt": 1797978728,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.63,
+   "price": 161.62,
    "chg": -0.04,
-   "chg5": -0.08,
-   "chg20": 1.65,
+   "chg5": -0.09,
+   "chg20": 1.64,
    "sma20": 160.78,
    "sma50": 159.35,
    "sma200": 159.38,
    "high3m": 162.14,
-   "reg": 161.63,
+   "reg": 161.62,
    "pre": null,
    "post": null,
-   "regClose": 161.63,
+   "regClose": 161.62,
    "sess": "reg",
-   "mt": 1797978107,
+   "mt": 1797978727,
    "ok": true
   },
   "KRW=X": {
-   "price": 1336.81,
+   "price": 1336.7,
    "chg": -0.42,
-   "chg5": 1.03,
-   "chg20": -0.31,
-   "sma20": 1330.03,
+   "chg5": 1.02,
+   "chg20": -0.32,
+   "sma20": 1330.02,
    "sma50": 1333.85,
    "sma200": 1388.45,
    "high3m": 1367.36,
-   "reg": 1336.81,
+   "reg": 1336.7,
    "pre": null,
    "post": null,
-   "regClose": 1336.81,
+   "regClose": 1336.7,
    "sess": "reg",
-   "mt": 1797978000,
+   "mt": 1797978734,
    "ok": true
   },
   "^OVX": {
@@ -1320,10 +1320,34 @@
   ],
   "fundamental": [
    {
+    "title": "GPU rental forward prices fall, including Nvidia B300s: Jefferies report - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDdEdTV3NmFGVVNyTkhSWjNJV19FUDFDYUhVaW92d2lLckZnRlJmWkZZMzhEb2tPR2NNMzVWeXUyQ1pDRHdQdHhXalYzc3NXQTJQZmlfZVpFRmk2YlJMdDVVaXdBUmVzNWNXcGI1THdwaUpKMVllSGFDZDZQZGJBQWJjeVNFa2piNm4zS1g0bmdCbXZPX2lSQmFVZEpKODA?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:24:51 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "AI memory shortage may last until 2030, The Information reports - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83V3U4NjhaN0VCcUJNdlZIWUY3UzRfNHpjOTZTYmhZY1ZiS1RGTTFqZmFiQW9VTEIyN3R6TTA1RXFkTHoxeGZhSGVUS01pbUZhT1E3NG9SejdwM3NiOUw3QTVoZFNHdHhHZno3eHVRbnp5a1JZ?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:21:40 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "xAI says two engineers built Grok’s Android app with 6,806 merged PRs in a month - Crypto Briefing",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JZldHNDREbFRqMzF0WVdRbkNTMGMwUjMwUldCWC1GaXhLaFpVczY4VlFUX3pCRWYwQllXOW5YWkFzODA4TkluSnI2TG5SUk4taUNKRi04Y3RQTEY4eTFDa01lWXdJN0pNekcwTXJBRXc?oc=5",
     "pub": "Tue, 22 Dec 2026 22:12:19 GMT",
     "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:04:29 GMT",
+    "src": "CoinDesk",
     "trig": false,
     "geo": false
    },
@@ -1342,33 +1366,17 @@
     "src": "Bitcoin Magazine",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Starship returns to Texas as SpaceX achieves first double catch - FOX 26 Houston",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnhmU1h1TkRScUppMkprS1E2QkJoYUllSTVXMzV0WkVjTFl6RjhESTJXYjF5ems0S2tKN0xkWTFxUDJiS2ZTa2UtMXZNWmF1VkVSejR1bDU2ajE1UGk1TFdDNlMyOXRmc21rYlRKci1weXpxMFkxYlRKSWpLYUg5eDYwNUhLOFZXVVYzRHl2ZUNHeXQtNmfSAZsBQVVfeXFMTjU5QnFGNUtSNnVKZmFDMHJrWGRZV2J0c01GMlNjWGlvVmdvS3VTaHBURVVLMGJRaFg3WXNEMUh0RThXOG1HRjNjaW50UTc3VGFjRGEyWEtHT1Z4dGRodFZLOHNtckM3YnNkU3VSVmFhTjhIRDFpTWJJdjFZRzBBVDRBZnE2QldmeTdJNTZOT1ctcmVacTVMMVJQMGc?oc=5",
-    "pub": "Tue, 22 Dec 2026 20:49:57 GMT",
-    "src": "FOX 26 Houston",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch live - Space",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1BFVXA4VkoxNUJXcWswdXhwcTNFZ2Y1bUVTbS13djBXd2hZcWZfQjlFZTEyTjBHbjBhVWQ0MVNkVXZqZzA1dUVySVY3RG8tNEtZdk1JSW9WdFJndlRPbHJyT2hlVzVub2NwQU1QM1JoTVAxaGFqcWpqcmhSb2dJQ0hndGdhMXJZZDRhSldldjVkTXBOYTdlU1hKeDFnWjNtV0hLZC1FaDlzaTdHVGJqREUwbGJ3Nk9IVzB3QmppZWpBMHlCVElJSg?oc=5",
-    "pub": "Tue, 22 Dec 2026 20:45:15 GMT",
-    "src": "Space",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Watch SpaceX catch Starship spacecraft safely - CNN",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaGpHTG1BNHJRdzFxTDJhT3RmYmVZb2NVQkhmODFrLUJmSzhWYWlYbEhOaTVNdlBsVG81eHB2S2dPbmU2RlM2ZFg5T1JwZFlJNEQ4dnVRQU5JZklQV2ZOamgxT1ZlajkxSUVxRk9QV05UUlFWY2ZsZ3o3bk1NZ3FqSDNaNDlQeklnYVlHZENGdw?oc=5",
-    "pub": "Tue, 22 Dec 2026 20:45:00 GMT",
-    "src": "CNN",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "Trump meets Israel’s new prime minister Eisenkot in Florida, and other Mideast news - The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeHA4UFRzNzQyRF95WHNKWWlOc05nbjk5c2tJODZQd2xaRDBCRWk1LXZCLWtDcnpQZE5PekNnbk5LX3VVbVlrWFVzVHBFWndNY2RXMWJ3cExDQ2RPeXFXQnR0X1gwdUtsZnBadk00QkVFNjNyWmFIMVhtYnUzOTJheTNTeWVtdFJ4bWRHZzNkWEluSFRnaWd2MXBLRHB4cXB0VU1IZGtabF9GOTY4U1FUcmdDVkV5MWo2eDc3dWhuWE0xU3BJUTZWN2ZYMGd0WDdiRlhjUEN2c3hCM0lnbTJvcUxmZUJEYk40ZXFIVFRaUlZuaWNacHFaVVZxYw?oc=5",
+    "pub": "Tue, 22 Dec 2026 22:26:01 GMT",
+    "src": "The Globe and Mail",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "The Nasdaq 100’s Rebound May Have Already Run Its Course - Mott Capital Management",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ21qVUwxdzJrVi1STTNBWFZodWo5aGdVVHEwcFhwY0YtekpwdUxoZjQwTHVsTzlLWGlQTEdfTlN5bVNmSXVmc0J2RUZnMS02enNsbXdqWWRqaXdTaEV6aFE3WDk3cTlCSXhrZDhGSjZXcmIweVYtUGpZeFQ0WlZKY21IMWQ1UEdZYWJqU2VoekJadjdo?oc=5",
@@ -1406,14 +1414,6 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMXpOYkxqYmlJVUp6YVk0N3NYbDZTYi1RaGJQaWg3b1Z6YmxRV2M3ZEdYN19tR0FFYnRabHlqb1ZDb1ZkcmcwSXNZdFgwSGRGbVpTblZCTVQ1MUxUd2RQdTVvNkZtVFV5b2x6bWt0VXNjTXo4c3NwQlNhZUdqZURFVlBR?oc=5",
     "pub": "Tue, 22 Dec 2026 16:02:24 GMT",
     "src": "International Business Times Australia",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Oil gains as shipping security concerns lift the geopolitical risk premium - kalkine.ca",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkVMamlOanNXSFJTdHYxNGVQMkY5ZVZSQUJGN19oanBWaHpVcUlGdTlmbWNQR0ViT3RoZkdDWUlPNE1TeWtRZTl3dVQwTE14MFphZVQ3RnlYTWYyaFg3U2tVSjFHZkpmdU1NWi1GNmdZYmYwX3pickFTeDItWlhzdGI4SDdWZU5tOW1xTDBNVTJIVGdVNzR1dEFsVjdRMVd2WmFlMTV0c04ydkpxSFRadA?oc=5",
-    "pub": "Tue, 22 Dec 2026 15:52:00 GMT",
-    "src": "kalkine.ca",
     "trig": false,
     "geo": false
    }
@@ -1460,10 +1460,10 @@
     "geo": false
    },
    {
-    "title": "Oil prices jump 3% as escalating Middle East attacks renew supply concerns - Oil & Gas 360",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZjEyVU1mYWEwTXVpMFI2NkNhSE5DWGhhV2ZYNlZSWHBVcFZ0ZTYyeUlrNTJtOEVGMDRtR012RjVFRHhHY1A3SGZ2MUxBbXRFRDhFZ1h6WXNlZXJscVZUTFlwMVo2RXNnOHhhQ1dOSElMR3RaU09MMHBFdW5kZmlOTU0zZTY1dXVLSS1mRE5RTEhFeGRiNmgwbmp2eFp0UGhZLVRQVWRR?oc=5",
-    "pub": "Tue, 22 Dec 2026 18:09:17 GMT",
-    "src": "Oil & Gas 360",
+    "title": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
+    "pub": "Tue, 22 Dec 2026 18:40:00 GMT",
+    "src": "Nasdaq",
     "trig": false,
     "geo": false
    }
@@ -1662,7 +1662,7 @@
    103.81,
    104.84,
    104.65,
-   106.13
+   106.14
   ],
   "bizd": [
    12.94,
@@ -1707,7 +1707,7 @@
    159.01,
    159.61,
    160.33,
-   161.63
+   161.62
   ],
   "uso": [
    148.83,
@@ -1767,7 +1767,7 @@
    59747.77,
    59621.58,
    47297.52,
-   48882.96
+   48365.04
   ],
   "vixts": [
    0.785,
@@ -3250,7 +3250,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-22T22:22:14+00:00",
+  "checked": "2026-12-22T22:32:32+00:00",
   "openai": {
    "found": false
   },
@@ -3400,17 +3400,17 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.63,
-   "usdjpy_chg20": 1.65,
+   "usdjpy": 161.62,
+   "usdjpy_chg20": 1.64,
    "vix_chg5": -31.69,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 106.13,
+   "dxy": 106.14,
    "dxy_chg20": 1.74,
-   "usdkrw": 1336.81,
-   "usdkrw_chg20": -0.31,
+   "usdkrw": 1336.7,
+   "usdkrw_chg20": -0.32,
    "hit": false,
    "missing": []
   },

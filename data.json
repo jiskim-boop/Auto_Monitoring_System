@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:22:05+00:00",
+ "updated": "2026-12-23T22:32:33+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -878,8 +878,8 @@
   "DX-Y.NYB": {
    "price": 106.34,
    "chg": 0.17,
-   "chg5": 0.59,
-   "chg20": 1.94,
+   "chg5": 0.58,
+   "chg20": 1.93,
    "sma20": 105.18,
    "sma50": 103.54,
    "sma200": 101.67,
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 106.34,
    "sess": "reg",
-   "mt": 1798063890,
+   "mt": 1798064510,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47140.73,
-   "chg": -1.76,
-   "chg5": 3.15,
-   "chg20": -10.65,
-   "sma20": 46342.91,
-   "sma50": 57753.54,
-   "sma200": 68998.24,
+   "price": 47070.68,
+   "chg": -1.9,
+   "chg5": 2.99,
+   "chg20": -10.78,
+   "sma20": 46339.41,
+   "sma50": 57752.14,
+   "sma200": 68997.86,
    "high3m": 81311.89,
-   "reg": 47140.73,
+   "reg": 47070.68,
    "pre": null,
    "post": null,
-   "regClose": 47140.73,
+   "regClose": 47070.68,
    "sess": "reg",
-   "mt": 1798064495,
+   "mt": 1798065114,
    "ok": true
   },
   "USO": {
@@ -1063,24 +1063,24 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.74,
-   "chg": 0.03,
-   "chg5": -0.04,
-   "chg20": 1.55,
-   "sma20": 160.9,
+   "price": 161.77,
+   "chg": 0.05,
+   "chg5": -0.01,
+   "chg20": 1.57,
+   "sma20": 160.91,
    "sma50": 159.42,
    "sma200": 159.38,
    "high3m": 162.14,
-   "reg": 161.74,
+   "reg": 161.77,
    "pre": null,
    "post": null,
-   "regClose": 161.74,
+   "regClose": 161.77,
    "sess": "reg",
-   "mt": 1798064494,
+   "mt": 1798065120,
    "ok": true
   },
   "KRW=X": {
-   "price": 1337.11,
+   "price": 1337.13,
    "chg": 0.42,
    "chg5": -0.28,
    "chg20": -0.41,
@@ -1088,12 +1088,12 @@
    "sma50": 1333.68,
    "sma200": 1386.94,
    "high3m": 1362.7,
-   "reg": 1337.11,
+   "reg": 1337.13,
    "pre": null,
    "post": null,
-   "regClose": 1337.11,
+   "regClose": 1337.13,
    "sess": "reg",
-   "mt": 1798064343,
+   "mt": 1798065119,
    "ok": true
   },
   "^OVX": {
@@ -1370,6 +1370,22 @@
   ],
   "macro": [
    {
+    "title": "EMHY: Emerging Market High-Yield Bond ETF, Average Yield, Worsening Prospects - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObmtKS0VBQUtUY0VWTEtCampISzV4M0R1cGczQjJ0OHUzUjQydkpENjkzLTlYbTBtWm9wb2x5X092cE1EWEdoTVkyRndnd2hxY3V6VVRkbk5xajlIdXdsZkpYUmJTNEVENWZTSkdmWlo0VGhXc2Vtc0FtX3prdTNzUk05dHYyMjZFNHE0eUUzNGprUEU5ZlAteFJjMjd6R1VNM19vREp0c0Vabl8zSXNJMEk3TVRRVEt2LU9VRGNHdnl2LUhDTHJWN2JuTjh3WFk?oc=5",
+    "pub": "Wed, 23 Dec 2026 22:25:21 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices - CBC",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakZobjhlbzZPLXUzSndXSERXYlo4TkJNaTdPbUdHRGJiZlN6WndfMmFVNlpYeXJGTjhLaUFUbjNYdXRLdjNLMGx3XzNuTVFtSU9pRTR4Znl0aEMxcU5uRGUtRVlBQVhmU3drWTFHRy1Tby00WnBhd2N6bVBORzNQZWRlU1VBUDRmb0VGbE9R?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:28:33 GMT",
+    "src": "CBC",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "ATHEX: Political risk weighs on stock market - eKathimerini.com",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1hwdDd2VXJicVkzSW5uZi13dl9iTk5BN3lXQmNpN2pkcFVNTjlfeFVDZVBvWWZIM0FsdlBQTTdDVS04WWM2MzJJT3hkRld4OWxQc0xWU3ppRlBGeVhtUm5rbEFjNWxrRUk4Wm9lSzE5UjA4bk9pbWFHeGVFbmRIbV9SU2NOY2VVUERrSUFuQXZWOTQ?oc=5",
     "pub": "Wed, 23 Dec 2026 20:57:21 GMT",
@@ -1398,22 +1414,6 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyLUJPSy1MZTVJaUpJTGFyYnlRT1ZNY3pQTVRFQm8xNUYxeFdJMVM3RC1SVWVHVU9vY3pISU1udWlmdFc5UGJ4QXkyUWlQUndWQkw4SEJvbmhuTUtwc2tDeXJJR2Q0QWZnSC04bGlLdXlQRXRKWnBHRXhITjc?oc=5",
     "pub": "Wed, 23 Dec 2026 20:34:57 GMT",
     "src": "energynews.pro",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
-    "pub": "Wed, 23 Dec 2026 20:13:00 GMT",
-    "src": "WSJ",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Trump Signals No Urgent Iran Attack And Urges Russia Christmas De-Escalation - Sahi",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0VfZjBGMElESDJoWnpGbFdsNTNocjd5SXFqMk9rY3JDdU1Vc3FMS1lqMnFnQTV6dXNpcFF6dTh3bFdweVFhYlFKcUR1emJpSjRxck9VcHZwcDJoR3FaalVzaTBJOC1sSkQ1TTFCM19BdXlORGxmQ1NpM19DVUxMRjNsc0ViN1dwb2RvdU1Jd2kyR1VHd2JYRkRZMklteHBCZHNmcA?oc=5",
-    "pub": "Wed, 23 Dec 2026 20:05:27 GMT",
-    "src": "Sahi",
     "trig": false,
     "geo": false
    }
@@ -1707,7 +1707,7 @@
    159.26,
    160.71,
    160.73,
-   161.73
+   161.77
   ],
   "uso": [
    153.09,
@@ -1767,7 +1767,7 @@
    60378.2,
    58867.99,
    50420.13,
-   47082.83
+   47084.54
   ],
   "vixts": [
    0.824,
@@ -3278,7 +3278,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-23T22:21:55+00:00",
+  "checked": "2026-12-23T22:32:22+00:00",
   "openai": {
    "found": false
   },
@@ -3428,16 +3428,16 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.74,
-   "usdjpy_chg20": 1.55,
+   "usdjpy": 161.77,
+   "usdjpy_chg20": 1.57,
    "vix_chg5": -38.27,
    "hit": false,
    "missing": []
   },
   "dollar": {
    "dxy": 106.34,
-   "dxy_chg20": 1.94,
-   "usdkrw": 1337.11,
+   "dxy_chg20": 1.93,
+   "usdkrw": 1337.13,
    "usdkrw_chg20": -0.41,
    "hit": false,
    "missing": []

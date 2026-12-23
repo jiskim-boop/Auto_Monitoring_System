@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:32:33+00:00",
+ "updated": "2026-12-23T22:42:12+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 106.34,
    "sess": "reg",
-   "mt": 1798064510,
+   "mt": 1798065093,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 47070.68,
-   "chg": -1.9,
-   "chg5": 2.99,
-   "chg20": -10.78,
-   "sma20": 46339.41,
-   "sma50": 57752.14,
-   "sma200": 68997.86,
+   "price": 47042.12,
+   "chg": -1.96,
+   "chg5": 2.93,
+   "chg20": -10.84,
+   "sma20": 46337.98,
+   "sma50": 57751.56,
+   "sma200": 68997.7,
    "high3m": 81311.89,
-   "reg": 47070.68,
+   "reg": 47042.12,
    "pre": null,
    "post": null,
-   "regClose": 47070.68,
+   "regClose": 47042.12,
    "sess": "reg",
-   "mt": 1798065114,
+   "mt": 1798065695,
    "ok": true
   },
   "USO": {
@@ -1066,7 +1066,7 @@
    "price": 161.77,
    "chg": 0.05,
    "chg5": -0.01,
-   "chg20": 1.57,
+   "chg20": 1.58,
    "sma20": 160.91,
    "sma50": 159.42,
    "sma200": 159.38,
@@ -1076,11 +1076,11 @@
    "post": null,
    "regClose": 161.77,
    "sess": "reg",
-   "mt": 1798065120,
+   "mt": 1798065699,
    "ok": true
   },
   "KRW=X": {
-   "price": 1337.13,
+   "price": 1337.11,
    "chg": 0.42,
    "chg5": -0.28,
    "chg20": -0.41,
@@ -1088,12 +1088,12 @@
    "sma50": 1333.68,
    "sma200": 1386.94,
    "high3m": 1362.7,
-   "reg": 1337.13,
+   "reg": 1337.11,
    "pre": null,
    "post": null,
-   "regClose": 1337.13,
+   "regClose": 1337.11,
    "sess": "reg",
-   "mt": 1798065119,
+   "mt": 1798065527,
    "ok": true
   },
   "^OVX": {
@@ -1378,10 +1378,10 @@
     "geo": false
    },
    {
-    "title": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices - CBC",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakZobjhlbzZPLXUzSndXSERXYlo4TkJNaTdPbUdHRGJiZlN6WndfMmFVNlpYeXJGTjhLaUFUbjNYdXRLdjNLMGx3XzNuTVFtSU9pRTR4Znl0aEMxcU5uRGUtRVlBQVhmU3drWTFHRy1Tby00WnBhd2N6bVBORzNQZWRlU1VBUDRmb0VGbE9R?oc=5",
-    "pub": "Wed, 23 Dec 2026 21:28:33 GMT",
-    "src": "CBC",
+    "title": "Dow Tumbles 1,587 Points; AI Funding Fears and Fed Hike Drive Sell-off - scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTZxSkNCTllPT3cxNEpPRTdJdkNwQ3JHeVNVTVVkRXhhVGlWVDVvMlVVd242NmFyaDhrSm5fVmlzVXg4Tkl6NE03aGVCb3Z6UDZXcmRpaEIzdUJVTjdDbm9kaFNiNXM5SGQ1N1hZMVFCcF9VazhRX0lWcW1VNlJVRlFkMmROR3BqNGlaQ3pELU5LZXdBN0F5RjJ5WGxuWlRjMnhVdWdBMWJxWmcyQ3h4MnRB?oc=5",
+    "pub": "Wed, 23 Dec 2026 21:15:43 GMT",
+    "src": "scanx.trade",
     "trig": false,
     "geo": false
    },
@@ -1767,7 +1767,7 @@
    60378.2,
    58867.99,
    50420.13,
-   47084.54
+   47046.43
   ],
   "vixts": [
    0.824,
@@ -3278,7 +3278,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-23T22:32:22+00:00",
+  "checked": "2026-12-23T22:42:02+00:00",
   "openai": {
    "found": false
   },
@@ -3399,7 +3399,7 @@
    "ver": "v2.26.3",
    "rule": "진입 = 마감 확정(17:40 ET) 후 첫 사이클의 EOD 조기경보 경계+ · 박제 = 그날 SPY 일봉 종가 · SPX 채점 = 일봉 종가만 · HY +150bp 경로 불변 · 이전 진입은 장중(구 규칙) 채점 유지"
   },
-  "eod_mkt": "2026-12-22",
+  "eod_mkt": "2026-12-23",
   "ref": {
    "base60": 14.7,
    "base60_2010": 11.4,
@@ -3429,7 +3429,7 @@
   },
   "carry": {
    "usdjpy": 161.77,
-   "usdjpy_chg20": 1.57,
+   "usdjpy_chg20": 1.58,
    "vix_chg5": -38.27,
    "hit": false,
    "missing": []
@@ -3437,7 +3437,7 @@
   "dollar": {
    "dxy": 106.34,
    "dxy_chg20": 1.93,
-   "usdkrw": 1337.13,
+   "usdkrw": 1337.11,
    "usdkrw_chg20": -0.41,
    "hit": false,
    "missing": []

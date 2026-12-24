@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:32:37+00:00",
+ "updated": "2026-12-24T23:42:00+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49069.1,
-   "chg": 4.41,
-   "chg5": 4.3,
-   "chg20": 8.18,
-   "sma20": 46521.36,
-   "sma50": 57123.97,
-   "sma200": 68923.56,
+   "price": 49305.76,
+   "chg": 4.91,
+   "chg5": 4.8,
+   "chg20": 8.7,
+   "sma20": 46533.19,
+   "sma50": 57128.71,
+   "sma200": 68924.85,
    "high3m": 81267.59,
-   "reg": 49069.1,
+   "reg": 49305.76,
    "pre": null,
    "post": null,
-   "regClose": 49069.1,
+   "regClose": 49305.76,
    "sess": "reg",
-   "mt": 1798155104,
+   "mt": 1798155691,
    "ok": true
   },
   "USO": {
@@ -1063,7 +1063,7 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.94,
+   "price": 161.93,
    "chg": 0.2,
    "chg5": -0.13,
    "chg20": 1.71,
@@ -1071,16 +1071,16 @@
    "sma50": 159.5,
    "sma200": 159.38,
    "high3m": 162.14,
-   "reg": 161.94,
+   "reg": 161.93,
    "pre": null,
    "post": null,
-   "regClose": 161.94,
+   "regClose": 161.93,
    "sess": "reg",
-   "mt": 1798155105,
+   "mt": 1798155691,
    "ok": true
   },
   "KRW=X": {
-   "price": 1332.99,
+   "price": 1332.98,
    "chg": -0.25,
    "chg5": -1.49,
    "chg20": -0.74,
@@ -1088,12 +1088,12 @@
    "sma50": 1333.54,
    "sma200": 1385.37,
    "high3m": 1362.7,
-   "reg": 1332.99,
+   "reg": 1332.98,
    "pre": null,
    "post": null,
-   "regClose": 1332.99,
+   "regClose": 1332.98,
    "sess": "reg",
-   "mt": 1798154532,
+   "mt": 1798155660,
    "ok": true
   },
   "^OVX": {
@@ -1320,10 +1320,26 @@
   ],
   "fundamental": [
    {
+    "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst - Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeTlrZW9IdGE1SkZuNDkzUnNMbjl6VG13bWlvNllEMWVCTTBGVEZnRGVreXR6elR6TzhCTkxVaUJyVThVcy11dHlacDRaUHdHR2FySTdoNEhvb2dMaVo1M190ZkxiQm5rbDdISW5OcHY1RE9WRVliS0V1Njl2SlJHWkFSREpNVm5yMW1lOElXYXJlemhEQXJJckFvdG1LTW84a09fYlVfRWhhcUtodmhUckxNMy1mUlV1dy1haXUyVGptVW5hSElRXzg3WkF4YUFkNEJLUThTbXFCblVZN2RGZXZ3cTBUeEtidzR6dW5UcHk4OW1yVC1NZmdzdWRYeUlVbDl4S3p1OEk?oc=5",
+    "pub": "Thu, 24 Dec 2026 23:27:00 GMT",
+    "src": "Stocktwits",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected - Nasdaq",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3IzYVpzclFyeU1UX0dZc3N1Q05UeC1JZmk3ajJidWlfV0JaSERqYmd2cF82RXdjY3JMd3VSQ0FkVmpLMEdTclF5d0F5a1N5N21qcjBvcFQ0aDVySnJIYUo3S2x3cEVCQ3A1UW82QUxOWXRHUTRUQWVZVHk5V2x5V3ZLbjh2UGFqeHFuLVB5V0IyNDBCLUJyUjd0ZVY1SEVWcmVJSw?oc=5",
     "pub": "Thu, 24 Dec 2026 21:20:00 GMT",
     "src": "Nasdaq",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Micron says AI memory shortage could run through 2028 - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CSS1WbVBucHRuVWVILTZTaDFlYWdXQkU3b1FwYXBXSGxlNk41aUkxUi1yclJQNXB2Z3dYUWFxNDVXaG9uSDYxMGNCNFdLV2FXOTE3YlBaZFdHMHBEeE9ERENTWTlxeXh5RXc?oc=5",
+    "pub": "Thu, 24 Dec 2026 21:05:58 GMT",
+    "src": "Crypto Briefing",
     "trig": false,
     "geo": false
    },
@@ -1348,22 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzeHFPSVA2OW5HanZkajB0MEFUMEV5eEFSZVVGTXplazNOMEJOY3F6dFc0dDVjbWF1UVFHVXZ6d3VaQVBobVlvdEhrb19rNXlBdzdJUHpleTVPTXZNQURLTTdHVUpoU0RRQjFhTGR0NDJaSVhIQXc?oc=5",
     "pub": "Thu, 24 Dec 2026 19:09:01 GMT",
     "src": "BigGo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSzQ0SVliTDd3aTlyZS1Oa1JqdGE2QTFGc1JQSVhRWHlxTHVibnAtMEF3UW5xRGJ1WmtOVTJfM2ZMSWlWcGtkelRSdUdJa0lnbWMxQVZKRXVMcDlVQ2JEb0VjOUhWY0dpT21FLVZQcWNKZzdNTm5DN1VpRWxhQjZGMmNDeWdpSGQ1ZEdkdVJiOURwdnZnNWR3QV82ZUhCNElEUVpVQkZ1aDB5V3FmblBWV1VTOWpkeGR1Y09Gbk5fTVdxWjZzY1RqdUxsWDZRaG9iTUFMa0QwWHI4Q1cyNExWaUF1ZEJ3bFoxc1E?oc=5",
-    "pub": "Thu, 24 Dec 2026 16:23:58 GMT",
-    "src": "The Globe and Mail",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "OpenAI’s Compute Bill Could Hit $90bn in 2027, Adding Pressure for an IPO - Arageek",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNUZIbE1yR0t4OExrcWdLOEJ1T1R3cXJBaVRoYlh0dEZyRG94d2hubWI5bTBHSDRpdEc3QW90clQ3aElERmRJMTBWMFVxQTk4eE9TNGNNc0VqVk5Yek5uV21mNTVRMzFlVW05MmNpLTlhVEQ3RFhwQmR6d0ZGamVpb0dkcnBiSzVrZ2hfNno2aWdjQW9fdmJORUw1dlJkSG15?oc=5",
-    "pub": "Thu, 24 Dec 2026 15:25:15 GMT",
-    "src": "Arageek",
     "trig": false,
     "geo": false
    }
@@ -1767,7 +1767,7 @@
    60494.71,
    52760.89,
    46876.63,
-   49123.86
+   49294.41
   ],
   "vixts": [
    0.874,
@@ -3301,7 +3301,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-24T23:32:17+00:00",
+  "checked": "2026-12-24T23:41:53+00:00",
   "openai": {
    "found": false
   },
@@ -3451,7 +3451,7 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.94,
+   "usdjpy": 161.93,
    "usdjpy_chg20": 1.71,
    "vix_chg5": -27.28,
    "hit": false,
@@ -3460,7 +3460,7 @@
   "dollar": {
    "dxy": 106.06,
    "dxy_chg20": 2.31,
-   "usdkrw": 1332.99,
+   "usdkrw": 1332.98,
    "usdkrw_chg20": -0.74,
    "hit": false,
    "missing": []

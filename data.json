@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:22:21+00:00",
+ "updated": "2026-12-24T22:32:25+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49065.44,
-   "chg": 4.4,
-   "chg5": 4.29,
-   "chg20": 8.17,
-   "sma20": 46521.17,
-   "sma50": 57123.9,
-   "sma200": 68923.54,
+   "price": 49434.0,
+   "chg": 5.18,
+   "chg5": 5.07,
+   "chg20": 8.99,
+   "sma20": 46539.6,
+   "sma50": 57131.27,
+   "sma200": 68925.54,
    "high3m": 81267.59,
-   "reg": 49065.44,
+   "reg": 49434.0,
    "pre": null,
    "post": null,
-   "regClose": 49065.44,
+   "regClose": 49434.0,
    "sess": "reg",
-   "mt": 1798150899,
+   "mt": 1798151507,
    "ok": true
   },
   "USO": {
@@ -1320,10 +1320,18 @@
   ],
   "fundamental": [
    {
-    "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd05BRDJKT2JpdUU3cURkUEtrVmktNHVUUUNhZXVUZXJXTlp5UDNZNzR4cUh4Vm5KcjJlRWYzMmlwcHJ3QmwzeXRPRkczZmZrd09rYXVqSF9QTFFtUFhDSE9QWS04RUFUbnB4RjRNSnBuR00wbk1HZElzczd1eHNlUHppbWlQcWZkRnIxMmdLSU1oY0l2RV9tNzVTN3RFd09jZDNuaURGT3VxZ25vLTM5TlpEXzZSV1hGQkI1XzNZbw?oc=5",
-    "pub": "Thu, 24 Dec 2026 21:00:02 GMT",
-    "src": "The Motley Fool",
+    "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3IzYVpzclFyeU1UX0dZc3N1Q05UeC1JZmk3ajJidWlfV0JaSERqYmd2cF82RXdjY3JMd3VSQ0FkVmpLMEdTclF5d0F5a1N5N21qcjBvcFQ0aDVySnJIYUo3S2x3cEVCQ3A1UW82QUxOWXRHUTRUQWVZVHk5V2x5V3ZLbjh2UGFqeHFuLVB5V0IyNDBCLUJyUjd0ZVY1SEVWcmVJSw?oc=5",
+    "pub": "Thu, 24 Dec 2026 21:20:00 GMT",
+    "src": "Nasdaq",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "SK Hynix earmarks $10B for AI fund as memory shortage runs to 2030 - news.lavx.hu",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1h5UXg2QVkwQlpzRHdhM3U1dGNUYU1Qd3Y0NkhlRWVxd3lGdWZfV2dUWEJIbmJWVGljWm5FUFNld3d5UFJxbXZVQWNUajVtamV2cS1OUUxKOFRJN00tRkRlUjFSZGxZTzFMT2p6MlJpVjd6U01PX1p5ckF6MjFCNjdFWWRaOUdGa0RNSGhBM0g4T3J0bWpzS05R?oc=5",
+    "pub": "Thu, 24 Dec 2026 20:30:37 GMT",
+    "src": "news.lavx.hu",
     "trig": false,
     "geo": false
    },
@@ -1332,14 +1340,6 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzeHFPSVA2OW5HanZkajB0MEFUMEV5eEFSZVVGTXplazNOMEJOY3F6dFc0dDVjbWF1UVFHVXZ6d3VaQVBobVlvdEhrb19rNXlBdzdJUHpleTVPTXZNQURLTTdHVUpoU0RRQjFhTGR0NDJaSVhIQXc?oc=5",
     "pub": "Thu, 24 Dec 2026 19:09:01 GMT",
     "src": "BigGo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) - The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQVGdZaW9xMmFCWWNiemF5NXJvOWJKM095MDg5R0xheWFDYzR5OWd6ZHNEdURBYkpSWjgtcFNxdUxzaGN3YXIyVVYtOXdSQzdDa202M1Y3Q19TUnNuTkRqNGdNVkpWYjNLR1hkcV94b25fWWF1UnJUandDUXNBQVFpWGxNcHdmdmpaTGxfaElaaTZISVp5UTRFU3o3ajJ1ZlBmM0h4bHphM1dOZklZN3h3d3ozMGZnT256MVpTYWxkWUlONWxhSmFJOEk4LVRnT1pGdV9uMDZRelFhc05Ma3Y2RjR2c3pIc1dSQjFLVDdHYlFLOVotVWtpSjBWRGN1YXNsYlRBdWJraHRyZXVlSUJCbF9WTEkzWWwySXJDaGp2Z2ptRUZVbnVBZg?oc=5",
-    "pub": "Thu, 24 Dec 2026 18:20:37 GMT",
-    "src": "The Globe and Mail",
     "trig": false,
     "geo": false
    },
@@ -1386,6 +1386,14 @@
     "geo": false
    },
    {
+    "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUs4S05YcHdOSUdNSzFLUVczN3VLOGIyWXpZcW9WRFB6aVVxOWV3Y0VydXBvZlQ1VzUxZ2hjcTBIeXdBbUdneHRoaUMtTXIxSGhfSTZKYVpIUmRRNFhadXV6N0ljTW9RWVNnbmFGT3hGaTVBX2RFeW9NdTNhRmk0SkFQRmhHNFV1azgyNjl0V1E5MF9iM2lTUzg3Nm5CVVE?oc=5",
+    "pub": "Thu, 24 Dec 2026 17:14:00 GMT",
+    "src": "The Guardian",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86% - CEO Economy",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5",
     "pub": "Thu, 24 Dec 2026 16:01:51 GMT",
@@ -1408,46 +1416,14 @@
     "src": "kalkine.ca",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdDRJRnBJVkRVaUZOR0gwdERhREtxVzNxLUdOVGdFVWpxZW9lRTlZVnhHcWhmcjZKUzBvVmF3NWIyQTUzUUs0UWM0Q1J3bExsaW9oTGVVQ250eWlDdUJONzdDbm94X0NHWlVGcEdtSDd4MFg1eVd2QWdyYnRhSDFtYTNnTWh3R1VXZ2xnVXEtSVAtRWVBT3dFVG9GU0JYRjFaQjVkZTlIdG5EenA5ZHlrMW1RTnlBZw?oc=5",
-    "pub": "Thu, 24 Dec 2026 13:00:00 GMT",
-    "src": "Bloomberg.com",
-    "trig": false,
-    "geo": false
    }
   ],
   "flow": [
    {
-    "title": "Easing Supply Concerns Knock Crude Oil Prices Lower - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ0d0cGJOZnVLMFBJbTFRT2ZuZmlJbmp2NWFMbHFtb0Rac3FEMEV1cUFCV05KOXVfNWd1bEREZ05PMlB4Zl9BRzhvdWc2b1I3ZWl2dVZzX0JmdVBsQktYU242My1WRlFtX09yanVNMWJkRm54OTF1YmFxN2Z0amU0QXd4UVc1dTY0Szlj?oc=5",
-    "pub": "Thu, 24 Dec 2026 21:19:00 GMT",
-    "src": "Nasdaq",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-    "pub": "Thu, 24 Dec 2026 20:01:53 GMT",
-    "src": "Reuters",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Oil Futures End Mixed Ahead of Holiday Weekend - WSJ",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5",
-    "pub": "Thu, 24 Dec 2026 19:26:32 GMT",
-    "src": "WSJ",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Crude Oil Prices Pressured as Supplies Flow Through the Middle East - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkc4eFpNeS1ERXJJUTRlUGtsaXR3LS14Snh6dDcwNjh5cHRPZG92S09hSGVweHpwRG1KbkdKUE9aV1ZKVzZySE9FOXJ2NGFSU0Y2TVV6a09Cd2JDUUpPVUJFYnhZNjU4NGY3Rms1WjdDREdSeGhxeHRBa2QwV3VYc2prNEFFWE5BVHFfRWVLREdQYnExa2JR?oc=5",
-    "pub": "Thu, 24 Dec 2026 19:08:00 GMT",
-    "src": "Nasdaq",
+    "title": "Price to earnings ratio of LIBRA COPPER CORPORATION – NEO:LCC - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY01pLTlPVlhMM2w0dHRUbk5tMTVpTWF3MW1FRzZoSExFdlNWMUp4dFVnbExNX0RUSTBSdk02SEJUaU80UHcxQWF3OUFyMy1rSjFHUkhmdGNTZ2xJUzJjMWVmUEpFSzk3RmFZWWp0QmRMXzBEWGtqRVVLcm1teGg5NzBUY0hhOTFzMlRCS3JIY3J6Wm10LU53?oc=5",
+    "pub": "Thu, 24 Dec 2026 20:55:18 GMT",
+    "src": "TradingView",
     "trig": false,
     "geo": false
    },
@@ -1463,6 +1439,30 @@
     "title": "Price to earnings forward of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3dhWDRfTnRKMnRSNUFYMnp1Ri1xUDVnTC1qOWlZMzBEZExmdDRydlVEQ05sZEp5NFhxY1N5NkNDOC1VZG9BaEttVGlqNktWUlVHMlhHZ0VCeVd2RzE4MzZ1VVlsUncycE1IUnFyUTM4ekpnVnRJSWlubHNVQXZfN0h5MEFDdHpMZ0hYbjJ5TzBmVE1fVDdzSzlla3NUZw?oc=5",
     "pub": "Thu, 24 Dec 2026 17:12:01 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Price to book forward of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkluT2lTMloyV1A4VWV4SUUwMXhKd0FPWFA1U0NNVWlfbGxuNmtkemZmaE02dU1mMnNNUlpLakhKM0dBUF9KQmdmMlc4UDNPYjNDaWFLQjlLd2F4ZHk2S3g2Y2dhOGRvWmFmZ19EZlMxUHQ5bzczRjJZcWktTWxxNHFyZlh0b3k0VlBnR0RDamxVcEtiRWJOVA?oc=5",
+    "pub": "Thu, 24 Dec 2026 17:05:57 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Price to book ratio of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWTRNYkhFM2VWN3RGUnc1UnMyVVNPTGM0UjVVUmRkNnNSZVRiWTZub3l4UW9ISlFUNXFSai1EbmJoWFppWXFSd042ZS02OFNiSHNuTlh6UzZyNjFMZkdNOWhOSXBGelhjWko3N3BtM0h0emVpbDV2bE5xOEF5eTR4dXZCUF9iZE53MWE3S05ablRkSXc?oc=5",
+    "pub": "Thu, 24 Dec 2026 16:03:13 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Price to cash flow ratio of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1ZyYWdhanRiQ2dBTzctVzU5enFaX1NqQXY4TExmSDdGWHQxckhCWk9MTmRpLVRTWmt5RjlSU3ZCMEo3SnlWRV9pSEExZzZZb0ctRWlvZW1GM2FGWWxuQjFjQU93cHhfLXJqQl9mQVlNVk1UVVpTd3hpUFpzeXRYOXNJNTEzcXp4WGppaTRhelpjb2MxMHBmZ29R?oc=5",
+    "pub": "Thu, 24 Dec 2026 15:54:13 GMT",
     "src": "TradingView",
     "trig": false,
     "geo": false
@@ -1767,7 +1767,7 @@
    60494.71,
    52760.89,
    46876.63,
-   49094.48
+   49386.16
   ],
   "vixts": [
    0.874,
@@ -3301,7 +3301,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-24T22:22:12+00:00",
+  "checked": "2026-12-24T22:32:17+00:00",
   "openai": {
    "found": false
   },

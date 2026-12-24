@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:22:09+00:00",
+ "updated": "2026-12-24T18:32:34+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,60 +785,60 @@
    "ok": true
   },
   "^VIX": {
-   "price": 14.85,
-   "chg": -5.29,
-   "chg5": -27.13,
-   "chg20": -44.59,
+   "price": 14.82,
+   "chg": -5.48,
+   "chg5": -27.28,
+   "chg20": -44.7,
    "sma20": 20.76,
    "sma50": 21.36,
    "sma200": 18.12,
    "high3m": 35.89,
-   "reg": 14.85,
+   "reg": 14.82,
    "pre": null,
    "post": null,
-   "regClose": 14.85,
+   "regClose": 14.82,
    "sess": "reg",
-   "mt": 1798135576,
+   "mt": 1798136100,
    "ok": true,
    "ts": {
-    "r": 0.792845702082221,
+    "r": 0.792089791555318,
     "sync": true,
-    "mt": 1798135576,
-    "lr": 0.792845702082221
+    "mt": 1798136100,
+    "lr": 0.792089791555318
    }
   },
   "^VIX3M": {
-   "price": 18.73,
-   "chg": -2.24,
-   "chg5": -14.9,
-   "chg20": -28.76,
+   "price": 18.71,
+   "chg": -2.35,
+   "chg5": -14.99,
+   "chg20": -28.83,
    "sma20": 22.23,
    "sma50": 22.02,
    "sma200": 20.07,
    "high3m": 30.94,
-   "reg": 18.73,
+   "reg": 18.71,
    "pre": null,
    "post": null,
-   "regClose": 18.73,
+   "regClose": 18.71,
    "sess": "reg",
-   "mt": 1798135576,
+   "mt": 1798136100,
    "ok": true
   },
   "^VVIX": {
-   "price": 78.62,
-   "chg": -3.57,
-   "chg5": -15.45,
-   "chg20": -31.86,
-   "sma20": 96.45,
-   "sma50": 103.29,
+   "price": 79.12,
+   "chg": -2.96,
+   "chg5": -14.92,
+   "chg20": -31.43,
+   "sma20": 96.47,
+   "sma50": 103.3,
    "sma200": 95.63,
    "high3m": 138.03,
-   "reg": 78.62,
+   "reg": 79.12,
    "pre": null,
    "post": null,
-   "regClose": 78.62,
+   "regClose": 79.12,
    "sess": "reg",
-   "mt": 1798135576,
+   "mt": 1798136100,
    "ok": true
   },
   "^SKEW": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 106.06,
-   "chg": -0.3,
-   "chg5": 0.0,
-   "chg20": 2.3,
+   "price": 106.04,
+   "chg": -0.31,
+   "chg5": -0.01,
+   "chg20": 2.29,
    "sma20": 105.42,
    "sma50": 103.69,
    "sma200": 101.75,
    "high3m": 106.62,
-   "reg": 106.06,
+   "reg": 106.04,
    "pre": null,
    "post": null,
-   "regClose": 106.06,
+   "regClose": 106.04,
    "sess": "reg",
-   "mt": 1798135886,
+   "mt": 1798136508,
    "ok": true
   },
   "^IRX": {
@@ -906,7 +906,7 @@
    "post": null,
    "regClose": 4.33,
    "sess": "reg",
-   "mt": 1798135584,
+   "mt": 1798136204,
    "ok": true
   },
   "LQD": {
@@ -962,9 +962,9 @@
   },
   "^TNX": {
    "price": 5.03,
-   "chg": 0.04,
-   "chg5": 1.19,
-   "chg20": 3.75,
+   "chg": 0.0,
+   "chg5": 1.15,
+   "chg20": 3.71,
    "sma20": 4.97,
    "sma50": 4.99,
    "sma200": 4.87,
@@ -974,7 +974,7 @@
    "post": null,
    "regClose": 5.03,
    "sess": "reg",
-   "mt": 1798135584,
+   "mt": 1798136204,
    "ok": true
   },
   "^KS11": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49011.5,
-   "chg": 4.28,
-   "chg5": 4.18,
-   "chg20": 8.05,
-   "sma20": 46518.48,
-   "sma50": 57122.82,
-   "sma200": 68923.25,
+   "price": 48863.66,
+   "chg": 3.97,
+   "chg5": 3.86,
+   "chg20": 7.73,
+   "sma20": 46511.08,
+   "sma50": 57119.86,
+   "sma200": 68922.44,
    "high3m": 81267.59,
-   "reg": 49011.5,
+   "reg": 48863.66,
    "pre": null,
    "post": null,
-   "regClose": 49011.5,
+   "regClose": 48863.66,
    "sess": "reg",
-   "mt": 1798136491,
+   "mt": 1798137110,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.85,
-   "chg": 0.15,
-   "chg5": -0.18,
+   "price": 161.86,
+   "chg": 0.16,
+   "chg5": -0.17,
    "chg20": 1.66,
    "sma20": 161.03,
    "sma50": 159.5,
    "sma200": 159.38,
    "high3m": 162.14,
-   "reg": 161.85,
+   "reg": 161.86,
    "pre": null,
    "post": null,
-   "regClose": 161.85,
+   "regClose": 161.86,
    "sess": "reg",
-   "mt": 1798136495,
+   "mt": 1798137115,
    "ok": true
   },
   "KRW=X": {
-   "price": 1333.7,
-   "chg": -0.2,
-   "chg5": -1.44,
-   "chg20": -0.69,
-   "sma20": 1328.99,
-   "sma50": 1333.55,
-   "sma200": 1385.38,
+   "price": 1333.41,
+   "chg": -0.22,
+   "chg5": -1.46,
+   "chg20": -0.71,
+   "sma20": 1328.97,
+   "sma50": 1333.54,
+   "sma200": 1385.37,
    "high3m": 1362.7,
-   "reg": 1333.7,
+   "reg": 1333.41,
    "pre": null,
    "post": null,
-   "regClose": 1333.7,
+   "regClose": 1333.41,
    "sess": "reg",
-   "mt": 1798136493,
+   "mt": 1798137108,
    "ok": true
   },
   "^OVX": {
@@ -1127,7 +1127,7 @@
    "post": null,
    "regClose": 7494.25,
    "sess": "24h",
-   "mt": 1798135896,
+   "mt": 1798136099,
    "ok": true
   },
   "NQ=F": {
@@ -1144,65 +1144,65 @@
    "post": null,
    "regClose": 28272.5,
    "sess": "24h",
-   "mt": 1798135899,
+   "mt": 1798136099,
    "ok": true
   },
   "YM=F": {
-   "price": 50844.0,
-   "chg": 0.71,
-   "chg5": 3.83,
-   "chg20": 1.23,
-   "sma20": 50037.65,
-   "sma50": 51078.48,
-   "sma200": 52059.48,
+   "price": 50857.0,
+   "chg": 0.74,
+   "chg5": 3.85,
+   "chg20": 1.25,
+   "sma20": 50038.3,
+   "sma50": 51078.74,
+   "sma200": 52059.59,
    "high3m": 53503.0,
-   "reg": 50844.0,
+   "reg": 50857.0,
    "pre": null,
    "post": null,
-   "regClose": 50844.0,
+   "regClose": 50857.0,
    "sess": "24h",
-   "mt": 1798135889,
+   "mt": 1798136099,
    "ok": true
   },
   "GC=F": {
-   "price": 3647.3,
-   "chg": 0.79,
-   "chg5": -2.34,
-   "chg20": 3.15,
-   "sma20": 3701.41,
-   "sma50": 3849.85,
-   "sma200": 4106.75,
+   "price": 3649.5,
+   "chg": 0.85,
+   "chg5": -2.28,
+   "chg20": 3.22,
+   "sma20": 3701.52,
+   "sma50": 3849.89,
+   "sma200": 4106.76,
    "high3m": 4216.3,
-   "reg": 3647.3,
+   "reg": 3649.5,
    "pre": null,
    "post": null,
-   "regClose": 3647.3,
+   "regClose": 3649.5,
    "sess": "24h",
-   "mt": 1798135883,
+   "mt": 1798136518,
    "ok": true
   },
   "CL=F": {
-   "price": 80.61,
-   "chg": -0.84,
-   "chg5": -1.1,
-   "chg20": -3.67,
+   "price": 80.58,
+   "chg": -0.87,
+   "chg5": -1.14,
+   "chg20": -3.7,
    "sma20": 81.71,
    "sma50": 88.33,
    "sma200": 86.71,
    "high3m": 104.12,
-   "reg": 80.61,
+   "reg": 80.58,
    "pre": null,
    "post": null,
-   "regClose": 80.61,
+   "regClose": 80.58,
    "sess": "24h",
-   "mt": 1798135901,
+   "mt": 1798136516,
    "ok": true
   },
   "HG=F": {
    "price": 5.51,
-   "chg": 1.82,
-   "chg5": 1.81,
-   "chg20": 3.32,
+   "chg": 1.88,
+   "chg5": 1.87,
+   "chg20": 3.38,
    "sma20": 5.45,
    "sma50": 5.9,
    "sma200": 6.25,
@@ -1212,7 +1212,7 @@
    "post": null,
    "regClose": 5.51,
    "sess": "24h",
-   "mt": 1798135870,
+   "mt": 1798136504,
    "ok": true
   },
   "ZN=F": {
@@ -1229,7 +1229,7 @@
    "post": null,
    "regClose": 105.92,
    "sess": "24h",
-   "mt": 1798135900,
+   "mt": 1798136099,
    "ok": true
   },
   "EWY": {
@@ -1250,20 +1250,20 @@
    "ok": true
   },
   "BZ=F": {
-   "price": 87.82,
-   "chg": -3.12,
-   "chg5": -2.05,
-   "chg20": -7.18,
+   "price": 87.8,
+   "chg": -3.14,
+   "chg5": -2.07,
+   "chg20": -7.2,
    "sma20": 90.39,
    "sma50": 97.28,
    "sma200": 94.11,
    "high3m": 117.64,
-   "reg": 87.82,
+   "reg": 87.8,
    "pre": null,
    "post": null,
-   "regClose": 87.82,
+   "regClose": 87.8,
    "sess": "24h",
-   "mt": 1798135881,
+   "mt": 1798136510,
    "ok": true
   }
  },
@@ -1360,10 +1360,10 @@
     "geo": false
    },
    {
-    "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO - The Globe and Mail",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZnpaOTdINUxhclpOLVVjNW9TRGtXbEFPbVp4dTd1dVJGQVN4TnNUWXM2T1o3dC12TzJJREMyam5vLTllemdTYWtmQWMyWG9CbkUxU0lKZ1J2M1pCV3huQmZlOTRhLVdhM0dITWladWd1UmhRb2FYNl9mR1BWbXE2ZElwcFhia1ZQMWRIaW9nVmNHNk5pQU9tNXdXa3dQeUd4aXBwOUc5blZvbUxjNHVJUHh2OUg5RVAtX3JXamlTcmYxWVNMN1BpZUlRNzdTOUFwdlI1b0JwV0VzbzA?oc=5",
-    "pub": "Thu, 24 Dec 2026 13:39:28 GMT",
-    "src": "The Globe and Mail",
+    "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOWRucnNRS2VmeFBBN1ROeUNYRmVjTlJsLTc2QVRvQmtiRlc2WUduVFdHN1VYc0pXZHVpem9BUnZKeTB3aUhzbFhJU285Zk1CS0xGUkRJT1BYRXFyZGlsZmJLTklKWWU0cEMxTmxYdktCajlUN2E1T2owRXl4NEotVTY2VWFFNzlYNTBTcDZvWXBDYmsyMEFkMktlY1dhVng0THVhXw?oc=5",
+    "pub": "Thu, 24 Dec 2026 13:13:00 GMT",
+    "src": "24/7 Wall St.",
     "trig": false,
     "geo": false
    }
@@ -1428,22 +1428,6 @@
     "geo": false
    },
    {
-    "title": "Price to earnings forward of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3dhWDRfTnRKMnRSNUFYMnp1Ri1xUDVnTC1qOWlZMzBEZExmdDRydlVEQ05sZEp5NFhxY1N5NkNDOC1VZG9BaEttVGlqNktWUlVHMlhHZ0VCeVd2RzE4MzZ1VVlsUncycE1IUnFyUTM4ekpnVnRJSWlubHNVQXZfN0h5MEFDdHpMZ0hYbjJ5TzBmVE1fVDdzSzlla3NUZw?oc=5",
-    "pub": "Thu, 24 Dec 2026 17:12:01 GMT",
-    "src": "TradingView",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Price to book forward of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkluT2lTMloyV1A4VWV4SUUwMXhKd0FPWFA1U0NNVWlfbGxuNmtkemZmaE02dU1mMnNNUlpLakhKM0dBUF9KQmdmMlc4UDNPYjNDaWFLQjlLd2F4ZHk2S3g2Y2dhOGRvWmFmZ19EZlMxUHQ5bzczRjJZcWktTWxxNHFyZlh0b3k0VlBnR0RDamxVcEtiRWJOVA?oc=5",
-    "pub": "Thu, 24 Dec 2026 17:05:57 GMT",
-    "src": "TradingView",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
     "pub": "Thu, 24 Dec 2026 16:37:45 GMT",
@@ -1460,10 +1444,26 @@
     "geo": false
    },
    {
-    "title": "Price to cash flow ratio of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1ZyYWdhanRiQ2dBTzctVzU5enFaX1NqQXY4TExmSDdGWHQxckhCWk9MTmRpLVRTWmt5RjlSU3ZCMEo3SnlWRV9pSEExZzZZb0ctRWlvZW1GM2FGWWxuQjFjQU93cHhfLXJqQl9mQVlNVk1UVVpTd3hpUFpzeXRYOXNJNTEzcXp4WGppaTRhelpjb2MxMHBmZ29R?oc=5",
-    "pub": "Thu, 24 Dec 2026 15:54:13 GMT",
+    "title": "Price to sales ratio of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYllSQXJfQzZuZXpCQmRmXy1kN1hkZTV1MFJSdWFEUWJtVHJXMmo1MU9jbng1M05OUWZUSUpIMDFGU1ZCSHJfNFZ6QWI0X183YTcxUml1NmF2VldUN1FjMjU0QmU5UzFiTjAweHRhX3dxdEpJMnY4aXdZcU40NHdaOHNHVFZqRWNNd3U4bllmQVdJdzg3?oc=5",
+    "pub": "Thu, 24 Dec 2026 15:36:09 GMT",
     "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Price to sales forward of LIBRA COPPER CORPORATION – TSXV:LCC - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1FVWUw5VDEzM0ZqNVVuVHlXemNfSzVRS0tIS2dtWWZlUmxpQzNsYk5WdU9zbm8tZnlZN1RaYkFTVUxsdjhrU1VXV0tYamN4SWpiVGg4dlE1WWFuTnBVY2xxam9qeWw3aE9RUWlPTEtyRDViSWgwS2xGX1JwSldjLVV5aHp5ZXY0YUVLSU9qWDJkZXRPdGZGc1NB?oc=5",
+    "pub": "Thu, 24 Dec 2026 15:25:22 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally - Crude Oil Prices Today | OilPrice.com",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2NhZU9qNXA2cmhSeXRfX1VwNTZNZG9JNjJhdElPcklaM3B0R2R4cEpwQUNobWZmQkZFYVE0OXdud0Z0cWh4Zjc2aktmbFQtTHpIQXpMcHVyNXhvbzFCTWYzZHN6ejZVWTNOUzlrR0lCOXJxRTlGQWJmQ1pqMFVnU1VmM1UzTmliVzlIWHA1NmZ6eTJyLVhJSll6MUVsT0xBeVFBX3Fn0gGrAUFVX3lxTE1qNk5rT3A0OWRrRktCdVRhbFQ0MEJiMW05Tm5fcVFvc1p2dHhQYWZNNUNtVTBYUTdFWndYaml3YkJLY1B0clc2bmllbWRlNlBoeUxEOUc0ZFlkd2pUdFhWYXdVRnFFMmZJZVhxYy1IYUdneE41ai03OEpCMzdYU3FUdzVoOGplNWxyUEVLdWVoeFVpWVo5Rk54anNrdlB5a09BcV9kODdWdHgzQQ?oc=5",
+    "pub": "Thu, 24 Dec 2026 15:08:00 GMT",
+    "src": "Crude Oil Prices Today | OilPrice.com",
     "trig": false,
     "geo": false
    }
@@ -1632,7 +1632,7 @@
    26.8,
    18.46,
    26.23,
-   14.85
+   14.82
   ],
   "tnx": [
    5.16,
@@ -1662,7 +1662,7 @@
    104.01,
    104.9,
    105.51,
-   106.05
+   106.04
   ],
   "bizd": [
    12.91,
@@ -1707,7 +1707,7 @@
    159.21,
    160.58,
    161.09,
-   161.85
+   161.87
   ],
   "uso": [
    148.33,
@@ -1767,7 +1767,7 @@
    60494.71,
    52760.89,
    46876.63,
-   48934.18
+   48804.24
   ],
   "vixts": [
    0.874,
@@ -1782,7 +1782,7 @@
    1.125,
    0.819,
    1.083,
-   0.793
+   0.792
   ],
   "hyoas": [
    2.7,
@@ -2036,8 +2036,8 @@
     "real": 2.86,
     "real_chg1": -0.01,
     "real_band": "위험",
-    "vix": 14.85,
-    "vix_chg1": -5.29,
+    "vix": 14.82,
+    "vix_chg1": -5.48,
     "vix_band": "정상",
     "vixts": 0.79,
     "move": 82.73,
@@ -2057,7 +2057,7 @@
     "gpu_excluded": true,
     "gpu_median": 2.73,
     "obs_hits": [],
-    "obs_brent_chg20": -7.18,
+    "obs_brent_chg20": -7.2,
     "netliq_chg4w_pct": 1.11,
     "netliq_band": "정상",
     "broad_band": "정상",
@@ -2093,8 +2093,8 @@
      "추세",
      "유동성"
     ],
-    "vix_to_warn": 5.15,
-    "vix_to_danger": 11.15,
+    "vix_to_warn": 5.18,
+    "vix_to_danger": 11.18,
     "hy_to_warn_bp": 95,
     "hy_to_danger_bp": 145,
     "real_to_warn": -1.06,
@@ -3301,7 +3301,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-24T18:22:01+00:00",
+  "checked": "2026-12-24T18:32:25+00:00",
   "openai": {
    "found": false
   },
@@ -3444,24 +3444,24 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": 87.82,
-   "brent_chg20": -7.18,
+   "brent": 87.8,
+   "brent_chg20": -7.2,
    "ovx": 36.79,
    "hit": false,
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.85,
+   "usdjpy": 161.86,
    "usdjpy_chg20": 1.66,
-   "vix_chg5": -27.13,
+   "vix_chg5": -27.28,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 106.06,
-   "dxy_chg20": 2.3,
-   "usdkrw": 1333.7,
-   "usdkrw_chg20": -0.69,
+   "dxy": 106.04,
+   "dxy_chg20": 2.29,
+   "usdkrw": 1333.41,
+   "usdkrw_chg20": -0.71,
    "hit": false,
    "missing": []
   },

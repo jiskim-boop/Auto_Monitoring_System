@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:52:06+00:00",
+ "updated": "2026-12-25T19:02:51+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49432.41,
-   "chg": 0.5,
-   "chg5": 6.52,
-   "chg20": 14.91,
-   "sma20": 46847.98,
-   "sma50": 56596.15,
-   "sma200": 68861.36,
+   "price": 49445.99,
+   "chg": 0.53,
+   "chg5": 6.55,
+   "chg20": 14.94,
+   "sma20": 46848.66,
+   "sma50": 56596.42,
+   "sma200": 68861.44,
    "high3m": 81267.59,
-   "reg": 49432.41,
+   "reg": 49445.99,
    "pre": null,
    "post": null,
-   "regClose": 49432.41,
+   "regClose": 49445.99,
    "sess": "reg",
-   "mt": 1798224691,
+   "mt": 1798225319,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "AI Inference Is Reshaping the Chip Landscape: Mizuho Sees ASIC Shipments Overtaking GPUs Next Year, With Broadcom the Biggest Winner - WEEX",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYmpLTnZlTV9wMlNrLUtfWDlTdjc3ODZhcDNnLWQ0MS11RjM3WE1xZXlrdVJWSVpmX19qcXhJa3FLV0RjQTZwbEo2RUY3a3RUMkltalFBc20xOXh5RWxWUTZJTEZQa0NZbDN0UGptRGxYYWM3UzNTdnZVel96QUhCci1JVjN5ZnduTTlrTGRvcTk4aVU3TTJEektpMjY0Unkyb3FBdVpUUVZsTkJIeF9RektwNDRmVDNnR2VwU3JHY0xMRE95RnlvZi1Pcms4MVQxd2hqVmtfUUVydW8yQmpkTXlOc1hGUWloVVhzYjFTbGNyOEkzZy1ROVJnXzN4ZTFlVnVTdkNZRkVBTndEMllhX3Q3bm4wTlU?oc=5",
+    "pub": "Fri, 25 Dec 2026 18:49:48 GMT",
+    "src": "WEEX",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "SpaceX reportedly set to buy $250 billion of Nvidia chips in 2027 - Pasquale Pillitteri",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJuVHRiR1daLXdMQ1AwTWthS1FDVDBkMGN2bks5SDRuT192M1ltZXUxSlo1aTlYVEhGUWMzVVFkVElSWTlTVHpSb3F1bC1xX3ZVS2tsQ1ZqZGV3a0MtWUFoQmR6bTFRUktSRTlFRWRkdlF4LTUxZGhxajZwVXBxVURMc29qcmdmY3R2LUpUTXJGcXA5ZWc?oc=5",
     "pub": "Fri, 25 Dec 2026 18:44:13 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcU5pZ3dQa2VvSWNHdFJEMzNPRmFkQmN4aXRmWEdPSEgzV3JOM0p4VmlCcXVIOW43Y0xmNE5PNmRraUVweVlfQzJCejBCTzh2Vkx5OUNXMUtfYTBfRXptYzdNUlJVX1NwYURzdXBRTUM0cE43RjA0Y01YbFFzT21aRHhYMlNEb3ZjU0FIa1NxS19HNEhzRWlQX0lYa1dSUHQ3cTJrVmlLT094N0dqdFhiQVZyTjZKRWdrNGc?oc=5",
     "pub": "Fri, 25 Dec 2026 16:00:00 GMT",
     "src": "Quiver Quantitative",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Grok 4.8 Expected to Use 1.8T Looped Model, Musk Says - Emergent",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1NnRkMzZXSGl5QjBiZS02RTJ6WGI3X2IzX0l4NXFBZG10Rkp3Vnc5a2RuTjRsSHZvU1hOTEdWaUswS0Y4aDF1RXFGSy0wd1A5VGpROWhUUW5yQk9EQkNlY0ROY0hDOE9mRVVKLQ?oc=5",
-    "pub": "Fri, 25 Dec 2026 15:46:55 GMT",
-    "src": "Emergent",
     "trig": false,
     "geo": false
    }
@@ -1403,8 +1403,8 @@
    },
    {
     "title": "Why oil prices face a supply-versus-war test in 2027 - Invezz",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOWl3QjFtV05nTnVpdmNFdVFlcmM0SEhEM0FnTjFmX0RPNGxfX2NIOUJaVGliNWJVMndTVUVXWjhWUDg4RDlQdF82WHA3Z1FiZ2E3NTB0OW9QQ1dfRW9ES0dtTkdOMmM5UnRRRldwRDVvUjVhMFhidl9rckt5QUJSelBFNlNqVVhfTV9OSThCSmNGNjVpR3c?oc=5",
-    "pub": "Fri, 25 Dec 2026 05:05:40 GMT",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbG5Cem9nODZacGNoY2RTVk9XbWE0Z1BxMjgyNFNTUGZSRUplaTF5NTJMc09yVnlONVBKeEdEZXUwQ3FHTEhYdURwN29OaW85RE9CNkdOVW9qVk5YZVMxNTlob0hGRENfNjR6cHhucVRQLVczamR2VEhudTRaY1NyZmdzcy1KTHhwb2RZWmpZYVRfbHg4bVE?oc=5",
+    "pub": "Fri, 25 Dec 2026 05:43:41 GMT",
     "src": "Invezz",
     "trig": false,
     "geo": false
@@ -1765,7 +1765,7 @@
    59866.37,
    45358.29,
    46930.45,
-   49426.63
+   49439.8
   ],
   "vixts": [
    0.829,
@@ -3326,7 +3326,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-25T18:51:58+00:00",
+  "checked": "2026-12-25T19:02:41+00:00",
   "openai": {
    "found": false
   },

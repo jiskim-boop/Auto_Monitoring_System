@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:12:25+00:00",
+ "updated": "2026-12-25T18:22:15+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49364.17,
-   "chg": 0.36,
-   "chg5": 6.37,
-   "chg20": 14.75,
-   "sma20": 46844.57,
-   "sma50": 56594.78,
-   "sma200": 68860.99,
+   "price": 49448.79,
+   "chg": 0.53,
+   "chg5": 6.56,
+   "chg20": 14.95,
+   "sma20": 46848.8,
+   "sma50": 56596.47,
+   "sma200": 68861.45,
    "high3m": 81267.59,
-   "reg": 49364.17,
+   "reg": 49448.79,
    "pre": null,
    "post": null,
-   "regClose": 49364.17,
+   "regClose": 49448.79,
    "sess": "reg",
-   "mt": 1798222298,
+   "mt": 1798222900,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "OpenAI IPO - How to Trade - Forex.com",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3REpmaGgwUnh1UTZtay0wYlhPekpTUVVtel9FUkpOc3RzNThuSS0zUUJSU3kybDduUDhYbW4yWEhvZF93aXE4MDhrQm5XR0piTDBtZll5WDJMdzVWeHpUVFFPU2JJR2lhS0t4NW5IREZ1SFBjb3c?oc=5",
+    "pub": "Fri, 25 Dec 2026 16:05:46 GMT",
+    "src": "Forex.com",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "A trader just placed a $12K bet on H100 rental prices topping $2.40 in March 2027 - Quiver Quantitative",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcU5pZ3dQa2VvSWNHdFJEMzNPRmFkQmN4aXRmWEdPSEgzV3JOM0p4VmlCcXVIOW43Y0xmNE5PNmRraUVweVlfQzJCejBCTzh2Vkx5OUNXMUtfYTBfRXptYzdNUlJVX1NwYURzdXBRTUM0cE43RjA0Y01YbFFzT21aRHhYMlNEb3ZjU0FIa1NxS19HNEhzRWlQX0lYa1dSUHQ3cTJrVmlLT094N0dqdFhiQVZyTjZKRWdrNGc?oc=5",
     "pub": "Fri, 25 Dec 2026 16:00:00 GMT",
@@ -1357,14 +1365,6 @@
     "pub": "Fri, 25 Dec 2026 15:33:02 GMT",
     "src": "NBC News",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWjVKNUwwSnc1WHpTRW84YTlQcGxyZ0tPekpuQnFCTy1xcjFpVVZUM3VkTGJWaGtiaElBSWlWVl9qTk9zU1JzOHNDLWhmc0xMQmZoTjE1dVdmQ2hLV2xGb3dzXzRrU09lSUxlRl9sS1M5WGQ5TFh2MVlRU1ZBbjd5aWwxVUFMb2xBeWF2bzgzemhZVkpMV1dGMmIyTTNpeFlsZ1dIR25aTHpSN2JZMTJIZ2VKVEdmVjdKMzAwUDJLM1RRZERxVmJNYlJSYjBrUFZpbW5aUUdWcjQ0NV9pazBqbm16V3lOS3d0NGZjekN3dw?oc=5",
-    "pub": "Fri, 25 Dec 2026 15:11:15 GMT",
-    "src": "TIKR.com",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1765,7 +1765,7 @@
    59866.37,
    45358.29,
    46930.45,
-   49365.68
+   49442.9
   ],
   "vixts": [
    0.829,
@@ -3326,7 +3326,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-25T18:12:14+00:00",
+  "checked": "2026-12-25T18:22:05+00:00",
   "openai": {
    "found": false
   },

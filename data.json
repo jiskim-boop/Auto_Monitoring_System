@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:12:18+00:00",
+ "updated": "2026-12-25T04:22:23+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -798,12 +798,12 @@
    "post": null,
    "regClose": 14.82,
    "sess": "reg",
-   "mt": 1798146900,
+   "mt": 1798136100,
    "ok": true,
    "ts": {
     "r": 0.792089791555318,
     "sync": true,
-    "mt": 1798146900,
+    "mt": 1798136100,
     "lr": 0.792089791555318
    }
   },
@@ -821,7 +821,7 @@
    "post": null,
    "regClose": 18.71,
    "sess": "reg",
-   "mt": 1798146000,
+   "mt": 1798136100,
    "ok": true
   },
   "^VVIX": {
@@ -838,7 +838,7 @@
    "post": null,
    "regClose": 79.12,
    "sess": "reg",
-   "mt": 1798146000,
+   "mt": 1798136100,
    "ok": true
   },
   "^SKEW": {
@@ -855,13 +855,13 @@
    "post": null,
    "regClose": 152.37,
    "sess": "reg",
-   "mt": 1798146000,
+   "mt": 1798138819,
    "ok": true
   },
   "^MOVE": {
    "price": 82.73,
-   "chg": -2.73,
-   "chg5": -5.82,
+   "chg": -2.72,
+   "chg5": -5.81,
    "chg20": -15.18,
    "sma20": 89.55,
    "sma50": 95.05,
@@ -872,7 +872,7 @@
    "post": null,
    "regClose": 82.73,
    "sess": "reg",
-   "mt": 1798146000,
+   "mt": 1798139835,
    "ok": true
   },
   "DX-Y.NYB": {
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 106.06,
    "sess": "reg",
-   "mt": 1798153474,
+   "mt": 1798088340,
    "ok": true
   },
   "^IRX": {
@@ -1008,7 +1008,7 @@
    "post": null,
    "regClose": 737.23,
    "sess": "reg",
-   "mt": 1798092000,
+   "mt": 1798110340,
    "ok": true
   },
   "GLD": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49290.02,
-   "chg": 4.88,
-   "chg5": 4.77,
-   "chg20": 8.67,
-   "sma20": 46532.4,
-   "sma50": 57128.39,
-   "sma200": 68968.09,
+   "price": 49338.49,
+   "chg": 4.98,
+   "chg5": 4.87,
+   "chg20": 8.78,
+   "sma20": 46534.82,
+   "sma50": 57129.36,
+   "sma200": 68968.36,
    "high3m": 81267.59,
-   "reg": 49290.02,
+   "reg": 49338.49,
    "pre": null,
    "post": null,
-   "regClose": 49290.02,
+   "regClose": 49338.49,
    "sess": "reg",
-   "mt": 1798171899,
+   "mt": 1798172501,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.86,
+   "price": 161.85,
    "chg": 0.03,
    "chg5": 0.22,
-   "chg20": 1.62,
+   "chg20": 1.61,
    "sma20": 161.16,
    "sma50": 159.57,
    "sma200": 159.38,
    "high3m": 162.14,
-   "reg": 161.86,
+   "reg": 161.85,
    "pre": null,
    "post": null,
-   "regClose": 161.86,
+   "regClose": 161.85,
    "sess": "reg",
-   "mt": 1798171901,
+   "mt": 1798172504,
    "ok": true
   },
   "KRW=X": {
-   "price": 1333.17,
-   "chg": -0.23,
-   "chg5": -0.42,
-   "chg20": -0.77,
+   "price": 1333.02,
+   "chg": -0.24,
+   "chg5": -0.43,
+   "chg20": -0.78,
    "sma20": 1328.59,
    "sma50": 1333.44,
-   "sma200": 1383.87,
+   "sma200": 1383.86,
    "high3m": 1362.7,
-   "reg": 1333.17,
+   "reg": 1333.02,
    "pre": null,
    "post": null,
-   "regClose": 1333.17,
+   "regClose": 1333.02,
    "sess": "reg",
-   "mt": 1798171463,
+   "mt": 1798172361,
    "ok": true
   },
   "^OVX": {
@@ -1110,7 +1110,7 @@
    "post": null,
    "regClose": 36.79,
    "sess": "reg",
-   "mt": 1798146000,
+   "mt": 1798135321,
    "ok": true
   },
   "ES=F": {
@@ -1370,6 +1370,14 @@
   ],
   "macro": [
    {
+    "title": "Saudi stock market eyes 2027 rebound amid geopolitical risks - Zawya",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnpmanpfc0lXLURFMGpjWFRDLTlfTUVhbHJ3Tk5oQUNUNzl0QjJ4VVJFTHFMY0tUYjI1RzZGdVdNN2dQZnRJdHIxQkZKRWRBb1BCSDl2NFA3d18xbXJ2OWkxVldaQ2phTkFZeFNEMWhBUktmNF9nM3ZvaUNJbDdSdVRnYnJERnQzUTFPa1BlOEpVWDFGV1BrQlVqV1JhTktER3kwVGNPZk52b0hjelZF?oc=5",
+    "pub": "Fri, 25 Dec 2026 04:15:00 GMT",
+    "src": "Zawya",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "2027 Oil Market Outlook: Surplus Projections Face Geopolitical Risks - Blockchain News",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEeVNtRnRZcy1tTzdQVVpRNlEtZlBua1ExRkdTQ20yeHVndUg1VloyZklpNDdzOUdSNXFDdTU4R2FOZ3BPeVU1RkVRdjYtWklBdkxwQm5GdFo0dkViZkw5RnZjZkZRZktlYV9TamxoVmVTOTh6MTlUM1dZN1A?oc=5",
     "pub": "Fri, 25 Dec 2026 02:09:30 GMT",
@@ -1406,14 +1414,6 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
     "pub": "Thu, 24 Dec 2026 19:54:03 GMT",
     "src": "Bloomberg.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Israel is considering carrying out a new military strike against Iran following the meeting between Eizenkot and Trump - المتداول العربي",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2xZMm4tUFN4X3dGUkQ4by1xc0tVMnJaSmdNeTFHbTZMczAzRjBwa29jWEtaWlF2cHpkVHh3a0RvRGxSVVg2cG1oM2VjdXVydXM5MFFUNUN6UHlYY3Rra2hjTW83bEI5bkN4N0pKUEVDcUtpQUpvR1VVOVhMbk9talFaZU9wRHBIa2kybHpfQkhzcUJWMHJVRXJKSGFzT0VsVi0yQTU5QkdPRUUxQWRjUjhJMW0xWmRETmEySWZNZy1RaWZHajgzQUJwWHhBeHB4S1JmY1dIbFl0aGNINV9XNUhyNzNBdjU1ZmF1dk9lb2NrX3NzQ052eEM4b1ZGVW8?oc=5",
-    "pub": "Thu, 24 Dec 2026 19:42:27 GMT",
-    "src": "المتداول العربي",
     "trig": false,
     "geo": false
    }
@@ -1767,7 +1767,7 @@
    59866.37,
    45358.29,
    46930.45,
-   49292.78
+   49322.78
   ],
   "vixts": [
    0.874,
@@ -2041,7 +2041,7 @@
     "vix_band": "정상",
     "vixts": 0.79,
     "move": 82.73,
-    "move_chg1": -2.73,
+    "move_chg1": -2.72,
     "move_band": "정상",
     "tnx": 5.03,
     "curve": 0.59,
@@ -3327,7 +3327,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-25T04:12:11+00:00",
+  "checked": "2026-12-25T04:22:14+00:00",
   "openai": {
    "found": false
   },
@@ -3477,8 +3477,8 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.86,
-   "usdjpy_chg20": 1.62,
+   "usdjpy": 161.85,
+   "usdjpy_chg20": 1.61,
    "vix_chg5": -27.28,
    "hit": false,
    "missing": []
@@ -3486,8 +3486,8 @@
   "dollar": {
    "dxy": 106.06,
    "dxy_chg20": 2.31,
-   "usdkrw": 1333.17,
-   "usdkrw_chg20": -0.77,
+   "usdkrw": 1333.02,
+   "usdkrw_chg20": -0.78,
    "hit": false,
    "missing": []
   },

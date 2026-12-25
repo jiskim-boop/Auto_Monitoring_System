@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:12:06+00:00",
+ "updated": "2026-12-25T22:22:10+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 50050.18,
+   "price": 50046.38,
    "chg": 1.75,
-   "chg5": 7.85,
-   "chg20": 16.35,
-   "sma20": 46878.87,
-   "sma50": 56608.5,
-   "sma200": 68864.72,
+   "chg5": 7.84,
+   "chg20": 16.34,
+   "sma20": 46878.68,
+   "sma50": 56608.43,
+   "sma200": 68864.7,
    "high3m": 81267.59,
-   "reg": 50050.18,
+   "reg": 50046.38,
    "pre": null,
    "post": null,
-   "regClose": 50050.18,
+   "regClose": 50046.38,
    "sess": "reg",
-   "mt": 1798236694,
+   "mt": 1798237292,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "The United Compute platform compared the purchase and rental prices of 17 graphics accelerators in 2026. - GameGPU",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0lzOHlUSjVLS0szLS1PSDlGWEhEN0VoRnVsZGZ4TXdPc3RXUHBvMl95WVMyV2V5NmxEZkI5VHdsd2l1YmV0SllucGN6eEhFbXNFREV3TTJqMHNKOTJ0X3RzNGpsQm1HLWMtOVNpemVLMHdjek5OQTVrYkVUMXVvdGhubFQ3RXl4eUo0bkdHZzdkZUNtOUtLVnF3VzgwajdTNHNoX21RMXVxWlZyUWNRTm5mRy02bUcxUUNydUtkUTZaZExFQWdNenBodko2dw?oc=5",
+    "pub": "Fri, 25 Dec 2026 22:09:30 GMT",
+    "src": "GameGPU",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdWlxZVJXRlJrRUd0VlNTbVJFaWtqS0dYSURLNWR3aGptXzJaVzY2bEVZVjJzVk9PdTJlS3hYRFFoZVZSYmdkUUhYaWdTTEl5aW1YdnhnRENYWUFNUFBXT0U5UEJPU2xlUENpOFhVLXNBbU1NQkF2VHM2aFZNcU9UVHZueHdSU1k2UHRjV3ZVZEd5bjBOaUd4ZzNCTVpKbGJkdFcydEZUZVh6TDljVWM1aVpESlR2R2cxMjRXVW1OWmhnWHhaME1vN1ZZU21SaU5Y?oc=5",
     "pub": "Fri, 25 Dec 2026 21:56:15 GMT",
@@ -1358,17 +1366,17 @@
     "src": "WEEX",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "SpaceX reportedly set to buy $250 billion of Nvidia chips in 2027 - Pasquale Pillitteri",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJuVHRiR1daLXdMQ1AwTWthS1FDVDBkMGN2bks5SDRuT192M1ltZXUxSlo1aTlYVEhGUWMzVVFkVElSWTlTVHpSb3F1bC1xX3ZVS2tsQ1ZqZGV3a0MtWUFoQmR6bTFRUktSRTlFRWRkdlF4LTUxZGhxajZwVXBxVURMc29qcmdmY3R2LUpUTXJGcXA5ZWc?oc=5",
-    "pub": "Fri, 25 Dec 2026 18:44:13 GMT",
-    "src": "Pasquale Pillitteri",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "Thin Year-End Trading in Focus as Fed FOMC Minutes and BOJ Opinions to Shape Next Year's Rate Hike Timing - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HT3hMVmx6OUhQMTJRR29VUGxhUGdta3huYTVQMFY0RFN0WTd5MEUyUTVsUlVENHZJY2NKblZSQ1BKWG1hX1ZvZ0tLQkhrcFB5XzdYT3RyU0kyeURINVdtclRyWThLSGd6UDNkVnFQM29FZDJrRkE?oc=5",
+    "pub": "Fri, 25 Dec 2026 21:25:00 GMT",
+    "src": "BigGo Finance",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Oil prices settle mixed as Trump rules out immediate action against Iran - Profit by Pakistan Today",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUWkxSWZBbmZWMUhvcFBFZjdpaThaYW9zNzhJY1NRS1QydVB3a0N1OUJ6ZlNtVGhhbGpKclUtVS02T1daZlhONDZhYWQxQUxUaDhVLTgtZExTd3FmUkltLUJWUjV2b1Exd0ozdDZkVGo0QnFGMDZTajdYbXhhVDI4Vy1ELWFLdHJHTnE3TzE3bTR4QklOY3JtR0M5RWJ3SHN3bEN3MHpVTUN3aGNhVGcxVS1NLUlpQWFSVlM4?oc=5",
@@ -1406,14 +1414,6 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFhCWURlYUtXWTJ4MGowQUg4RHlpbnE4S3JBRl9fUTlJV2MxM2NsajF1RjV1UzdXYllvTk9ER1pub0Ztb1B4TDlJam9ndC1oaGZJSThWQTNsR3hFOFlvRWp5MlNMUjllMm4xcXR0QTVLcHRLZVJfT0lJUk5Ba09fSWxkOThidzZnemlzbWRCNG9rcWRoQ3BjbFpXV2haN2p5YncxMDhBXzJyMkNNZmc?oc=5",
     "pub": "Fri, 25 Dec 2026 11:01:57 GMT",
     "src": "Investing Daily -",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "DOJ arrests soldier who made $400,000 betting on Maduro's removal - ABC News - Breaking News, Latest News and Videos",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTk1fM2t3N3M2NmpDZmtRejI3RDBmcThDenVjOVRDUGkwa0pRUkVTclB2SnZlYnZoME0xTzl0R1RHZTdKRWNWNHBRdWx0UzFSU0RSeEFuUnlfUnRDQzdQQ0I3ZGFfLUhkTmpTU1NjdXIwbkV5Q01wWHF5WEptTGcxMm1WZVNsUDZaSExuZGt0aWV0b0U0RkZDcVdPUlV2QdIBowFBVV95cUxNLTRlOV9KZDBhY0xsLXJCdm1tMFRfY3VFamhWSUdRbjlNTGpaTUJWZFI4WS03NUh4VE1TY2F2dkUtV2FiS2RTXzdkczM1amcxSGFHSk9JQnF3V3doR05IRkEtX2ZyN20wbC1oQi1uYmYtRFFfcUNxVGxmdWJyR3FiR3VKaG8wQllIYVRlbUNGTURfQlZQZEdSdl9QYjkxa1pGM2Vj?oc=5",
-    "pub": "Fri, 25 Dec 2026 10:20:29 GMT",
-    "src": "ABC News - Breaking News, Latest News and Videos",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    59866.37,
    45358.29,
    46930.45,
-   50042.05
+   50051.73
   ],
   "vixts": [
    0.829,
@@ -3326,7 +3326,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-25T22:11:58+00:00",
+  "checked": "2026-12-25T22:22:01+00:00",
   "openai": {
    "found": false
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:52:16+00:00",
+ "updated": "2026-12-25T18:02:32+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49372.24,
-   "chg": 0.38,
-   "chg5": 6.39,
-   "chg20": 14.77,
-   "sma20": 46844.97,
-   "sma50": 56594.94,
-   "sma200": 68861.04,
+   "price": 49381.74,
+   "chg": 0.39,
+   "chg5": 6.41,
+   "chg20": 14.79,
+   "sma20": 46845.45,
+   "sma50": 56595.13,
+   "sma200": 68861.09,
    "high3m": 81267.59,
-   "reg": 49372.24,
+   "reg": 49381.74,
    "pre": null,
    "post": null,
-   "regClose": 49372.24,
+   "regClose": 49381.74,
    "sess": "reg",
-   "mt": 1798221093,
+   "mt": 1798221705,
    "ok": true
   },
   "USO": {
@@ -1270,6 +1270,14 @@
  "news": {
   "credit": [
    {
+    "title": "Kayne Anderson BDC: 13% Yielding BDC To Buy (NYSE:KBDC) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGFITTVFQm1LMVBRRkc0TFZsZnpFVGtaN202T3VOSXRhVlg1OFR4OFJwX0tvd0N4bTBIVXpVUEdpbVlEYVpjbEs5Y0k2SGYwSzdCRUdrM3lGSWdROTR0Y3FST2lSYV9TWFljOHhTZHRvZlROWUxaZlg3U2dySktuekZoeTNXYy1BdGhQVk1GQkZGb2Qw?oc=5",
+    "pub": "Fri, 25 Dec 2026 14:15:00 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave's rapid growth and debt-funded expans... - Pluang",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDIyeXVoZ2RXb0ZjU24yX29TOVIydDlkVnhjVHdCUU5FTElOQUhqTFJsRXdyOXhFdHZIdlkxZm5uZnNNSU9fWnVFMDJiNFpwVVI3dVMyMWJXdVNMTnJlY2hlVHFkekRkejFZeExQU0JPXzh3TzJ2R1NkRWpYTFRtTWN3?oc=5",
     "pub": "Fri, 25 Dec 2026 13:03:26 GMT",
@@ -1294,26 +1302,18 @@
     "geo": false
    },
    {
+    "title": "Redemption pressures in private credit ease at year-end, but corporate credit risk emerges as a concern for 2027 - Moomoo",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWwxU015Y2MxSThNRFpIcjllbDZaZ2pkY1NzYTkxa0thZk8yODh5TTJXblVaUHFrbnN2MHVmYm0tenhjUjctOUdfWU9sTmxXZWFFV1NWRDIybHNuaWNTV1NqNHh4NEJiT3pUNEpab1NpMG9JeWpyNmFYRjdZX0RuemlRVW8xM0g2UWZ6Yzc5bWdpZEwwSWNjdmk5MzRyalkwd1VXSDhn?oc=5",
+    "pub": "Thu, 24 Dec 2026 21:37:33 GMT",
+    "src": "Moomoo",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "Goldman Sachs BDC (NYSE:GSBD) Base Dividend of USD 0.32 Goes Ex on December 31 While NAV Eases to USD 11.70 - Kalkine",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemk2QzNsZmZSbVI4NC13UW95blhpb09Kd0dOOXk4NHZHcXBmVXQ2ekNMV29FODV2SWVOaWJMdVlXa1VoT3FNSzZYUXZNbWUxaTdYdGtFSl9heU8yQmpiN0g4YjlvOG9oTnA5akxCUXV1QnlETTVfQ2lSVFlQcGE3WUFVUy03NW9lcGhNU1ZGV2pmTG54U3VZOTd6ZXRubTRscXNxTktRSlNhbWNIMC00X0ZTcTFvMmdtdkY2NDV3UkhPVk9pLXJBODBYTGdOQzMzRVBXMHhwRElWaGFtN0xj?oc=5",
     "pub": "Thu, 24 Dec 2026 20:25:00 GMT",
     "src": "Kalkine",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Kayne Anderson BDC (NYSE:KBDC) Stock Goes Ex on December 31 for USD 0.40 While Net Asset Value Per Share Falls to USD 15.71 - Kalkine",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeTdTNFppb3hsQTJycW5ZWnl5bjhUMTE0M0dUSEhuSEdwSERaeEVYUVU2NXdLeFNSLXZlekRVY3FpRF9GTWZDMERQNGpTY2RSTUFWeldGT0NqZ3FFcTh5cDU3eWplVEFKeVU0UVNILWcwTGZibVZvNF96ay1VbVZ0ZEt1VE9vNDF0cXMzVW5lNlNQTE9SZ2lraDFIQnAyakY5SkFlQmtWcUoyOHdsbEhqczZVR3g4U0dacGtHRjloOURZUExNOTdrbTJES29sdGFFYWtDWWsxWlJHXzk3NGNRQ3cwbmNrVTdoVkhKdkY3MTNCaGgy?oc=5",
-    "pub": "Thu, 24 Dec 2026 20:25:00 GMT",
-    "src": "Kalkine",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Goldman Sachs BDC (NYSE:GSBD) Sets USD 0.32 Base Dividend, Ex-Date December 31, as NAV Falls to USD 11.70 - kalkine.com",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT1hURjhjU1U5d0JpTnFwTVl4NW50Y0MzM0lVcWF0VzZlUGdqemtuRVJBa3ZOeFpWUTJRa2UtOXlpSVU1aGc1QzBEeW95ZGhZMjBtd09qNm9MdmhVV0t6bTIxMTJweFQ5STFMSmdfdUtXU29MWlFLZ3F3X285YUdObHVWTFhqMUo0alg0ZVc2cDUxb2pFZDJ5aXlGdDBFM0tPTjQ4NzA2bUhRc1dURXU2cnF6MXR4SVQ4eHZaeDFvNW9MUWdNR2gybk5iajRqQmZSbXdHNGdVcXpOQXB6SEE?oc=5",
-    "pub": "Thu, 24 Dec 2026 19:10:00 GMT",
-    "src": "kalkine.com",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    59866.37,
    45358.29,
    46930.45,
-   49359.62
+   49391.46
   ],
   "vixts": [
    0.829,
@@ -3326,7 +3326,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-25T17:52:07+00:00",
+  "checked": "2026-12-25T18:02:25+00:00",
   "openai": {
    "found": false
   },

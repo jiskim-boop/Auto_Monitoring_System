@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:02:58+00:00",
+ "updated": "2026-12-25T16:12:26+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49346.87,
-   "chg": 0.32,
-   "chg5": 6.34,
-   "chg20": 14.71,
-   "sma20": 46843.7,
-   "sma50": 56594.44,
-   "sma200": 68860.9,
+   "price": 49372.85,
+   "chg": 0.38,
+   "chg5": 6.39,
+   "chg20": 14.77,
+   "sma20": 46845.0,
+   "sma50": 56594.96,
+   "sma200": 68861.04,
    "high3m": 81267.59,
-   "reg": 49346.87,
+   "reg": 49372.85,
    "pre": null,
    "post": null,
-   "regClose": 49346.87,
+   "regClose": 49372.85,
    "sess": "reg",
-   "mt": 1798214537,
+   "mt": 1798215099,
    "ok": true
   },
   "USO": {
@@ -1270,6 +1270,14 @@
  "news": {
   "credit": [
    {
+    "title": "Kayne Anderson BDC: 13% Yielding BDC To Buy (NYSE:KBDC) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGFITTVFQm1LMVBRRkc0TFZsZnpFVGtaN202T3VOSXRhVlg1OFR4OFJwX0tvd0N4bTBIVXpVUEdpbVlEYVpjbEs5Y0k2SGYwSzdCRUdrM3lGSWdROTR0Y3FST2lSYV9TWFljOHhTZHRvZlROWUxaZlg3U2dySktuekZoeTNXYy1BdGhQVk1GQkZGb2Qw?oc=5",
+    "pub": "Fri, 25 Dec 2026 14:15:00 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave's rapid growth and debt-funded expans... - Pluang",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDIyeXVoZ2RXb0ZjU24yX29TOVIydDlkVnhjVHdCUU5FTElOQUhqTFJsRXdyOXhFdHZIdlkxZm5uZnNNSU9fWnVFMDJiNFpwVVI3dVMyMWJXdVNMTnJlY2hlVHFkekRkejFZeExQU0JPXzh3TzJ2R1NkRWpYTFRtTWN3?oc=5",
     "pub": "Fri, 25 Dec 2026 13:03:26 GMT",
@@ -1308,17 +1316,17 @@
     "src": "Kalkine",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Kayne Anderson BDC (NYSE:KBDC) Stock Goes Ex on December 31 for USD 0.40 While Net Asset Value Per Share Falls to USD 15.71 - Kalkine",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeTdTNFppb3hsQTJycW5ZWnl5bjhUMTE0M0dUSEhuSEdwSERaeEVYUVU2NXdLeFNSLXZlekRVY3FpRF9GTWZDMERQNGpTY2RSTUFWeldGT0NqZ3FFcTh5cDU3eWplVEFKeVU0UVNILWcwTGZibVZvNF96ay1VbVZ0ZEt1VE9vNDF0cXMzVW5lNlNQTE9SZ2lraDFIQnAyakY5SkFlQmtWcUoyOHdsbEhqczZVR3g4U0dacGtHRjloOURZUExNOTdrbTJES29sdGFFYWtDWWsxWlJHXzk3NGNRQ3cwbmNrVTdoVkhKdkY3MTNCaGgy?oc=5",
-    "pub": "Thu, 24 Dec 2026 20:25:00 GMT",
-    "src": "Kalkine",
-    "trig": false,
-    "geo": false
    }
   ],
   "fundamental": [
+   {
+    "title": "A trader just placed a $12K bet on H100 rental prices topping $2.40 in March 2027 - Quiver Quantitative",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcU5pZ3dQa2VvSWNHdFJEMzNPRmFkQmN4aXRmWEdPSEgzV3JOM0p4VmlCcXVIOW43Y0xmNE5PNmRraUVweVlfQzJCejBCTzh2Vkx5OUNXMUtfYTBfRXptYzdNUlJVX1NwYURzdXBRTUM0cE43RjA0Y01YbFFzT21aRHhYMlNEb3ZjU0FIa1NxS19HNEhzRWlQX0lYa1dSUHQ3cTJrVmlLT094N0dqdFhiQVZyTjZKRWdrNGc?oc=5",
+    "pub": "Fri, 25 Dec 2026 16:00:00 GMT",
+    "src": "Quiver Quantitative",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Grok 4.8 Expected to Use 1.8T Looped Model, Musk Says - Emergent",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1NnRkMzZXSGl5QjBiZS02RTJ6WGI3X2IzX0l4NXFBZG10Rkp3Vnc5a2RuTjRsSHZvU1hOTEdWaUswS0Y4aDF1RXFGSy0wd1A5VGpROWhUUW5yQk9EQkNlY0ROY0hDOE9mRVVKLQ?oc=5",
@@ -1352,14 +1360,6 @@
     "geo": false
    },
    {
-    "title": "Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbFVRWnFqSEhGazlHOUkzWk5jSjNlRXFYMjR3NFkwejhYWElmMzB6SlZ4cms1VjNwWjRUeFVEQ21seWQzd3RPdXM1NGJoLWl2UHBKYW1vVktBU2FtaUVlVjRWV0p1cW56RGk1YlRRcGE3eFVZempGbGJROVZCUGlIUW5RdW5iX0NoeS1BWEVaZFJBZkpOOEROYlplVERLRE16VEFGT3g3eTdOWEF3UDN1UkdLUWlfZ2tPNUJ5bTJONUVOZmhs?oc=5",
-    "pub": "Fri, 25 Dec 2026 14:03:45 GMT",
-    "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZktaQ3BLLUZrNlQ3d19lZFNkOE9zYnI4Xy01T0t2Tm40TEREdE03cEFXX0NaNXJtenIzUGhQWi1uLVh0OUtZYnd4bmx2ZGJoTTh6RGJScFlrUTFaTE9XbUZQOEdjelZPM1RsQ0tpY0hmOHdzeV9wRXE5NzRwTGtQN1drb25yd1NjZU5vR2RHUTlTME1oaUNhSDJOYUJzemdPUkpBZExzV3dRZ3JSazN6TU9oRUN1MmhVN1NFWGpaR2JKYnVlaGRGTVcwNmNua3lQTjBiZ1JxV1M4MmVyVUpJU3JuNXNKejdQazVwazdNQXhCMEp6WHhwV1l3S0VyU0hoVlZQZTVnNnF6MFFHR25xYjhPTEo?oc=5",
     "pub": "Fri, 25 Dec 2026 13:19:16 GMT",
@@ -1369,6 +1369,14 @@
    }
   ],
   "macro": [
+   {
+    "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
+    "pub": "Fri, 25 Dec 2026 13:34:00 GMT",
+    "src": "WSJ",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Trio of Macro Concerns Push This Key Sector into Bear Market Territory - Investing Daily -",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFhCWURlYUtXWTJ4MGowQUg4RHlpbnE4S3JBRl9fUTlJV2MxM2NsajF1RjV1UzdXYllvTk9ER1pub0Ztb1B4TDlJam9ndC1oaGZJSThWQTNsR3hFOFlvRWp5MlNMUjllMm4xcXR0QTVLcHRLZVJfT0lJUk5Ba09fSWxkOThidzZnemlzbWRCNG9rcWRoQ3BjbFpXV2haN2p5YncxMDhBXzJyMkNNZmc?oc=5",
@@ -1408,17 +1416,17 @@
     "src": "Seoul Economic Daily",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "Oil set for 40% annual gains despite price retreat as geopolitical risks persist - Businessamlive",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWxsam96OE4zdEFoOFJjZHdjdFFqN0t5V1B2bHhSQ0lfd0RIQ2VZX2FRMjJLQXFYNHVJSFNrRWJGTlJtLUVJX05VMjdPamNXR09RRl91OW5kRkl2R3FuRWN0QlVRWTVuSmY2TlVsSE5UUEp4a210YngzTmlWNHVVejNQLVZ3UmVMS29qWGlSZUV2RnkzVE5TY2RLR0lLMkRyREtyVlNsb19JY1U?oc=5",
-    "pub": "Fri, 25 Dec 2026 04:31:25 GMT",
-    "src": "Businessamlive",
-    "trig": false,
-    "geo": false
    }
   ],
   "flow": [
+   {
+    "title": "Precious Metals Forecast 2027: Platinum, Palladium and Copper Outlook - FXEmpire",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazlHM3Y1d19IbW5GXzZGQ1pUQldWMmdnSmR0anNyUVFUblNhYVlTYmlfUDd3cW4tWWU3ZENOdmtWSmUyVFI4NmhvUTR3clVHZVZoaWJhSkhSeWl2dVlGYVJGT0FCNjVXQ2Q4M09EYU04d0tPY2pEam92REdjQUVUN3RfU1ZicnRjNUdjZDNxLTRsU0xSNGpnRkU2ejZrODZTdXY2X2ljaDQwblZJN3FCY25qWUZqRUlHSUE?oc=5",
+    "pub": "Fri, 25 Dec 2026 15:58:47 GMT",
+    "src": "FXEmpire",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Gold Price Hits Record High of ₹1,25,690 on Christmas, Crosses ₹1.25 Lakh Mark - alivenews.co.in",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUdG1IUW14VFpIS1AxZ2xPbVdfRjJoZl9aV19ZTWRxMWo3WjJSc045UWNNTlpYWm5iTlp4UjI1aVZzaHlDSTdMNjhCSXozbmI2Z1dPYUtfemtLZmRWOXppR0E5WjVPZENhUC1PWjJsX0NNeFM1cFBqd3VBV2RRMVE?oc=5",
@@ -1456,14 +1464,6 @@
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWxKOUJGYjlwbTVlZk1ULVJ2czB5cTY4N18waUdkcTdsc2I4UXRTdDlZNUdQS1F0M2daNmJ1cHVQSDdKU0FzaUlLMEp1MWhJTkRJU3VvSWtWRURUbS1Xd2JnTHEzcDFXY2hOQzlzdWpJbnVQYk51LTdmV3NTeWIwQmpCRXRUcnFpSG83ZWJ6TEs0UTZwZnVFYTJTMHBEdXQzbzdZVGp5VUdGenVTVmRISndJSE5WckMzbmN0b0lTSm4?oc=5",
     "pub": "Fri, 25 Dec 2026 10:00:00 GMT",
     "src": "kalkine.co.uk",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Major banks are anticipating another surge in gold prices. - Vietnam.vn",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDZjcFI0ejdxZU1TUUdmSDQ4Nks4WkhzV2ctUndGR3ZEd0JtLVhlR0pocTdSNHlRc0xxREg4VEQ4dWhiTFBCRTNmcWo1T0dreU4yTUNiOTJvVHVYZXdCWGo2YWgzck5oUWQ2dzB5b1FneDNZSlNPNHc0UGlVZkNraXhPdHMteUpuelgtY1JB?oc=5",
-    "pub": "Fri, 25 Dec 2026 07:10:25 GMT",
-    "src": "Vietnam.vn",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    59866.37,
    45358.29,
    46930.45,
-   49377.89
+   49413.06
   ],
   "vixts": [
    0.829,
@@ -3326,7 +3326,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-25T16:02:49+00:00",
+  "checked": "2026-12-25T16:12:16+00:00",
   "openai": {
    "found": false
   },

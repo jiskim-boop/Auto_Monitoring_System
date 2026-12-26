@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:02:23+00:00",
+ "updated": "2026-12-26T21:12:09+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49373.61,
-   "chg": -0.97,
-   "chg5": 9.76,
-   "chg20": 6.39,
-   "sma20": 47017.4,
-   "sma50": 56077.16,
-   "sma200": 68807.43,
+   "price": 49359.94,
+   "chg": -1.0,
+   "chg5": 9.73,
+   "chg20": 6.36,
+   "sma20": 47016.71,
+   "sma50": 56076.88,
+   "sma200": 68807.35,
    "high3m": 81267.59,
-   "reg": 49373.61,
+   "reg": 49359.94,
    "pre": null,
    "post": null,
-   "regClose": 49373.61,
+   "regClose": 49359.94,
    "sess": "reg",
-   "mt": 1798318915,
+   "mt": 1798319495,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "OpenAI’s Greg Brockman on the road to an IPO—and the race to keep humans in control of AI - Fortune",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjZURUhWaE9oRFZXV0IyZlVndkUxeDd6djVSc0RxRDFZMTdjQmR4em44LUM3bG9nam5wd0hjbWI5WFN2ektETTIzQUt3M2piMV9OUWNTbTJORmJScUVRaUU0Q1JKVE5lZEFlM2ZBUWtJanlrU0x5UGFUbF9ETUpFcg?oc=5",
+    "pub": "Sat, 26 Dec 2026 21:00:00 GMT",
+    "src": "Fortune",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok - MLQ.ai",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
     "pub": "Sat, 26 Dec 2026 19:18:58 GMT",
@@ -1355,14 +1363,6 @@
     "title": "Opinion: US Hyperscalers to Spend “Around $1.7 Trillion” in 2027, per Morgan Stanley’s Serena Tang. So Who Collects the Most? - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNM2FuNXdFUzlVRmIxM0EyeEZlMjdPYkh1UWl3eVdTbzVqSXZybHJ5U2NaUG5zUkgwb2ZZZFA5dmo1dU5zWGJCOHhwR1RiOFc4cmxENnZrVlQ3bGhmNWRuR1R0b0NzeFhsS3k0NG5uUFc3N1prUjJ5QjhfVERSSTRmaVhJWUpYakVHRldXeTZjeGN3T0NBQWtoendLYzE4UGJWVXFfaklxaVY4LXpacjRXTGNPYVV5c1Frd282RXl6WWV6YlpGblRhLWlhR0NISTNCTnhnUTA5NkhBcmk2ZlEzOXNzTndzaVlfUWNJcXFNbVo0X2FhaW9LMG5CUnQzRy1sTXRXRzNBVHZiSTZxZTJOd1VNTGpXU0dSVVExdWFmNA?oc=5",
     "pub": "Sat, 26 Dec 2026 15:26:54 GMT",
-    "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR3NON1ppenZ5MWxqenNKcDl3SHVWUXVsTUU3R2x1ZDljSExXY1BUS3B3VEdJeXFVN0lpcHRtRFgxVnl3dGdJX2JET19Xa0tiQ1BfXzdIc2hyblMzTmxubW1hY2VJUDNPY1dVLTNoaVB5blIzdUFJTTI1dGlkdjA4b1dYcTJUQkNoSlBvRnp3M3I3VnBBSUhEODUxTU5zY0VLc2JnY2wxY1E4eHA4dk1saFNiRDlOVmhrYUl1YXJ2OElrZGIybDlaNkFLeE9IR0pBeXNWdC1SV2laRzl0MWpZ?oc=5",
-    "pub": "Sat, 26 Dec 2026 14:59:22 GMT",
     "src": "TIKR.com",
     "trig": false,
     "geo": false
@@ -1765,7 +1765,7 @@
    59321.42,
    43018.34,
    47602.06,
-   49380.75
+   49360.27
   ],
   "vixts": [
    0.829,
@@ -3352,7 +3352,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-26T21:02:15+00:00",
+  "checked": "2026-12-26T21:11:59+00:00",
   "openai": {
    "found": false
   },

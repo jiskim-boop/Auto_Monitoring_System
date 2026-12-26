@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:02:54+00:00",
+ "updated": "2026-12-26T12:12:21+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49229.49,
-   "chg": -1.26,
-   "chg5": 9.44,
-   "chg20": 6.08,
-   "sma20": 47010.19,
-   "sma50": 56074.27,
-   "sma200": 68806.64,
+   "price": 49246.82,
+   "chg": -1.22,
+   "chg5": 9.48,
+   "chg20": 6.11,
+   "sma20": 47011.06,
+   "sma50": 56074.62,
+   "sma200": 68806.74,
    "high3m": 81267.59,
-   "reg": 49229.49,
+   "reg": 49246.82,
    "pre": null,
    "post": null,
-   "regClose": 49229.49,
+   "regClose": 49246.82,
    "sess": "reg",
-   "mt": 1798286537,
+   "mt": 1798287108,
    "ok": true
   },
   "USO": {
@@ -1370,6 +1370,14 @@
   ],
   "macro": [
    {
+    "title": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world - The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWxSazJVVG9KV0MyUGlLN1BVYUVybzU2UlE1LWFOem1na0t6SXgwSDZmRjhKUFk5SmEzajUyOGZGVlJGNk8tSjhrZjVaMU5FT1Q3WGs5VnUyOHlfQUNjbjdhNmFlMlQxMVdST2huWjR2RUFIZy11ZGRQZlQ2ajJrVENRMWZMMnFfazZaM1JoV3BxZEJRaTF3VDI1T01zSkpSdzNqRl8tME1QZV9xS3FUOTZSdw?oc=5",
+    "pub": "Sat, 26 Dec 2026 12:00:00 GMT",
+    "src": "The Globe and Mail",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Middle East Risks Push Up Oil Prices, but Taiwan's CPC Freezes Fuel Prices: Gasoline and Diesel Unchanged Next Week, Cumulative Absorption Reaches NT$38.58 Billion - BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02ZjB2dUZubnNwcGpzd2lhRXI3Z01PVGE5dU1EbVQ5Q2NKaUJLalItbG9EU1VpdUtDTmsxR082bmphb3plbW04aFpSTWNsbUVyVFhmazFsblVQaFhIODRqWnpnU1hETHlyNFdieUo0S3laRE9PYVE?oc=5",
     "pub": "Sat, 26 Dec 2026 10:35:00 GMT",
@@ -1408,14 +1416,6 @@
     "src": "Benzinga",
     "trig": false,
     "geo": true
-   },
-   {
-    "title": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027? - The Economic Times",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5",
-    "pub": "Sat, 26 Dec 2026 04:50:13 GMT",
-    "src": "The Economic Times",
-    "trig": false,
-    "geo": false
    }
   ],
   "flow": [
@@ -1765,7 +1765,7 @@
    59321.42,
    43018.34,
    47602.06,
-   49222.85
+   49246.82
   ],
   "vixts": [
    0.829,
@@ -3352,7 +3352,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-26T12:02:42+00:00",
+  "checked": "2026-12-26T12:12:13+00:00",
   "openai": {
    "found": false
   },

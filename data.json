@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:12:07+00:00",
+ "updated": "2026-12-26T08:22:13+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49230.86,
-   "chg": -1.25,
-   "chg5": 9.44,
-   "chg20": 6.08,
-   "sma20": 47010.26,
-   "sma50": 56074.3,
-   "sma200": 68806.65,
+   "price": 49136.06,
+   "chg": -1.44,
+   "chg5": 9.23,
+   "chg20": 5.88,
+   "sma20": 47005.52,
+   "sma50": 56072.4,
+   "sma200": 68806.14,
    "high3m": 81267.59,
-   "reg": 49230.86,
+   "reg": 49136.06,
    "pre": null,
    "post": null,
-   "regClose": 49230.86,
+   "regClose": 49136.06,
    "sess": "reg",
-   "mt": 1798272697,
+   "mt": 1798273300,
    "ok": true
   },
   "USO": {
@@ -1270,6 +1270,14 @@
  "news": {
   "credit": [
    {
+    "title": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
+    "pub": "Sat, 26 Dec 2026 03:31:23 GMT",
+    "src": "DD News",
+    "trig": true,
+    "geo": false
+   },
+   {
     "title": "CoreWeave Debt: a 15% Loan Costs $150M a Year per $1B - FourWeekMBA",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVVWVjVSSE5rcnF1Y3pBbkswZXlsYnppam5xbFphQktaWm1CVU5mNjRZWVRWM3lUOWV0NnFua0lxd21KcTcxakV5RHhtTi1pMVZpQmhoaXBDdWJBRkI0Yk44cENoS0gxb2laVm5QMlRURXg3Y1NGWUloRXp3YmpKSw?oc=5",
     "pub": "Fri, 25 Dec 2026 21:34:36 GMT",
@@ -1308,14 +1316,6 @@
     "src": "Seeking Alpha",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "S&P’s Cut Dents Nvidia’s Role as “AI’s Central Bank.” CoreWeave Is the Real Loser - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmRIVWJWX0R2SnhDRWJPWERRR3Z2UTNBNndfdXE5SWUxa0FJcHo3eHBjbmRwUnZZZy1MbUhQQ1hBczE0Ujcwc0JjanFyVlplcXVwR2lZSGY5WmU4ZGVYWXdzLUh3RGc5cThVVlJaWWkxWUtCdVdTVTJqZ0lhWDRFR1A0NGI2NjB3YlJZVGV1U2FmX0ZLUHZNT29jM1M4Z0FLUlE?oc=5",
-    "pub": "Thu, 24 Dec 2026 23:15:00 GMT",
-    "src": "TIKR.com",
-    "trig": true,
-    "geo": false
    }
   ],
   "fundamental": [
@@ -1344,6 +1344,14 @@
     "geo": false
    },
    {
+    "title": "Custom ASIC Chips Projected to Overtake GPUs in Global AI Shipments - Technetbook",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0hQRGhiLUk2X2dNMHZlcFVJbmdjVkZNeUVCc0loYUMyU2hVT0pseDVDQzVrZW5yLWt3ZXY5YWpubGF0cF85MWQ5SG1UWk1jcG5tODFlTF9WTXhaMEZsWU4zQmdyWXdWaEQ3NjZyQXBvenFIR1E5ZUg5Ykw3dVlVNm9zeDlwSUZk?oc=5",
+    "pub": "Sat, 26 Dec 2026 02:14:00 GMT",
+    "src": "Technetbook",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "The United Compute platform compared the purchase and rental prices of 17 graphics accelerators in 2026. - GameGPU",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0lzOHlUSjVLS0szLS1PSDlGWEhEN0VoRnVsZGZ4TXdPc3RXUHBvMl95WVMyV2V5NmxEZkI5VHdsd2l1YmV0SllucGN6eEhFbXNFREV3TTJqMHNKOTJ0X3RzNGpsQm1HLWMtOVNpemVLMHdjek5OQTVrYkVUMXVvdGhubFQ3RXl4eUo0bkdHZzdkZUNtOUtLVnF3VzgwajdTNHNoX21RMXVxWlZyUWNRTm5mRy02bUcxUUNydUtkUTZaZExFQWdNenBodko2dw?oc=5",
     "pub": "Fri, 25 Dec 2026 22:09:30 GMT",
@@ -1358,14 +1366,6 @@
     "src": "TIKR.com",
     "trig": true,
     "geo": false
-   },
-   {
-    "title": "AI Market Correction in 2027: Could It Trigger a Crisis? - Eurasia Business News",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTUJ6ZUN2V01oSXJyUlE0YmpSS1dqRm5Td1BIN0NVbGtkMy1TM1NpVFZXMXVYSjZtWWVRZXRoN1VxNFVTZWU3ZEtVbzZ6LXlDQ3NOUmdpUDNnUmtVT0pDb1pZQTI3Q1F4NTNIOWp5d3dJUVo2SG45RUtQZ25ULWZfbkFBRm5uV3ozbC1iOTFWNjVYVmxa?oc=5",
-    "pub": "Fri, 25 Dec 2026 21:07:56 GMT",
-    "src": "Eurasia Business News",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
@@ -1374,6 +1374,14 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORGFBZTdGbm9xUktQdGlscHkwRzhJUWxjMzRnY2hwT2dMWUZRNW1nbU1fNXJuUkRObi1KeWVudUhZbWpQaWZWNHN0cUZHR2d0T1hBZk84akNPa2dSTFFnbFhvT244MVhkVElWZWpLdjRFUW1pUDJON3lfbUVZUTFnSm90cWdlVmNTR2tTYUR5OUdQR0Y2cWJuZ0YxMA?oc=5",
     "pub": "Sat, 26 Dec 2026 07:34:37 GMT",
     "src": "Invezz",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil markets are becoming harder to control as supply resilience challenges geopolitical risk - IOL",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1lvSDN5emc1YUNfc2FmMHFUaGxuMVlMUjUwTmFEYjR0elZoeWlBTkZOZTBNOXV4UmdNM0Rsd2RaMjJuVmlvOWQxSzY0aDZ5VGhTLWx0WTJKSkNmbVpKcGNKd01WbUJnTjRUcmlVZXJXVEp1dUdoS1YxbS1YVEJvTk1QeGRpVjFqVC1mS1lHS2cwLWlWQkNIWGw3ZjJsTXBFM00wcWxua1VyaFZJV091RFM0Yk9QRjZfcUxBM18ycjlXcmFNNVJHbUc0aWdZQQ?oc=5",
+    "pub": "Sat, 26 Dec 2026 06:45:01 GMT",
+    "src": "IOL",
     "trig": false,
     "geo": false
    },
@@ -1392,14 +1400,6 @@
     "src": "Benzinga",
     "trig": false,
     "geo": true
-   },
-   {
-    "title": "Oil markets are becoming harder to control as supply resilience challenges geopolitical risk - IOL",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1lvSDN5emc1YUNfc2FmMHFUaGxuMVlMUjUwTmFEYjR0elZoeWlBTkZOZTBNOXV4UmdNM0Rsd2RaMjJuVmlvOWQxSzY0aDZ5VGhTLWx0WTJKSkNmbVpKcGNKd01WbUJnTjRUcmlVZXJXVEp1dUdoS1YxbS1YVEJvTk1QeGRpVjFqVC1mS1lHS2cwLWlWQkNIWGw3ZjJsTXBFM00wcWxua1VyaFZJV091RFM0Yk9QRjZfcUxBM18ycjlXcmFNNVJHbUc0aWdZQQ?oc=5",
-    "pub": "Sat, 26 Dec 2026 05:05:19 GMT",
-    "src": "IOL",
-    "trig": false,
-    "geo": false
    },
    {
     "title": "US warship spotted near Cuba as fears of military invasion soar after Trump promise - Daily Express",
@@ -1765,7 +1765,7 @@
    59321.42,
    43018.34,
    47602.06,
-   49224.68
+   49154.41
   ],
   "vixts": [
    0.829,
@@ -3352,7 +3352,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-26T08:11:58+00:00",
+  "checked": "2026-12-26T08:22:03+00:00",
   "openai": {
    "found": false
   },

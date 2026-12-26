@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:34:50+00:00",
+ "updated": "2026-12-26T10:36:43+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49003.69,
+   "price": 49004.68,
    "chg": -1.71,
    "chg5": 8.94,
    "chg20": 5.59,
-   "sma20": 46998.9,
-   "sma50": 56069.76,
+   "sma20": 46998.95,
+   "sma50": 56069.78,
    "sma200": 68805.42,
    "high3m": 81267.59,
-   "reg": 49003.69,
+   "reg": 49004.68,
    "pre": null,
    "post": null,
-   "regClose": 49003.69,
+   "regClose": 49004.68,
    "sess": "reg",
-   "mt": 1798281264,
+   "mt": 1798281375,
    "ok": true
   },
   "USO": {
@@ -1270,38 +1270,202 @@
  "news": {
   "credit": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
+    "pub": "Sat, 26 Dec 2026 03:31:23 GMT",
+    "src": "DD News",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave Debt: a 15% Loan Costs $150M a Year per $1B - FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVVWVjVSSE5rcnF1Y3pBbkswZXlsYnppam5xbFphQktaWm1CVU5mNjRZWVRWM3lUOWV0NnFua0lxd21KcTcxakV5RHhtTi1pMVZpQmhoaXBDdWJBRkI0Yk44cENoS0gxb2laVm5QMlRURXg3Y1NGWUloRXp3YmpKSw?oc=5",
+    "pub": "Fri, 25 Dec 2026 21:34:36 GMT",
+    "src": "FourWeekMBA",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Kayne Anderson BDC: 13% Yielding BDC To Buy (NYSE:KBDC) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGFITTVFQm1LMVBRRkc0TFZsZnpFVGtaN202T3VOSXRhVlg1OFR4OFJwX0tvd0N4bTBIVXpVUEdpbVlEYVpjbEs5Y0k2SGYwSzdCRUdrM3lGSWdROTR0Y3FST2lSYV9TWFljOHhTZHRvZlROWUxaZlg3U2dySktuekZoeTNXYy1BdGhQVk1GQkZGb2Qw?oc=5",
+    "pub": "Fri, 25 Dec 2026 14:15:00 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Year-End Review of the Bond Market: Global Debt Issuance Hits Record Highs as AI-Driven Bull Market Faces Major Debt Test - 富途牛牛",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGFpYmhXUkV1OGFZWnE2bnBfQ2Fick5yN29zbXgzOFFqcjRQWk5aOU51QV93cTVidDRwOHJQMnZ6aDQxd0tLQXV3OTREU0ZKUTF6NHpJd2VjUzluZmRPM0ducW5McXBfNDQtVk4zcjhQdS1OMU9qNlEtQVlGbnlTY2JwNDY1QUMwcjRkcWIyTmNWbjlWXzN2SnMyMjYySjA?oc=5",
+    "pub": "Fri, 25 Dec 2026 13:17:00 GMT",
+    "src": "富途牛牛",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave's rapid growth and debt-funded expans... - Pluang",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDIyeXVoZ2RXb0ZjU24yX29TOVIydDlkVnhjVHdCUU5FTElOQUhqTFJsRXdyOXhFdHZIdlkxZm5uZnNNSU9fWnVFMDJiNFpwVVI3dVMyMWJXdVNMTnJlY2hlVHFkekRkejFZeExQU0JPXzh3TzJ2R1NkRWpYTFRtTWN3?oc=5",
+    "pub": "Fri, 25 Dec 2026 13:03:26 GMT",
+    "src": "Pluang",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Virtus Newfleet Multi-Sector Bond ETF Q3 2026 Commentary (NFLT) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnNzUUhBdnlNel9nM0F2Y3p5WUNTUE00dUJPWEl3Mlp2VmhaUXdVZUlGeDhRYTkwUE5abFhZREs3SE5RTjQ4NHhJdnU0aUZidVBxRFpLdDdFb3N1b1N2cFNlVmRKNUZqN2NCZWktRWpaWWJUVjdkRm90Y21mcjlFaU5KLWNxSzkwWTh6ZWJ2VE5jM0Jsbkt0NGRRSnFzZw?oc=5",
+    "pub": "Fri, 25 Dec 2026 04:30:00 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
    }
   ],
   "fundamental": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Can Nvidia and the Hyperscalers Both Win in 2027? Man Group Exposes the Contradiction at the Heart of the AI Trade - The Dark Side Of The Boom",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9ITHRFMVRBZEtHc1E3dUpSUHh0bGY0c3JFNGkwdXVGV3BOYVRtVTZFRGZsZGNZZVBpQkRiemF0LUc5YUpUMGxnRGpoR1dZZmlBT2lzMUNqX0U1bU5MZlJ2TGtMdlhLTFlSZVRoa3ZTRDVXYl9waFpHTmpTREc0YzZaRnBOQlk?oc=5",
+    "pub": "Sat, 26 Dec 2026 10:02:07 GMT",
+    "src": "The Dark Side Of The Boom",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Mustafa Suleyman: AI labs train models with 10x compute, 100x due next summer - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHJ1V083M1BlYTJxcVExZHpEbWI3QlNIVVZCYjNOajRmOUhMeU90czZTbHlONEVhbDV5dDVuUmJuVHMxR05QcjZoaVF3akZ0YktPckRwbmZ1cUs2MmlIWDBKOER4Rld4X05oU0RweTlyTzRJV3dqUjRoWjEtTE1PejUycS1DMzRCYW5YZlZJZGdHS2VlSUZxTFhxeC1NOHNMUHJnYnln?oc=5",
+    "pub": "Sat, 26 Dec 2026 09:05:12 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Elon Musk Calls OpenAI a ‘Side Hustle’, Revives Larry Page AI Safety Dispute - https://ascendants.in/",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR2dUbkhOTTIydjRQRGk3WGloRkZHdVIzbFBMdWZFRWp1MnJ5Njh5cVFSWHRyNE1qZS1Vel9TVVNYTklyMy1VaW9iNTNaMUEtU1RwX1FzLXpoR1pob3VpRWtIYjRqRUZTTFpRWmQ4ZjlnOWx5cGxmQXlNYndVWXplazF0cUpQanJBLWM5Y25yeF9WNFBPeDNGRDQ2enFKOUJsQTY3anlTdVg2cUdReGtaRXRuTmdxNVhaUFZQWFNDN0JlU3cwSEEwbA?oc=5",
+    "pub": "Sat, 26 Dec 2026 07:48:44 GMT",
+    "src": "https://ascendants.in/",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability - Payload Space",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
+    "pub": "Sat, 26 Dec 2026 07:16:10 GMT",
+    "src": "Payload Space",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "North Korean hackers reportedly used AI chatbots to steal over $400 million in crypto - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tUWFfUlktSzdvOUJMeXZnNTRBRHZXWHZyY2R2amc3Ui14aUR6WXVnNm44VEFUbmNrNXlsSzd6Zm1tSVcwLW1NQy1Kb2N4TUdxbkJWVmtzeE1ienhWUkl0WTZ0Wjh4ZFVYRW1UQlJERkk5U2d2Ylc4eUdfeVVaQQ?oc=5",
+    "pub": "Sat, 26 Dec 2026 05:39:45 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObWZnRGNfeGdnOEtfd2JQc3BVZERFMkRjMkI2bXRITmtGMVR2UjFORGRzSi1CN2R5WnJFRHJuQldpSmxUa3laVGtoMXZaUl85ak5pQWd2NVZsdzcyV0Yycml6QUhfaWRZeTMzYzZBWHUzTVhMQ0Rad1hTd1haTHo3VkdYQURYZVZHekE2QktrUlBvcWFXbXFjYWEwLVM1R3hCYlhtWmNSZEZvT25iTkxpTERjTmxsZUY2Znk1aGwydWNUeFFrN3loZkhVNFBTRUFtTzU2S1hRZF9qZ1JVcnIwSUZRNkNINDNPQTJV?oc=5",
+    "pub": "Sat, 26 Dec 2026 04:45:21 GMT",
+    "src": "The Globe and Mail",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Oil markets are becoming harder to control as supply resilience challenges geopolitical risk - IOL",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1lvSDN5emc1YUNfc2FmMHFUaGxuMVlMUjUwTmFEYjR0elZoeWlBTkZOZTBNOXV4UmdNM0Rsd2RaMjJuVmlvOWQxSzY0aDZ5VGhTLWx0WTJKSkNmbVpKcGNKd01WbUJnTjRUcmlVZXJXVEp1dUdoS1YxbS1YVEJvTk1QeGRpVjFqVC1mS1lHS2cwLWlWQkNIWGw3ZjJsTXBFM00wcWxua1VyaFZJV091RFM0Yk9QRjZfcUxBM18ycjlXcmFNNVJHbUc0aWdZQQ?oc=5",
+    "pub": "Sat, 26 Dec 2026 08:05:19 GMT",
+    "src": "IOL",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Predictions for markets, crypto, oil and economies in 2027 - Invezz",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORGFBZTdGbm9xUktQdGlscHkwRzhJUWxjMzRnY2hwT2dMWUZRNW1nbU1fNXJuUkRObi1KeWVudUhZbWpQaWZWNHN0cUZHR2d0T1hBZk84akNPa2dSTFFnbFhvT244MVhkVElWZWpLdjRFUW1pUDJON3lfbUVZUTFnSm90cWdlVmNTR2tTYUR5OUdQR0Y2cWJuZ0YxMA?oc=5",
+    "pub": "Sat, 26 Dec 2026 07:34:37 GMT",
+    "src": "Invezz",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Iran War Spills Into Kuwait as Tehran-Backed Militia Claims Attack on American Military Base, Defying Ira - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjhKRW5DeVk5T1VnOHp5QlhHZUFMaVEwVUZSbGxCbV9pV0Zzc1dUSXowLVZ4ZzNKQ2JxX0lXb2p6UGVtSW5NZjZtX3V5VjNMQWw5YVZOM0dESHN6LXFLdVJ3a0llbXc3VVR4U1VtWFRiY2xqQ1h4ZjFqN3FQQkdrakNVUQ?oc=5",
+    "pub": "Sat, 26 Dec 2026 05:08:41 GMT",
+    "src": "Benzinga",
+    "trig": false,
+    "geo": true
+   },
+   {
+    "title": "Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027? - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5",
+    "pub": "Sat, 26 Dec 2026 04:50:13 GMT",
+    "src": "The Economic Times",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "US warship spotted off Cuba over Christmas amid potential military strike - Forex Factory",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQWVMbk5jMG1RbEplakQwbjQ2Uk1NTTd3N3dwdUh3V0h6S2dBZlE5czlmUTdnSzN5RUYxbmhKYXZmc2JsZ2ZZdlF2aXBFN0pQNml4NjZ1b2lCVldicWROOTBDTncwNHc4d0M4Q0xVTTlLdEpUQzJKZ2hCeHJNQUFlWnhOaWFCY0VqMUtHUGZYaWEzZE3SAZgBQVVfeXFMTmZhd2RESTQ4MVRpbXExQXRxWElRZXc4Z1ktdm1mMlBJOFJRTVF2M3plTE9KSmhBXzJsaUdyQUN0QjY5Mk9qdDNNY2JZcmY0NjV1NGZQelFMaTFKY3NYSThlNzRrbHBkZmpGdFpmNEJNYUhDV3lXQnBBTGpHNkFNbXhuRlBKRVpqdkY0ZDc5LXlhOHVZQm84cHY?oc=5",
+    "pub": "Sat, 26 Dec 2026 04:09:00 GMT",
+    "src": "Forex Factory",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "US Warship Spotted Near Cuba: Should Oil Markets Brace For A Geopolitical Shock? - Times Now",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWGptbk5MM0NMUWloNU41YV95ck81WDRWc1otalhJM1VPeFZrSXBiZXZDanczd19RMTlDQy1acEJUV3RaVUVyWHExelBNSHZXd0h1dkJXOXhqTHNnOTIyQm9GY18td3pwR3hlcTl2SEQwUE85UlhGeE8zREd0R0VVcWNTV2lYVVFDVGx6YnkxRk9DMHhRQkc0OGE2S2VKcGZKaDh0MzBNcmZTZkphcjlsQWlxR0t4b21sdnp5T0NwN1JJM2JRLUd1U2VRVU5jeF94ZnA5WmJvNTZMdGRjS015bFdQdFHSAeoBQVVfeXFMTS1TdThBWVBUZktHcHFOOE4tYU5CTFZ5M2ZEanM5djhvWmJMNnlVV2JWbWstc292OGRoSDRQQVBjRUtVaTRyejFIMDNXRnMyUXFfbkkxT3JCS0o1YWs5cmdiTFd2YkNLeUQwVENwTnFLX3FuLTQ5UTJ5T1p2TkJlbURkcnNtd3JyMEs5cGUxbUNGV2NjUno3NDFXUUtFWHcyclBSSVR5UjZ2b2JBVXlPeWdSRTllaUh4UHVJM0VXel9hakJKaE81aU5VNzhLN2dyNjAyMlJsNWNMV1VOcUdESjFhVU9wU01IT1V3?oc=5",
+    "pub": "Sat, 26 Dec 2026 02:41:07 GMT",
+    "src": "Times Now",
+    "trig": false,
+    "geo": false
    }
   ],
   "flow": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Oil Futures End Mixed Ahead of Holiday Weekend - WSJ",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5",
+    "pub": "Sat, 26 Dec 2026 09:25:30 GMT",
+    "src": "WSJ",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Japan's yen sits near 162 as holiday trading raises intervention risk - Startup Fortune",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0YxV0NRSUFQcG1UVWxRdS1teWVBV3Z6ZnNrTDlzcVJGT3RyUWZUVFdCX080Y3V3M2ZuZ3lZVEhIV0Vwaks0Z01XcGFqaGRHb01ZSWNGRkc1LUlWRmcycklxRHRWNWdEdFE5eWlITWtxbmYzSWpLVjdPVUtQTnpQenpVTmw3dUlmQ0Y0XzR3Q2VKdTNXcGNSYWtsYmM?oc=5",
+    "pub": "Sat, 26 Dec 2026 05:37:26 GMT",
+    "src": "Startup Fortune",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Gold Prices Could Average $4,500 in 2027 as Investors Seek Safe-Haven Assets - Tekedia",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNXZEQU9Ma29KSkkycjY4d2FyZmJBQ2JwLXpIYTVJd0p5WFVfVklCaEtYU0I5T2p0ajRCdnVGdThiLVlvcHF6VkFFTVhlSXMyY19ZY0JWX2tzaFdTN0hTZmtjckx6QXByS2J2aFRCcVRDcldIeE1SdW1wcWxpalV3MzVKdXNtekNsbEttWEdLZ2NvUEFKMG9VR2FiSTNjY1dI?oc=5",
+    "pub": "Sat, 26 Dec 2026 04:39:23 GMT",
+    "src": "Tekedia",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMVJleEROTS1UTVJuLTFIMWtiOTdsV0dfUnRlb0Z2UXpUWjkwTzNTVkVUX29kRmd3Q09sTU9iQ3lRVlpaOGNHQnhBeTFwelQ4alQyLVNMS2V3N3gtWkg3YldEREY4WDR0SXBIaERnejN2ZER6TXRvbm94UTBjNGRXbklfUC1BaFZ3am1RTTQxUWVLX0NVQ0pBZGo3aw?oc=5",
+    "pub": "Sat, 26 Dec 2026 00:11:00 GMT",
+    "src": "Yahoo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Japan's SBI to Launch Yen-Based Tokenized MMF - bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TUkNqRWNTYk5qbHpuVGlTeFdYU0JUbnZaU0RPRnhFc1U0czV0N2tpSXF1RkxxaldKTzEzbDVEUVBxLUVtUGNfTlNfX0g4QVMwUmlIdw?oc=5",
+    "pub": "Fri, 25 Dec 2026 23:34:06 GMT",
+    "src": "bloomingbit",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Tokyo Core CPI Rises 3.1%, Highest in 18 Months, Raising Odds of Another BOJ Rate Hike - bloomingbit",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80XzNzcFNGOW94alpkUkprNVFlMEhZSjdDeUVNdGdUUUlpN1pMLXlDdkNRM2lXSjM4YWRjemp2cTN4LXhFVnIzS3JrbmMxTGxDdlJnWg?oc=5",
+    "pub": "Fri, 25 Dec 2026 20:23:20 GMT",
+    "src": "bloomingbit",
+    "trig": false,
+    "geo": false
    }
   ]
  },
@@ -1601,7 +1765,7 @@
    59321.42,
    43018.34,
    47602.06,
-   49005.54
+   48987.4
   ],
   "vixts": [
    0.829,
@@ -1720,9 +1884,9 @@
   ]
  },
  "summary": {
-  "text": "어제와 비교해 눈에 띄는 변화는 없습니다 (기준 2026-12-25)\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁게 짓누르고 있고, 주가 흐름과 변동성, 신용시장은 아직 버티는 국면입니다.\n하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 반대로 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼집니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 실질금리가 내려와 금리 부담이 줄어드는지가 다음 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 28/60거래일)",
+  "text": "어제와 비교해 눈에 띄는 변화는 없습니다 (기준 2026-12-25)\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁게 짓누르고 있고, 주가 흐름과 변동성, 신용시장은 아직 버티는 국면입니다. (뉴스 기준) Iran War Spills Into Kuwait as Tehran-Backed Militia Claims Attack on American …\n하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 반대로 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼집니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 실질금리가 내려와 금리 부담이 줄어드는지가 다음 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 28/60거래일)",
   "change": "어제와 비교해 눈에 띄는 변화는 없습니다 (기준 2026-12-25)",
-  "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁게 짓누르고 있고, 주가 흐름과 변동성, 신용시장은 아직 버티는 국면입니다.",
+  "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 실질금리 부담이 가장 무겁게 짓누르고 있고, 주가 흐름과 변동성, 신용시장은 아직 버티는 국면입니다. (뉴스 기준) Iran War Spills Into Kuwait as Tehran-Backed Militia Claims Attack on American …",
   "outlook": "하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 반대로 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼집니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 실질금리가 내려와 금리 부담이 줄어드는지가 다음 갈림길입니다.",
   "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 28/60거래일)",
   "stance_lv": 2,
@@ -1740,7 +1904,7 @@
    "regime": "실질금리 부담이 가장 무겁게 짓누르고 있고, 주가 흐름과 변동성, 신용시장은 아직 버티는 국면입니다.",
    "outlook": "하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 실질금리가 내려와 금리 부담이 줄어드는지가 다음 갈림길입니다."
   },
-  "_geo": "",
+  "_geo": " (뉴스 기준) Iran War Spills Into Kuwait as Tehran-Backed Militia Claims Attack on American …",
   "_base": {
    "d": "2026-12-25",
    "f": {
@@ -3188,7 +3352,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-26T10:34:43+00:00",
+  "checked": "2026-12-26T10:36:37+00:00",
   "openai": {
    "found": false
   },

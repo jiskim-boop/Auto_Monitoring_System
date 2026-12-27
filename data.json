@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:32:13+00:00",
+ "updated": "2026-12-27T14:42:03+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49772.73,
-   "chg": 0.96,
-   "chg5": 3.73,
-   "chg20": 5.0,
-   "sma20": 47132.06,
-   "sma50": 55556.14,
-   "sma200": 68751.34,
+   "price": 49969.03,
+   "chg": 1.36,
+   "chg5": 4.14,
+   "chg20": 5.41,
+   "sma20": 47141.88,
+   "sma50": 55560.07,
+   "sma200": 68752.41,
    "high3m": 81267.59,
-   "reg": 49772.73,
+   "reg": 49969.03,
    "pre": null,
    "post": null,
-   "regClose": 49772.73,
+   "regClose": 49969.03,
    "sess": "reg",
-   "mt": 1798381901,
+   "mt": 1798382493,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5",
+    "pub": "Sun, 27 Dec 2026 11:14:00 GMT",
+    "src": "Business Insider",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Musk Shares Grok Model Scores, With xAI’s Best Ranking Sixth - TOKENPOST",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvZFJBejd3WWZSZGlYOUJzQ3dGR21WVm9lUmtYSUNHOVN4R2ltUzNHckxoQzVGV2N5ZGlKV2FKT0F6VEI4UnZoMFgwcXUwV2NxYTA1MW45X2NUbHM?oc=5",
     "pub": "Sun, 27 Dec 2026 10:29:50 GMT",
@@ -1340,14 +1348,6 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2JLaHlBNEdjVnctdTFlYW9uVXdpdGhnS0loa0pha2haUkJXcm5BZW1icVNHYURRUFB1ZXUzWTBNV2doTjhUSGVSOUxQYmk2MFJQbGVPTWhqaXBySlBrSzYzZVZ4TnJpVm9FeEwyVXl5VndlYW9OLUloVDI1TXpwZHFXekFyRjgxRG9VUkE5blhJOGM?oc=5",
     "pub": "Sun, 27 Dec 2026 09:21:03 GMT",
     "src": "shattered.io",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Ant Group AI team joins global backlash to block Anthropic from using its models - South China Morning Post",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
-    "pub": "Sun, 27 Dec 2026 08:59:17 GMT",
-    "src": "South China Morning Post",
     "trig": false,
     "geo": false
    },
@@ -1765,7 +1765,7 @@
    59959.48,
    46408.95,
    47585.77,
-   49778.51
+   49948.96
   ],
   "vixts": [
    0.829,
@@ -3378,7 +3378,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-27T14:32:06+00:00",
+  "checked": "2026-12-27T14:41:55+00:00",
   "openai": {
    "found": false
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:42:07+00:00",
+ "updated": "2026-12-27T06:52:03+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49288.39,
-   "chg": -1.14,
+   "price": 49291.09,
+   "chg": -1.13,
    "chg5": 9.57,
-   "chg20": 6.2,
-   "sma20": 47013.14,
-   "sma50": 56075.45,
-   "sma200": 68855.0,
+   "chg20": 6.21,
+   "sma20": 47013.27,
+   "sma50": 56075.5,
+   "sma200": 68855.01,
    "high3m": 81267.59,
-   "reg": 49288.39,
+   "reg": 49291.09,
    "pre": null,
    "post": null,
-   "regClose": 49288.39,
+   "regClose": 49291.09,
    "sess": "reg",
-   "mt": 1798353693,
+   "mt": 1798354296,
    "ok": true
   },
   "USO": {
@@ -1165,18 +1165,18 @@
    "ok": true
   },
   "GC=F": {
-   "price": 3646.7,
-   "chg": 0.78,
-   "chg5": -2.35,
-   "chg20": 3.14,
-   "sma20": 3701.38,
-   "sma50": 3849.84,
-   "sma200": 4107.29,
+   "price": 3651.5,
+   "chg": 0.91,
+   "chg5": -2.23,
+   "chg20": 3.27,
+   "sma20": 3701.62,
+   "sma50": 3849.93,
+   "sma200": 4107.33,
    "high3m": 4216.3,
-   "reg": 3646.7,
+   "reg": 3651.5,
    "pre": null,
    "post": null,
-   "regClose": 3646.7,
+   "regClose": 3651.5,
    "sess": "24h",
    "mt": 1798137897,
    "ok": true
@@ -1200,9 +1200,9 @@
   },
   "HG=F": {
    "price": 5.51,
-   "chg": 1.89,
-   "chg5": 1.88,
-   "chg20": 3.39,
+   "chg": 1.88,
+   "chg5": 1.87,
+   "chg20": 3.38,
    "sma20": 5.45,
    "sma50": 5.9,
    "sma200": 6.25,
@@ -1286,6 +1286,14 @@
     "geo": false
    },
    {
+    "title": "CoreWeave’s $132.5 billion backlog supports a $67 price target, while nearly $50 billion in debt remains a key risk. - Pluang",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3V4akh5UWZ4VFlCQXl1WTQ5V2lPSkhrbVBaakgwdGlmSlFJSWVqWGVrYWZYczNxcERUMkcxQi03MVVNZ2FIa0JIenVyODlaVFdlSTZkMEl3TVFtNm1fTjhVajc5VkRvX2RLNThHUkVxdFpCRWZGNVFtR3ZoYk5Oal9aMTU3aEpzdmw4?oc=5",
+    "pub": "Sat, 26 Dec 2026 15:35:29 GMT",
+    "src": "Pluang",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors? - 24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaGx3Y2wxbDVNSWhIY09SSHRYTThSX1VsY2ZKeklSTkwtZGJjRGZyd0NDUDlGeUJXLXpJcFJlWFpSQklra1pfaWpaM1ptTUx3em1FQURZdU5rZldvR3FjZXhYb0dDRXhZdGlkTzhfVkxVTnVzOHdEZE1QZ3NjQXVNTHJGUWRJajJLUEZiTHd5bnNTLUVyeEt3STQ4Z0tKV2hRVENTSnljdjh5Q0hoMlhiQVN5bHJLU1o1U0xfTkpoWmRxVkptWktySQ?oc=5",
     "pub": "Sat, 26 Dec 2026 15:03:00 GMT",
@@ -1307,14 +1315,6 @@
     "pub": "Sat, 26 Dec 2026 11:03:50 GMT",
     "src": "AIMultiple",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
-    "pub": "Sat, 26 Dec 2026 03:31:23 GMT",
-    "src": "DD News",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1765,7 +1765,7 @@
    59959.48,
    46408.95,
    47585.77,
-   49289.41
+   49291.7
   ],
   "vixts": [
    0.829,
@@ -3378,7 +3378,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-27T06:41:58+00:00",
+  "checked": "2026-12-27T06:51:55+00:00",
   "openai": {
    "found": false
   },

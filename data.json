@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:32:16+00:00",
+ "updated": "2026-12-27T06:42:07+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49243.37,
-   "chg": -1.23,
-   "chg5": 9.47,
-   "chg20": 6.11,
-   "sma20": 47010.89,
-   "sma50": 56074.55,
-   "sma200": 68854.75,
+   "price": 49288.39,
+   "chg": -1.14,
+   "chg5": 9.57,
+   "chg20": 6.2,
+   "sma20": 47013.14,
+   "sma50": 56075.45,
+   "sma200": 68855.0,
    "high3m": 81267.59,
-   "reg": 49243.37,
+   "reg": 49288.39,
    "pre": null,
    "post": null,
-   "regClose": 49243.37,
+   "regClose": 49288.39,
    "sess": "reg",
-   "mt": 1798353106,
+   "mt": 1798353693,
    "ok": true
   },
   "USO": {
@@ -1216,18 +1216,18 @@
    "ok": true
   },
   "ZN=F": {
-   "price": 105.92,
-   "chg": 0.03,
-   "chg5": -0.43,
-   "chg20": -1.18,
-   "sma20": 106.32,
+   "price": 105.89,
+   "chg": 0.0,
+   "chg5": -0.46,
+   "chg20": -1.21,
+   "sma20": 106.31,
    "sma50": 106.23,
    "sma200": 107.0,
    "high3m": 107.33,
-   "reg": 105.92,
+   "reg": 105.89,
    "pre": null,
    "post": null,
-   "regClose": 105.92,
+   "regClose": 105.89,
    "sess": "24h",
    "mt": 1798136099,
    "ok": true
@@ -1452,19 +1452,19 @@
     "geo": false
    },
    {
+    "title": "Brent crude oil price on Dec 28, 2026 at 5:00 PM EST - Robinhood",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWFhRWRWQ2dZQjRGTUdpaUljWHNyQnFoNVZSbTliQURwVl9xZXRRTDVpM1VHWnVzMnQ0ZjBuaXZuRUlKVWhxQnIwWUtKZ2FvQ24zQU5TdFFJWTZNRGtUZnk4R015dlk2d3R5c1hRa2pmWGh3cDFxZC1BNnBlbFVxLVo1TVZ1eXFLUy1EVVN1ZjlTUS1XN3FickhyOU9RV3dQOVhvTV82dkdfQUlpenUxOXNMNkMxanhYckp5VGdNMEx3cFo5QlFkWkhn?oc=5",
+    "pub": "Sat, 26 Dec 2026 09:04:47 GMT",
+    "src": "Robinhood",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Citi sees USD/JPY near ¥160 until Fed rate cuts, then falling toward ¥150 by mid-2027 - PrimeXBT",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWldpdFVvR2RJb1Zpa010Z2QyMXVFYnd6UmRIN1NRdC1rVmRwR3ZuNUdNWWs5WFlFMFE1ZHNjT2pmMnJWXzBIenVPMXkxX25xbG80Y1haNzN2TlR4Y2lfTy1mQk5WUWJCb0FNRl9YaGdiMzlQMG5ydWxaYm9KMGhLZW41NU9qZU9WcTA2RGxQaFBWb1NuaFdob3drdw?oc=5",
     "pub": "Sat, 26 Dec 2026 08:01:48 GMT",
     "src": "PrimeXBT",
     "trig": true,
-    "geo": false
-   },
-   {
-    "title": "Japan's yen sits near 162 as holiday trading raises intervention risk - Startup Fortune",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0YxV0NRSUFQcG1UVWxRdS1teWVBV3Z6ZnNrTDlzcVJGT3RyUWZUVFdCX080Y3V3M2ZuZ3lZVEhIV0Vwaks0Z01XcGFqaGRHb01ZSWNGRkc1LUlWRmcycklxRHRWNWdEdFE5eWlITWtxbmYzSWpLVjdPVUtQTnpQenpVTmw3dUlmQ0Y0XzR3Q2VKdTNXcGNSYWtsYmM?oc=5",
-    "pub": "Sat, 26 Dec 2026 05:37:26 GMT",
-    "src": "Startup Fortune",
-    "trig": false,
     "geo": false
    }
   ]
@@ -1765,7 +1765,7 @@
    59959.48,
    46408.95,
    47585.77,
-   49247.61
+   49289.41
   ],
   "vixts": [
    0.829,
@@ -3378,7 +3378,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-27T06:32:08+00:00",
+  "checked": "2026-12-27T06:41:58+00:00",
   "openai": {
    "found": false
   },

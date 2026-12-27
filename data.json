@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:02:24+00:00",
+ "updated": "2026-12-27T22:12:00+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49615.83,
-   "chg": 0.65,
-   "chg5": 3.4,
-   "chg20": 4.67,
-   "sma20": 47124.22,
-   "sma50": 55553.0,
-   "sma200": 68750.49,
+   "price": 49817.54,
+   "chg": 1.05,
+   "chg5": 3.82,
+   "chg20": 5.09,
+   "sma20": 47134.3,
+   "sma50": 55557.04,
+   "sma200": 68751.59,
    "high3m": 81267.59,
-   "reg": 49615.83,
+   "reg": 49817.54,
    "pre": null,
    "post": null,
-   "regClose": 49615.83,
+   "regClose": 49817.54,
    "sess": "reg",
-   "mt": 1798408909,
+   "mt": 1798409491,
    "ok": true
   },
   "USO": {
@@ -1063,20 +1063,20 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 161.8,
-   "chg": -0.01,
-   "chg5": 0.19,
-   "chg20": 1.58,
-   "sma20": 161.15,
+   "price": 161.84,
+   "chg": 0.02,
+   "chg5": 0.21,
+   "chg20": 1.61,
+   "sma20": 161.16,
    "sma50": 159.57,
    "sma200": 159.36,
    "high3m": 162.14,
-   "reg": 161.8,
+   "reg": 161.84,
    "pre": null,
    "post": null,
-   "regClose": 161.8,
+   "regClose": 161.84,
    "sess": "reg",
-   "mt": 1798186782,
+   "mt": 1798409381,
    "ok": true
   },
   "KRW=X": {
@@ -1270,14 +1270,6 @@
  "news": {
   "credit": [
    {
-    "title": "Oracle and CoreWeave Stocks Face Fresh Risk as AI Debt Issuance Could Hit US$940 Billion in 2027 - Stocks Down Under",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96QzBrQ2F3ajc3TnlGMEYzS2Yxb2FiT3I2MlJ2THJXalFaa3F1Ylg0NUVCZkNRdlJUVURUY2IyMEc0OEtIT3BzUjFsRkJZRjRyQUlFVTd1MzRlRE4wSW9tdTJCTG1kcy1PLU5acWt1ZEtWdm1DWWMtaHVR?oc=5",
-    "pub": "Sun, 27 Dec 2026 20:55:30 GMT",
-    "src": "Stocks Down Under",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "PDO: Rate Hikes A Key Threat For 2027 (Rating Downgrade) (PDO) - Seeking Alpha",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakp2WDdWYTFndGszajBrQmNmUlk4UTZjQ2pCdG1OQlBxWlRVdHJnbTE5em9oY2Ywd0swWUlQWEJmRzZ0SERXcW10UGxFNVh0LTdGNTZ1NlBTTmU3ZGsxR0JVWXdkdVRGMzdyck9HcUFxbnBZT3gyX1hrNGlSbl9rcmczbmdPbXZvMmxTSHVUMU0yYmc5S3BlakRn?oc=5",
     "pub": "Sun, 27 Dec 2026 16:30:00 GMT",
@@ -1314,6 +1306,14 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjRpREowRzZ5TVl6WTZzYWYyY1Y5c3dxZ1p5cnpabExmSUpaU2trdjRPLTBYQXZ3SkhJYjNVcUJ2OFo1enNQdXB2M3B4NG53SU5rTnA1MWJNeHJMeE8tNzByREtUYU4ySVdFdWJ5SXdlZHdaM252c0hFXy1DTmxGUTZ1TG53dmVE?oc=5",
     "pub": "Sun, 27 Dec 2026 03:21:40 GMT",
     "src": "Eurasia Review",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "AI Debt Due in 2027: CoreWeave Owes $11B, 4x Meta’s Bill - FourWeekMBA",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4TFlOSzRWYTY5YUx1OXlOQ2tDUUdsQXlKQVRhUFdMUVN6NWNjb0JpcUNZbUx3UGU5ZXRXaTVFTnJXWUhNclAwNnNmVGR1U0NDaGdLRWZZeEh1WXR5a2I3SnE2VHlFZHN6WGRN?oc=5",
+    "pub": "Sun, 27 Dec 2026 00:11:58 GMT",
+    "src": "FourWeekMBA",
     "trig": false,
     "geo": false
    }
@@ -1705,7 +1705,7 @@
    159.56,
    160.74,
    161.41,
-   161.8
+   161.84
   ],
   "uso": [
    148.33,
@@ -1765,7 +1765,7 @@
    59959.48,
    46408.95,
    47585.77,
-   49613.67
+   49799.2
   ],
   "vixts": [
    0.829,
@@ -3378,7 +3378,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-27T22:02:15+00:00",
+  "checked": "2026-12-27T22:11:53+00:00",
   "openai": {
    "found": false
   },
@@ -3528,8 +3528,8 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 161.8,
-   "usdjpy_chg20": 1.58,
+   "usdjpy": 161.84,
+   "usdjpy_chg20": 1.61,
    "vix_chg5": -27.28,
    "hit": false,
    "missing": []

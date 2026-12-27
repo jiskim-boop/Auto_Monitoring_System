@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:51:58+00:00",
+ "updated": "2026-12-27T21:02:39+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49823.7,
-   "chg": 1.07,
-   "chg5": 3.84,
-   "chg20": 5.11,
-   "sma20": 47134.61,
-   "sma50": 55557.16,
-   "sma200": 68751.62,
+   "price": 49765.32,
+   "chg": 0.95,
+   "chg5": 3.71,
+   "chg20": 4.98,
+   "sma20": 47131.69,
+   "sma50": 55555.99,
+   "sma200": 68751.3,
    "high3m": 81267.59,
-   "reg": 49823.7,
+   "reg": 49765.32,
    "pre": null,
    "post": null,
-   "regClose": 49823.7,
+   "regClose": 49765.32,
    "sess": "reg",
-   "mt": 1798404686,
+   "mt": 1798405328,
    "ok": true
   },
   "USO": {
@@ -1320,14 +1320,6 @@
   ],
   "fundamental": [
    {
-    "title": "Grok 1.8T matches or beats frontier models in chip design, Musk claims - Crypto Briefing",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcS03TDIzbGZmWDhicGxRUXcxRUVldDl3VVozLWVnWU1VaHpHNEFQU3J3dlh2eTEzU2wtaExaRGdVZVZhLXRocDl2NW5YWTZGTWh0ZXozeW9IRzg5VWdnLXJrU1c3Q0g3RU1qRA?oc=5",
-    "pub": "Sun, 27 Dec 2026 18:44:22 GMT",
-    "src": "Crypto Briefing",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "James E. Thorne: GPU rental prices fall across every tier - Traders Union",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ3JuLUdVUUgzcW9sOVl1RWdsUlkwZE1LWkpnOVI3cEduVUVpZkExR1F6U0trQTIwV0FyZ2J2YmZtTUN1b05lOWQ4QndITmx2cWpFZDJGR291YzdtUlJlZmNSaVo0VkhaNGp2QXRtWVJvNVFqaEppc1Ytb2RRS0tibmVWX011Y28?oc=5",
     "pub": "Sun, 27 Dec 2026 18:30:55 GMT",
@@ -1366,13 +1358,21 @@
     "src": "24/7 Wall St.",
     "trig": false,
     "geo": false
+   },
+   {
+    "title": "A modder bypassed the block. Vulkan and ran DOOM The Dark Ages on an old GeForce GTX 1080 Ti with 64 FPS - GameGPU",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYjZLYWNsT0ZfTFo4SnpUUm80QzZFbkxCRzZXQzZ1Zkppa2FxX01HLXpDMW9VLWNFMnBjdlJWTTNDbjhJT002cW55RXVHVDYwdnM3b2MxR2czLXdISlBsSXZULW9CbkF5dDBCaUZuZmlqNTBjM00zM09HaGhqakktTU9yV2dSZE01enlBdDFLRUt2TFF1TE5BX190encxTm8wNFoycFFRWEhyV3M1WUZSMWtTNEZnVmZoN0lrT1V4clZNS2dwdHJwQmhPYzJHbHlN?oc=5",
+    "pub": "Sun, 27 Dec 2026 15:37:12 GMT",
+    "src": "GameGPU",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
    {
     "title": "Would a Cuba invasion impact mortgage rates? - HousingWire",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11T3pMd3dvRVZIdFpsa2VOZUhUR1ZnSm5RdEtPZUdHNDFTdC0wYndEOXJJX3FCaDN0ZDVCYVAwSGZnY1RrTFVuQWxmWG5VN0lHaDZ5UlZjU1BWdDJoVE1RWEs2MTByNFZ6T0NUaDNncWJyUVNC?oc=5",
-    "pub": "Sun, 27 Dec 2026 20:36:34 GMT",
+    "pub": "Sun, 27 Dec 2026 20:37:26 GMT",
     "src": "HousingWire",
     "trig": false,
     "geo": true
@@ -1765,7 +1765,7 @@
    59959.48,
    46408.95,
    47585.77,
-   49815.76
+   49792.84
   ],
   "vixts": [
    0.829,
@@ -3378,7 +3378,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-27T20:51:50+00:00",
+  "checked": "2026-12-27T21:02:32+00:00",
   "openai": {
    "found": false
   },

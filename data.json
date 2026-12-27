@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:11:58+00:00",
+ "updated": "2026-12-27T07:22:03+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49391.76,
-   "chg": -0.93,
-   "chg5": 9.8,
-   "chg20": 6.43,
-   "sma20": 47018.31,
-   "sma50": 56077.52,
-   "sma200": 68855.56,
+   "price": 49443.12,
+   "chg": 0.3,
+   "chg5": 3.04,
+   "chg20": 4.3,
+   "sma20": 47115.58,
+   "sma50": 55549.55,
+   "sma200": 68749.55,
    "high3m": 81267.59,
-   "reg": 49391.76,
+   "reg": 49443.12,
    "pre": null,
    "post": null,
-   "regClose": 49391.76,
+   "regClose": 49443.12,
    "sess": "reg",
-   "mt": 1798355490,
+   "mt": 1798356098,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Musk: Grok may need 3.6T model to match Gemini - Breakingthenews.net",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2QxN00yVE1WekNvN2kzWGVESENKTXo4LTliUDlBVjdoYmExeFRCLUNhanU2WnBWTmdDSWJrXzA3bWVMN3ExOTdMWlFZTEZZMjQtcW9MWnNBTVE2Mm5fTmkwaGxTNkpJM1FqejBQVVBIcUM5VDJiMFdvSHo5WFJJckhBei1pR09DSW1iOEZzZjBWWHdyWFE?oc=5",
+    "pub": "Sun, 27 Dec 2026 07:17:00 GMT",
+    "src": "Breakingthenews.net",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "AMD vs Nvidia 3DMark Chart: RX 9070 XT Beats 5070 Ti 4% - shattered.io",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXl3Y0J0dG1QT21fZktsYkJGNlp5UW9rUlhYelczV2hKUG9RZHV1NDN0SEY5Q1d0SmJZX2pERFhVNjNMMUpadHoyYVdESlJYMUN0bERhc01FeG9uazBjX0dHMGU0X0hPRGtrZVVXcHRTRnYxY08taEJxeXIyMjNYUVJzYjV4eEVLV3hsWmMzSWdPX190c0xLdUR3VTBWNmh1aDMzd1NFQ1Vhdw?oc=5",
     "pub": "Sun, 27 Dec 2026 06:20:33 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnNKbDdNMUZnYjREZGI2cmxSZWt3Mk00aVN2bGVWNWFjckc5YWk3UmJLMVVKekREZEdKR0JMQTIxdUpBNzZBN0E4OEsxdFFoWFVaSVBDVU5UYWk3WVNNUlJxd3JhcWdUN3JqRzZoaDhxbk90eTlaNEtiaTRyQVg1cEdfazFER1FCTlNKS1BKUzViMWhGMWtZNGFiRHZnUQ?oc=5",
     "pub": "Sun, 27 Dec 2026 01:21:53 GMT",
     "src": "The Defiant",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Ericsson CEO Picks ASICs Over Nvidia Chips for RAN - shattered.io",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyVUdteF9ZaXZKT1g2YnpSa2ZZaTZYTkdpaUdTZk8zMEczbFFDX2RrMFFEWjdpS2Exc1RtUEdXa19tNVdUWm5faTAyeV9OUnFzUGxaZEZPZFZzcVlOTEZaTHcxVjAtSnRVUTFacU5wV3B6ci1L?oc=5",
-    "pub": "Sun, 27 Dec 2026 01:18:33 GMT",
-    "src": "shattered.io",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    59959.48,
    46408.95,
    47585.77,
-   49376.76
+   49453.58
   ],
   "vixts": [
    0.829,
@@ -3378,7 +3378,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-27T07:11:51+00:00",
+  "checked": "2026-12-27T07:21:56+00:00",
   "openai": {
    "found": false
   },

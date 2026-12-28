@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:42:13+00:00",
+ "updated": "2026-12-28T13:52:13+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,20 +785,20 @@
    "ok": true
   },
   "^VIX": {
-   "price": 17.06,
-   "chg": 15.11,
-   "chg5": -1.9,
-   "chg20": -28.35,
+   "price": 17.01,
+   "chg": 14.78,
+   "chg5": -2.19,
+   "chg20": -28.56,
    "sma20": 20.42,
-   "sma50": 21.31,
+   "sma50": 21.3,
    "sma200": 18.1,
    "high3m": 35.89,
-   "reg": 17.06,
+   "reg": 17.01,
    "pre": null,
    "post": null,
-   "regClose": 17.06,
+   "regClose": 17.01,
    "sess": "reg",
-   "mt": 1798464376,
+   "mt": 1798464976,
    "ok": true,
    "ts": {
     "r": 0.792089791555318,
@@ -889,24 +889,24 @@
    "post": null,
    "regClose": 106.36,
    "sess": "reg",
-   "mt": 1798464694,
+   "mt": 1798465287,
    "ok": true
   },
   "^IRX": {
-   "price": 4.32,
-   "chg": -0.18,
-   "chg5": 0.75,
-   "chg20": 4.07,
+   "price": 4.33,
+   "chg": 0.05,
+   "chg5": 0.98,
+   "chg20": 4.31,
    "sma20": 4.26,
    "sma50": 4.15,
    "sma200": 3.95,
    "high3m": 4.34,
-   "reg": 4.32,
+   "reg": 4.33,
    "pre": null,
    "post": null,
-   "regClose": 4.32,
+   "regClose": 4.33,
    "sess": "reg",
-   "mt": 1798464393,
+   "mt": 1798464983,
    "ok": true
   },
   "LQD": {
@@ -962,9 +962,9 @@
   },
   "^TNX": {
    "price": 5.02,
-   "chg": -0.08,
-   "chg5": 0.9,
-   "chg20": 1.78,
+   "chg": -0.14,
+   "chg5": 0.84,
+   "chg20": 1.72,
    "sma20": 4.98,
    "sma50": 4.99,
    "sma200": 4.88,
@@ -974,7 +974,7 @@
    "post": null,
    "regClose": 5.02,
    "sess": "reg",
-   "mt": 1798464393,
+   "mt": 1798464983,
    "ok": true
   },
   "^KS11": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48771.41,
-   "chg": -0.95,
-   "chg5": 3.77,
-   "chg20": 3.12,
-   "sma20": 47178.97,
-   "sma50": 55029.16,
-   "sma200": 68687.73,
+   "price": 48570.93,
+   "chg": -1.35,
+   "chg5": 3.35,
+   "chg20": 2.69,
+   "sma20": 47168.95,
+   "sma50": 55025.15,
+   "sma200": 68686.64,
    "high3m": 81267.59,
-   "reg": 48771.41,
+   "reg": 48570.93,
    "pre": null,
    "post": null,
-   "regClose": 48771.41,
+   "regClose": 48570.93,
    "sess": "reg",
-   "mt": 1798465299,
+   "mt": 1798465892,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.65,
-   "chg": 0.52,
-   "chg5": 0.72,
-   "chg20": 2.12,
+   "price": 162.68,
+   "chg": 0.54,
+   "chg5": 0.73,
+   "chg20": 2.13,
    "sma20": 161.2,
    "sma50": 159.58,
    "sma200": 159.35,
-   "high3m": 162.65,
-   "reg": 162.65,
+   "high3m": 162.68,
+   "reg": 162.68,
    "pre": null,
    "post": null,
-   "regClose": 162.65,
+   "regClose": 162.68,
    "sess": "reg",
-   "mt": 1798465301,
+   "mt": 1798465897,
    "ok": true
   },
   "KRW=X": {
-   "price": 1339.49,
-   "chg": 0.24,
-   "chg5": 0.05,
-   "chg20": -0.3,
-   "sma20": 1328.91,
-   "sma50": 1333.57,
-   "sma200": 1381.44,
+   "price": 1340.11,
+   "chg": 0.29,
+   "chg5": 0.1,
+   "chg20": -0.25,
+   "sma20": 1328.94,
+   "sma50": 1333.58,
+   "sma200": 1381.45,
    "high3m": 1362.7,
-   "reg": 1339.49,
+   "reg": 1340.11,
    "pre": null,
    "post": null,
-   "regClose": 1339.49,
+   "regClose": 1340.11,
    "sess": "reg",
-   "mt": 1798465300,
+   "mt": 1798465890,
    "ok": true
   },
   "^OVX": {
@@ -1114,105 +1114,105 @@
    "ok": true
   },
   "ES=F": {
-   "price": 7454.0,
-   "chg": -0.54,
-   "chg5": 3.31,
-   "chg20": 1.99,
-   "sma20": 7262.13,
-   "sma50": 7422.12,
-   "sma200": 7572.33,
+   "price": 7455.25,
+   "chg": -0.52,
+   "chg5": 3.33,
+   "chg20": 2.01,
+   "sma20": 7262.19,
+   "sma50": 7422.15,
+   "sma200": 7572.34,
    "high3m": 7874.0,
-   "reg": 7454.0,
+   "reg": 7455.25,
    "pre": null,
    "post": null,
-   "regClose": 7454.0,
+   "regClose": 7455.25,
    "sess": "24h",
-   "mt": 1798464697,
+   "mt": 1798465298,
    "ok": true
   },
   "NQ=F": {
-   "price": 28037.0,
-   "chg": -0.83,
-   "chg5": 2.43,
-   "chg20": 4.75,
-   "sma20": 27114.18,
-   "sma50": 27709.32,
-   "sma200": 28932.81,
+   "price": 28063.25,
+   "chg": -0.74,
+   "chg5": 2.53,
+   "chg20": 4.85,
+   "sma20": 27115.5,
+   "sma50": 27709.85,
+   "sma200": 28933.01,
    "high3m": 31483.25,
-   "reg": 28037.0,
+   "reg": 28063.25,
    "pre": null,
    "post": null,
-   "regClose": 28037.0,
+   "regClose": 28063.25,
    "sess": "24h",
-   "mt": 1798464701,
+   "mt": 1798465298,
    "ok": true
   },
   "YM=F": {
-   "price": 50696.0,
-   "chg": -0.36,
-   "chg5": 2.37,
-   "chg20": -0.25,
-   "sma20": 50033.2,
-   "sma50": 51044.52,
-   "sma200": 52045.65,
+   "price": 50689.0,
+   "chg": -0.38,
+   "chg5": 2.35,
+   "chg20": -0.26,
+   "sma20": 50032.85,
+   "sma50": 51044.38,
+   "sma200": 52045.6,
    "high3m": 53503.0,
-   "reg": 50696.0,
+   "reg": 50689.0,
    "pre": null,
    "post": null,
-   "regClose": 50696.0,
+   "regClose": 50689.0,
    "sess": "24h",
-   "mt": 1798464691,
+   "mt": 1798465298,
    "ok": true
   },
   "GC=F": {
-   "price": 3599.1,
-   "chg": -1.31,
-   "chg5": -2.14,
-   "chg20": -1.11,
-   "sma20": 3699.35,
-   "sma50": 3838.42,
-   "sma200": 4103.29,
+   "price": 3603.5,
+   "chg": -1.18,
+   "chg5": -2.02,
+   "chg20": -0.99,
+   "sma20": 3699.57,
+   "sma50": 3838.51,
+   "sma200": 4103.33,
    "high3m": 4216.3,
-   "reg": 3599.1,
+   "reg": 3603.5,
    "pre": null,
    "post": null,
-   "regClose": 3599.1,
+   "regClose": 3603.5,
    "sess": "24h",
-   "mt": 1798464706,
+   "mt": 1798465298,
    "ok": true
   },
   "CL=F": {
-   "price": 81.02,
-   "chg": 0.11,
-   "chg5": -0.28,
-   "chg20": -2.48,
+   "price": 81.04,
+   "chg": 0.14,
+   "chg5": -0.26,
+   "chg20": -2.46,
    "sma20": 81.63,
-   "sma50": 87.99,
+   "sma50": 88.0,
    "sma200": 86.92,
    "high3m": 104.12,
-   "reg": 81.02,
+   "reg": 81.04,
    "pre": null,
    "post": null,
-   "regClose": 81.02,
+   "regClose": 81.04,
    "sess": "24h",
-   "mt": 1798464705,
+   "mt": 1798465296,
    "ok": true
   },
   "HG=F": {
-   "price": 5.47,
-   "chg": 0.24,
-   "chg5": 1.58,
-   "chg20": -0.89,
+   "price": 5.46,
+   "chg": 0.04,
+   "chg5": 1.37,
+   "chg20": -1.09,
    "sma20": 5.44,
    "sma50": 5.88,
    "sma200": 6.25,
    "high3m": 6.7,
-   "reg": 5.47,
+   "reg": 5.46,
    "pre": null,
    "post": null,
-   "regClose": 5.47,
+   "regClose": 5.46,
    "sess": "24h",
-   "mt": 1798464700,
+   "mt": 1798465293,
    "ok": true
   },
   "ZN=F": {
@@ -1229,7 +1229,7 @@
    "post": null,
    "regClose": 105.97,
    "sess": "24h",
-   "mt": 1798464701,
+   "mt": 1798465298,
    "ok": true
   },
   "EWY": {
@@ -1250,20 +1250,20 @@
    "ok": true
   },
   "BZ=F": {
-   "price": 88.57,
-   "chg": -2.46,
-   "chg5": -1.61,
-   "chg20": -7.2,
+   "price": 88.59,
+   "chg": -2.43,
+   "chg5": -1.59,
+   "chg20": -7.18,
    "sma20": 90.2,
    "sma50": 96.99,
-   "sma200": 94.41,
+   "sma200": 94.42,
    "high3m": 117.64,
-   "reg": 88.57,
+   "reg": 88.59,
    "pre": null,
    "post": null,
-   "regClose": 88.57,
+   "regClose": 88.59,
    "sess": "24h",
-   "mt": 1798464663,
+   "mt": 1798465291,
    "ok": true
   }
  },
@@ -1294,14 +1294,6 @@
     "geo": false
    },
    {
-    "title": "TCW Private Asset Income Fund Q3 2026 Commentary (TPYTX) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaFN5VHVKUWJiYVE0NHQ4VV84OENiRzh2cGRWMVZUWnpnZDk0aVVwQXFHY2x6bnpJeVotQl83S05wa3llY05SbDl6ajMwakJOUU1qQjlrLVhONW5QMy1rTURadmdqYjBVTVlxWVp0LWxPWm9XMWFvVkF2alkxNnM2Uzl6R01vOG8xa1FKZWtkR2FRX1U?oc=5",
-    "pub": "Mon, 28 Dec 2026 08:02:00 GMT",
-    "src": "Seeking Alpha",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "2 Startups Race to Put Data Centers at Sea by 2027 - shattered.io",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVG5pRlRKQ0diTmRaNVRQUDdRTHpTRkNENlpUY2hiSTY3ZlJWbmprUjU4ZEgyY1VjMWt2MUMzbmhFOC00cHVoSEhwT3JQbmYyOG92VUI3VWdvVE82M2dMVklQV2NxSkFtVE9fMVdSdkJoeVFscXdRSXplQzdyeFA2QTdsUFBEbUxiTzlmcVpzcVdZcElJV1U3Zg?oc=5",
     "pub": "Mon, 28 Dec 2026 04:16:28 GMT",
@@ -1314,6 +1306,14 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbXB2WlMwX3BPYWhvVS1DbzJWd1haUEQyWTFxS0ZvZlVTcDVDNjNmdkU5NEVtUkM1ZzNxRGNrSW5nVjdsNkprcVI4RzBjaUtmbVcwM1hHVmJBQ01vNnVMald6QVNjc24zTk44QldJN2hJdnlBSjZsUWpscGo3ZWRWTnowRQ?oc=5",
     "pub": "Mon, 28 Dec 2026 02:47:58 GMT",
     "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oracle and CoreWeave Stocks Face Fresh Risk as AI Debt Issuance Could Hit US$940 Billion in 2027 - Stocks Down Under",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96QzBrQ2F3ajc3TnlGMEYzS2Yxb2FiT3I2MlJ2THJXalFaa3F1Ylg0NUVCZkNRdlJUVURUY2IyMEc0OEtIT3BzUjFsRkJZRjRyQUlFVTd1MzRlRE4wSW9tdTJCTG1kcy1PLU5acWt1ZEtWdm1DWWMtaHVR?oc=5",
+    "pub": "Sun, 27 Dec 2026 20:55:30 GMT",
+    "src": "Stocks Down Under",
     "trig": false,
     "geo": false
    }
@@ -1378,6 +1378,14 @@
     "geo": false
    },
    {
+    "title": "Oil futures stabilise after spike from US strike on Cuba - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSms0ZHpFQWRtOEFYbE1HZUwtb3g1WERtaUxQNWd1TWNneGZmMDlYLXZobTI3WjJSZ3NaU29MTkU1MGMzTzBMVzgwSkdzaDIwckhTSHRyd0ZLUllqZGFYZ2FQZUF1T3FGNkxOQWxMaUVfdXlMSXh4YmN3d3M5SlBoRk1Xb1p6RFVE?oc=5",
+    "pub": "Mon, 28 Dec 2026 13:28:53 GMT",
+    "src": "Yahoo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Trump says US struck Havana military site - 5050 Markets",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oOVdHS2VoMUZHOGptd1VzbWJMZ1pXaEpPM0xwZVFhNzhlR3dzSWM3ZDI3ZXliMVJnbmkxOVJLWHA1OUY3NlFxVi1QZFBxdHYycU10QkQzS01pcnZFTkRNUS0wakROM01Vc0tDdUdhZFlxTkpCNzM0?oc=5",
     "pub": "Mon, 28 Dec 2026 13:18:45 GMT",
@@ -1390,14 +1398,6 @@
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVmtFWFV5VUhKTE43SU04VFF4SVdfRkM1azU3NFJqSGhGOGY1R2dJOXhvMXZDQmN1SkJZam5kS2UyQ3pFSl9lOHlqM21LTnhqNlpTQnNPN0JocnhWMVlIQU5CMUU4X090TDIxdWNlUEZVSjd2THd0ZDJ5RTZNMUhCWHJCWU5PemxVWDhoWDBlM2diNnFDamhfbVV2SkhwWXRyT1JIRUVzVER2eVQ0YWo3VWJDV09nMi0tdThiM1hpLVJ5dkstdXJB?oc=5",
     "pub": "Mon, 28 Dec 2026 13:04:00 GMT",
     "src": "Business Upturn",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Rand hits year low as US strikes on Cuba rattle global markets - thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzF0Y0tNNHpYTVVMZXJqTzh1RnozS0tjcjI5dXBvN1JZUXh2UUJ0WHVJWUFyM055d01fZ2VzODJlcHpSQzRMdlZxRXhVd1JTX1hIQ2VHbVZqcHU5OEVESFNOWktNRXd4ajY3cW1LcHlVeV8yS1A5eTFoR1hXbnhCckxoY1JkZ3hZVFpjeVpHdHZQSFo0Q3BVaWptTFlHTlE?oc=5",
-    "pub": "Mon, 28 Dec 2026 12:28:44 GMT",
-    "src": "thenational.co.za",
     "trig": false,
     "geo": false
    },
@@ -1452,18 +1452,18 @@
     "geo": false
    },
    {
-    "title": "Gold prices in 2026: UAE demand, market drivers and 2027 outlook - News and Statistics - IndexBox",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1RKdnhfX0M2SUdrNG15VkJsb2NFbC1GYlBZRTFVUGg3Q0FrVWRLYktVblNzUWp4SUFUTkg4Zmdlc09pdDdYUERsX083b3B1SHNicjVaWTh3Ym5oUlFxVnRBMFI4RG50b1lhMnNJMFREendjdFJ6MHJ1QXJIQXB1dUNtaTMzeHo1UTduUnJod2t4cWlrMUlOTUNpZ2E?oc=5",
-    "pub": "Mon, 28 Dec 2026 10:20:18 GMT",
-    "src": "IndexBox",
+    "title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade - Crude Oil Prices Today | OilPrice.com",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSjg1RnZFdkRTY3JoanU0VUEydHVHVDBWX1p3Z0NLWWJfeXhFcUppeW1Kdml0Q3VpaXVvMDNsdWRGcDNyNGhvVmllOWRvVjF6RWJJWHJVVmp4NFNMM2Z5cUdtbzFkM1kyaWVCMC1GVEx4Q3hHVXZCaTVWUzQxbHhjeVNNVGt0blhEVzhfY2EtTTVFcmdiM0FJSTBZa2V5RWtvcFJJbXVXbzluNk9sejJN0gG0AUFVX3lxTFBTNThuQlRaVjFFMnU0OTBQUGxVNU5DM2hKMkNjS1Z6VktzVlk1U2lLSHF4NU1UT1hwb1lIWEp2WnFVTnVJU1V4X2NSLWhqUjlOZF9XZ2diSjF2bDVMYUJ6R0FvNXdaQjIyWjhBMHZJVFRlZnpiS0MtT1BDcW1hdXdqSVA2TG1ENmFYNEtKRTlQRlh4NGRMcmF6OE5sMlRvS2VfcUNvekxhNDgxakhneDB2MzExUA?oc=5",
+    "pub": "Mon, 28 Dec 2026 10:31:00 GMT",
+    "src": "Crude Oil Prices Today | OilPrice.com",
     "trig": false,
     "geo": false
    },
    {
-    "title": "$80 Oil Could Be the New Normal in 2027 - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU25CcVN2U2xDaTFHc1lMYXNmeEdIZGF1R1ZBR0tGTmdnUEVJdVlDV2xZd3VoUFdUdlZJcGpia1libTlTeU9YejA1bWlMU2ZjZTZ1TUhLbl9ZWThBOUNRdE9BLWJoZjlRaFh2X3VKYmhhajRjQ2I0SFJYQ2Roc05FQ1pxVW9Fdk5rc1dCZllZT2pZZl8wd0VBaEdR0gGfAUFVX3lxTFA1dUlkd1JwNTNRQUZZZ3VyMU52UXU0TE5Pck1BaUI3LU5wYkRWLVd4NGxLRjhieVB4cnJHckctbURLU2FjQnBEVTdVcERzRzhiZ01mT1U0Z2UwSEhHa2l3ZWVsb2tIQzdfMEhVWkIzM29ndmwwOUdFY0tCbmh6anlOTGhBNW8xSzlTSURHaC1FWGlIdk1fRlJvd1IxOFZ0dw?oc=5",
-    "pub": "Mon, 28 Dec 2026 10:00:00 GMT",
-    "src": "Crude Oil Prices Today | OilPrice.com",
+    "title": "Gold prices in 2026: UAE demand, market drivers and 2027 outlook - News and Statistics - IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1RKdnhfX0M2SUdrNG15VkJsb2NFbC1GYlBZRTFVUGg3Q0FrVWRLYktVblNzUWp4SUFUTkg4Zmdlc09pdDdYUERsX083b3B1SHNicjVaWTh3Ym5oUlFxVnRBMFI4RG50b1lhMnNJMFREendjdFJ6MHJ1QXJIQXB1dUNtaTMzeHo1UTduUnJod2t4cWlrMUlOTUNpZ2E?oc=5",
+    "pub": "Mon, 28 Dec 2026 10:20:18 GMT",
+    "src": "IndexBox",
     "trig": false,
     "geo": false
    }
@@ -1630,7 +1630,7 @@
    21.96,
    23.26,
    24.61,
-   17.07
+   17.0
   ],
   "tnx": [
    5.24,
@@ -1645,7 +1645,7 @@
    4.92,
    5.0,
    4.86,
-   5.03
+   5.02
   ],
   "dxy": [
    101.2,
@@ -1705,7 +1705,7 @@
    159.56,
    160.74,
    161.41,
-   162.65
+   162.69
   ],
   "uso": [
    148.33,
@@ -1765,7 +1765,7 @@
    59535.66,
    47403.43,
    45696.64,
-   48749.42
+   48558.99
   ],
   "vixts": [
    0.896,
@@ -1780,7 +1780,7 @@
    0.922,
    1.032,
    1.016,
-   0.912
+   0.909
   ],
   "hyoas": [
    2.7,
@@ -1884,8 +1884,8 @@
   ]
  },
  "summary": {
-  "text": "어제와 비교하면 공포지수는 14.82에서 17.06으로 올랐습니다. (기준 2026-12-27) 공포지수는 올랐지만 신용시장은 아직 안정적이어서, 투자 심리의 불안과 금융 쪽 스트레스가 엇갈리는 모습입니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담이 가장 무겁게 짓누르고 저등급 회사채 쪽에도 경계 신호가 켜져 있지만, 신용시장은 아직 버티고 있는 국면입니다.\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼집니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 저등급 회사채 금리차가 더 벌어지는지가 다음 갈림길이며, 실질금리가 내려오는지도 함께 볼 대목입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 28/60거래일)",
-  "change": "어제와 비교하면 공포지수는 14.82에서 17.06으로 올랐습니다. (기준 2026-12-27) 공포지수는 올랐지만 신용시장은 아직 안정적이어서, 투자 심리의 불안과 금융 쪽 스트레스가 엇갈리는 모습입니다.",
+  "text": "어제와 비교하면 공포지수는 14.82에서 17.01로 올랐습니다. (기준 2026-12-27) 공포지수가 올라 시장 불안이 조금 커졌지만 아직 정상 범위 안에 있고 신용시장으로는 번지지 않아, 전체적으로는 나빠지는 쪽이라도 완만한 편입니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담이 가장 무겁게 짓누르고 저등급 회사채 쪽에도 경계 신호가 켜져 있지만, 신용시장은 아직 버티고 있는 국면입니다.\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼집니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 저등급 회사채 금리차가 더 벌어지는지가 다음 갈림길이며, 실질금리가 내려오는지도 함께 볼 대목입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 28/60거래일)",
+  "change": "어제와 비교하면 공포지수는 14.82에서 17.01로 올랐습니다. (기준 2026-12-27) 공포지수가 올라 시장 불안이 조금 커졌지만 아직 정상 범위 안에 있고 신용시장으로는 번지지 않아, 전체적으로는 나빠지는 쪽이라도 완만한 편입니다.",
   "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담이 가장 무겁게 짓누르고 저등급 회사채 쪽에도 경계 신호가 켜져 있지만, 신용시장은 아직 버티고 있는 국면입니다.",
   "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼집니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 저등급 회사채 금리차가 더 벌어지는지가 다음 갈림길이며, 실질금리가 내려오는지도 함께 볼 대목입니다.",
   "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 28/60거래일)",
@@ -1894,13 +1894,13 @@
   "by": "claude",
   "base_d": "2026-12-27",
   "_eng": {
-   "change": "어제와 비교하면 공포지수는 14.82에서 17.06으로 올랐습니다. (기준 2026-12-27)",
+   "change": "어제와 비교하면 공포지수는 14.82에서 17.01로 올랐습니다. (기준 2026-12-27)",
    "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.86%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.24%p)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다.",
    "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 저등급 회사채 금리차가 더 벌어지지 않으면 신용 쪽 '주의' 신호가 꺼집니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다.",
    "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 28/60거래일)"
   },
   "_int": {
-   "change": "공포지수는 올랐지만 신용시장은 아직 안정적이어서, 투자 심리의 불안과 금융 쪽 스트레스가 엇갈리는 모습입니다.",
+   "change": "공포지수가 올라 시장 불안이 조금 커졌지만 아직 정상 범위 안에 있고 신용시장으로는 번지지 않아, 전체적으로는 나빠지는 쪽이라도 완만한 편입니다.",
    "regime": "금리 부담이 가장 무겁게 짓누르고 저등급 회사채 쪽에도 경계 신호가 켜져 있지만, 신용시장은 아직 버티고 있는 국면입니다.",
    "outlook": "하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 저등급 회사채 금리차가 더 벌어지는지가 다음 갈림길이며, 실질금리가 내려오는지도 함께 볼 대목입니다."
   },
@@ -2035,15 +2035,15 @@
     "real": 2.86,
     "real_chg1": -0.01,
     "real_band": "위험",
-    "vix": 17.06,
-    "vix_chg1": 15.11,
+    "vix": 17.01,
+    "vix_chg1": 14.78,
     "vix_band": "정상",
     "vixts": 0.79,
     "move": 82.73,
     "move_chg1": -2.72,
     "move_band": "정상",
     "tnx": 5.02,
-    "curve": 0.59,
+    "curve": 0.58,
     "curve_band": "정상",
     "netliq_bn": 5890.1,
     "netliq_chg4w_bn": 65.6,
@@ -2056,7 +2056,7 @@
     "gpu_excluded": true,
     "gpu_median": 2.73,
     "obs_hits": [],
-    "obs_brent_chg20": -7.2,
+    "obs_brent_chg20": -7.18,
     "netliq_chg4w_pct": 1.11,
     "netliq_band": "정상",
     "broad_band": "정상",
@@ -2092,8 +2092,8 @@
      "추세",
      "유동성"
     ],
-    "vix_to_warn": 2.94,
-    "vix_to_danger": 8.94,
+    "vix_to_warn": 2.99,
+    "vix_to_danger": 8.99,
     "hy_to_warn_bp": 95,
     "hy_to_danger_bp": 145,
     "real_to_warn": -1.06,
@@ -2111,10 +2111,10 @@
     ]
    }
   },
-  "_delta_key": "cd03ffad01",
+  "_delta_key": "d91e696b4f",
   "_regime_key": "f4fb6ede0f",
   "_deltas": [
-   "VIX 14.82→17.06(+2.24)"
+   "VIX 14.82→17.01(+2.19)"
   ],
   "_src": {
    "change": "claude",
@@ -2132,7 +2132,7 @@
    "err": null
   },
   "_tries": {
-   "k": "cd03ffad01|f4fb6ede0f",
+   "k": "d91e696b4f|f4fb6ede0f",
    "n": 1
   },
   "_val_last": {
@@ -3408,7 +3408,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-28T13:42:02+00:00",
+  "checked": "2026-12-28T13:52:01+00:00",
   "openai": {
    "found": false
   },
@@ -3551,24 +3551,24 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": 88.57,
-   "brent_chg20": -7.2,
+   "brent": 88.59,
+   "brent_chg20": -7.18,
    "ovx": 36.79,
    "hit": false,
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.65,
-   "usdjpy_chg20": 2.12,
-   "vix_chg5": -1.9,
+   "usdjpy": 162.68,
+   "usdjpy_chg20": 2.13,
+   "vix_chg5": -2.19,
    "hit": false,
    "missing": []
   },
   "dollar": {
    "dxy": 106.36,
    "dxy_chg20": 2.26,
-   "usdkrw": 1339.49,
-   "usdkrw_chg20": -0.3,
+   "usdkrw": 1340.11,
+   "usdkrw_chg20": -0.25,
    "hit": false,
    "missing": []
   },

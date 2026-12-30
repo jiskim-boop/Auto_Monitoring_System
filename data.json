@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:32:18+00:00",
+ "updated": "2026-12-30T21:42:40+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -859,20 +859,20 @@
    "ok": true
   },
   "^MOVE": {
-   "price": 88.03,
-   "chg": -1.25,
-   "chg5": 1.31,
-   "chg20": -2.78,
-   "sma20": 88.83,
-   "sma50": 94.32,
-   "sma200": 86.37,
+   "price": 88.64,
+   "chg": -0.56,
+   "chg5": 2.02,
+   "chg20": -2.11,
+   "sma20": 88.86,
+   "sma50": 94.33,
+   "sma200": 86.38,
    "high3m": 113.6,
-   "reg": 88.03,
+   "reg": 88.64,
    "pre": null,
    "post": null,
-   "regClose": 88.03,
+   "regClose": 88.64,
    "sess": "reg",
-   "mt": 1798664550,
+   "mt": 1798665435,
    "ok": true
   },
   "DX-Y.NYB": {
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 106.98,
    "sess": "reg",
-   "mt": 1798665697,
+   "mt": 1798666295,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48753.66,
-   "chg": 1.5,
-   "chg5": -2.21,
-   "chg20": 4.0,
-   "sma20": 47163.15,
-   "sma50": 53989.9,
-   "sma200": 68564.41,
+   "price": 48862.65,
+   "chg": 1.73,
+   "chg5": -1.99,
+   "chg20": 4.24,
+   "sma20": 47168.6,
+   "sma50": 53992.08,
+   "sma200": 68565.01,
    "high3m": 80405.29,
-   "reg": 48753.66,
+   "reg": 48862.65,
    "pre": null,
    "post": null,
-   "regClose": 48753.66,
+   "regClose": 48862.65,
    "sess": "reg",
-   "mt": 1798666302,
+   "mt": 1798666899,
    "ok": true
   },
   "USO": {
@@ -1063,7 +1063,7 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.38,
+   "price": 162.39,
    "chg": -0.12,
    "chg5": 0.43,
    "chg20": 1.74,
@@ -1071,29 +1071,29 @@
    "sma50": 159.74,
    "sma200": 159.37,
    "high3m": 162.58,
-   "reg": 162.38,
+   "reg": 162.39,
    "pre": null,
    "post": null,
-   "regClose": 162.38,
+   "regClose": 162.39,
    "sess": "reg",
-   "mt": 1798666307,
+   "mt": 1798666904,
    "ok": true
   },
   "KRW=X": {
-   "price": 1334.97,
-   "chg": -0.16,
+   "price": 1334.93,
+   "chg": -0.17,
    "chg5": 0.26,
    "chg20": 0.83,
    "sma20": 1329.43,
    "sma50": 1333.62,
    "sma200": 1379.53,
    "high3m": 1362.7,
-   "reg": 1334.97,
+   "reg": 1334.93,
    "pre": null,
    "post": null,
-   "regClose": 1334.97,
+   "regClose": 1334.93,
    "sess": "reg",
-   "mt": 1798666303,
+   "mt": 1798666896,
    "ok": true
   },
   "^OVX": {
@@ -1661,7 +1661,7 @@
    104.84,
    104.65,
    106.62,
-   106.99
+   106.98
   ],
   "bizd": [
    12.89,
@@ -1691,7 +1691,7 @@
    89.43,
    88.74,
    86.56,
-   88.03
+   88.64
   ],
   "jpy": [
    157.4,
@@ -1766,7 +1766,7 @@
    58867.99,
    50420.13,
    43988.54,
-   48823.86
+   48837.48
   ],
   "vixts": [
    0.889,
@@ -2037,8 +2037,8 @@
     "vix_chg1": 8.17,
     "vix_band": "정상",
     "vixts": 0.88,
-    "move": 88.03,
-    "move_chg1": -1.25,
+    "move": 88.64,
+    "move_chg1": -0.56,
     "move_band": "정상",
     "tnx": 5.06,
     "curve": 0.65,
@@ -2096,7 +2096,7 @@
     "hy_to_danger_bp": 149,
     "real_to_warn": -1.09,
     "real_to_danger": -0.59,
-    "move_to_warn": 11.97,
+    "move_to_warn": 11.36,
     "spy_to_sma50_pct": 1.0,
     "ew_strong_need": 3,
     "ew_axis_need": 2,
@@ -3453,7 +3453,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-30T21:32:09+00:00",
+  "checked": "2026-12-30T21:42:01+00:00",
   "openai": {
    "found": false
   },
@@ -3484,7 +3484,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "archive",
+  "margin_src": "prev",
   "margin_gdp_pct": 4.38,
   "curve_bp": 22,
   "curve_inverted": false,
@@ -3603,7 +3603,7 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.38,
+   "usdjpy": 162.39,
    "usdjpy_chg20": 1.74,
    "vix_chg5": -3.05,
    "hit": false,
@@ -3612,7 +3612,7 @@
   "dollar": {
    "dxy": 106.98,
    "dxy_chg20": 2.16,
-   "usdkrw": 1334.97,
+   "usdkrw": 1334.93,
    "usdkrw_chg20": 0.83,
    "hit": false,
    "missing": []

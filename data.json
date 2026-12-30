@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:02:42+00:00",
+ "updated": "2026-12-30T21:11:58+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,60 +785,60 @@
    "ok": true
   },
   "^VIX": {
-   "price": 16.94,
-   "chg": 8.94,
-   "chg5": -2.36,
-   "chg20": -12.05,
-   "sma20": 19.91,
+   "price": 16.88,
+   "chg": 8.55,
+   "chg5": -2.71,
+   "chg20": -12.36,
+   "sma20": 19.9,
    "sma50": 21.21,
    "sma200": 18.06,
    "high3m": 35.89,
-   "reg": 16.94,
+   "reg": 16.88,
    "pre": null,
    "post": null,
-   "regClose": 16.94,
+   "regClose": 16.88,
    "sess": "reg",
-   "mt": 1798663606,
+   "mt": 1798664176,
    "ok": true,
    "ts": {
-    "r": 0.8832116788321168,
+    "r": 0.8814621409921671,
     "sync": true,
-    "mt": 1798663606,
-    "lr": 0.8832116788321168
+    "mt": 1798664176,
+    "lr": 0.8814621409921671
    }
   },
   "^VIX3M": {
-   "price": 19.18,
-   "chg": 3.96,
-   "chg5": -4.72,
-   "chg20": -7.7,
-   "sma20": 21.67,
+   "price": 19.15,
+   "chg": 3.79,
+   "chg5": -4.87,
+   "chg20": -7.84,
+   "sma20": 21.66,
    "sma50": 21.97,
    "sma200": 20.04,
    "high3m": 30.94,
-   "reg": 19.18,
+   "reg": 19.15,
    "pre": null,
    "post": null,
-   "regClose": 19.18,
+   "regClose": 19.15,
    "sess": "reg",
-   "mt": 1798663606,
+   "mt": 1798664176,
    "ok": true
   },
   "^VVIX": {
-   "price": 85.63,
-   "chg": 5.72,
-   "chg5": -1.97,
-   "chg20": -4.78,
-   "sma20": 93.8,
-   "sma50": 102.02,
+   "price": 85.47,
+   "chg": 5.52,
+   "chg5": -2.15,
+   "chg20": -4.96,
+   "sma20": 93.79,
+   "sma50": 102.01,
    "sma200": 95.45,
    "high3m": 138.03,
-   "reg": 85.63,
+   "reg": 85.47,
    "pre": null,
    "post": null,
-   "regClose": 85.63,
+   "regClose": 85.47,
    "sess": "reg",
-   "mt": 1798663621,
+   "mt": 1798664176,
    "ok": true
   },
   "^SKEW": {
@@ -859,20 +859,20 @@
    "ok": true
   },
   "^MOVE": {
-   "price": 89.71,
-   "chg": 0.64,
-   "chg5": 3.24,
-   "chg20": -0.93,
-   "sma20": 88.91,
+   "price": 89.72,
+   "chg": 0.65,
+   "chg5": 3.25,
+   "chg20": -0.92,
+   "sma20": 88.92,
    "sma50": 94.35,
    "sma200": 86.39,
    "high3m": 113.6,
-   "reg": 89.71,
+   "reg": 89.72,
    "pre": null,
    "post": null,
-   "regClose": 89.71,
+   "regClose": 89.72,
    "sess": "reg",
-   "mt": 1798662735,
+   "mt": 1798663635,
    "ok": true
   },
   "DX-Y.NYB": {
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 106.98,
    "sess": "reg",
-   "mt": 1798663923,
+   "mt": 1798664485,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 48222.97,
-   "chg": 0.4,
-   "chg5": -3.28,
-   "chg20": 2.87,
-   "sma20": 47136.62,
-   "sma50": 53979.29,
-   "sma200": 68561.53,
+   "price": 48229.02,
+   "chg": 0.41,
+   "chg5": -3.26,
+   "chg20": 2.89,
+   "sma20": 47136.92,
+   "sma50": 53979.41,
+   "sma200": 68561.56,
    "high3m": 80405.29,
-   "reg": 48222.97,
+   "reg": 48229.02,
    "pre": null,
    "post": null,
-   "regClose": 48222.97,
+   "regClose": 48229.02,
    "sess": "reg",
-   "mt": 1798664526,
+   "mt": 1798665089,
    "ok": true
   },
   "USO": {
@@ -1064,9 +1064,9 @@
   },
   "JPY=X": {
    "price": 162.38,
-   "chg": -0.12,
-   "chg5": 0.43,
-   "chg20": 1.74,
+   "chg": -0.13,
+   "chg5": 0.42,
+   "chg20": 1.73,
    "sma20": 161.45,
    "sma50": 159.74,
    "sma200": 159.37,
@@ -1076,41 +1076,41 @@
    "post": null,
    "regClose": 162.38,
    "sess": "reg",
-   "mt": 1798664533,
+   "mt": 1798665094,
    "ok": true
   },
   "KRW=X": {
-   "price": 1334.93,
-   "chg": -0.17,
-   "chg5": 0.26,
-   "chg20": 0.83,
-   "sma20": 1329.43,
+   "price": 1335.19,
+   "chg": -0.15,
+   "chg5": 0.28,
+   "chg20": 0.85,
+   "sma20": 1329.44,
    "sma50": 1333.62,
    "sma200": 1379.53,
    "high3m": 1362.7,
-   "reg": 1334.93,
+   "reg": 1335.19,
    "pre": null,
    "post": null,
-   "regClose": 1334.93,
+   "regClose": 1335.19,
    "sess": "reg",
-   "mt": 1798664532,
+   "mt": 1798665089,
    "ok": true
   },
   "^OVX": {
-   "price": 39.31,
-   "chg": 2.16,
-   "chg5": -1.08,
-   "chg20": -10.11,
-   "sma20": 39.28,
+   "price": 39.53,
+   "chg": 2.73,
+   "chg5": -0.53,
+   "chg20": -9.6,
+   "sma20": 39.29,
    "sma50": 47.88,
-   "sma200": 50.77,
+   "sma200": 50.78,
    "high3m": 62.69,
-   "reg": 39.31,
+   "reg": 39.53,
    "pre": null,
    "post": null,
-   "regClose": 39.31,
+   "regClose": 39.53,
    "sess": "reg",
-   "mt": 1798663621,
+   "mt": 1798664191,
    "ok": true
   },
   "ES=F": {
@@ -1272,7 +1272,7 @@
    {
     "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
-    "pub": "Wed, 30 Dec 2026 19:33:59 GMT",
+    "pub": "Wed, 30 Dec 2026 21:03:59 GMT",
     "src": "Bloomberg",
     "trig": false,
     "geo": false
@@ -1302,19 +1302,19 @@
     "geo": false
    },
    {
-    "title": "Google says hacker accessed code from two AI models - ABS-CBN",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTBBTVJwcW5rSWJ3bm9mMnQtWngxSmNqVmJWWDU2NEJ3Zk93akVRNUgyWTlKWU5uLWJFWTVuNUZ2anhId2hsYUlCVEdXa2MxUHJXRnl5V3lfOVZ3QUEwV2xRcXFFY1g0R2tYR2tXUU10ZFFwZWpoQjZQMFhXaFpzcEphRWh4UVdqUmkxZ2lkXzVIU0hJcW5yYXVGbTVJYjhvZG9QXzl0S3kwdTg?oc=5",
-    "pub": "Wed, 30 Dec 2026 16:24:42 GMT",
-    "src": "ABS-CBN",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "CoreWeave shares fall on OpenAI miss and debt concerns - StreetInsider",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
     "pub": "Wed, 30 Dec 2026 15:49:52 GMT",
     "src": "StreetInsider",
     "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Ares Capital Is Down 10% in 2026 While Main Street Is Flat: Which BDC Dividend Is the Better Buy? - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUFBSaWVweWV6Q3FiVzNqZTROYkNCS2pkLUUtWjNydFJCZ1Z6ODZWRDljSEVYSmt5SnNCam5jeGdrLXBMYjNIYmx3NjQtYUFsVEN5Wm9vUVJiNVFyOHhqUEZSSlJqYW0xTUtyYXhJS3E3VmkyMV80aEhHa0VRTE1tN3l4WkNMOFhLZUgyNE5jRHpFcHVfMmEwdHl1bWNPNnh2SVZrVGlNdktiWTBFNWFrOER2SjA1aUtEbEZJTU5vZ3dHd0FYaWIxRDd0eFYwaHRIWjNOXzFoTE9jcHpwdDh3RjFMUzVob21DdUxmaDZ4RExyb0NFRjROcVlrelB5UQ?oc=5",
+    "pub": "Wed, 30 Dec 2026 15:34:39 GMT",
+    "src": "TIKR.com",
+    "trig": false,
     "geo": false
    }
   ],
@@ -1370,6 +1370,14 @@
   ],
   "macro": [
    {
+    "title": "US Federal Reserve interest rate prediction after fed minutes today: Traders project multiple hikes in 202 - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWTltUW9hc3I5WXNXT3M2SEdVRlhOSmJWR2pWd2hJNkJoc3VkWTluU2JWcEs5Y1hYOF94VXBaUHFwb2tpSUl4T2Qxb1ZEZHg2QklRbi1hTnpnTXN6ZHB0bWxmLXJIRTE4XzJ3WnR3WnN0NzFiYWd3NE40RHE5RkN4ZUtLZlkzcDdBaGlvcUZxdTlfbmFKZDZkTXY3TTRRaUlTUzQweDV2MFh5VHdUakhLNkZmOTk5ak1aV2h6eTNTLUZ1bU56YzlvOUp0UDJuV3lBN21fWlFJZFY1QjZ6RkRDdk9ZNnhpMzJhbXBveHFhTGZkZUl0Yy1hVUQ5eThZRjNfM3hpVmMyMEdlWU91U3llRGpiZktFdGPSAZwCQVVfeXFMTlhyRXFLUk80UXhCUkwzUklPdk5DbEF3QkZQenB3aWI2akdhLXlZXzFDZTB0cnlOLXNWN1BEVHl4Sm5XZzI3UWVNa1cxSFpTSHd0SDl6NWZkVHVzX2ZLbGlPV3NrdmdSSlJuS2xENlJvZE95RkpDck8wRXJwSWZTTmIyV3ZITUZ4anFkcEZETVJwbWZLZEh3RUN0MUlndnhkWVQtVUp5cHcwbWZrZFE1LTI3bnBHWUUtRWRoeU8wa1hnSk9TYjlVbktFeWFMLTZUQ0VpdFFMcGJJRnpFR2dpZWNham1xelNLcXR3VlJWbVdSQ2l1NDJCWlRrdjQ2bUQzSHY1WEVGLWRGRzlsUXUwclYxUjJSYjhnZU5NWDk?oc=5",
+    "pub": "Wed, 30 Dec 2026 20:58:48 GMT",
+    "src": "The Economic Times",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Fed Meetings in 2027: All 8 Dates, Decision Days and When Minutes Are Due - Digital Boom",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ZUtLWEJjanFhVGxPUnJrTl82MEthN2NneVF3TXQ3cjlHNVNMU3B4YXhiaHl0QW9JQWxXcGcyZHZHTXVqY2pyaGFwd1ljNlo3Z3JBU25nUzlKM0JVOTB4d2xMUlg1Zw?oc=5",
     "pub": "Wed, 30 Dec 2026 20:42:18 GMT",
@@ -1408,14 +1416,6 @@
     "src": "TradingView",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "FOMC minutes show Fed sees more hikes needed in 2027, two voters favored 50-bps hike in December - Kitco",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDlIb3VpVmZuM3VNMlhzV3pNVU03Y193bzd1dUI5cmFFVjRhWE16dG4yS0ZVeDgwdk40amNZM2VqdllHb1F6STBEcnZLNGkwNWtkSDhsQjRRZWxVRmdzMlBKd1ZmdXZnbWNuQ0FuNllTTnprcFg5VXJxMHZ6VWpfd0UxbDQ4LUNlZVN3MUc1NGd2bWp2ekNnX0JYbHc5azNsMUNOX0RwMHJ1SldCc1hDdG0tV0ZURWZFVzAtcFB3?oc=5",
-    "pub": "Wed, 30 Dec 2026 20:00:14 GMT",
-    "src": "Kitco",
-    "trig": false,
-    "geo": false
    }
   ],
   "flow": [
@@ -1444,10 +1444,10 @@
     "geo": false
    },
    {
-    "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQmViUjA2dEoyWWhJYzhBWDlMZ0VOSVZrNHdnV1VWOG5nVnlCdEJuR3E4LTJEaUozZWVPazMyR2tBc2t1a2YwMHNnOGpORDJLTWxBZTdEMUdWM1ZIQ0h3S0lhTlVYemFUY0VrUmlNVjA3SnItUVE1djBzSkMwRF9peTk5VDRhNGVtZVVYVnBsMXdMVXFrMnFCYll6UGdBSXNmUkFwbDBYb0hOWEx3eFRIcV9n0gG3AUFVX3lxTE8zVFJURkU2VVlydWw1bG5OcVlReEpxcU1DRVViYnpNMEZyLW5vWEN0Z25ORkI2QjB6a3pXZzAzT3gyVWFVcDZJRGhNVVZpY1lSOEdaZGR3VHNnR09fVTBvOTRNY2VOOFJCNzJ0bzF3S0dFSzROZl9mMzBSN1N0ZkhhT3Q3ZExOWHUySlEzZVM1MmhCYTVTQzFvOXV1NW5qTDRZMDEzVllQN3NiUjFGUktUM3JsaG9iOA?oc=5",
-    "pub": "Wed, 30 Dec 2026 17:30:00 GMT",
-    "src": "Crude Oil Prices Today | OilPrice.com",
+    "title": "US crude buildup trumps war fears as oil prices tumble - Baird Maritime",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaXdlWUlCMDlveENmVV96U3YxSTI2V0R1MW95RmQxMmpYb090TU90eGxQMGZKVkg5RTEwbVIwZ2NGdUJjd0prNTdRQl9uM1YyRTMtTmlqamtvb0JtajZ3SjBEdzQxejNxMTFMMjZBZjVXSm02ZE1QY0hld3N5Xy1VOXlFQjY0U3hhekIzSndvOXVhY0pGeXJsellZX2hCb0R2M1VJ0gGwAUFVX3lxTFBsekZCNTBGT0R4LVhKSjdvWVpiOFdRVjZObWpXQWJ6dzhiTUR0dUxTSnVobmI5MVZ4SGtzR0JwMWNkeVQwZkRWcFVuT3U2aDIyaFVIdHdMbkRjb1ZJdHp3NDRER29ZalVVWTc3TVprMUdTMHNnZUExbWdaYVQ4VjhNdWRTdVZwSGk4cW1wZkVhcTQ2SnJCUGUwRnlGMFczNHJKQTFjTUkxX2pYVGVOSFp5?oc=5",
+    "pub": "Wed, 30 Dec 2026 18:10:01 GMT",
+    "src": "Baird Maritime",
     "trig": false,
     "geo": false
    },
@@ -1631,7 +1631,7 @@
    18.38,
    20.73,
    23.77,
-   16.87
+   16.9
   ],
   "tnx": [
    5.29,
@@ -1661,7 +1661,7 @@
    104.84,
    104.65,
    106.62,
-   106.98
+   106.99
   ],
   "bizd": [
    12.89,
@@ -1766,7 +1766,7 @@
    58867.99,
    50420.13,
    43988.54,
-   48220.58
+   48213.82
   ],
   "vixts": [
    0.889,
@@ -1781,7 +1781,7 @@
    0.908,
    0.939,
    0.97,
-   0.881
+   0.882
   ],
   "hyoas": [
    2.72,
@@ -2033,12 +2033,12 @@
     "real": 2.87,
     "real_chg1": 0.0,
     "real_band": "위험",
-    "vix": 16.94,
-    "vix_chg1": 8.94,
+    "vix": 16.88,
+    "vix_chg1": 8.55,
     "vix_band": "정상",
     "vixts": 0.88,
-    "move": 89.71,
-    "move_chg1": 0.64,
+    "move": 89.72,
+    "move_chg1": 0.65,
     "move_band": "정상",
     "tnx": 5.06,
     "curve": 0.65,
@@ -2090,13 +2090,13 @@
      "변동성",
      "유동성"
     ],
-    "vix_to_warn": 3.06,
-    "vix_to_danger": 9.06,
+    "vix_to_warn": 3.12,
+    "vix_to_danger": 9.12,
     "hy_to_warn_bp": 99,
     "hy_to_danger_bp": 149,
     "real_to_warn": -1.07,
     "real_to_danger": -0.57,
-    "move_to_warn": 10.29,
+    "move_to_warn": 10.28,
     "spy_to_sma50_pct": 0.9,
     "ew_strong_need": 3,
     "ew_axis_need": 2,
@@ -3453,7 +3453,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-30T21:02:31+00:00",
+  "checked": "2026-12-30T21:11:51+00:00",
   "openai": {
    "found": false
   },
@@ -3598,22 +3598,22 @@
   "energy": {
    "brent": 84.39,
    "brent_chg20": -10.97,
-   "ovx": 39.31,
+   "ovx": 39.53,
    "hit": false,
    "missing": []
   },
   "carry": {
    "usdjpy": 162.38,
-   "usdjpy_chg20": 1.74,
-   "vix_chg5": -2.36,
+   "usdjpy_chg20": 1.73,
+   "vix_chg5": -2.71,
    "hit": false,
    "missing": []
   },
   "dollar": {
    "dxy": 106.98,
    "dxy_chg20": 2.16,
-   "usdkrw": 1334.93,
-   "usdkrw_chg20": 0.83,
+   "usdkrw": 1335.19,
+   "usdkrw_chg20": 0.85,
    "hit": false,
    "missing": []
   },

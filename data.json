@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:22:03+00:00",
+ "updated": "2026-12-31T08:32:27+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,24 +785,24 @@
    "ok": true
   },
   "^VIX": {
-   "price": 16.82,
-   "chg": 8.17,
-   "chg5": -3.05,
-   "chg20": -12.67,
-   "sma20": 19.9,
-   "sma50": 21.2,
+   "price": 17.65,
+   "chg": 4.93,
+   "chg5": 12.56,
+   "chg20": -3.97,
+   "sma20": 19.86,
+   "sma50": 21.22,
    "sma200": 18.06,
    "high3m": 35.89,
-   "reg": 16.82,
+   "reg": 17.65,
    "pre": null,
    "post": null,
-   "regClose": 16.82,
+   "regClose": 17.65,
    "sess": "reg",
-   "mt": 1798665300,
+   "mt": 1798705006,
    "ok": true,
    "ts": {
     "r": 0.8797071129707112,
-    "sync": true,
+    "sync": false,
     "mt": 1798665300,
     "lr": 0.8797071129707112
    }
@@ -821,7 +821,7 @@
    "post": null,
    "regClose": 19.12,
    "sess": "reg",
-   "mt": 1798664400,
+   "mt": 1798665301,
    "ok": true
   },
   "^VVIX": {
@@ -838,7 +838,7 @@
    "post": null,
    "regClose": 85.18,
    "sess": "reg",
-   "mt": 1798664400,
+   "mt": 1798665301,
    "ok": true
   },
   "^SKEW": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 107.28,
-   "chg": 0.26,
-   "chg5": 0.85,
-   "chg20": 2.32,
-   "sma20": 105.9,
+   "price": 107.17,
+   "chg": 0.16,
+   "chg5": 0.75,
+   "chg20": 2.22,
+   "sma20": 105.89,
    "sma50": 104.08,
-   "sma200": 101.92,
-   "high3m": 107.28,
-   "reg": 107.28,
+   "sma200": 101.91,
+   "high3m": 107.17,
+   "reg": 107.17,
    "pre": null,
    "post": null,
-   "regClose": 107.28,
+   "regClose": 107.17,
    "sess": "reg",
-   "mt": 1798704689,
+   "mt": 1798705313,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 51093.11,
+   "price": 51091.04,
    "chg": 2.31,
    "chg5": 3.64,
    "chg20": 8.87,
-   "sma20": 47430.51,
-   "sma50": 53556.17,
-   "sma200": 68476.38,
+   "sma20": 47430.41,
+   "sma50": 53556.12,
+   "sma200": 68476.37,
    "high3m": 80405.29,
-   "reg": 51093.11,
+   "reg": 51091.04,
    "pre": null,
    "post": null,
-   "regClose": 51093.11,
+   "regClose": 51091.04,
    "sess": "reg",
-   "mt": 1798705295,
+   "mt": 1798705919,
    "ok": true
   },
   "USO": {
@@ -1063,7 +1063,7 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.49,
+   "price": 162.5,
    "chg": -0.15,
    "chg5": 0.55,
    "chg20": 1.11,
@@ -1071,29 +1071,29 @@
    "sma50": 159.83,
    "sma200": 159.4,
    "high3m": 162.74,
-   "reg": 162.49,
+   "reg": 162.5,
    "pre": null,
    "post": null,
    "regClose": 162.49,
    "sess": "reg",
-   "mt": 1798705298,
+   "mt": 1798705923,
    "ok": true
   },
   "KRW=X": {
-   "price": 1329.41,
-   "chg": -0.09,
-   "chg5": -0.52,
-   "chg20": 0.15,
-   "sma20": 1329.31,
+   "price": 1329.28,
+   "chg": -0.1,
+   "chg5": -0.53,
+   "chg20": 0.14,
+   "sma20": 1329.3,
    "sma50": 1333.64,
    "sma200": 1379.11,
    "high3m": 1362.7,
-   "reg": 1329.41,
+   "reg": 1329.28,
    "pre": null,
    "post": null,
-   "regClose": 1329.41,
+   "regClose": 1329.28,
    "sess": "reg",
-   "mt": 1798705298,
+   "mt": 1798705921,
    "ok": true
   },
   "^OVX": {
@@ -1372,7 +1372,7 @@
    {
     "title": "Iran War Stalls Saudi Stock Market Recovery As TASI Heads For Second Straight Annual Loss - Forbes Middle East",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWxlVGtnNTJvUExWUFIzcmVSRi02anlBRmxhdko3THdpdzlfVGJ1TlBXdjFrc2RKODU2MGFfRU4tbGVvQmM3Z0doa2dkSXhGVUVvei1hTXBoNGZFMkZtMkNhMXcydzl1YWdDS1JWSWgzUTk0SXBHN3Z1cFUyOHVWQVF6OHFMdlE3MW10UWZMSkNmQ1dPQ1hMVkFDQUJ4V2Q5SUt2aGlKdm0xMkFoM0FSaExidnNLUzkwOEx0cHR1MTh2c0NoRjRxZ01mWDVfZkV5M3c?oc=5",
-    "pub": "Thu, 31 Dec 2026 08:13:59 GMT",
+    "pub": "Thu, 31 Dec 2026 08:15:22 GMT",
     "src": "Forbes Middle East",
     "trig": false,
     "geo": false
@@ -1421,7 +1421,7 @@
   "flow": [
    {
     "title": "U.S. Rig Count Holds at 614 in Final Baker Hughes Report of 2026 - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOV9ZT2MyejNpcWpWa1pnaDhZdzAwekdURmxod1dwYTlmNzY3WEZNU1laUmlvbVhqTFl6Qlg4Sm5hRy1TSWxlYXllUjEwZk90cktnVmRENFdwTy1kSGF5XzJQUUw2NmUwVUdLVkRadVN3MHJSZ1pZR1EzMzU4aU1vME1yOThpVGZ1MC1Ya2MyOXgtME1BVXZaVnc1eWlyNWZSTjNndGdYNHPSAa4BQVVfeXFMTl9vc01qQXlhWFEtbjRKZ0RINUtua1RxalA3NDhZQkFlYWJnTGRxdldwWXJXTmNQU3o0dVJ1eXo3cGFXR3pkWkpCbC04WGpsZXhZNHBRcG9BVFl0T0VieEI1eVdMUEFWWGczZkhxRDl4T2UxUU54aUE4dWQ0M2xHTkRXb3FYRFFXWm1hMmtYUVptaEFmTjlSOVNLd05CQ3lKLU83M1pHdl9LVm00elV3?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOV9ZT2MyejNpcWpWa1pnaDhZdzAwekdURmxod1dwYTlmNzY3WEZNU1laUmlvbVhqTFl6Qlg4Sm5hRy1TSWxlYXllUjEwZk90cktnVmRENFdwTy1kSGF5XzJQUUw2NmUwVUdLVkRadVN3MHJSZ1pZR1EzMzU4aU1vME1yOThpVGZ1MC1Ya2MyOXgtME1BVXZaVnc1eWlyNWZSTjNndGdYNHM?oc=5",
     "pub": "Thu, 31 Dec 2026 07:53:00 GMT",
     "src": "Crude Oil Prices Today | OilPrice.com",
     "trig": false,
@@ -1631,7 +1631,7 @@
    18.38,
    20.73,
    23.77,
-   16.82
+   17.65
   ],
   "tnx": [
    5.29,
@@ -1661,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   107.28
+   107.15
   ],
   "bizd": [
    12.89,
@@ -1706,7 +1706,7 @@
    160.71,
    160.73,
    161.79,
-   162.5
+   162.49
   ],
   "uso": [
    145.66,
@@ -1766,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   51094.04
+   51077.83
   ],
   "vixts": [
    0.889,
@@ -1781,7 +1781,7 @@
    0.908,
    0.939,
    0.97,
-   0.88
+   0.923
   ],
   "hyoas": [
    2.72,
@@ -2033,8 +2033,8 @@
     "real": 2.89,
     "real_chg1": 0.02,
     "real_band": "위험",
-    "vix": 16.82,
-    "vix_chg1": 8.17,
+    "vix": 17.65,
+    "vix_chg1": 4.93,
     "vix_band": "정상",
     "vixts": 0.88,
     "move": 88.64,
@@ -2090,8 +2090,8 @@
      "변동성",
      "유동성"
     ],
-    "vix_to_warn": 3.18,
-    "vix_to_danger": 9.18,
+    "vix_to_warn": 2.35,
+    "vix_to_danger": 8.35,
     "hy_to_warn_bp": 99,
     "hy_to_danger_bp": 149,
     "real_to_warn": -1.09,
@@ -3478,7 +3478,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T08:21:56+00:00",
+  "checked": "2026-12-31T08:32:20+00:00",
   "openai": {
    "found": false
   },
@@ -3628,17 +3628,17 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.49,
+   "usdjpy": 162.5,
    "usdjpy_chg20": 1.11,
-   "vix_chg5": -3.05,
+   "vix_chg5": 12.56,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 107.28,
-   "dxy_chg20": 2.32,
-   "usdkrw": 1329.41,
-   "usdkrw_chg20": 0.15,
+   "dxy": 107.17,
+   "dxy_chg20": 2.22,
+   "usdkrw": 1329.28,
+   "usdkrw_chg20": 0.14,
    "hit": false,
    "missing": []
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:02:43+00:00",
+ "updated": "2026-12-31T10:12:00+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,20 +785,20 @@
    "ok": true
   },
   "^VIX": {
-   "price": 17.66,
-   "chg": 4.99,
-   "chg5": 12.63,
-   "chg20": -3.92,
+   "price": 17.61,
+   "chg": 4.7,
+   "chg5": 12.31,
+   "chg20": -4.19,
    "sma20": 19.86,
    "sma50": 21.22,
    "sma200": 18.06,
    "high3m": 35.89,
-   "reg": 17.66,
+   "reg": 17.61,
    "pre": null,
    "post": null,
-   "regClose": 17.66,
+   "regClose": 17.61,
    "sess": "reg",
-   "mt": 1798710421,
+   "mt": 1798710976,
    "ok": true,
    "ts": {
     "r": 0.8797071129707112,
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 106.92,
-   "chg": -0.07,
-   "chg5": 0.52,
-   "chg20": 1.99,
+   "price": 106.94,
+   "chg": -0.05,
+   "chg5": 0.54,
+   "chg20": 2.0,
    "sma20": 105.88,
    "sma50": 104.08,
    "sma200": 101.91,
    "high3m": 107.0,
-   "reg": 106.92,
+   "reg": 106.94,
    "pre": null,
    "post": null,
-   "regClose": 106.92,
+   "regClose": 106.94,
    "sess": "reg",
-   "mt": 1798710725,
+   "mt": 1798711289,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 50796.24,
-   "chg": 1.72,
-   "chg5": 3.04,
-   "chg20": 8.24,
-   "sma20": 47415.67,
-   "sma50": 53550.23,
-   "sma200": 68474.77,
+   "price": 50863.98,
+   "chg": 1.85,
+   "chg5": 3.18,
+   "chg20": 8.38,
+   "sma20": 47419.06,
+   "sma50": 53551.58,
+   "sma200": 68475.14,
    "high3m": 80405.29,
-   "reg": 50796.24,
+   "reg": 50863.98,
    "pre": null,
    "post": null,
-   "regClose": 50796.24,
+   "regClose": 50863.98,
    "sess": "reg",
-   "mt": 1798711328,
+   "mt": 1798711891,
    "ok": true
   },
   "USO": {
@@ -1064,7 +1064,7 @@
   },
   "JPY=X": {
    "price": 162.55,
-   "chg": -0.11,
+   "chg": -0.12,
    "chg5": 0.58,
    "chg20": 1.14,
    "sma20": 161.56,
@@ -1076,24 +1076,24 @@
    "post": null,
    "regClose": 162.55,
    "sess": "reg",
-   "mt": 1798711333,
+   "mt": 1798711895,
    "ok": true
   },
   "KRW=X": {
-   "price": 1330.71,
-   "chg": 0.01,
-   "chg5": -0.42,
-   "chg20": 0.24,
-   "sma20": 1329.37,
+   "price": 1330.95,
+   "chg": 0.03,
+   "chg5": -0.4,
+   "chg20": 0.26,
+   "sma20": 1329.38,
    "sma50": 1333.67,
    "sma200": 1379.12,
    "high3m": 1362.7,
-   "reg": 1330.71,
+   "reg": 1330.95,
    "pre": null,
    "post": null,
-   "regClose": 1330.71,
+   "regClose": 1330.95,
    "sess": "reg",
-   "mt": 1798711333,
+   "mt": 1798711892,
    "ok": true
   },
   "^OVX": {
@@ -1270,6 +1270,14 @@
  "news": {
   "credit": [
    {
+    "title": "This 13.8% Dividend Is Finally On Sale (We’ve Waited Since 2018) - Contrarian Outlook",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzBrMktiVnN4Rzh0ZGZmWjJUUENRaThCNk5SNE9WN2ltbU1DR2dIRXVPU1RzaGVPTEEybE5FakJMOVRqcW56YjlrSDFXQVFTNW1TcU1NNmR1MjA2WFRfZGVrRk54WWw3WjBCMFN3N3Y4UXYwcjItcDZKb1JHVE9iYjRZWXVaYWlzdTRNMW9LYXE3S2RTVnc?oc=5",
+    "pub": "Thu, 31 Dec 2026 10:01:25 GMT",
+    "src": "Contrarian Outlook",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg.com",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
     "pub": "Thu, 31 Dec 2026 09:04:01 GMT",
@@ -1308,14 +1316,6 @@
     "src": "AD HOC NEWS",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "AI Infrastructure Outlook 2027: Power and Cost of Capital - VanEck",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY094RkQ5Y2tKcl9RWV9uNWdfZXFmTk1wMXlrTDYzRVE2X3Y0QXJYbm1vYWFBWkxXekk3TFRYbEotWGFOWEhzWDFEVUhwYU0xMEFnSVNSQmZGQ1Nndkx6Y2p4aDBhZ25XeHlXYmNwSEp5OHFxYjVmZzRESUpnbEpBcVlwMkR6a3dMNkpsd3U4eXJKRjlkaWk0Mkl1ZnBhLVNXdncyWFlCVWphRGc?oc=5",
-    "pub": "Wed, 30 Dec 2026 20:30:11 GMT",
-    "src": "VanEck",
-    "trig": false,
-    "geo": false
    }
   ],
   "fundamental": [
@@ -1336,6 +1336,22 @@
     "geo": false
    },
    {
+    "title": "AMD vs Nvidia in 2027: Helios, Vera Rubin and the AI Chip Race - www.mexc.co",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2c004dVVVdlRPUTRaUXVJcUVsTUZXa1gyTXpWeUs5bUgwRHJ0WU1vYlpIZTd4SkZ4M1JkTkZWQnNWNGp5T0FDYkZnZnhGR2pnYjVaRGtObVF6V3pSUXZjOXhndTYtZU1MLVJkMEwxTE5OTVA1clBYcA?oc=5",
+    "pub": "Thu, 31 Dec 2026 08:23:39 GMT",
+    "src": "www.mexc.co",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Andhra Pradesh Offers NVIDIA H100 GPUs at ₹100 an Hour to Students, Startups - Analytics India Magazine",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJCTlAyV1RORy1MVm43RkVVa19KbjhGVE1lOEpQNmJxWGk1YzdxMVVHRnhabTBINXFfZndYeUZpdGw4cmQzbFlua0JSM1IyX1BPaUxRR0pJc0xwR1ZoUUM4TXFiaUpNeS0tS0dQcVlHS1VLLTFEcWptQWRjaFZYXzA2NUpPMnh3SG9wN3dmSm1xR1RDb0ItS3ptS1RwUVFkajEybS1HUDZWQTliSG0wOTVsaUc0dmRTaUhDQQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:50:43 GMT",
+    "src": "Analytics India Magazine",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "[SMM Analysis] 64GB DDR5 Quotes Drop 27.6%, Why Haven't Computing Power Rental Prices Fallen Across the Board? - Shanghai Metals Market",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSHBmSjR1ZHh1VjFFUmxGV0J5Nl8yakhpTnhqcXZEYjdtUldTMThRMFdPRk5MWFdMcEJTZXBNM1c5R19QbWNVS0ZnRkt0bG84VUdnUGlrLVJzOE5zdTJwaEVfSW9hRjJoNEp6MG1XM05Jbm1Ga1UtMVNYRDRwdkwyQTV3YUtIRWlmalNjR1VlbFdTTjdTMmxLbngzb2dlUDAyTE1nVkxsdExXdXQ5Y0lkeWdMaUZpZzY1b01SUWhtMk1WcENtX2pRWE5rZTc1aHhJcm94ZVpfTEh0eEVhVGp0ZnpPTTJhaDdRU2FybFFkTi1BcmxySkxvQUhBNzhNQXlUZVJHMlN4Qkh4Zw?oc=5",
     "pub": "Thu, 31 Dec 2026 05:54:00 GMT",
@@ -1344,26 +1360,10 @@
     "geo": false
    },
    {
-    "title": "Amazon: What I Got Wrong About AI Capex (Rating Upgrade) - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGtack5hSTlrWTJLTGpPTzZfSXducm94azQzemt4T3NuYWZaMk5mM2ZZV3hwZXcyM3pycllraTJoN3NkVVI2ajlOb0E3Vlh6YjdEb0tWaTU3eHB3N3BiUlhuZXdTYzZJa2dhSnpCWnpHRVhveFNScEp5SFNrLUgyQ2UtcVdZSFk5UnVfZ0pNbjk2UlJxWmpWZm1n?oc=5",
-    "pub": "Thu, 31 Dec 2026 04:13:00 GMT",
-    "src": "Seeking Alpha",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Demand surges, but hurdles persist. How far can China’s chip drive go in 2027? - South China Morning Post",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVhiUnNaWTJkeEc1d25UR1MycDBOanBzem1mNDI2LWVSbHRFQkRuSm1QME1yb2MzMDVRU2hteEdwVnhnczQ1M192NldGQ25LTE1ERGxCdTFfbTBtWF8tV1R1MVoxOU1PR3NZeGE3Wm9pc21sbE52bWdQWmdybmZVSXJlV2w1ZXJTeTFyeGFrVlVZS2FLcWFDeHJjYWxScm5ocXVmUFY5TW0wV1I1bjZkTkkxREV6eGhCNFY0ZEVXU0ZjdEpWWXh1WtIByAFBVV95cUxQdF9FdC16Y19sTDIwaklKVEpvVlplSENwZkdBS045bzVUeVFhczRLaXJsWjVzLTNkMWkyWWZqTkFHbkRQSTA1ekhzQ25Wa295cWJPYmtiSE9aNzZjN1FrSGpNSjMzdThVNThOTVZyWWZZaVB3cU1qZ0hpbVlFTjBOQTNWVnNidDVleXJYZWdYaFBCdkZKejVsYVBodkUwbUpuN2pSdWlROTlFNTUwd3BlcjdiWFQzQ3U3ZmltY3ExclNkU2tTcG5yXw?oc=5",
-    "pub": "Thu, 31 Dec 2026 02:00:18 GMT",
-    "src": "South China Morning Post",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX aims to complete historic Starship double-catch - AFP.com",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPcng1ZTJmTnZEdUZGZDI1Ulc1NlMybXhjeXRxSlZBeGZoWnRvOFhpVVl3SHFvUVg5MG1lZTB3OWl3MGlvLXFaVXpnVQ?oc=5",
-    "pub": "Thu, 31 Dec 2026 01:59:41 GMT",
-    "src": "AFP.com",
+    "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQRmVySEsxZXBfYlc1Q1EteUlCWXlLSFI2RWdIakVubHhFUklSal84UURUdGlORkcxdnVnTmowYzFKQk1jLXhoak83WFk2alNuMTVUd09kcktYMEl6V0RLdVFKZ2dNemtDcVhJLUx0MjdRYUx2NXBXVjFwOEpLcVoyZlY3eDA1Q3pqblNnRHpqZ21aX2dYY1ZsV0FCcWhHQ3RfWmFtNTNBZE1JZ3VKaHV5OFM3U0VEWHpNYTRjOGNLaGtNMVpLYnZ0TGlPUG9oSF9oOXhxOTc2UHRRSkJwUXd4YWtlNnJlbTloemJUZlMtYURhTl9rLVNSZm5FM1p3b2oxd0N2ZmY5Z3R1N25qd1hmbURDU3Y?oc=5",
+    "pub": "Thu, 31 Dec 2026 04:43:31 GMT",
+    "src": "TradingView",
     "trig": false,
     "geo": false
    }
@@ -1420,6 +1420,14 @@
   ],
   "flow": [
    {
+    "title": "US Dollar Index Price Forecast: Rally extends beyond 107.00 - www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSElyekVDWlFpN2dLbjQ1VnVBd1hjTUVCdHRZSHdzZE5Qcnhjb3pjZXlwa2lzVU51Q2N6RlBETnA5MHkwdWFEMC1MUm1wMG5IcTU5Z0FJRE9OSjlaM3MtcXlyTm94YWhaQm1yamp4eGJrcEozejJUVFRKbW9JNVBLdDU3NjJhQUN0NkdYSG1tMEVMX004WEtmVG54NnB0VGV1YXdSeUdUelJQQmRlUXhrZXdpaE9JNkRMMmlMVkFITE4?oc=5",
+    "pub": "Thu, 31 Dec 2026 09:49:43 GMT",
+    "src": "www.tmgm.com",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Copper Price Surge Masks the Real Economics of Trump’s 15% Tariff - Investing.com",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkxrb3o2aUw1aEJIRWFlV0s5c3h6Mml6X2NUNTFiOTJfRnpvaThHNWExc1g1OHpCMnBmYnFvbDhYcnZsREJwRDh4UDRoOWhlNDJiTHl1NndyVzJEZGVuWVBtVVFtUXRoVU80bTgzVTk0NkJ6dHkwZVpHaHRaS2VteEFvQVljTjU2V0ppcldtREVPR0JCUDZ6bkR3QndydVlRNTBWSjEzT2ViZTI5?oc=5",
     "pub": "Thu, 31 Dec 2026 09:37:56 GMT",
@@ -1436,14 +1444,6 @@
     "geo": false
    },
    {
-    "title": "US Dollar Index Price Forecast: Rally extends beyond 107.00 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVIwT0drX0tCZml2ZDhxUlEzY0VVZmlxMUpFc2g0amI5cVNmNWszUFE4QVZIZjRnNGpYeHJ6VGhXZzFHQWJCenVzWm1mRy1rRTl4NUFyOHNfeXk0NllSR3dRYjNKeVBtOWxlVTJkY2xjRVVqRG15bGY4dmxYTEJVNWEydFBjdmZ6eHRjRm4yTzhzbjR5VWI0a1JqeGZKcWR1aVE?oc=5",
-    "pub": "Thu, 31 Dec 2026 09:28:26 GMT",
-    "src": "FXStreet",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Copper Price Forecast: Trump’s Tariff Sparks a Rally Above $6.30 - FXEmpire",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOektFRVlNVVkzQ090bjhub0hkTWx4WnFDMXJ1LVRsX1dRdGMwczNSZ3ladlQ2dFpQaUE2LUZkUTJFRnBVMjVhd1F1RU40OTI1TW02OFNhcnQwMUpMZktTZDNrQkQ5TEpFSVBsV2pnWXp3dTB4LWJqTkQyeTdXaDNJNzFJZFZKSkdZRzVQNUp5NllTSVlDUEgtOE5panRuS3JKSlFoT01BWU8zRkhta1JNd2N3?oc=5",
     "pub": "Thu, 31 Dec 2026 09:23:45 GMT",
@@ -1452,18 +1452,18 @@
     "geo": false
    },
    {
-    "title": "Trump imposes 15% import duty on refined copper from January 1 - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-    "pub": "Thu, 31 Dec 2026 08:55:57 GMT",
-    "src": "Reuters",
+    "title": "WINNERS & LOSERS: Miners rally as US tariffs drive copper price surge - London South East",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1loenJ3dXZSdTZUV3FsZUNhNGp2d2VycGhVMjY4Tld2aVNDUlVmUTNraDdhSzdvb0xWRjdVZ0VsX1Y3V0tUejFIUkF0UndWT3gwYUFwSWFOVW03eTdiRHZad0MzZl9fRDUyWHY5Yk51NDRMN1NkdlhyMmQ3cFo3UkNiZTcycEtJd19rYmpJdThSLWFRMU5CTW9DZ2gtM0lXWnAxWFF2UlJ4TXVxLU5qbWdmbEk?oc=5",
+    "pub": "Thu, 31 Dec 2026 09:12:00 GMT",
+    "src": "London South East",
     "trig": false,
     "geo": false
    },
    {
-    "title": "What the Crude Oil Descending Channel Means for Brent and WTI - www.stonex.com",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFZid3VPM083SkN5ZEwyaU94RmRKcGd2MUtiUG0xZEh3UzB4TWsybTRNN3V4bmdfdjhlWFI3dENpM2N6Z1ZXaWg1RjBFUUhaZy1tdDY5X2FpcmUzT0tzTDNKdU9Gd1FyWU5TY010YWJET0k3M2JhZHZucnVxSWdheV9lWTd1UXNyc2wwQlBjZE85VUM5aUEzVnNkMGF2R1k4SEE?oc=5",
-    "pub": "Thu, 31 Dec 2026 08:54:21 GMT",
-    "src": "www.stonex.com",
+    "title": "Trump imposes 15% import duty on refined copper from January 1 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+    "pub": "Thu, 31 Dec 2026 08:55:57 GMT",
+    "src": "Reuters",
     "trig": false,
     "geo": false
    }
@@ -1631,7 +1631,7 @@
    18.38,
    20.73,
    23.77,
-   17.66
+   17.6
   ],
   "tnx": [
    5.29,
@@ -1661,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   106.92
+   106.94
   ],
   "bizd": [
    12.89,
@@ -1706,7 +1706,7 @@
    160.71,
    160.73,
    161.79,
-   162.55
+   162.54
   ],
   "uso": [
    145.66,
@@ -1766,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   50795.92
+   50856.58
   ],
   "vixts": [
    0.889,
@@ -1781,7 +1781,7 @@
    0.908,
    0.939,
    0.97,
-   0.924
+   0.921
   ],
   "hyoas": [
    2.72,
@@ -2033,8 +2033,8 @@
     "real": 2.89,
     "real_chg1": 0.02,
     "real_band": "위험",
-    "vix": 17.66,
-    "vix_chg1": 4.99,
+    "vix": 17.61,
+    "vix_chg1": 4.7,
     "vix_band": "정상",
     "vixts": 0.88,
     "move": 88.64,
@@ -2090,8 +2090,8 @@
      "변동성",
      "유동성"
     ],
-    "vix_to_warn": 2.34,
-    "vix_to_danger": 8.34,
+    "vix_to_warn": 2.39,
+    "vix_to_danger": 8.39,
     "hy_to_warn_bp": 99,
     "hy_to_danger_bp": 149,
     "real_to_warn": -1.09,
@@ -2121,9 +2121,7 @@
    "stance": "engine",
    "outlook": "claude"
   },
-  "_val": {
-   "change": null
-  },
+  "_val": {},
   "_pv": 7,
   "_llm": {
    "model": "claude-haiku-5-5",
@@ -3480,7 +3478,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T10:02:31+00:00",
+  "checked": "2026-12-31T10:11:53+00:00",
   "openai": {
    "found": false
   },
@@ -3632,15 +3630,15 @@
   "carry": {
    "usdjpy": 162.55,
    "usdjpy_chg20": 1.14,
-   "vix_chg5": 12.63,
+   "vix_chg5": 12.31,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 106.92,
-   "dxy_chg20": 1.99,
-   "usdkrw": 1330.71,
-   "usdkrw_chg20": 0.24,
+   "dxy": 106.94,
+   "dxy_chg20": 2.0,
+   "usdkrw": 1330.95,
+   "usdkrw_chg20": 0.26,
    "hit": false,
    "missing": []
   },

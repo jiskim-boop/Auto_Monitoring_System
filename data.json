@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:32:04+00:00",
+ "updated": "2026-12-31T10:42:12+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,20 +785,20 @@
    "ok": true
   },
   "^VIX": {
-   "price": 17.68,
-   "chg": 5.11,
-   "chg5": 12.76,
-   "chg20": -3.81,
+   "price": 17.7,
+   "chg": 5.23,
+   "chg5": 12.88,
+   "chg20": -3.7,
    "sma20": 19.87,
-   "sma50": 21.22,
+   "sma50": 21.23,
    "sma200": 18.06,
    "high3m": 35.89,
-   "reg": 17.68,
+   "reg": 17.7,
    "pre": null,
    "post": null,
-   "regClose": 17.68,
+   "regClose": 17.7,
    "sess": "reg",
-   "mt": 1798712176,
+   "mt": 1798712776,
    "ok": true,
    "ts": {
     "r": 0.8797071129707112,
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 106.99,
-   "chg": -0.01,
-   "chg5": 0.58,
-   "chg20": 2.05,
+   "price": 107.02,
+   "chg": 0.02,
+   "chg5": 0.61,
+   "chg20": 2.08,
    "sma20": 105.88,
    "sma50": 104.08,
    "sma200": 101.91,
-   "high3m": 107.0,
-   "reg": 106.99,
+   "high3m": 107.02,
+   "reg": 107.02,
    "pre": null,
    "post": null,
-   "regClose": 106.99,
+   "regClose": 107.02,
    "sess": "reg",
-   "mt": 1798712490,
+   "mt": 1798713092,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 50757.79,
-   "chg": 1.64,
-   "chg5": 2.96,
-   "chg20": 8.16,
-   "sma20": 47413.75,
-   "sma50": 53549.46,
-   "sma200": 68474.56,
+   "price": 50972.21,
+   "chg": 2.07,
+   "chg5": 3.4,
+   "chg20": 8.61,
+   "sma20": 47424.47,
+   "sma50": 53553.75,
+   "sma200": 68475.72,
    "high3m": 80405.29,
-   "reg": 50757.79,
+   "reg": 50972.21,
    "pre": null,
    "post": null,
-   "regClose": 50757.79,
+   "regClose": 50972.21,
    "sess": "reg",
-   "mt": 1798713090,
+   "mt": 1798713698,
    "ok": true
   },
   "USO": {
@@ -1063,24 +1063,24 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.52,
-   "chg": -0.13,
+   "price": 162.53,
+   "chg": -0.12,
    "chg5": 0.57,
    "chg20": 1.13,
    "sma20": 161.56,
    "sma50": 159.83,
    "sma200": 159.4,
    "high3m": 162.74,
-   "reg": 162.52,
+   "reg": 162.53,
    "pre": null,
    "post": null,
-   "regClose": 162.52,
+   "regClose": 162.53,
    "sess": "reg",
-   "mt": 1798713099,
+   "mt": 1798713700,
    "ok": true
   },
   "KRW=X": {
-   "price": 1331.31,
+   "price": 1331.3,
    "chg": 0.06,
    "chg5": -0.38,
    "chg20": 0.29,
@@ -1088,12 +1088,12 @@
    "sma50": 1333.68,
    "sma200": 1379.13,
    "high3m": 1362.7,
-   "reg": 1331.31,
+   "reg": 1331.3,
    "pre": null,
    "post": null,
-   "regClose": 1331.31,
+   "regClose": 1331.3,
    "sess": "reg",
-   "mt": 1798713088,
+   "mt": 1798713694,
    "ok": true
   },
   "^OVX": {
@@ -1270,6 +1270,14 @@
  "news": {
   "credit": [
    {
+    "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
+    "pub": "Thu, 31 Dec 2026 10:34:01 GMT",
+    "src": "Bloomberg.com",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Bonds Are in a Sweet Spot: Barron’s Top Income Plays for 2027 - Barron's",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGVkdkk5TWhQN3czMkI1UGdOdUp5LTFza01OTlRUb2FSTC1QamE5RUVMcno3S0xsaVNBZHVRVkZ2dHluTlM1X0NCMG9OOUZEcjc4NFV3b1NMNlZtdnlMNE1zRl8xa1loUkNmWmpqN1A3VWVUYnd5Vnl5c0JrcFJsZkdPQ010S2E2c1hSMk1UUUdMT3hERGZ4UA?oc=5",
     "pub": "Thu, 31 Dec 2026 10:15:00 GMT",
@@ -1286,18 +1294,18 @@
     "geo": false
    },
    {
-    "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg.com",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
-    "pub": "Thu, 31 Dec 2026 09:04:01 GMT",
-    "src": "Bloomberg.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push - TradingView",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVVN5d2oyc0Y4cFRwcHAtOUdibzhQVjNuUnhYelpKaTZrQldqWXVJb2Z5LWkwZ3BrM2xSWm9MQlFEWERHWXl2NGhMTXhqYWtWTmxiUExoT2NpWEQtQ29MQVQxR01YaVNNWWRZbExKWDVlSkpUeVY5QUd0eGpsMnpjcC1QNGIxdklHMUhYM3JTcGFBN3QyN3F0NU1UbWxQeTg1NTFMYVVxNUlmbkdackE1M0tvM0ptNDc2b0t1OHN3VnlkZWp2Qk5xN21SRlBDVzNQYTA0WlJmRXNaSDFENThWUHBIcHFibTE2bXNGVnNJOThiTUREWndZ?oc=5",
     "pub": "Thu, 31 Dec 2026 02:49:01 GMT",
     "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Nvidia Stock Forecast: What Would Happen If AI Data Center Spending Fell 20%? - CryptoRank",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQkdsWVZDUDVCbHBTRk1rYXlndnpzWl95T0dpVU0zSzh1QXFKX0ZXcmJ2YlR3em9rZ1k5c1ZBYm5ORHNBWWNVbFdWOGdrYmJvR2RSS0hmYWd4bjhHMnZkendySWhMdDd0cVRCR003bGRzX1FmZEJqZHM4LTlRX2VKRVRPVk53Nnd6NFRWNm42dGZpQkNyVDhqOHY3NmY1VXFjZ0xQMFpTNk5MVHVkTDZBLUNB?oc=5",
+    "pub": "Thu, 31 Dec 2026 02:34:14 GMT",
+    "src": "CryptoRank",
     "trig": false,
     "geo": false
    },
@@ -1307,14 +1315,6 @@
     "pub": "Wed, 30 Dec 2026 21:52:26 GMT",
     "src": "TIKR.com",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "CoreWeave shares fall on OpenAI miss and debt concerns - StreetInsider",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
-    "pub": "Wed, 30 Dec 2026 21:34:35 GMT",
-    "src": "StreetInsider",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1420,50 +1420,50 @@
   ],
   "flow": [
    {
-    "title": "107.00 Surpassed: US Dollar Index Price Forecast as Rally Continues - www.tmgm.com",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTBGejZoYllzMkVtUThyYzJMVW1xM2QteVEtSDRGV21xa2JQOUpNMDhGWHVTb1dPM2RIbC11cjVKcDJETERWbzJNM3EwMUk4Wl8tYXpUcGI1eTlYYV8ybDFIbGs1S1JmYWFEVXRnTkc1YjZPV2ticHo3cEF2VVNUUGdMeDluendmR3VmNkZTM2hhZVBpNHg3LU5wcjVGaF9tTldTWlJXVVdvclpWRzRjLVByX0hReGRxcE5sSGtlXy1Ddw?oc=5",
-    "pub": "Thu, 31 Dec 2026 09:33:10 GMT",
-    "src": "www.tmgm.com",
+    "title": "Gold Market Outlook: Can Safe-Haven Demand Recover After a Volatile 2026? - kalkine.ca",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNenNqTGxMeThyQVZqOUVBbTYxT0hNdW01Z1hVOTlUWmwtckg4T3hYNXFmRGpTYllEOUxMWTZ1ckU1eE9OaFBlRU5DTGVwRVlFMUtFUVJlTWVSN0pPWUlGV3BidzNudEt1QnJ4OWNYNnh6Ti13Y1duX3U3SHV1NUNKZmJ1WTI4SWNzaS1wUlI4Nm9ScEpCNzBqVFVnekJPdHFTYzZiVHhKWU43c2RX?oc=5",
+    "pub": "Thu, 31 Dec 2026 10:15:00 GMT",
+    "src": "kalkine.ca",
     "trig": false,
     "geo": false
    },
    {
-    "title": "US Dollar Index Price Forecast: Rally extends beyond 107.00 - FXStreet",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVIwT0drX0tCZml2ZDhxUlEzY0VVZmlxMUpFc2g0amI5cVNmNWszUFE4QVZIZjRnNGpYeHJ6VGhXZzFHQWJCenVzWm1mRy1rRTl4NUFyOHNfeXk0NllSR3dRYjNKeVBtOWxlVTJkY2xjRVVqRG15bGY4dmxYTEJVNWEydFBjdmZ6eHRjRm4yTzhzbjR5VWI0a1JqeGZKcWR1aVE?oc=5",
-    "pub": "Thu, 31 Dec 2026 09:28:26 GMT",
-    "src": "FXStreet",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Copper Price Forecast: Trump’s Tariff Sparks a Rally Above $6.30 - FXEmpire",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOektFRVlNVVkzQ090bjhub0hkTWx4WnFDMXJ1LVRsX1dRdGMwczNSZ3ladlQ2dFpQaUE2LUZkUTJFRnBVMjVhd1F1RU40OTI1TW02OFNhcnQwMUpMZktTZDNrQkQ5TEpFSVBsV2pnWXp3dTB4LWJqTkQyeTdXaDNJNzFJZFZKSkdZRzVQNUp5NllTSVlDUEgtOE5panRuS3JKSlFoT01BWU8zRkhta1JNd2N3?oc=5",
-    "pub": "Thu, 31 Dec 2026 09:24:13 GMT",
-    "src": "FXEmpire",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Trump imposes 15% import duty on refined copper from January 1 - Reuters",
+    "title": "Trump hits refined copper imports with 15% import tariff - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-    "pub": "Thu, 31 Dec 2026 08:55:57 GMT",
+    "pub": "Thu, 31 Dec 2026 10:13:46 GMT",
     "src": "Reuters",
     "trig": false,
     "geo": false
    },
    {
-    "title": "What the Crude Oil Descending Channel Means for Brent and WTI - www.stonex.com",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFZid3VPM083SkN5ZEwyaU94RmRKcGd2MUtiUG0xZEh3UzB4TWsybTRNN3V4bmdfdjhlWFI3dENpM2N6Z1ZXaWg1RjBFUUhaZy1tdDY5X2FpcmUzT0tzTDNKdU9Gd1FyWU5TY010YWJET0k3M2JhZHZucnVxSWdheV9lWTd1UXNyc2wwQlBjZE85VUM5aUEzVnNkMGF2R1k4SEE?oc=5",
-    "pub": "Thu, 31 Dec 2026 08:54:21 GMT",
-    "src": "www.stonex.com",
+    "title": "KEI Industries Shares Surge 8% as Copper Price Rally - Equitypandit",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVVOV2ZtdERJWll2WjBWOV9MZ0RkcjRmSzRXRi1GMmZmcEFGLUhfQm04WnV6NjRvZFhJR0pyVFdTUk9rMVZGZDFvM0l5VmZSYWJfeEViWHRPY05QYU1JcHo0ZHRSVFgwQ1lXNmdubVlNNzROU2NxZW9udEJVM2I5TmphMzNQV1l6?oc=5",
+    "pub": "Thu, 31 Dec 2026 10:01:00 GMT",
+    "src": "Equitypandit",
     "trig": false,
     "geo": false
    },
    {
-    "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
-    "pub": "Thu, 31 Dec 2026 08:40:01 GMT",
-    "src": "CNBC",
+    "title": "Copper surges after Trump imposes new tariff - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+    "pub": "Thu, 31 Dec 2026 09:57:46 GMT",
+    "src": "Financial Times",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "US Dollar Index Price Forecast: Rally extends beyond 107.00 - www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDlycUZHRTJyeWIzbExPUjhVeXFLd2JuLVJQOUxkMElDRWU4aHFxbHREVk95MnJ6TjlhQjdZTTNYZXBIZVpzWkdkNmtHUjhRZjNkc21PdEJJSnc5LWZqeTFFMHNxMWJJQ2gtRkRHQUVhbm5MS05vVnlhYmVBSWpzODlaN1lLNGFLYkdTbE11eWJORFlLQ1VpcWxiOHJpY29lOGF4c3hmeUtZWGVGaEw4VHl6eEhXYjV2RmgyME5UUTdUWDF4?oc=5",
+    "pub": "Thu, 31 Dec 2026 09:35:38 GMT",
+    "src": "www.tmgm.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "107.00 Surpassed: US Dollar Index Price Forecast as Rally Continues - www.tmgm.com",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOTBGejZoYllzMkVtUThyYzJMVW1xM2QteVEtSDRGV21xa2JQOUpNMDhGWHVTb1dPM2RIbC11cjVKcDJETERWbzJNM3EwMUk4Wl8tYXpUcGI1eTlYYV8ybDFIbGs1S1JmYWFEVXRnTkc1YjZPV2ticHo3cEF2VVNUUGdMeDluendmR3VmNkZTM2hhZVBpNHg3LU5wcjVGaF9tTldTWlJXVVdvclpWRzRjLVByX0hReGRxcE5sSGtlXy1Ddw?oc=5",
+    "pub": "Thu, 31 Dec 2026 09:33:10 GMT",
+    "src": "www.tmgm.com",
     "trig": false,
     "geo": false
    }
@@ -1631,7 +1631,7 @@
    18.38,
    20.73,
    23.77,
-   17.68
+   17.7
   ],
   "tnx": [
    5.29,
@@ -1661,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   106.99
+   107.01
   ],
   "bizd": [
    12.89,
@@ -1766,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   50773.58
+   50952.82
   ],
   "vixts": [
    0.889,
@@ -1781,7 +1781,7 @@
    0.908,
    0.939,
    0.97,
-   0.925
+   0.926
   ],
   "hyoas": [
    2.72,
@@ -1885,8 +1885,8 @@
   ]
  },
  "summary": {
-  "text": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. (기준 2026-12-30) 주가 추세와 경보 점수는 나빠지는 쪽이지만, 신용시장과 변동성 지표는 정상 범위에 있어 흐름이 엇갈립니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다. (뉴스 기준) Could a New US Attack on Iran Push the Entire Middle East Towards Wider War? - …\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)",
-  "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. (기준 2026-12-30) 주가 추세와 경보 점수는 나빠지는 쪽이지만, 신용시장과 변동성 지표는 정상 범위에 있어 흐름이 엇갈립니다.",
+  "text": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 17.70으로 올랐습니다. (기준 2026-12-30) 주가 흐름과 경보 점수는 나빠지는 쪽으로 움직였지만, 신용시장은 아직 정상 범위에 있어 불안이 번졌다고 보기는 어렵습니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다. (뉴스 기준) Could a New US Attack on Iran Push the Entire Middle East Towards Wider War? - …\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)",
+  "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 17.70으로 올랐습니다. (기준 2026-12-30) 주가 흐름과 경보 점수는 나빠지는 쪽으로 움직였지만, 신용시장은 아직 정상 범위에 있어 불안이 번졌다고 보기는 어렵습니다.",
   "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다. (뉴스 기준) Could a New US Attack on Iran Push the Entire Middle East Towards Wider War? - …",
   "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.",
   "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)",
@@ -1895,13 +1895,13 @@
   "by": "claude",
   "base_d": "2026-12-30",
   "_eng": {
-   "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. (기준 2026-12-30)",
+   "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 17.70으로 올랐습니다. (기준 2026-12-30)",
    "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다.",
    "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다.",
    "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)"
   },
   "_int": {
-   "change": "주가 추세와 경보 점수는 나빠지는 쪽이지만, 신용시장과 변동성 지표는 정상 범위에 있어 흐름이 엇갈립니다.",
+   "change": "주가 흐름과 경보 점수는 나빠지는 쪽으로 움직였지만, 신용시장은 아직 정상 범위에 있어 불안이 번졌다고 보기는 어렵습니다.",
    "regime": "금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다.",
    "outlook": "하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다."
   },
@@ -2033,8 +2033,8 @@
     "real": 2.89,
     "real_chg1": 0.02,
     "real_band": "위험",
-    "vix": 17.68,
-    "vix_chg1": 5.11,
+    "vix": 17.7,
+    "vix_chg1": 5.23,
     "vix_band": "정상",
     "vixts": 0.88,
     "move": 88.64,
@@ -2090,8 +2090,8 @@
      "변동성",
      "유동성"
     ],
-    "vix_to_warn": 2.32,
-    "vix_to_danger": 8.32,
+    "vix_to_warn": 2.3,
+    "vix_to_danger": 8.3,
     "hy_to_warn_bp": 99,
     "hy_to_danger_bp": 149,
     "real_to_warn": -1.09,
@@ -2109,11 +2109,12 @@
     ]
    }
   },
-  "_delta_key": "45063b4334",
+  "_delta_key": "819c68694d",
   "_regime_key": "5cbaf8b346",
   "_deltas": [
    "조기경보 주의 1.0점→주의 1.5점",
-   "SPY 50일선 밴드 정상→주의"
+   "SPY 50일선 밴드 정상→주의",
+   "VIX 15.70→17.70(+2.00)"
   ],
   "_src": {
    "change": "claude",
@@ -2121,7 +2122,9 @@
    "stance": "engine",
    "outlook": "claude"
   },
-  "_val": {},
+  "_val": {
+   "change": null
+  },
   "_pv": 7,
   "_llm": {
    "model": "claude-haiku-5-5",
@@ -2129,7 +2132,7 @@
    "err": null
   },
   "_tries": {
-   "k": "45063b4334|5cbaf8b346",
+   "k": "819c68694d|5cbaf8b346",
    "n": 1
   },
   "_val_last": {
@@ -3478,7 +3481,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T10:31:56+00:00",
+  "checked": "2026-12-31T10:42:00+00:00",
   "openai": {
    "found": false
   },
@@ -3628,16 +3631,16 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.52,
+   "usdjpy": 162.53,
    "usdjpy_chg20": 1.13,
-   "vix_chg5": 12.76,
+   "vix_chg5": 12.88,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 106.99,
-   "dxy_chg20": 2.05,
-   "usdkrw": 1331.31,
+   "dxy": 107.02,
+   "dxy_chg20": 2.08,
+   "usdkrw": 1331.3,
    "usdkrw_chg20": 0.29,
    "hit": false,
    "missing": []

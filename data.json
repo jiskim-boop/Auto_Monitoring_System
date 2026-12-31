@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:02:46+00:00",
+ "updated": "2026-12-31T13:12:16+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,20 +785,20 @@
    "ok": true
   },
   "^VIX": {
-   "price": 17.87,
-   "chg": 6.24,
-   "chg5": 13.97,
-   "chg20": -2.77,
-   "sma20": 19.87,
+   "price": 18.02,
+   "chg": 7.13,
+   "chg5": 14.92,
+   "chg20": -1.96,
+   "sma20": 19.88,
    "sma50": 21.23,
    "sma200": 18.06,
    "high3m": 35.89,
-   "reg": 17.87,
+   "reg": 18.02,
    "pre": null,
    "post": null,
-   "regClose": 17.87,
+   "regClose": 18.02,
    "sess": "reg",
-   "mt": 1798721221,
+   "mt": 1798721776,
    "ok": true,
    "ts": {
     "r": 0.8797071129707112,
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 107.06,
-   "chg": 0.06,
-   "chg5": 0.65,
-   "chg20": 2.12,
+   "price": 107.05,
+   "chg": 0.04,
+   "chg5": 0.64,
+   "chg20": 2.11,
    "sma20": 105.89,
    "sma50": 104.08,
    "sma200": 101.91,
-   "high3m": 107.06,
-   "reg": 107.06,
+   "high3m": 107.05,
+   "reg": 107.05,
    "pre": null,
    "post": null,
-   "regClose": 107.06,
+   "regClose": 107.05,
    "sess": "reg",
-   "mt": 1798721524,
+   "mt": 1798722094,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 50965.19,
-   "chg": 2.06,
-   "chg5": 3.38,
-   "chg20": 8.6,
-   "sma20": 47424.12,
-   "sma50": 53553.61,
-   "sma200": 68475.69,
+   "price": 50835.44,
+   "chg": 1.8,
+   "chg5": 3.12,
+   "chg20": 8.32,
+   "sma20": 47417.63,
+   "sma50": 53551.01,
+   "sma200": 68474.98,
    "high3m": 80405.29,
-   "reg": 50965.19,
+   "reg": 50835.44,
    "pre": null,
    "post": null,
-   "regClose": 50965.19,
+   "regClose": 50835.44,
    "sess": "reg",
-   "mt": 1798722129,
+   "mt": 1798722699,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.57,
+   "price": 162.58,
    "chg": -0.1,
-   "chg5": 0.59,
+   "chg5": 0.6,
    "chg20": 1.16,
    "sma20": 161.56,
    "sma50": 159.84,
    "sma200": 159.4,
    "high3m": 162.74,
-   "reg": 162.57,
+   "reg": 162.58,
    "pre": null,
    "post": null,
-   "regClose": 162.57,
+   "regClose": 162.58,
    "sess": "reg",
-   "mt": 1798722134,
+   "mt": 1798722703,
    "ok": true
   },
   "KRW=X": {
-   "price": 1327.42,
-   "chg": -0.24,
-   "chg5": -0.67,
-   "chg20": -0.0,
-   "sma20": 1329.21,
-   "sma50": 1333.6,
-   "sma200": 1379.1,
+   "price": 1328.89,
+   "chg": -0.12,
+   "chg5": -0.56,
+   "chg20": 0.11,
+   "sma20": 1329.28,
+   "sma50": 1333.63,
+   "sma200": 1379.11,
    "high3m": 1362.7,
-   "reg": 1327.42,
+   "reg": 1328.89,
    "pre": null,
    "post": null,
-   "regClose": 1327.42,
+   "regClose": 1328.89,
    "sess": "reg",
-   "mt": 1798722134,
+   "mt": 1798722705,
    "ok": true
   },
   "^OVX": {
@@ -1320,7 +1320,15 @@
   ],
   "fundamental": [
    {
-    "title": "Cloud CEO Calls Kalshi's Nvidia GPU Hedging 'Pure Gambling' - NVIDIA (NASDAQ:NVDA) - Benzinga",
+    "title": "Meta Eyes 375 MW of Google TPUs as Nvidia Faces Rival - shattered.io",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQjZDNWhQbWQ0MkFVQVNWQUJrR2N0R0x1QzN3TXpVbWwteThJcUY5dnlhTzhmUkM4WHJjTVJmZWptTXFoMGdjcWM3OFYxcDJDa2hXS2lJaEhQdjBZZGZfcW9WSENrbjdZdlBvSFlyYko3V3NWUF9fSDYxa0U?oc=5",
+    "pub": "Thu, 31 Dec 2026 13:07:41 GMT",
+    "src": "shattered.io",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says - Benzinga",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlVITGt1NlR6VGVkNkpONm5qNTBXRVVES0NIYTc4ekY4SExFajhyMURDc3prMWZQTkRQM2swa2E0Y0JDdTA0c0JUX2Rfak1NcXctUDNrNExLZ0dEOTE3LS1kVFJ3TFBOWE5rY0hBUF85MDFSVVp6bUZDZVlVbmJseVh3UmFWV1BxVDJoeGxTbkdPck9QQUhCRTBvUXowbVJuUGpz?oc=5",
     "pub": "Thu, 31 Dec 2026 12:45:31 GMT",
     "src": "Benzinga",
@@ -1358,14 +1366,6 @@
     "src": "BigGo Finance",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "KAYTUS MotusAI V2 Accelerates NeoCloud Providers’ Transition from GPU Rentals to Token Service Delivery - The Manila Times",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPSERrM0lWODZBODJtUllJcFpUMDhZWUc3bVdlN2NZTURnTUtOY1c2U1pjNEluaVRkNnRNRjhVUUhWOTdHVmM0WVN0Y2RjNVZOV25ZU2dvOW1SaHl5bTEzUENjMThaM01jd05Fa1pTb0NFRXNwUllqMkpjWDh6alZBbmRDYTA0Y2ZES2lUcWJDM1dqMzZpWGJxTU5tblVTdFgxeUQ1TV9FbjBzVmZSWVR2WVNRU0VsSW5RZ1hXWUM5YkFaYzBXMmFaZ2Z4MkJGZjBsN1RmN1JEYi1VdUQzU0RfYmQ0d1pLYkVyWjZxZ2k4cE1lTk1XUmRLVHV5c1AtZ2JmVi1RRkxITdIBjAJBVV95cUxNWkZaZVQxRkpFMDVJelJ3YWN3Vnc0ZTVmSzgzY3IzRncwV3FTV0ctM0h1WjhvVi1uWUZiSEx3Ti1adXpOeGlPbm11MUdnc2JlMk1WQlktRC1GSDBTM1hDLW85QlJjY19EeHNvTWE3WFl1eElfMldqdHBpbE5BNHdKQUZxd0NFSy10bXptTDFzcElpaVo4d0U3TGgzVHViY0VuNXBDSGpYdTdfVTdoMmNmTXlOYjJpM1BwQWJuZVBQTFk3SXhVMG52eENfWmhVdzV0VDNMeDRMWWJ5enNPbXd2VFQ5NVFCdS12SXVEV2ZwNUoxMU56N295SjZYRVJMYWpBZGhZRWZFQ0JZQ0Rw?oc=5",
-    "pub": "Thu, 31 Dec 2026 10:21:48 GMT",
-    "src": "The Manila Times",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
@@ -1378,10 +1378,10 @@
     "geo": false
    },
    {
-    "title": "Oil prices seen easing in 2027 as supply set to grow : Reuters poll - Raleigh News & Observer",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FOXRVTUxONlR6S1dfTklzWnhIMjZJUXgzYzFDYzFmMG5iR0l6UnFYNTBlNHVmMUNRQzR4ZDdIT2Eyd1ZQRkZtSEgyZVN6TXV6Mlk1dm9ETWMycE42SU5xX3BUN2FGRE9BYl9uV0xMd0xXQQ?oc=5",
-    "pub": "Thu, 31 Dec 2026 11:26:11 GMT",
-    "src": "Raleigh News & Observer",
+    "title": "Oil prices seen easing in 2027 as supply set to grow : Reuters poll - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGZteWxWWmRQRmFJbGN1TWl6RVUydEllRjY2NEN2SUd3U3padnVlelhma0pPWGZralJNblRJakNrUlhIbm9rVTV1SGRTeEo5Q0xBMnFkUjNMSUpFYlFvRktMNmdyb0FzMDlCT2g4cGw4YW5haks5TXNVWnhiNGdvSzhIbTZ4Q2pJbnNwUA?oc=5",
+    "pub": "Thu, 31 Dec 2026 11:14:46 GMT",
+    "src": "Yahoo Finance",
     "trig": false,
     "geo": false
    },
@@ -1390,14 +1390,6 @@
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOek9tck9mdms2VUF0Ri03MlZ1ZXltWkRXMkEwQU5ORERGZlVMcDg4NUFQZXpjR1BNUWlHbld4Vkk1RnZJeWp0Y00xZzdvYktST2pjdEhFWnZTUm9BSDZ2dmZSeWZ1MzN1ZWw2bUFNcG5TUHVZTVM3bmZaZy1KQlg2bkJ5R0NMN0w0Q1JxWFVSUzNjZ21JM0szb19sTmNqOVpCYkNFNEQ4MlVlTkVJY1ZaRGN3V0FETjlCck5ZVw?oc=5",
     "pub": "Thu, 31 Dec 2026 11:03:45 GMT",
     "src": "Scotsman Guide",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
-    "pub": "Thu, 31 Dec 2026 11:02:19 GMT",
-    "src": "Reuters",
     "trig": false,
     "geo": false
    },
@@ -1414,6 +1406,14 @@
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oUXp2V1RHcmFBT2VwMFVYVjRZQTVqaEJFVXJhTUZnOUoxdUU2dDBMTzBmVTg3eExZWF9CUVpJNG1jaXhOSElDSzJkeVlvazNVcU1qTWxRY25YS2VvNHlwZWRmb2F6RmU3MW9uMENsSlFEZU1QTlE?oc=5",
     "pub": "Thu, 31 Dec 2026 10:35:00 GMT",
     "src": "BigGo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Seoul to lift gasoline price cap from January - The Korea Times",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWlySjhrYmlrc0p6NDV4V0JJN0h3WWhUZ01mMGxDX2ZGeERPdVhxaWFsN2ItSEQtWnJjTkhYWGx2VFNvVFhXenJkbl91NlZJVHo5X1Y5NU02NXZjakRPaHRTcFhOd3IwSXJMV0Q1X1gzRm9nMmxlU3FjRVVidEdfcWVhc0FMdmpERDJTWno3c0c4YWpiVFpzbENma9IBmwFBVV95cUxOWWlySjhrYmlrc0p6NDV4V0JJN0h3WWhUZ01mMGxDX2ZGeERPdVhxaWFsN2ItSEQtWnJjTkhYWGx2VFNvVFhXenJkbl91NlZJVHo5X1Y5NU02NXZjakRPaHRTcFhOd3IwSXJMV0Q1X1gzRm9nMmxlU3FjRVVidEdfcWVhc0FMdmpERDJTWno3c0c4YWpiVFpzbENmaw?oc=5",
+    "pub": "Thu, 31 Dec 2026 10:34:02 GMT",
+    "src": "The Korea Times",
     "trig": false,
     "geo": false
    }
@@ -1541,9 +1541,9 @@
    "chg": -0.01
   },
   "sofr": {
-   "date": "2026-12-29",
-   "value": 4.21,
-   "prev": 4.22,
+   "date": "2026-12-30",
+   "value": 4.2,
+   "prev": 4.21,
    "chg": -0.01
   },
   "iorb": {
@@ -1576,7 +1576,7 @@
    "prev": 2.87,
    "chg": 0.02
   },
-  "sofr_iorb": 6.0,
+  "sofr_iorb": 5.0,
   "cape": 39.6,
   "cape_manual": true,
   "netliq": {
@@ -1631,7 +1631,7 @@
    18.38,
    20.73,
    23.77,
-   17.87
+   17.97
   ],
   "tnx": [
    5.29,
@@ -1661,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   107.06
+   107.05
   ],
   "bizd": [
    12.89,
@@ -1766,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   50966.11
+   50853.32
   ],
   "vixts": [
    0.889,
@@ -1781,7 +1781,7 @@
    0.908,
    0.939,
    0.97,
-   0.935
+   0.94
   ],
   "hyoas": [
    2.72,
@@ -1885,8 +1885,8 @@
   ]
  },
  "summary": {
-  "text": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 17.87로 올랐습니다. (기준 2026-12-30) 주가 추세와 불안 심리가 함께 나빠지는 쪽으로 움직였지만, 신용시장은 아직 흔들리지 않아 경보 단계는 그대로 머물러 있습니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다.\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)",
-  "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 17.87로 올랐습니다. (기준 2026-12-30) 주가 추세와 불안 심리가 함께 나빠지는 쪽으로 움직였지만, 신용시장은 아직 흔들리지 않아 경보 단계는 그대로 머물러 있습니다.",
+  "text": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 18.02로 올랐습니다. (기준 2026-12-30) 주가 추세가 주의 구간으로 내려앉고 조기경보 점수도 올라 전체적으로는 불안이 커지는 쪽이지만, 신용시장으로는 아직 번지지 않았습니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다.\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)",
+  "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 18.02로 올랐습니다. (기준 2026-12-30) 주가 추세가 주의 구간으로 내려앉고 조기경보 점수도 올라 전체적으로는 불안이 커지는 쪽이지만, 신용시장으로는 아직 번지지 않았습니다.",
   "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다.",
   "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.",
   "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)",
@@ -1895,13 +1895,13 @@
   "by": "claude",
   "base_d": "2026-12-30",
   "_eng": {
-   "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 17.87로 올랐습니다. (기준 2026-12-30)",
+   "change": "어제와 비교하면 조기경보 점수가 1.0점에서 1.5점으로 올랐지만 '주의' 단계는 그대로입니다. 주가 추세(50일 평균선 기준)는 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 공포지수는 15.70에서 18.02로 올랐습니다. (기준 2026-12-30)",
    "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.89%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.31%p), S&P500(50일 평균선보다 1.0% 아래)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다.",
    "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.0% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다.",
    "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 31/60거래일)"
   },
   "_int": {
-   "change": "주가 추세와 불안 심리가 함께 나빠지는 쪽으로 움직였지만, 신용시장은 아직 흔들리지 않아 경보 단계는 그대로 머물러 있습니다.",
+   "change": "주가 추세가 주의 구간으로 내려앉고 조기경보 점수도 올라 전체적으로는 불안이 커지는 쪽이지만, 신용시장으로는 아직 번지지 않았습니다.",
    "regime": "금리 부담과 주가 흐름에 하방 압력이 몰려 있고, 신용시장과 변동성은 아직 정상 범위에서 버티고 있는 국면입니다.",
    "outlook": "하이일드 스프레드가 주의 수준으로 벌어지는지, 주가가 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다."
   },
@@ -2033,8 +2033,8 @@
     "real": 2.89,
     "real_chg1": 0.02,
     "real_band": "위험",
-    "vix": 17.87,
-    "vix_chg1": 6.24,
+    "vix": 18.02,
+    "vix_chg1": 7.13,
     "vix_band": "정상",
     "vixts": 0.88,
     "move": 88.64,
@@ -2090,8 +2090,8 @@
      "변동성",
      "유동성"
     ],
-    "vix_to_warn": 2.13,
-    "vix_to_danger": 8.13,
+    "vix_to_warn": 1.98,
+    "vix_to_danger": 7.98,
     "hy_to_warn_bp": 99,
     "hy_to_danger_bp": 149,
     "real_to_warn": -1.09,
@@ -2109,12 +2109,12 @@
     ]
    }
   },
-  "_delta_key": "daf9bb6ae3",
+  "_delta_key": "2e4a7b2ea7",
   "_regime_key": "5cbaf8b346",
   "_deltas": [
    "조기경보 주의 1.0점→주의 1.5점",
    "SPY 50일선 밴드 정상→주의",
-   "VIX 15.70→17.87(+2.17)"
+   "VIX 15.70→18.02(+2.32)"
   ],
   "_src": {
    "change": "claude",
@@ -2132,7 +2132,7 @@
    "err": null
   },
   "_tries": {
-   "k": "daf9bb6ae3|5cbaf8b346",
+   "k": "2e4a7b2ea7|5cbaf8b346",
    "n": 1
   },
   "_val_last": {
@@ -3481,7 +3481,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T13:02:32+00:00",
+  "checked": "2026-12-31T13:12:03+00:00",
   "openai": {
    "found": false
   },
@@ -3631,17 +3631,17 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.57,
+   "usdjpy": 162.58,
    "usdjpy_chg20": 1.16,
-   "vix_chg5": 13.97,
+   "vix_chg5": 14.92,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 107.06,
-   "dxy_chg20": 2.12,
-   "usdkrw": 1327.42,
-   "usdkrw_chg20": -0.0,
+   "dxy": 107.05,
+   "dxy_chg20": 2.11,
+   "usdkrw": 1328.89,
+   "usdkrw_chg20": 0.11,
    "hit": false,
    "missing": []
   },

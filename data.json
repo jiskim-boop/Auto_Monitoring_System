@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:22:08+00:00",
+ "updated": "2026-12-31T21:32:12+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -785,60 +785,60 @@
    "ok": true
   },
   "^VIX": {
-   "price": 17.59,
-   "chg": 4.58,
-   "chg5": 12.18,
-   "chg20": -4.3,
-   "sma20": 19.86,
-   "sma50": 21.22,
+   "price": 17.69,
+   "chg": 5.17,
+   "chg5": 12.82,
+   "chg20": -3.75,
+   "sma20": 19.87,
+   "sma50": 21.23,
    "sma200": 18.06,
    "high3m": 35.89,
-   "reg": 17.59,
+   "reg": 17.69,
    "pre": null,
    "post": null,
-   "regClose": 17.59,
+   "regClose": 17.69,
    "sess": "reg",
-   "mt": 1798751176,
+   "mt": 1798751701,
    "ok": true,
    "ts": {
-    "r": 0.8915357323872275,
+    "r": 0.8934343434343435,
     "sync": true,
-    "mt": 1798751176,
-    "lr": 0.8915357323872275
+    "mt": 1798751701,
+    "lr": 0.8934343434343435
    }
   },
   "^VIX3M": {
-   "price": 19.73,
-   "chg": 3.19,
-   "chg5": 2.97,
-   "chg20": -2.57,
+   "price": 19.8,
+   "chg": 3.56,
+   "chg5": 3.34,
+   "chg20": -2.22,
    "sma20": 21.64,
    "sma50": 21.98,
    "sma200": 20.04,
    "high3m": 30.94,
-   "reg": 19.73,
+   "reg": 19.8,
    "pre": null,
    "post": null,
-   "regClose": 19.73,
+   "regClose": 19.8,
    "sess": "reg",
-   "mt": 1798751176,
+   "mt": 1798751701,
    "ok": true
   },
   "^VVIX": {
-   "price": 88.04,
-   "chg": 3.36,
-   "chg5": 7.98,
-   "chg20": 1.25,
-   "sma20": 93.83,
-   "sma50": 101.82,
-   "sma200": 95.45,
+   "price": 88.19,
+   "chg": 3.53,
+   "chg5": 8.17,
+   "chg20": 1.43,
+   "sma20": 93.84,
+   "sma50": 101.83,
+   "sma200": 95.46,
    "high3m": 138.03,
-   "reg": 88.04,
+   "reg": 88.19,
    "pre": null,
    "post": null,
-   "regClose": 88.04,
+   "regClose": 88.19,
    "sess": "reg",
-   "mt": 1798751176,
+   "mt": 1798751701,
    "ok": true
   },
   "^SKEW": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 107.5,
-   "chg": 0.46,
-   "chg5": 1.06,
-   "chg20": 2.53,
+   "price": 107.48,
+   "chg": 0.45,
+   "chg5": 1.04,
+   "chg20": 2.52,
    "sma20": 105.91,
    "sma50": 104.09,
    "sma200": 101.92,
-   "high3m": 107.5,
-   "reg": 107.5,
+   "high3m": 107.48,
+   "reg": 107.48,
    "pre": null,
    "post": null,
-   "regClose": 107.5,
+   "regClose": 107.48,
    "sess": "reg",
-   "mt": 1798751490,
+   "mt": 1798752096,
    "ok": true
   },
   "^IRX": {
@@ -927,18 +927,18 @@
    "ok": true
   },
   "SPY": {
-   "price": 723.38,
+   "price": 723.41,
    "chg": -0.85,
-   "chg5": -1.51,
-   "chg20": -2.1,
-   "sma20": 721.88,
+   "chg5": -1.5,
+   "chg20": -2.09,
+   "sma20": 721.89,
    "sma50": 735.76,
    "sma200": 751.68,
    "high3m": 779.09,
-   "reg": 723.38,
+   "reg": 723.41,
    "pre": null,
    "post": null,
-   "regClose": 723.38,
+   "regClose": 723.41,
    "sess": "reg",
    "mt": 1798750800,
    "ok": true
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49345.06,
-   "chg": -1.19,
-   "chg5": 0.1,
-   "chg20": 5.15,
-   "sma20": 47343.11,
-   "sma50": 53521.2,
-   "sma200": 68466.93,
+   "price": 49381.37,
+   "chg": -1.12,
+   "chg5": 0.17,
+   "chg20": 5.22,
+   "sma20": 47344.93,
+   "sma50": 53521.93,
+   "sma200": 68467.12,
    "high3m": 80405.29,
-   "reg": 49345.06,
+   "reg": 49381.37,
    "pre": null,
    "post": null,
-   "regClose": 49345.06,
+   "regClose": 49381.37,
    "sess": "reg",
-   "mt": 1798752097,
+   "mt": 1798752698,
    "ok": true
   },
   "USO": {
@@ -1066,7 +1066,7 @@
    "price": 162.97,
    "chg": 0.14,
    "chg5": 0.84,
-   "chg20": 1.41,
+   "chg20": 1.4,
    "sma20": 161.58,
    "sma50": 159.84,
    "sma200": 159.4,
@@ -1076,24 +1076,24 @@
    "post": null,
    "regClose": 162.97,
    "sess": "reg",
-   "mt": 1798752099,
+   "mt": 1798752705,
    "ok": true
   },
   "KRW=X": {
-   "price": 1330.99,
-   "chg": 0.03,
-   "chg5": -0.4,
-   "chg20": 0.26,
+   "price": 1331.07,
+   "chg": 0.04,
+   "chg5": -0.39,
+   "chg20": 0.27,
    "sma20": 1329.39,
    "sma50": 1333.67,
-   "sma200": 1379.12,
+   "sma200": 1379.13,
    "high3m": 1362.7,
-   "reg": 1330.99,
+   "reg": 1331.07,
    "pre": null,
    "post": null,
-   "regClose": 1330.99,
+   "regClose": 1331.07,
    "sess": "reg",
-   "mt": 1798752092,
+   "mt": 1798752703,
    "ok": true
   },
   "^OVX": {
@@ -1320,22 +1320,6 @@
   ],
   "fundamental": [
    {
-    "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability - Payload Space",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
-    "pub": "Thu, 31 Dec 2026 20:12:00 GMT",
-    "src": "Payload Space",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Anthropic’s $2 Trillion Listing Pushes OpenAI Toward an Early IPO, as AI Safety Claims Face a Trust Test - BigGo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NRDgwbW1XYTJ1UFZ3NVZtMHRNVkxjdHpfeUJZdTJVNThPMFlfRjN3TlU0VmpLVm1wM1JFRzQxRExhb096X1ZZR25TRXBxX1VtNjR2RlhjMDRUMGs?oc=5",
-    "pub": "Thu, 31 Dec 2026 19:08:00 GMT",
-    "src": "BigGo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings - Fox Business",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
     "pub": "Thu, 31 Dec 2026 17:54:24 GMT",
@@ -1364,6 +1348,22 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0JMUWI5a083MmVQVm9TRWlud05CTmxySVhoUHM4Mk0ySGVsNnNjU2IyQWQ2VnhLbU9Dc2o4SHAtY09Bc0dFNXpGQy1wRVRCRHpDSkJJRDlEdE1BV2hLTTdzeUJ2QlIxYWxOMTYtZWFQTGRvc2ROLWYydE5aZmwtOU9BZFhmY0V6YVF4NWVZbm9MekJycWU0RjhXbGhJdHhvSzFn?oc=5",
     "pub": "Thu, 31 Dec 2026 15:11:15 GMT",
     "src": "TIKR.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlVyaF9aZFhvSGdnMnhzQjh2V3h2OXdCN3dBT041R3BGLTFzTm5aZkpXd0hIOEZENkFtMnhyOWtMZ3dLaWpWSFktbHBtSWNIQTZWenVMa1NSbVUtZmEzdWEyb3k5dFdUaUxqb2JXdUdteU5YN0hzYlozb1BrQ0ZRTURyVENkQmdnVlgtWk1oX3BobTBoa3c?oc=5",
+    "pub": "Thu, 31 Dec 2026 15:00:38 GMT",
+    "src": "Yahoo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Grok 5 gets its name and opens to select outside users, but there is no API or release date - Howl.Link",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vZVpqUVFUUTgxdDItVXVSZFJIQUhCNG5PdExOSVkyQk9rN012M2l0VGRVZVA0amU4Vlg4?oc=5",
+    "pub": "Thu, 31 Dec 2026 14:47:10 GMT",
+    "src": "Howl.Link",
     "trig": false,
     "geo": false
    }
@@ -1420,6 +1420,14 @@
   ],
   "flow": [
    {
+    "title": "USD/JPY Price Forecast — USD/JPY (162.52) 163.99 Upside Target on 85% Fed Hike Odds and Zero Intervention - TradingNEWS",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2lTRUc3Q2JzeHdmVThSVEJRLWdpbTIzLXY2d19QM1VnNnk3SV8tTjJJdExLbE9qUFN2eWlSU0o5TVo0c0pMeFE3UWdwMHRnVW5HVTAydk92dmNYQ3lKX0hrZ2xKREcwR2M5T1hzdUtuVkZBYkJDb3dKSXI2dXZlLTJybTJ2Z0Qwdi1XTzRlMUlaWHFWQmJmOERlWFJQZ2loUUlSMw?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:28:57 GMT",
+    "src": "TradingNEWS",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll - The New York Times",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTVTdlVXhFbDl5a2ZxNXFTSjZuOTZ3NC1SZzdRdnFIeG5FVUVZTTV0TkRyVmlneGRDSUI0MU1ZdEE1YTBRNHAxbDZUdVlTNEgyT2d2N3Vyb2RCR2Vla1NzcEwta1g3WElWZWNuRHlobDJ3OFFXZVhz?oc=5",
     "pub": "Thu, 31 Dec 2026 21:06:10 GMT",
@@ -1436,6 +1444,14 @@
     "geo": false
    },
    {
+    "title": "Ten-Year Yield Spikes To Two-Month High As Crude Oil Prices Soar - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWd1SXFtb19IcTVFMlBGZGxaSjRobklXd0NwQkd6QkVrRWRfZjBrQXNBVzRkU2dPSmRVR3NzOTNiRXhIVEhSOUlISGFTSkdlSUJBRGZtdEJ0YmxmVXl0M1lDQXNleVVxamZET1RXT2VBUDdxM0tpeTZqM0J2V3IwM0JrSWE0QjVNRnpuNWdaSUhxRnRK?oc=5",
+    "pub": "Thu, 31 Dec 2026 20:20:00 GMT",
+    "src": "Nasdaq",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
     "pub": "Thu, 31 Dec 2026 20:07:53 GMT",
@@ -1448,22 +1464,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
     "pub": "Thu, 31 Dec 2026 20:02:00 GMT",
     "src": "WSJ",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Copper Price Alert: Copper Is on Track for Its Best Day in History as Trump Levies New Tariffs - Barchart.com",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMHNyMU04dGpyNnNWY2lpLWhjdXhjQUVPcGd3aTlQcUZLdDZvVmtQOFZFNGRRdE5Sa0szTWF3cFNtbE95XzhReElVSjQtTnFBdXhyaVYwbFVzM0N3NUNiYmVSOVNYemNPODM2RlUyNXFhTzZTeDZYZUNBNHYtRmdDWXVNYUR3U2tsb19VZ3lPcWV4V2h4TmlRNlo1RkdtdWcxb0U2bXdtSXBoSjJIQm9VbjB2ODZtY2tVb29TTUVnclYwbTMzYnk2cnBWTnAzdzVzdG9B?oc=5",
-    "pub": "Thu, 31 Dec 2026 19:47:19 GMT",
-    "src": "Barchart.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Sugar Prices Rebound as Crude Oil Surges - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1OVd4ejJHZkdWR3FuNDZkd1hrX29XMEZ5aHd6QzY2ODRvZzBYNWdxNWRjT3Z3ek5HQzNmVEVCa3oxSnpqU3QyU2gzYUNHeWhuVzd3alJnOFN6c1h5R3R4RXhtbkJTUGx5YXp5dTJ1M3htblZwUGpNUw?oc=5",
-    "pub": "Thu, 31 Dec 2026 19:00:00 GMT",
-    "src": "Nasdaq",
     "trig": false,
     "geo": false
    }
@@ -1547,7 +1547,7 @@
    "chg": -0.01
   },
   "iorb": {
-   "date": "2026-12-31",
+   "date": "2027-01-04",
    "value": 4.15,
    "prev": 4.15,
    "chg": 0.0
@@ -1580,9 +1580,9 @@
   "cape": 39.2,
   "cape_manual": true,
   "netliq": {
-   "value": 5856.3,
-   "chg4w": 26.6,
-   "asof": "2026-12-23"
+   "value": 5850.6,
+   "chg4w": 76.4,
+   "asof": "2026-12-30"
   },
   "gm2": {
    "value": 41.66,
@@ -1613,7 +1613,7 @@
   "cape_age_d": 210,
   "cape_stale": true,
   "cape_raw": 42.7,
-  "cape_adj_pct": -4.5,
+  "cape_adj_pct": -4.4,
   "cape_e10_pct": 4.0,
   "ecy": -0.35
  },
@@ -1631,7 +1631,7 @@
    18.38,
    20.73,
    23.77,
-   17.61
+   17.69
   ],
   "tnx": [
    5.29,
@@ -1661,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   107.49
+   107.48
   ],
   "bizd": [
    12.46,
@@ -1766,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   49359.4
+   49372.27
   ],
   "vixts": [
    0.879,
@@ -2035,8 +2035,8 @@
     "real": 2.9,
     "real_chg1": 0.01,
     "real_band": "위험",
-    "vix": 17.59,
-    "vix_chg1": 4.58,
+    "vix": 17.69,
+    "vix_chg1": 5.17,
     "vix_band": "정상",
     "vixts": 0.89,
     "move": 100.29,
@@ -2045,19 +2045,19 @@
     "tnx": 5.2,
     "curve": 0.78,
     "curve_band": "정상",
-    "netliq_bn": 5856.3,
-    "netliq_chg4w_bn": 26.6,
-    "spy": 723.38,
+    "netliq_bn": 5850.6,
+    "netliq_chg4w_bn": 76.4,
+    "spy": 723.41,
     "spy_chg1": -0.85,
-    "spy_chg5": -1.51,
-    "spy_chg20": -2.1,
+    "spy_chg5": -1.5,
+    "spy_chg20": -2.09,
     "spy_vs50": -1.7,
     "qqq_chg1": -1.06,
     "gpu_excluded": true,
     "gpu_median": 2.73,
     "obs_hits": [],
     "obs_brent_chg20": -5.42,
-    "netliq_chg4w_pct": 0.45,
+    "netliq_chg4w_pct": 1.31,
     "netliq_band": "정상",
     "broad_band": "주의",
     "cccbb_trend": "확대",
@@ -2092,8 +2092,8 @@
      "변동성",
      "유동성"
     ],
-    "vix_to_warn": 2.41,
-    "vix_to_danger": 8.41,
+    "vix_to_warn": 2.31,
+    "vix_to_danger": 8.31,
     "hy_to_warn_bp": 94,
     "hy_to_danger_bp": 144,
     "real_to_warn": -1.1,
@@ -3481,7 +3481,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T21:21:58+00:00",
+  "checked": "2026-12-31T21:32:04+00:00",
   "openai": {
    "found": false
   },
@@ -3632,24 +3632,24 @@
   },
   "carry": {
    "usdjpy": 162.97,
-   "usdjpy_chg20": 1.41,
-   "vix_chg5": 12.18,
+   "usdjpy_chg20": 1.4,
+   "vix_chg5": 12.82,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 107.5,
-   "dxy_chg20": 2.53,
-   "usdkrw": 1330.99,
-   "usdkrw_chg20": 0.26,
+   "dxy": 107.48,
+   "dxy_chg20": 2.52,
+   "usdkrw": 1331.07,
+   "usdkrw_chg20": 0.27,
    "hit": false,
    "missing": []
   },
   "plumbing": {
-   "dw_bn": 10.25,
-   "dw_prev_bn": 8.92,
-   "dw_date": "2026-12-23",
-   "dw_ratio": 1.15,
+   "dw_bn": 13.05,
+   "dw_prev_bn": 10.25,
+   "dw_date": "2026-12-30",
+   "dw_ratio": 1.27,
    "hit": false,
    "missing": []
   },
@@ -4367,7 +4367,7 @@
    "ecy": -0.35,
    "cape": 39.2,
    "cape_raw": 42.7,
-   "cape_adj_pct": -4.5,
+   "cape_adj_pct": -4.4,
    "cape_manual": true,
    "nvda_mcap_bn": 3280,
    "gdp_bn": 33067.806,

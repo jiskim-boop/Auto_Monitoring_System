@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:42:07+00:00",
+ "updated": "2026-12-31T07:52:09+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 107.08,
-   "chg": 0.08,
-   "chg5": 0.67,
-   "chg20": 2.14,
+   "price": 107.12,
+   "chg": 0.11,
+   "chg5": 0.7,
+   "chg20": 2.17,
    "sma20": 105.89,
    "sma50": 104.08,
    "sma200": 101.91,
-   "high3m": 107.08,
-   "reg": 107.08,
+   "high3m": 107.12,
+   "reg": 107.12,
    "pre": null,
    "post": null,
-   "regClose": 107.08,
+   "regClose": 107.12,
    "sess": "reg",
-   "mt": 1798702290,
+   "mt": 1798702894,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 51175.66,
-   "chg": 2.48,
-   "chg5": 3.81,
-   "chg20": 9.05,
-   "sma20": 47434.64,
-   "sma50": 53557.82,
-   "sma200": 68476.82,
+   "price": 51280.69,
+   "chg": 2.69,
+   "chg5": 4.02,
+   "chg20": 9.27,
+   "sma20": 47439.89,
+   "sma50": 53559.92,
+   "sma200": 68477.39,
    "high3m": 80405.29,
-   "reg": 51175.66,
+   "reg": 51280.69,
    "pre": null,
    "post": null,
-   "regClose": 51175.66,
+   "regClose": 51280.69,
    "sess": "reg",
-   "mt": 1798702894,
+   "mt": 1798703497,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.43,
-   "chg": -0.19,
-   "chg5": 0.51,
-   "chg20": 1.07,
+   "price": 162.45,
+   "chg": -0.18,
+   "chg5": 0.52,
+   "chg20": 1.08,
    "sma20": 161.55,
    "sma50": 159.83,
    "sma200": 159.4,
    "high3m": 162.74,
-   "reg": 162.43,
+   "reg": 162.45,
    "pre": null,
    "post": null,
-   "regClose": 162.43,
+   "regClose": 162.45,
    "sess": "reg",
-   "mt": 1798702899,
+   "mt": 1798703503,
    "ok": true
   },
   "KRW=X": {
-   "price": 1329.73,
-   "chg": -0.06,
-   "chg5": -0.49,
-   "chg20": 0.17,
-   "sma20": 1329.32,
-   "sma50": 1333.65,
-   "sma200": 1379.12,
+   "price": 1329.3,
+   "chg": -0.09,
+   "chg5": -0.53,
+   "chg20": 0.14,
+   "sma20": 1329.3,
+   "sma50": 1333.64,
+   "sma200": 1379.11,
    "high3m": 1362.7,
-   "reg": 1329.73,
+   "reg": 1329.3,
    "pre": null,
    "post": null,
-   "regClose": 1329.73,
+   "regClose": 1329.3,
    "sess": "reg",
-   "mt": 1798702893,
+   "mt": 1798703497,
    "ok": true
   },
   "^OVX": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "[SMM Analysis] 64GB DDR5 Quotes Drop 27.6%, Why Haven't Computing Power Rental Prices Fallen Across the Board? - Shanghai Metals Market",
+    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSHBmSjR1ZHh1VjFFUmxGV0J5Nl8yakhpTnhqcXZEYjdtUldTMThRMFdPRk5MWFdMcEJTZXBNM1c5R19QbWNVS0ZnRkt0bG84VUdnUGlrLVJzOE5zdTJwaEVfSW9hRjJoNEp6MG1XM05Jbm1Ga1UtMVNYRDRwdkwyQTV3YUtIRWlmalNjR1VlbFdTTjdTMmxLbngzb2dlUDAyTE1nVkxsdExXdXQ5Y0lkeWdMaUZpZzY1b01SUWhtMk1WcENtX2pRWE5rZTc1aHhJcm94ZVpfTEh0eEVhVGp0ZnpPTTJhaDdRU2FybFFkTi1BcmxySkxvQUhBNzhNQXlUZVJHMlN4Qkh4Zw?oc=5",
+    "pub": "Thu, 31 Dec 2026 05:54:00 GMT",
+    "src": "Shanghai Metals Market",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off - TradingView",
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQ29kRS1kQU1pUXJpT3dTMTIzT0dyRllPaUpVbW4zYllWcV9qUU9kbDZMeHJoNUplRE80SlZvSTZkX0cwR1VOTVdDQnJBeC1Ma3pwclZUOXpiTUVORmFjWGVTQ1ZGLTlPbE43Qy1xNzJSV0ppdUxDQ3BlUk1tRzJUUEh5bHV0cmhldlU0RGZWWmczby1wcjhKQm5IekxNSDdVNjdvVTRaQm9JT0kwMVJsdng1TG1scGRaR0ZHZkoxZjdFaXhiRFdjNEcwOUtDWlhXRzFLMHFmVEpvemRzWVB3YTVURDF6MnFrblVaRUVQR21Pdi1YY0Frdkl4R3c4bHEzRE9rdENvNm52UUp5VE16eXpHd3BQZw?oc=5",
     "pub": "Thu, 31 Dec 2026 04:43:00 GMT",
@@ -1332,14 +1340,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGtack5hSTlrWTJLTGpPTzZfSXducm94azQzemt4T3NuYWZaMk5mM2ZZV3hwZXcyM3pycllraTJoN3NkVVI2ajlOb0E3Vlh6YjdEb0tWaTU3eHB3N3BiUlhuZXdTYzZJa2dhSnpCWnpHRVhveFNScEp5SFNrLUgyQ2UtcVdZSFk5UnVfZ0pNbjk2UlJxWmpWZm1n?oc=5",
     "pub": "Thu, 31 Dec 2026 04:13:00 GMT",
     "src": "Seeking Alpha",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Demand surges, but hurdles persist. How far can China’s chip drive go in 2027? - South China Morning Post",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVhiUnNaWTJkeEc1d25UR1MycDBOanBzem1mNDI2LWVSbHRFQkRuSm1QME1yb2MzMDVRU2hteEdwVnhnczQ1M192NldGQ25LTE1ERGxCdTFfbTBtWF8tV1R1MVoxOU1PR3NZeGE3Wm9pc21sbE52bWdQWmdybmZVSXJlV2w1ZXJTeTFyeGFrVlVZS2FLcWFDeHJjYWxScm5ocXVmUFY5TW0wV1I1bjZkTkkxREV6eGhCNFY0ZEVXU0ZjdEpWWXh1WtIByAFBVV95cUxQdF9FdC16Y19sTDIwaklKVEpvVlplSENwZkdBS045bzVUeVFhczRLaXJsWjVzLTNkMWkyWWZqTkFHbkRQSTA1ekhzQ25Wa295cWJPYmtiSE9aNzZjN1FrSGpNSjMzdThVNThOTVZyWWZZaVB3cU1qZ0hpbVlFTjBOQTNWVnNidDVleXJYZWdYaFBCdkZKejVsYVBodkUwbUpuN2pSdWlROTlFNTUwd3BlcjdiWFQzQ3U3ZmltY3ExclNkU2tTcG5yXw?oc=5",
-    "pub": "Thu, 31 Dec 2026 02:00:18 GMT",
-    "src": "South China Morning Post",
     "trig": false,
     "geo": false
    },
@@ -1369,6 +1369,14 @@
    }
   ],
   "macro": [
+   {
+    "title": "DJI: Dow Jones Falls Below 50,000 as Santa Claus Rally Turns Into Year-End Selloff - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcEpiLW82RHU5TWxRcTVSaHhEVGpjMS1XSVZfYmJrbFB2d0ctMmtVYUdPRWJ5eTJOQWc3MVVUN2J0aHExU1NoTHQ2d2ZwTEQyZS1CN1B1bUxORjdTeVZmYk1qd3BFYkZMNzNKZWZMWTNzN0dlV0ZNUjFHdEhkNi1wZnpiTk5QeFlLRDFPcUZJRUIyVnpfUDNxVHhONXhpM0Mxcl9lb2x2MlM1UzFHREIwLVhfYVpiR004NDE2LXFXaGtCaXhXamM0WExtR1JXeEs0RDVhbnJQWWJ1d0U?oc=5",
+    "pub": "Thu, 31 Dec 2026 07:20:00 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Could War, Cyberattacks and the AI Race Trigger Another Market Shock in 2027? - Modern Diplomacy",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGNmSTNiTEl6cGEzaFdweXZ1V2lnVjdDRWVoX0xIOEU3eXhVNVhqd3RlNnpKeXpPaGU1ejcxRWVQU0pPUnJuS09OZ2t0YS1qbGZhT1RCZk1hLUFKTjhacl9pV0h1bWV5Z0JBUDZtNFBSSXctU0V5eUNiQ1FfSHpTSWJHZ1lUMnBPZjZxT2NDTWs1cVNmajU2MmNaTy11Y3g1UWhHMC15WVMyY2E2ZWptQjNhX2g?oc=5",
@@ -1402,23 +1410,23 @@
     "geo": false
    },
    {
-    "title": "Oil Prices Rebound More Than 2pc On Fresh US-Iran War Fears - WE News English",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZThjY0pWTmtmZHk3dkN2Y2k4M29lSHR2aUM1dmdxLXEzLXNURS14Y3A0eC1yNkNJRUFMazc4WC1BSTltMjJtYXA0Z2FSZkRKN2NhbVh2eEY4VDBsazh1UVJfaWR3VFNjdzRuNlVjVHVPM3FmVWg5STlKclpRSklxQXYtcTdVTTM1dW1KR0I3NA?oc=5",
-    "pub": "Thu, 31 Dec 2026 04:20:36 GMT",
-    "src": "WE News English",
+    "title": "South Korea's Consumer Prices Rise 2.7% This Year, Highest in 3 Years; Would Have Been 3.2% Without Oil Price Cap - news.sbs.co.kr",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hT3NtWXczV2lzTnkxWGkxTkFEaVoySDM2MmRKY0ZZaDlJeUR5ejhjcGFySU9VeFF6UnRJbFA0SzYzNC05cnNwRFVFNF85NXpuYUY1WWJWN0ktN2o5MHpmQnZzeDU2bmlqSVBoLTZR?oc=5",
+    "pub": "Thu, 31 Dec 2026 05:12:00 GMT",
+    "src": "news.sbs.co.kr",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Fed officials see further rate hikes, warn larger increases possible if inflation persists - ANI News",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR2NBb3hObjBnd25tZFIxVm01MVZuVXE1Z0wxSmVsT0hZdmZJaFA4aERDMmdHbDVwcnFMSmZBSHI4Ulp3MkhGcGo0REpqcl85UFFGaS1JeG01OXZBRTRrNWxQQXFuUl9pX0hjMXRDOXZxUVdxd3V2RUtfY2hWOU1KMXlFNy1HRXd0UjQ3amtFbElTelNkcGdaS0RwVFBfY2MwRzc0enYyUHBpVmZTa2FqSDVleklWN0hCQmljeUFtVE1wV0c5M214dFRqSmY2UDNPR0Jhc1lqRG4?oc=5",
-    "pub": "Thu, 31 Dec 2026 03:54:00 GMT",
-    "src": "ANI News",
-    "trig": true,
     "geo": false
    }
   ],
   "flow": [
+   {
+    "title": "15% Copper Tariff Gives Domestic Miners an Edge Over Foreign Suppliers - Crux Investor",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLUwxdWNyUHNBamZnRU5CT0E4UHFwNFlhU3pYY0lZQW5LYy1xNExYM3JvdWppUHduR09tUEd2aElwY0hTTE9Ba1o4aGdybWxiY1l1aFdIOXFzZ24yRWxHdmlDWkxfNHdUaFpWel9fQ0FtaHZjTjRjRy1yQS1CYVlPdVZtaUQ1d0ZodzM4MVBYaURvSVBzRkU4ZEEtbUUwbnVfUWhiRFV1Yw?oc=5",
+    "pub": "Thu, 31 Dec 2026 07:42:15 GMT",
+    "src": "Crux Investor",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Trump imposes 15% import duty on refined copper from January 1 - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
@@ -1456,14 +1464,6 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
     "pub": "Thu, 31 Dec 2026 06:24:51 GMT",
     "src": "Mining.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Gold Rate Today: Trump’s 15% Copper Tariff Sends Metal Pric… - theopenpress.in",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekJ4b1RzMzhwVWNJUDhDcjJIdFc5bmVLcEp6TlBDY2dlSXN4S3JuUTUzb29tOWJsYUROM0tWdjBqNV9TNkVPbUV0WmZtaXI1a0V4aFNPemp1OHdsMUkxSFB3OUI1N0FJRF90VjlMazJEWDZBUWw3WHRLTFlwUDRqMWpfV0JrUDVRZzJnZWt3?oc=5",
-    "pub": "Thu, 31 Dec 2026 05:52:00 GMT",
-    "src": "theopenpress.in",
     "trig": false,
     "geo": false
    }
@@ -1661,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   107.08
+   107.13
   ],
   "bizd": [
    12.89,
@@ -1706,7 +1706,7 @@
    160.71,
    160.73,
    161.79,
-   162.44
+   162.45
   ],
   "uso": [
    145.66,
@@ -1766,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   51164.14
+   51273.8
   ],
   "vixts": [
    0.889,
@@ -3478,7 +3478,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T07:41:57+00:00",
+  "checked": "2026-12-31T07:52:01+00:00",
   "openai": {
    "found": false
   },
@@ -3628,17 +3628,17 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.43,
-   "usdjpy_chg20": 1.07,
+   "usdjpy": 162.45,
+   "usdjpy_chg20": 1.08,
    "vix_chg5": -3.05,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 107.08,
-   "dxy_chg20": 2.14,
-   "usdkrw": 1329.73,
-   "usdkrw_chg20": 0.17,
+   "dxy": 107.12,
+   "dxy_chg20": 2.17,
+   "usdkrw": 1329.3,
+   "usdkrw_chg20": 0.14,
    "hit": false,
    "missing": []
   },

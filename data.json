@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:24:49+00:00",
+ "updated": "2026-12-31T07:26:38+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 107.06,
+   "price": 107.05,
    "chg": 0.05,
    "chg5": 0.64,
    "chg20": 2.11,
    "sma20": 105.89,
    "sma50": 104.08,
    "sma200": 101.91,
-   "high3m": 107.06,
-   "reg": 107.06,
+   "high3m": 107.05,
+   "reg": 107.05,
    "pre": null,
    "post": null,
-   "regClose": 107.06,
+   "regClose": 107.05,
    "sess": "reg",
-   "mt": 1798701259,
+   "mt": 1798701365,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 50960.74,
-   "chg": 2.05,
-   "chg5": 3.37,
-   "chg20": 8.59,
-   "sma20": 47423.89,
-   "sma50": 53553.52,
-   "sma200": 68475.66,
+   "price": 50955.45,
+   "chg": 2.04,
+   "chg5": 3.36,
+   "chg20": 8.58,
+   "sma20": 47423.63,
+   "sma50": 53553.41,
+   "sma200": 68475.63,
    "high3m": 80405.29,
-   "reg": 50960.74,
+   "reg": 50955.45,
    "pre": null,
    "post": null,
-   "regClose": 50960.74,
+   "regClose": 50955.45,
    "sess": "reg",
-   "mt": 1798701861,
+   "mt": 1798701969,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.45,
-   "chg": -0.18,
-   "chg5": 0.52,
-   "chg20": 1.08,
+   "price": 162.43,
+   "chg": -0.19,
+   "chg5": 0.51,
+   "chg20": 1.07,
    "sma20": 161.55,
    "sma50": 159.83,
    "sma200": 159.4,
    "high3m": 162.74,
-   "reg": 162.45,
+   "reg": 162.43,
    "pre": null,
    "post": null,
-   "regClose": 162.45,
+   "regClose": 162.43,
    "sess": "reg",
-   "mt": 1798701867,
+   "mt": 1798701973,
    "ok": true
   },
   "KRW=X": {
-   "price": 1329.18,
-   "chg": -0.1,
-   "chg5": -0.54,
-   "chg20": 0.13,
-   "sma20": 1329.3,
+   "price": 1329.47,
+   "chg": -0.08,
+   "chg5": -0.51,
+   "chg20": 0.15,
+   "sma20": 1329.31,
    "sma50": 1333.64,
    "sma200": 1379.11,
    "high3m": 1362.7,
-   "reg": 1329.18,
+   "reg": 1329.47,
    "pre": null,
    "post": null,
-   "regClose": 1329.18,
+   "regClose": 1329.47,
    "sess": "reg",
-   "mt": 1798701858,
+   "mt": 1798701967,
    "ok": true
   },
   "^OVX": {
@@ -1270,45 +1270,202 @@
  "news": {
   "credit": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Filipino engineer develops concrete sensor to detect hidden building damage - ABS-CBN",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONjk1OUx1UnRIUUw4Zm42RTNtY3hXZkhFaXhjQ05LT1dqRVZKN1AxSlVYalc4OFAyRnJ2ME5XQy1XaUZNUmw5d2Y5UVB2a0REMzdVbGpqQ0NUM1hoQVFXeGhMYjBlSmtoWXBYTFhvZlBvUENDVG1XdkNfYmtUWjR4ckVXeDhsUUsxTzZXWlk3SEI5ckJ3RFAtQjVZbndqSWlGcF9hcDVmdTY4ZTFLS1NvR0kzVW8yMHltOThFTUptb21TeW9qZzBRNzg0cw?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:24:21 GMT",
+    "src": "ABS-CBN",
+    "trig": false,
+    "geo": false
    },
    {
-    "title": "[수집 실패] HTTP Error 429: Too Many Requests",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:04:01 GMT",
+    "src": "Bloomberg.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVVN5d2oyc0Y4cFRwcHAtOUdibzhQVjNuUnhYelpKaTZrQldqWXVJb2Z5LWkwZ3BrM2xSWm9MQlFEWERHWXl2NGhMTXhqYWtWTmxiUExoT2NpWEQtQ29MQVQxR01YaVNNWWRZbExKWDVlSkpUeVY5QUd0eGpsMnpjcC1QNGIxdklHMUhYM3JTcGFBN3QyN3F0NU1UbWxQeTg1NTFMYVVxNUlmbkdackE1M0tvM0ptNDc2b0t1OHN3VnlkZWp2Qk5xN21SRlBDVzNQYTA0WlJmRXNaSDFENThWUHBIcHFibTE2bXNGVnNJOThiTUREWndZ?oc=5",
+    "pub": "Thu, 31 Dec 2026 02:49:01 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason - TIKR.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNlFZWF9LQklfdnBKWlZkV21VR0pUdXNudlBIZUlFc0N1eVNmSHVxdHp6S0x1UzRheDlMbGtwMXA4T1dveU5XbFl6M2tvZ2x2QVNzNHdHN05mLV9KRDJXUHpmQzlBZ1dWYlRjc0VzX2hFWDdta1RVQkdwdnllYlFlZkx0TGVrZVUwLTgtX2ZaYU5VcTdDUEw2UnJpSTlBNFhBRUpjZThySnZ6VnRuQnpQMTR4bE9qOUU?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:52:26 GMT",
+    "src": "TIKR.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "CoreWeave shares fall on OpenAI miss and debt concerns - StreetInsider",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmVLQTNDY2tPeDlvakFkVkVZVURGQVlzdUZUUU9rS2xnRzZDVTd2d081YjdzcUM3S3hDRks0X3RYMnNDOGRiSklUc0QxTDdMdlJVWk9MNC16UDhKSkxLMnpyQ193SGc0RjJGNmFTNXpGQWpQbzRRYzA0V1lOYWlkYmtfRXRpQXNSdzlqQmtqTDRlOWdkUVA5Szl1Zm54ZHliMmpXMkMtcnVWYmpH?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:34:35 GMT",
+    "src": "StreetInsider",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Nebius Builds Out Its Pipeline While Delivery Timelines Slip - AD HOC NEWS",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM3Jxcm45VmhhUzlpZkFOeEpJc0NHUnpCS3BBNlBwYTVkUWIwTldvMHY3WUxsdV92TW1tX3RxeENoam1wUkpPazUxTTI4bkJoMEUxb0NDNjRDMEhTUHFLX3pDQk91RXlWN0g5RURzNExaSnQ1N2xnTEl5RVRPLWQ1TU1ZMFpJdldoY0F1NDcwX3JZamFWay1qYW9YX2JZR29mb0VGWDNFWnpCM3EydXAxUWx3N0xLWUVSSlEydl9wdlJNWlZYdWVzYlNyRzA?oc=5",
+    "pub": "Wed, 30 Dec 2026 21:02:13 GMT",
+    "src": "AD HOC NEWS",
+    "trig": false,
+    "geo": false
    }
   ],
   "fundamental": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQ29kRS1kQU1pUXJpT3dTMTIzT0dyRllPaUpVbW4zYllWcV9qUU9kbDZMeHJoNUplRE80SlZvSTZkX0cwR1VOTVdDQnJBeC1Ma3pwclZUOXpiTUVORmFjWGVTQ1ZGLTlPbE43Qy1xNzJSV0ppdUxDQ3BlUk1tRzJUUEh5bHV0cmhldlU0RGZWWmczby1wcjhKQm5IekxNSDdVNjdvVTRaQm9JT0kwMVJsdng1TG1scGRaR0ZHZkoxZjdFaXhiRFdjNEcwOUtDWlhXRzFLMHFmVEpvemRzWVB3YTVURDF6MnFrblVaRUVQR21Pdi1YY0Frdkl4R3c4bHEzRE9rdENvNm52UUp5VE16eXpHd3BQZw?oc=5",
+    "pub": "Thu, 31 Dec 2026 04:43:00 GMT",
+    "src": "TradingView",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Amazon: What I Got Wrong About AI Capex (Rating Upgrade) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGtack5hSTlrWTJLTGpPTzZfSXducm94azQzemt4T3NuYWZaMk5mM2ZZV3hwZXcyM3pycllraTJoN3NkVVI2ajlOb0E3Vlh6YjdEb0tWaTU3eHB3N3BiUlhuZXdTYzZJa2dhSnpCWnpHRVhveFNScEp5SFNrLUgyQ2UtcVdZSFk5UnVfZ0pNbjk2UlJxWmpWZm1n?oc=5",
+    "pub": "Thu, 31 Dec 2026 04:13:00 GMT",
+    "src": "Seeking Alpha",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Demand surges, but hurdles persist. How far can China’s chip drive go in 2027? - South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVhiUnNaWTJkeEc1d25UR1MycDBOanBzem1mNDI2LWVSbHRFQkRuSm1QME1yb2MzMDVRU2hteEdwVnhnczQ1M192NldGQ25LTE1ERGxCdTFfbTBtWF8tV1R1MVoxOU1PR3NZeGE3Wm9pc21sbE52bWdQWmdybmZVSXJlV2w1ZXJTeTFyeGFrVlVZS2FLcWFDeHJjYWxScm5ocXVmUFY5TW0wV1I1bjZkTkkxREV6eGhCNFY0ZEVXU0ZjdEpWWXh1WtIByAFBVV95cUxQdF9FdC16Y19sTDIwaklKVEpvVlplSENwZkdBS045bzVUeVFhczRLaXJsWjVzLTNkMWkyWWZqTkFHbkRQSTA1ekhzQ25Wa295cWJPYmtiSE9aNzZjN1FrSGpNSjMzdThVNThOTVZyWWZZaVB3cU1qZ0hpbVlFTjBOQTNWVnNidDVleXJYZWdYaFBCdkZKejVsYVBodkUwbUpuN2pSdWlROTlFNTUwd3BlcjdiWFQzQ3U3ZmltY3ExclNkU2tTcG5yXw?oc=5",
+    "pub": "Thu, 31 Dec 2026 02:00:18 GMT",
+    "src": "South China Morning Post",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "SpaceX aims to complete historic Starship double-catch - AFP.com",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPcng1ZTJmTnZEdUZGZDI1Ulc1NlMybXhjeXRxSlZBeGZoWnRvOFhpVVl3SHFvUVg5MG1lZTB3OWl3MGlvLXFaVXpnVQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 01:59:41 GMT",
+    "src": "AFP.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Musk says he, not Anthropic, cut off AI access amid Grok 'tainted data' dispute - CEO Economy",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWm1YTkdFSG1BWlE1UHFlaDJxTW5TdWNwSVJnRU5jMVFsSXZYWTNFUFp5UU92cVNTVk01Y3VKU0hqWHJiUGlmWFZKeXJlcEYxRjg0THVuMkFUZ2ZkRVQzY1ZzNEpMdm9GU0lTUEIwc3czRGFfZzFQdld6RHdOOVE3VzNGaExLN3g2aUMxdGR0UDZxUlFtN3dZd3VudmdZQ3NQTl9v?oc=5",
+    "pub": "Thu, 31 Dec 2026 00:58:34 GMT",
+    "src": "CEO Economy",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "HBM demand for AI server ASICs to grow 35x by 2028: Counterpoint - Crypto Briefing",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkRVa1o5akVKT3hZczBzaEhDVUtNenlKdUtkS1ZEZ1lORkxwenlycjl1TkpEcXRacjBqOHNrbFNteEZUS1VnWFhha2x0dW1SRlE2bUg4SW91eXhYRXA1MFV1bHZDSzVNOGh1c3NYYk40cDJaalFkcVJWSDFzQXNYUW0tclpyVEduY0NoNTZkQ0pfb0RVZ1E?oc=5",
+    "pub": "Thu, 31 Dec 2026 00:09:46 GMT",
+    "src": "Crypto Briefing",
+    "trig": false,
+    "geo": false
    }
   ],
   "macro": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Could War, Cyberattacks and the AI Race Trigger Another Market Shock in 2027? - Modern Diplomacy",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGNmSTNiTEl6cGEzaFdweXZ1V2lnVjdDRWVoX0xIOEU3eXhVNVhqd3RlNnpKeXpPaGU1ejcxRWVQU0pPUnJuS09OZ2t0YS1qbGZhT1RCZk1hLUFKTjhacl9pV0h1bWV5Z0JBUDZtNFBSSXctU0V5eUNiQ1FfSHpTSWJHZ1lUMnBPZjZxT2NDTWs1cVNmajU2MmNaTy11Y3g1UWhHMC15WVMyY2E2ZWptQjNhX2g?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:24:05 GMT",
+    "src": "Modern Diplomacy",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:09:10 GMT",
+    "src": "Reuters",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil Prices Fall 3% as US Crude Inventories Rise - Business Post Nigeria",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcWRUdm1YcE8wMk1QWWNzd3R5U0hWNGdyNHNHdDA4eW1vOC1nSGF3aW14Ty00MzE0RmNSRWV1RFh3YUYteUJwM3RSX3FJYzctTDV6S29vYlJ4WTRxVVJJV2w3LVhHSi1lZ2JOY2h0dDZLM1dEM2RoT2F5c2w0RGdfTEZ2OXRZQQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:07:39 GMT",
+    "src": "Business Post Nigeria",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "US Markets Today: Dow Jones, Nasdaq Futures trade mixed after FOMC meeting minutes; will Fed hike interest in Jan? - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaktHUjh4cm13ZnR3Y2JsdGVaQ1gyUGJqWnpyMm9Za1Z2Rkpnc1lVc3h1R3JsQTYtNUtfbVExQ21xTUhQQWdld2RFNlNpWVJaMEJBOC1xbTRxOGVua0hLYXhCd0RLM3BzQnNFQndJbmRzQnRJVnZNUVozNnZnQXlvYUFsTUc4SlU4Q3drc1I4R1l3UFhTOFphdmFYY00yS3NYdzh2bnRDWGJaZEpmY09RSldrbDNiWWJjSGNBVHlmM2d5R25LeTdWemdDS0VWcnd0eE1GQ01lSHNJUXNKSkZrV1VIUE5DcXNVTWdfakl3c1ZhN0JvUk5UekhyMU50aGllTmVqQi13U1pFRjFZ0gGSAkFVX3lxTE1vMV9hVzJUa1NTeWZtdFY1aWRCOThtM2FmV1VVVkk4WGxoenNPeUJ0MVRGU1RtN2V3VWt0SmdfSl81dUJtRkxfRHhqd0t4dm5rc3BKSUJWZ2g0UmFJX25xUlhrOGpublZHa0M3MUM3LVFBQjlQSkdvaDRZV3N1S0dOWW93UVFfekE0X3JSTGJMZzBiUkRWbDVTRVFuc0NIQXBESHBVQUhaREdBbXJVNWRMMjFzZndKRnVkVkZ6Ml8xMC1fSHBTSTZiNW40MkNQZlF5V3UyMUdRUW9LRk9JWnZfS3RLd0sycVJSVWNxWXFJTUdqMHB6ZnR6TjFwbUQ3a2JuRnBwNG9RbEcxdElLdWYwblE?oc=5",
+    "pub": "Thu, 31 Dec 2026 05:49:54 GMT",
+    "src": "Livemint",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Oil Prices Rebound More Than 2pc On Fresh US-Iran War Fears - WE News English",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZThjY0pWTmtmZHk3dkN2Y2k4M29lSHR2aUM1dmdxLXEzLXNURS14Y3A0eC1yNkNJRUFMazc4WC1BSTltMjJtYXA0Z2FSZkRKN2NhbVh2eEY4VDBsazh1UVJfaWR3VFNjdzRuNlVjVHVPM3FmVWg5STlKclpRSklxQXYtcTdVTTM1dW1KR0I3NA?oc=5",
+    "pub": "Thu, 31 Dec 2026 04:20:36 GMT",
+    "src": "WE News English",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Fed officials see further rate hikes, warn larger increases possible if inflation persists - ANI News",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR2NBb3hObjBnd25tZFIxVm01MVZuVXE1Z0wxSmVsT0hZdmZJaFA4aERDMmdHbDVwcnFMSmZBSHI4Ulp3MkhGcGo0REpqcl85UFFGaS1JeG01OXZBRTRrNWxQQXFuUl9pX0hjMXRDOXZxUVdxd3V2RUtfY2hWOU1KMXlFNy1HRXd0UjQ3amtFbElTelNkcGdaS0RwVFBfY2MwRzc0enYyUHBpVmZTa2FqSDVleklWN0hCQmljeUFtVE1wV0c5M214dFRqSmY2UDNPR0Jhc1lqRG4?oc=5",
+    "pub": "Thu, 31 Dec 2026 03:54:00 GMT",
+    "src": "ANI News",
+    "trig": true,
+    "geo": false
    }
   ],
   "flow": [
    {
-    "title": "[수집 실패] HTTP Error 503: Service Unavailable",
-    "link": "",
-    "pub": "",
-    "src": "",
-    "trig": false
+    "title": "Trump Imposes 15% Tariff on Refined Copper Imports, Trigger… - Gujarat Samachar",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVWlpSEQ3QXNHNDFzUERDdEVHOEdFM0tTQ05ub3JLVHVXNXluLWFFOExBRzIxcWw3MUlqYjNncUY0MHB1RkVkSjFwQ0hvY1BHVy1sSUdiTmtxa2FLZXBoQnUwWDkxYlptOWtxTDFFTzVmeEgwdF90d0E3NlZReEpPOGpMUEgtc1NqZVplc1ZhMFdtalM0UFJFSVhhLU1aSHp2cE54OS1RRkcwaENDUmRSaEx5ZVEtMGhJWDJESlRReDRlSy1MdVVsejBvYTZWQjk0SzdJWWdnRXZTU0I3MURtY2VNRU5PN2FPZ1doOTBTX3F4N0tDTkxKeWlHQWo?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:59:28 GMT",
+    "src": "Gujarat Samachar",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Blue Star Shares Fall 5% as Copper Price Surge Weigh on Sentiment - Equitypandit",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0t5bUh5eXZsZklLdXN6VFAxbzRoekRoV2FxYjRHNmQydjZSVnZWUmdaMGZYUmtaaWwzMXJoSm1ob2RYeUtRRDV2TFl6RXotUU9HaVlqeUhuUWVZYTlJdk52YUp2Z2V2QzU2dmE5VUUzZXFOQ1l1Z2hFWVkxbXRDaFJJZXhkMC1aTTZuYXdDamQ5cTVfa0dENnV3?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:56:46 GMT",
+    "src": "Equitypandit",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Voltas Share Price Falls 6% in Early Trade as US Copper Tariff Raises Cost Concerns for Air Conditioner Makers Ahead of 2027 - Kotak Neo",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVWhSVVRuN0R3YlJ6SzVpbGhoZUpUOV9wR0ttNU5mWE9ZQnBBYzEyaFVhamoxYXRlQmRSUTE0dlFuZy1VY0tYa01YTm1iVTFRQ0pkdnhQUjY1c3R6bUh4VHVfUnNXWk42N0JIRUpWeEVzQkE3TXhyakg4UUNRXzFQcE9mU3RuYnFaVGx0VUNvNENrcmhjaW5VLVF3cWt0UWE0aVhJTnZSRDBha0c5ZFNnMDVYOXNLVGZ4MWVOZU1BendiQmVoUk9ScGtaVzNZcmRjMlFIQXdEN1F0cFdPd0lYa3RNS3lGLWdRNDcyOVRxUzJ3MG4tbVpFalFNREF6dw?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:44:33 GMT",
+    "src": "Kotak Neo",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal - Mining.com",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:24:51 GMT",
+    "src": "Mining.com",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Trump imposes 15% tariff on refined copper imports from January 1 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+    "pub": "Thu, 31 Dec 2026 06:10:46 GMT",
+    "src": "Reuters",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Gold Rate Today: Trump’s 15% Copper Tariff Sends Metal Pric… - theopenpress.in",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQekJ4b1RzMzhwVWNJUDhDcjJIdFc5bmVLcEp6TlBDY2dlSXN4S3JuUTUzb29tOWJsYUROM0tWdjBqNV9TNkVPbUV0WmZtaXI1a0V4aFNPemp1OHdsMUkxSFB3OUI1N0FJRF90VjlMazJEWDZBUWw3WHRLTFlwUDRqMWpfV0JrUDVRZzJnZWt3?oc=5",
+    "pub": "Thu, 31 Dec 2026 05:52:00 GMT",
+    "src": "theopenpress.in",
+    "trig": false,
+    "geo": false
    }
   ]
  },
@@ -1504,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   107.05
+   107.06
   ],
   "bizd": [
    12.89,
@@ -1549,7 +1706,7 @@
    160.71,
    160.73,
    161.79,
-   162.45
+   162.43
   ],
   "uso": [
    145.66,
@@ -1609,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   50940.6
+   50969.34
   ],
   "vixts": [
    0.889,
@@ -3321,7 +3478,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T07:24:42+00:00",
+  "checked": "2026-12-31T07:26:31+00:00",
   "openai": {
    "found": false
   },
@@ -3471,17 +3628,17 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.45,
-   "usdjpy_chg20": 1.08,
+   "usdjpy": 162.43,
+   "usdjpy_chg20": 1.07,
    "vix_chg5": -3.05,
    "hit": false,
    "missing": []
   },
   "dollar": {
-   "dxy": 107.06,
+   "dxy": 107.05,
    "dxy_chg20": 2.11,
-   "usdkrw": 1329.18,
-   "usdkrw_chg20": 0.13,
+   "usdkrw": 1329.47,
+   "usdkrw_chg20": 0.15,
    "hit": false,
    "missing": []
   },

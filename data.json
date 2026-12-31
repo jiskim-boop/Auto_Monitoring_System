@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:41:56+00:00",
+ "updated": "2026-12-31T21:52:10+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -877,9 +877,9 @@
   },
   "DX-Y.NYB": {
    "price": 107.48,
-   "chg": 0.45,
-   "chg5": 1.05,
-   "chg20": 2.52,
+   "chg": 0.44,
+   "chg5": 1.04,
+   "chg20": 2.51,
    "sma20": 105.91,
    "sma50": 104.09,
    "sma200": 101.92,
@@ -889,7 +889,7 @@
    "post": null,
    "regClose": 107.48,
    "sess": "reg",
-   "mt": 1798752681,
+   "mt": 1798753287,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49338.18,
-   "chg": -1.2,
-   "chg5": 0.08,
-   "chg20": 5.13,
-   "sma20": 47342.77,
-   "sma50": 53521.07,
-   "sma200": 68466.89,
+   "price": 49350.34,
+   "chg": -1.18,
+   "chg5": 0.11,
+   "chg20": 5.16,
+   "sma20": 47343.37,
+   "sma50": 53521.31,
+   "sma200": 68466.96,
    "high3m": 80405.29,
-   "reg": 49338.18,
+   "reg": 49350.34,
    "pre": null,
    "post": null,
-   "regClose": 49338.18,
+   "regClose": 49350.34,
    "sess": "reg",
-   "mt": 1798753286,
+   "mt": 1798753894,
    "ok": true
   },
   "USO": {
@@ -1063,37 +1063,37 @@
    "ok": true
   },
   "JPY=X": {
-   "price": 162.97,
-   "chg": 0.14,
-   "chg5": 0.84,
-   "chg20": 1.41,
+   "price": 162.96,
+   "chg": 0.13,
+   "chg5": 0.83,
+   "chg20": 1.4,
    "sma20": 161.58,
    "sma50": 159.84,
    "sma200": 159.4,
-   "high3m": 162.97,
-   "reg": 162.97,
+   "high3m": 162.96,
+   "reg": 162.96,
    "pre": null,
    "post": null,
-   "regClose": 162.97,
+   "regClose": 162.96,
    "sess": "reg",
-   "mt": 1798753291,
+   "mt": 1798753899,
    "ok": true
   },
   "KRW=X": {
-   "price": 1331.11,
+   "price": 1331.03,
    "chg": 0.04,
-   "chg5": -0.39,
+   "chg5": -0.4,
    "chg20": 0.27,
    "sma20": 1329.39,
-   "sma50": 1333.68,
+   "sma50": 1333.67,
    "sma200": 1379.13,
    "high3m": 1362.7,
-   "reg": 1331.11,
+   "reg": 1331.03,
    "pre": null,
    "post": null,
-   "regClose": 1331.11,
+   "regClose": 1331.03,
    "sess": "reg",
-   "mt": 1798753231,
+   "mt": 1798753891,
    "ok": true
   },
   "^OVX": {
@@ -1320,6 +1320,22 @@
   ],
   "fundamental": [
    {
+    "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability - Payload Space",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
+    "pub": "Thu, 31 Dec 2026 20:12:00 GMT",
+    "src": "Payload Space",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Anthropic’s $2 Trillion Listing Pushes OpenAI Toward an Early IPO, as AI Safety Claims Face a Trust Test - BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NRDgwbW1XYTJ1UFZ3NVZtMHRNVkxjdHpfeUJZdTJVNThPMFlfRjN3TlU0VmpLVm1wM1JFRzQxRExhb096X1ZZR25TRXBxX1VtNjR2RlhjMDRUMGs?oc=5",
+    "pub": "Thu, 31 Dec 2026 19:08:00 GMT",
+    "src": "BigGo Finance",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "OpenAI targets 2027 IPO as SpaceX, Anthropic set record listings - Fox Business",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05cTR1ZWRWN3ZfMHBhQnlzVm9SSUVfdWh3M1FSazZnTTV5MlJVcnI4ZjlpSlUtemMya1I4X0VsUldTSlpWc0taWXctX2RDU2xOanh1cXRvcEhpQ00?oc=5",
     "pub": "Thu, 31 Dec 2026 17:54:24 GMT",
@@ -1348,22 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ0JMUWI5a083MmVQVm9TRWlud05CTmxySVhoUHM4Mk0ySGVsNnNjU2IyQWQ2VnhLbU9Dc2o4SHAtY09Bc0dFNXpGQy1wRVRCRHpDSkJJRDlEdE1BV2hLTTdzeUJ2QlIxYWxOMTYtZWFQTGRvc2ROLWYydE5aZmwtOU9BZFhmY0V6YVF4NWVZbm9MekJycWU0RjhXbGhJdHhvSzFn?oc=5",
     "pub": "Thu, 31 Dec 2026 15:11:15 GMT",
     "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlVyaF9aZFhvSGdnMnhzQjh2V3h2OXdCN3dBT041R3BGLTFzTm5aZkpXd0hIOEZENkFtMnhyOWtMZ3dLaWpWSFktbHBtSWNIQTZWenVMa1NSbVUtZmEzdWEyb3k5dFdUaUxqb2JXdUdteU5YN0hzYlozb1BrQ0ZRTURyVENkQmdnVlgtWk1oX3BobTBoa3c?oc=5",
-    "pub": "Thu, 31 Dec 2026 15:00:38 GMT",
-    "src": "Yahoo Finance",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Grok 5 gets its name and opens to select outside users, but there is no API or release date - Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vZVpqUVFUUTgxdDItVXVSZFJIQUhCNG5PdExOSVkyQk9rN012M2l0VGRVZVA0amU4Vlg4?oc=5",
-    "pub": "Thu, 31 Dec 2026 14:47:10 GMT",
-    "src": "Howl.Link",
     "trig": false,
     "geo": false
    }
@@ -1420,6 +1420,14 @@
   ],
   "flow": [
    {
+    "title": "S&P stock index ends year on four-month losing streak for first time since 1941 - NBC News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:36:31 GMT",
+    "src": "NBC News",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "USD/JPY Price Forecast — USD/JPY (162.52) 163.99 Upside Target on 85% Fed Hike Odds and Zero Intervention - TradingNEWS",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2lTRUc3Q2JzeHdmVThSVEJRLWdpbTIzLXY2d19QM1VnNnk3SV8tTjJJdExLbE9qUFN2eWlSU0o5TVo0c0pMeFE3UWdwMHRnVW5HVTAydk92dmNYQ3lKX0hrZ2xKREcwR2M5T1hzdUtuVkZBYkJDb3dKSXI2dXZlLTJybTJ2Z0Qwdi1XTzRlMUlaWHFWQmJmOERlWFJQZ2loUUlSMw?oc=5",
     "pub": "Thu, 31 Dec 2026 21:28:57 GMT",
@@ -1440,14 +1448,6 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWd1SXFtb19IcTVFMlBGZGxaSjRobklXd0NwQkd6QkVrRWRfZjBrQXNBVzRkU2dPSmRVR3NzOTNiRXhIVEhSOUlISGFTSkdlSUJBRGZtdEJ0YmxmVXl0M1lDQXNleVVxamZET1RXT2VBUDdxM0tpeTZqM0J2V3IwM0JrSWE0QjVNRnpuNWdaSUhxRnRK?oc=5",
     "pub": "Thu, 31 Dec 2026 20:20:00 GMT",
     "src": "Nasdaq",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
-    "pub": "Thu, 31 Dec 2026 20:07:53 GMT",
-    "src": "NBC News",
     "trig": false,
     "geo": false
    },
@@ -1661,7 +1661,7 @@
    105.04,
    105.67,
    106.05,
-   107.48
+   107.47
   ],
   "bizd": [
    12.46,
@@ -1706,7 +1706,7 @@
    160.71,
    160.73,
    161.79,
-   162.96
+   162.95
   ],
   "uso": [
    150.02,
@@ -1766,7 +1766,7 @@
    52760.89,
    46876.63,
    44772.54,
-   49341.82
+   49357.04
   ],
   "vixts": [
    0.879,
@@ -3481,7 +3481,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2026-12-31T21:41:49+00:00",
+  "checked": "2026-12-31T21:51:57+00:00",
   "openai": {
    "found": false
   },
@@ -3631,16 +3631,16 @@
    "missing": []
   },
   "carry": {
-   "usdjpy": 162.97,
-   "usdjpy_chg20": 1.41,
+   "usdjpy": 162.96,
+   "usdjpy_chg20": 1.4,
    "vix_chg5": 12.82,
    "hit": false,
    "missing": []
   },
   "dollar": {
    "dxy": 107.48,
-   "dxy_chg20": 2.52,
-   "usdkrw": 1331.11,
+   "dxy_chg20": 2.51,
+   "usdkrw": 1331.03,
    "usdkrw_chg20": 0.27,
    "hit": false,
    "missing": []

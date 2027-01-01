@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:52:03+00:00",
+ "updated": "2027-01-01T10:02:57+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -995,293 +995,77 @@
    "ok": true
   },
   "^KQ11": {
-   "price": 779.11,
-   "chg": 2.27,
-   "chg5": 4.68,
-   "chg20": 6.48,
-   "sma20": 738.01,
-   "sma50": 715.34,
-   "sma200": 776.72,
-   "high3m": 919.92,
-   "reg": 779.11,
-   "pre": null,
-   "post": null,
-   "regClose": 779.11,
-   "sess": "reg",
-   "mt": 1798628740,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "GLD": {
-   "price": 326.88,
-   "chg": 1.44,
-   "chg5": -1.34,
-   "chg20": -2.54,
-   "sma20": 336.11,
-   "sma50": 347.27,
-   "sma200": 372.79,
-   "high3m": 384.58,
-   "reg": 326.88,
-   "pre": null,
-   "post": null,
-   "regClose": 326.88,
-   "sess": "reg",
-   "mt": 1798750800,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "BTC-USD": {
-   "price": 49494.95,
-   "chg": 0.35,
-   "chg5": 0.52,
-   "chg20": 3.98,
-   "sma20": 47436.66,
-   "sma50": 53083.81,
-   "sma200": 68417.82,
-   "high3m": 80405.29,
-   "reg": 49494.95,
-   "pre": null,
-   "post": null,
-   "regClose": 49494.95,
-   "sess": "reg",
-   "mt": 1798797093,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "USO": {
-   "price": 136.25,
-   "chg": 4.56,
-   "chg5": -0.89,
-   "chg20": -6.33,
-   "sma20": 135.25,
-   "sma50": 143.44,
-   "sma200": 138.64,
-   "high3m": 169.53,
-   "reg": 136.25,
-   "pre": null,
-   "post": null,
-   "regClose": 136.25,
-   "sess": "reg",
-   "mt": 1798750800,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "JPY=X": {
-   "price": 162.55,
-   "chg": 0.08,
-   "chg5": 0.46,
-   "chg20": 1.23,
-   "sma20": 161.65,
-   "sma50": 159.92,
-   "sma200": 159.4,
-   "high3m": 162.74,
-   "reg": 162.55,
-   "pre": null,
-   "post": null,
-   "regClose": 162.55,
-   "sess": "reg",
-   "mt": 1798796971,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "KRW=X": {
-   "price": 1326.8,
-   "chg": -0.51,
-   "chg5": -0.71,
-   "chg20": 0.09,
-   "sma20": 1329.58,
-   "sma50": 1333.75,
-   "sma200": 1377.52,
-   "high3m": 1362.7,
-   "reg": 1326.8,
-   "pre": null,
-   "post": null,
-   "regClose": 1326.8,
-   "sess": "reg",
-   "mt": 1798792253,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "^OVX": {
-   "price": 44.85,
-   "chg": 12.55,
-   "chg5": 17.9,
-   "chg20": 4.62,
-   "sma20": 39.41,
-   "sma50": 47.74,
-   "sma200": 50.79,
-   "high3m": 62.69,
-   "reg": 44.85,
-   "pre": null,
-   "post": null,
-   "regClose": 44.85,
-   "sess": "reg",
-   "mt": 1798750921,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "ES=F": {
-   "price": 7306.0,
-   "chg": -0.13,
-   "chg5": -1.82,
-   "chg20": -1.47,
-   "sma20": 7262.49,
-   "sma50": 7402.01,
-   "sma200": 7568.95,
-   "high3m": 7874.0,
-   "reg": 7306.0,
-   "pre": null,
-   "post": null,
-   "regClose": 7315.5,
-   "sess": "24h",
-   "mt": 1798754398,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "NQ=F": {
-   "price": 27471.0,
-   "chg": -0.08,
-   "chg5": -2.39,
-   "chg20": 0.2,
-   "sma20": 27184.3,
-   "sma50": 27603.16,
-   "sma200": 28885.71,
-   "high3m": 31483.25,
-   "reg": 27471.0,
-   "pre": null,
-   "post": null,
-   "regClose": 27493.25,
-   "sess": "24h",
-   "mt": 1798754397,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "YM=F": {
-   "price": 49730.0,
-   "chg": -0.15,
-   "chg5": -1.49,
-   "chg20": -3.12,
-   "sma20": 49928.95,
-   "sma50": 50923.76,
-   "sma200": 51997.13,
-   "high3m": 53503.0,
-   "reg": 49730.0,
-   "pre": null,
-   "post": null,
-   "regClose": 49806.0,
-   "sess": "24h",
-   "mt": 1798754398,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "GC=F": {
-   "price": 3588.9,
-   "chg": -0.22,
-   "chg5": -0.82,
-   "chg20": -2.46,
-   "sma20": 3685.63,
-   "sma50": 3802.71,
-   "sma200": 4091.71,
-   "high3m": 4216.3,
-   "reg": 3588.9,
-   "pre": null,
-   "post": null,
-   "regClose": 3596.7,
-   "sess": "24h",
-   "mt": 1798754395,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "CL=F": {
-   "price": 80.64,
-   "chg": -0.28,
-   "chg5": -0.8,
-   "chg20": -7.3,
-   "sma20": 80.59,
-   "sma50": 86.56,
-   "sma200": 86.98,
-   "high3m": 104.12,
-   "reg": 80.64,
-   "pre": null,
-   "post": null,
-   "regClose": 80.87,
-   "sess": "24h",
-   "mt": 1798754398,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "HG=F": {
-   "price": 6.03,
-   "chg": 0.74,
-   "chg5": 11.37,
-   "chg20": 7.82,
-   "sma20": 5.45,
-   "sma50": 5.82,
-   "sma200": 6.23,
-   "high3m": 6.7,
-   "reg": 6.03,
-   "pre": null,
-   "post": null,
-   "regClose": 5.98,
-   "sess": "24h",
-   "mt": 1798754399,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "ZN=F": {
-   "price": 104.8,
-   "chg": -0.06,
-   "chg5": -1.03,
-   "chg20": -0.81,
-   "sma20": 106.19,
-   "sma50": 106.24,
-   "sma200": 106.91,
-   "high3m": 107.33,
-   "reg": 104.8,
-   "pre": null,
-   "post": null,
-   "regClose": 104.86,
-   "sess": "24h",
-   "mt": 1798754399,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "EWY": {
-   "price": 123.33,
-   "chg": -0.32,
-   "chg5": -3.15,
-   "chg20": -16.84,
-   "sma20": 133.48,
-   "sma50": 140.05,
-   "sma200": 161.52,
-   "high3m": 191.88,
-   "reg": 123.33,
-   "pre": null,
-   "post": null,
-   "regClose": 123.33,
-   "sess": "reg",
-   "mt": 1798750800,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   },
   "BZ=F": {
-   "price": 90.26,
-   "chg": -0.08,
-   "chg5": -0.43,
-   "chg20": -5.32,
-   "sma20": 89.33,
-   "sma50": 95.79,
-   "sma200": 94.63,
-   "high3m": 117.64,
-   "reg": 90.26,
-   "pre": null,
-   "post": null,
-   "regClose": 90.33,
-   "sess": "24h",
-   "mt": 1798754390,
-   "ok": true
+   "ok": false,
+   "err": "HTTP Error 429: Too Many Requests"
   }
  },
  "news": {
   "credit": [
    {
-    "title": "Applied Digital's (NASDAQ: APLD) $329 Million Annual Interest Bill Makes CoreWeave's Credit Rating A Matter Of Survival - Foreign Policy Journal",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGVhOGhwd0g3YXZHbGZxVG4tNGdmN2FxZE1IVF9vSEozWkJyY0d0SkdPZ25udUdlVzNKQVlCeDQ4S2dtUDBUenc0aUR3SU14ZzNSZTZMQURweTNfUmhfVGNGUkE1MUZmb2U1bmpLNGd1WkQ0OVIzX2JBbXFiX0V2eXR5ZktsQWpFOGpoNGs5cjl0N3liS1p4SGZ0d1FwNkF1SHgyS0h0ZzdNcjExMHAyRXhFb3dQMzROTjkwTmt5S3J5ZHJ5TnJSMVdZU3BLaUtQVXp6TDVxU0RRTl81MkxSWWNXX3F2YkczZTdFVUZmeTZka2dw?oc=5",
-    "pub": "Fri, 01 Jan 2027 08:18:00 GMT",
-    "src": "Foreign Policy Journal",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Microsoft may have the strongest case to buy CoreWeave's $94B in capacity - Dealroom",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0Zrb1NDb2MwR3Utb0J3cTFzNkMwV2JaZE1uTURPU1N5UkV5MU1reUcxWWVYVzNBN3c1MV9kM0NwbE1SZ2xYdXBGM1VNX0VRTmFwV2FieTZtZDNhNWNCSVRmRFBpMWFjNTYyeTIwZktQOHQ3WXRVMk1tYjYxUkFlMWFCaGtiRmxmcW5XajgzVDIyUXBJSkVmcDByLXk3Q3RkNE5RbnREMXBYUQ?oc=5",
-    "pub": "Fri, 01 Jan 2027 07:15:41 GMT",
-    "src": "Dealroom",
+    "title": "Korea's 3 Major Shipbuilders Compete in AI Data Center Power and Cooling Technology Development - 재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94VG9obTNrZk9fWXFibHQ1Rm95cndmV2xJVkxiTFdCdG52NUd0aEJSUzkwTUFSbjVkc0FRTjZFSlQ3cTVmN1pCZlpXS0JhOE9CdHk4Mm4xMkJaODhVN0xWdWRn?oc=5",
+    "pub": "Fri, 01 Jan 2027 09:50:06 GMT",
+    "src": "재경일보",
     "trig": false,
     "geo": false
    },
@@ -1294,14 +1078,6 @@
     "geo": false
    },
    {
-    "title": "CoreWeave Can Still Borrow at “More Like 7 Percent,” Less Than Half What Its Unsecured Bonds Yield, per Jim Lebenthal - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbGtWakVqYW1MV2ZoRTlLckplZEpiNWRiM2h4bE9IWnFKZ2toYjVEM1BKYVFMSi14bUhJaUxfRGpKUXJPOUhRNWdsNUlEbmpUWW9iZ1h3VWphaXRFVER3aTQ4S0pXeFVPLXhNWHdmSWltUzlTTWFGcjExeW9US3hYWDZKbkkzV2h2eGEwbDRwOUlFYXNxR2ZqN3dTc3hZU2k1X2puMkJKREQtUWN1blFEZGFGdXBXVkcteDVaalliYnlQWVlTUkc1aXpWQmc2MU9hQ3ByVmt3?oc=5",
-    "pub": "Fri, 01 Jan 2027 00:56:15 GMT",
-    "src": "TIKR.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Source Capital Announces a Deemed Distribution as a Result of Retained Capital Gains - Finviz",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLURPYW9xNzFNcE5saGIxTW1Hcy1uNmJTU0hSUmk0Q3h1bVlRZEZaOURCbjE5N3I0dFVhU2FDdFYtS0owNVhvaGpSZzlDTzVlLWRJWWhSR1l3YlFyeG9zNmw0ZFU0SFkxN3pLWTNzV0s0aV95YlRVcHBKRmxiM3lQTkJCWC1fSWJqR3VJUkptVzZRcVBfN2IycW5mWEZfMWg1R3E0anhraEl0dVdJVkhHTWVJWmt3QQ?oc=5",
     "pub": "Thu, 31 Dec 2026 22:05:07 GMT",
@@ -1310,23 +1086,31 @@
     "geo": false
    },
    {
-    "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0I2Q3JUZXAybFUwcDV6a1BIY196bE10cTdTM1dtQjVOblJ5bmNVSTZyUTI4cmc2OEJ6WWx6WE1GSVlVdW5sMFlRdGR6ZzFJa0NvVm5PaWRDcUJxRERtdXhYQTdmd2c4eDhIZUtKTnIwM0RCT1VXOGlUMVcybGFfZnFDRjU3eUt4b3k5eWNSc080WmNoZTY0Z3F5eWY3d2xLRWFRbUhHdW41R2lKOFQ4ZE1OZ2loa09Na25Pakl4aw?oc=5",
-    "pub": "Thu, 31 Dec 2026 21:22:30 GMT",
-    "src": "TIKR.com",
+    "title": "S&P Cuts Press Access to Insurers’ Holdings Data: Report - The Defiant",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjlMdU5Uc21vVTNfRFZyZElrbGI3VXU5N0ZNd1NtOG9HWHJMUUE1T0NmWUhPaWRMUnpmUUdqNkI0cEd4Z044c0F5cllTYmpIdUFHZWYxaHl1ODVqamtoUGlRcHlmWjVPbjhQWXdZX1hreWNYRDJrOWc5RHhqc19NOHNTWGhXYW1TWThxNl85RExLQQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 20:13:43 GMT",
+    "src": "The Defiant",
+    "trig": true,
+    "geo": false
+   },
+   {
+    "title": "Private Credit Finds Opportunity in AI Boom That Rattled It - Livemint",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjVneVhMa1FkTkE5czhXNzFJZmY1WDVPYzFLcndsZEJyb0kzaG43Nkozb0d2OEJKRjk2dEZ2ajhwN3VFcUN5TTFuTE1CM25XdE81YjYtZ3BTNkFsYndGSU5QWl9Qay1JWEoxR08zdjJaVnp6ODZEUC1vdVlfLXl0WURKdElNMDhWdmtCOGZqa3FnSXlMLXVaalVsS2docUpWY3FLQ2EwMTltVmlYbjlFV9IBtgFBVV95cUxNRnVpV2tPNmVhUmVpVnFxY2NIUXlZOURYbV93NFhoaVV5d0JGcFFyWk9JMUgzZlRuTGtNOVdBU19PanFiZnpEa1VYT3VKMVVlaFc2NHdSUVVvYmFhUzhuOEplLU1pZlJMQ1lHNmpxVVBSTE1KS19tT0lGSmZrN3RhRWpKNHRQdlFhRUxlYW02MWxjeGR1emRlX0MzYzJ0R05CdC1SWjdKZGw2WVJpdFI3dVhRYUY4dw?oc=5",
+    "pub": "Thu, 31 Dec 2026 18:32:29 GMT",
+    "src": "Livemint",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "FOMC Minutes Reveal Much About Where One Should Invest In The 2027 AI Economy (SP500) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNU5FMHZyWW41SEQ2ZzRtZ3hHZU9Ub3NGam5VSC03b2l6MmJMMmw4TnJLZDVtLUVucS1qaVRlOElsdFVrNVR0UFAwX1U0aU8zaDB1dmRHNFFNM0pCeGZjTWh1dWJUMENmclJCQTVMLTU3ODVhdXc0UDZFenp2Sy1wZjNyeVA1SzdBYlFLLVA5QjNIckJVQU5ORm5tUzNzSXY0X29YX3VyN0VZZlc2bS0wY0tENXJFRXZjNlE?oc=5",
+    "pub": "Thu, 31 Dec 2026 14:50:41 GMT",
+    "src": "Seeking Alpha",
     "trig": false,
     "geo": false
    }
   ],
   "fundamental": [
-   {
-    "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability - Payload Space",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
-    "pub": "Fri, 01 Jan 2027 08:02:46 GMT",
-    "src": "Payload Space",
-    "trig": false,
-    "geo": false
-   },
    {
     "title": "Musk: xAI Trains in BF16 Now, Next Run Targets MXFP8 and NVFP4 - BASENOR",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMi11VmpxVEZSdUhfeEJfZkU1Nk5fM2JZaDRwZFR1NUROaWR2eklPRU9Ncy0xSTNuaTFWTzByLWlNbVN2S1FMd1VWTS1GS3NDZU83TjRYY2dleVo3NXNhVGlMY2l0Q04zaUZ1UVlmM192emcwRnR1aGRQQmFWM3F3aTVKel9VbURFb2lyNlllNk5TakhOazB4YnNIOA?oc=5",
@@ -1340,6 +1124,14 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWdxMmFMQUY3NXB1cHNfRVY5QjdXWWhkUUxIWXlFQkp4Nkdzd1pQYmhwd2hPa09JbktKb1phYU14WVhOMzhPYmNVbUtmV1FIdENaQ0N2Mm1DMjRFdHRqc2RFRDJyMmhMSUQ4RTdVWEI0V2IzOEtpaGJiQTFiTmhmX0dxMVdreElHZEtfcVJuM0xhaGZQSThsOHl5WkZqSHZwYlN5UG5JbnRNNl9zOE96VTlmakUxYTFpVlZNelJR?oc=5",
     "pub": "Fri, 01 Jan 2027 06:58:21 GMT",
     "src": "KarloBag.eu",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "xAI introduces new Grok 5 model for coding, engineering and knowledge work; Available in beta - The Tech Outlook",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaHp5cnJrWmVaOEo4YzR0T0NILVFBQXEyVmpnLTc1U0lHeXFhdFdvMHE4bmtmZlJtck50bXY3bEVXTW9KSmRNMnNuQW9WTTA2YndzeVZKX3FyUnRnSDI1dFRTYk5VdzRNM3VhOHlTdUtpMDRjc2FHRTZ1RGxsTFphc2hzb2Q4V2d2ckduX0lpMUY2b3lTVi1VVzNYZ0hKWW9ndEp5S0l3TlQ5bHNDZUkxZXdfNHMxUHFMbzVxZlR1V2lWdURsMDRLdWIxdTg1cDBuWDVEdlJ3UVBsQkctRVZiUTQybw?oc=5",
+    "pub": "Fri, 01 Jan 2027 06:49:11 GMT",
+    "src": "The Tech Outlook",
     "trig": false,
     "geo": false
    },
@@ -1420,6 +1212,14 @@
   ],
   "flow": [
    {
+    "title": "Hindustan Unilever - Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPYk1OVk9GOV9Vc21qVUFYY0o5blhXYU1NeFlNU2RfNFlUeHRWYk1ocUE0d0p1cGJPeEExMHgtcmhHRU00c3hXSTVRQ1JIcF90WmRhWEtmbkNXeTRHOXNvN3liSmJZcjZqZ3pfRERwWWRpOXA4Z1hfVVkwWjBZQTBxZldiUWNNc1JTSWFFWGpqS2l5YjdsUUdSWkFUWjVXb0J4REFiVUNObjdUZGQteE40amJtal82UUhSZFlXenFLQzhUMmN5UWhCM05yMHJOdVBPVVF3Qm94UkE5RW9acTNJbElGOVJmaUFSOFJnZjRqQlZ4RkV0UnVXZ0VTaE9wYWlnQkNfd2FDaTJ3RkRVWjA1U1lfS010Zw?oc=5",
+    "pub": "Fri, 01 Jan 2027 06:34:07 GMT",
+    "src": "The Economic Times",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOem5VUDQ4U2JLTjd6b1JNanBOSUJEWEtiMmxJN05ibWQzYW1QaFMtTFFKeTJUVjcta1h4RFBIaERNRzR5VW1WOHN4MWMyVzFMa01FSkQtSkdRX3hPdkRJOFJPRVZDQWVIZXA1MzFKZVdoaDBRcDRPSlFZZjZWSEYzaDlrRnpqZ0paYmdwQWZVN0lJMi1pZWE2cmxYbVdhUDdCc3ZiaGEtOFBsREJNdlM1R1NIWWYxbGgyZVl6WmVYYlU5QzFobjFyTl8zNEdPcWZPTzQ4YWVmZXl5UDBDNi1nMTBObFFtOV9GRzA4VDBvTEJxTkQxcThWRVFTYVFTOENQQkJPN0lZMnQ0ZGMwdU5KWVZaWWYxSkRHUW9Gbg?oc=5",
     "pub": "Fri, 01 Jan 2027 05:55:10 GMT",
@@ -1444,26 +1244,18 @@
     "geo": false
    },
    {
-    "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-    "pub": "Fri, 01 Jan 2027 00:52:33 GMT",
-    "src": "Mining.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Gold price dip spurs buying in India and China - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
-    "pub": "Fri, 01 Jan 2027 00:49:50 GMT",
-    "src": "Mining.com",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Oil Price (WTI) on Jan 5, 2027 - Robinhood",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWhtcDZVLVNsRkFCdnVuYnFsQ2tISkc0TkctUlN5UnRlU2RvT0tLRktvaW03bDlBd0hzUjRLMlptTUYtelJzb1Y2NF83cTJXOUE3aC1ZRkk3WlBfSERlZ25hcUdjZV9UdWxJdDBUdUhvaW1pdFk5bEJTWmlIanVLa3BSRm1FRDlxUUtHNTVXaURNTHFEN3FRekFSMVpXeW5rcm1nMDEzWQ?oc=5",
     "pub": "Fri, 01 Jan 2027 00:41:06 GMT",
     "src": "Robinhood",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Libya's Oil Revival Faces a Crisis of Confidence - Crude Oil Prices Today | OilPrice.com",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmwzT1pQc21BM2ZHMi0xQ1hYZG5XY1FTaXdkMXFfQkQwZzJxcWU2MVZlRWprTGpuTnNJQ3ZBMW5FR1M2MXpfNU9qSldua0lpelp3aTN3Wm0wbEFrQ2VDdjJsWE0yeXlfT3FpdTBBbGdBbVRWR1BxSGlZbTc5aERyV01iT3o3VVFWVXpmOHNYeE1zRFpM0gGaAUFVX3lxTE9BQkRsUmx0bHJ6c0pEZTNhaU1rZE54dVdjRHFnVER2MEp1cHdVcF9TSXVGMy1RampZQjk0dVpMMkFSQkpVZThQR3hXYWpEV0tsaUtJdnBkY29Qd04zYWptMDJBT2liWDg4NlNrSUlRMU1FYWJGYkhwV3FhVDRma1hNOWttQ1g2WHRhUXAyYzJCVGdteXdNTm9OZlE?oc=5",
+    "pub": "Fri, 01 Jan 2027 00:00:00 GMT",
+    "src": "Crude Oil Prices Today | OilPrice.com",
     "trig": false,
     "geo": false
    }
@@ -1517,7 +1309,8 @@
   }
  ],
  "notify_log": {
-  "64f0651b6a676d0d": "2027-01-01T00:02:12+00:00"
+  "64f0651b6a676d0d": "2027-01-01T00:02:12+00:00",
+  "ecba43bec2f32687": "2027-01-01T10:02:45+00:00"
  },
  "fred": {
   "ok": true,
@@ -1617,171 +1410,17 @@
   "ecy": -0.35
  },
  "charts": {
-  "vix": [
-   16.39,
-   15.41,
-   16.46,
-   19.03,
-   17.2,
-   28.18,
-   18.7,
-   28.44,
-   26.8,
-   18.46,
-   26.23,
-   20.38,
-   17.69
-  ],
-  "tnx": [
-   5.29,
-   5.28,
-   5.19,
-   5.15,
-   5.05,
-   4.89,
-   5.0,
-   5.07,
-   4.85,
-   5.08,
-   4.93,
-   4.97,
-   5.2
-  ],
-  "dxy": [
-   102.1,
-   102.24,
-   102.55,
-   101.78,
-   102.19,
-   101.51,
-   102.91,
-   103.86,
-   103.67,
-   105.04,
-   105.67,
-   106.05,
-   107.44
-  ],
-  "bizd": [
-   12.46,
-   12.03,
-   12.02,
-   11.79,
-   12.18,
-   12.66,
-   12.66,
-   12.14,
-   12.37,
-   12.32,
-   11.74,
-   11.75,
-   11.71
-  ],
-  "move": [
-   108.13,
-   102.56,
-   102.49,
-   106.84,
-   93.54,
-   93.88,
-   98.43,
-   96.04,
-   95.3,
-   92.72,
-   86.09,
-   87.84,
-   100.29
-  ],
-  "jpy": [
-   157.56,
-   158.06,
-   157.96,
-   158.13,
-   157.83,
-   158.36,
-   159.73,
-   159.38,
-   159.21,
-   160.58,
-   161.09,
-   162.14,
-   162.55
-  ],
-  "uso": [
-   150.02,
-   143.91,
-   153.56,
-   159.8,
-   166.57,
-   145.41,
-   141.47,
-   136.11,
-   139.89,
-   140.18,
-   136.33,
-   136.02,
-   136.25
-  ],
-  "cper": [
-   39.51,
-   39.81,
-   39.66,
-   39.54,
-   40.33,
-   38.59,
-   37.73,
-   34.1,
-   32.51,
-   33.76,
-   32.74,
-   32.64,
-   35.84
-  ],
-  "gld": [
-   382.76,
-   375.88,
-   375.99,
-   378.95,
-   373.51,
-   372.49,
-   365.17,
-   341.19,
-   327.45,
-   342.82,
-   338.14,
-   339.19,
-   326.88
-  ],
-  "btc": [
-   84853.1,
-   81676.34,
-   82141.46,
-   81311.89,
-   77775.11,
-   75942.12,
-   71342.97,
-   58798.98,
-   59866.37,
-   45358.29,
-   46930.45,
-   45702.83,
-   49497.72
-  ],
-  "vixts": [
-   0.882,
-   0.87,
-   0.876,
-   1.017,
-   0.895,
-   1.499,
-   0.972,
-   1.171,
-   1.019,
-   0.909,
-   1.015,
-   0.926,
-   0.893
-  ],
+  "vix": null,
+  "tnx": null,
+  "dxy": null,
+  "bizd": null,
+  "move": null,
+  "jpy": null,
+  "uso": null,
+  "cper": null,
+  "gld": null,
+  "btc": null,
+  "vixts": null,
   "hyoas": [
    2.71,
    2.84,
@@ -1842,36 +1481,8 @@
    11.46,
    11.35
   ],
-  "rsp_spy": [
-   0.2736,
-   0.271,
-   0.2756,
-   0.2802,
-   0.2815,
-   0.2912,
-   0.293,
-   0.295,
-   0.301,
-   0.2975,
-   0.3017,
-   0.2956,
-   0.2949
-  ],
-  "xlf_spy": [
-   0.07,
-   0.0692,
-   0.0708,
-   0.0725,
-   0.0727,
-   0.0772,
-   0.0772,
-   0.0773,
-   0.0788,
-   0.0766,
-   0.0777,
-   0.0754,
-   0.0759
-  ],
+  "rsp_spy": null,
+  "xlf_spy": null,
   "cape": [
    39.2,
    39.2,
@@ -1884,8 +1495,8 @@
   ]
  },
  "summary": {
-  "text": "어제와 비교하면 채권 변동성은 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. (기준 2026-12-31) 오늘은 채권 변동성이 주의 쪽으로 옮겨 가면서 전체적으로 나빠지는 쪽으로 기울었습니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.90%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.35%p), S&P500(50일 평균선보다 1.7% 아래), 채권 변동성(100.29)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 지금 부담은 금리와 주가 추세, 변동성에 몰려 있고, 하이일드 신용 쪽은 아직 정상 범위에서 버티는 국면입니다.\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.7% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 아니면 S&P500이 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 32/60거래일)",
-  "change": "어제와 비교하면 채권 변동성은 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. (기준 2026-12-31) 오늘은 채권 변동성이 주의 쪽으로 옮겨 가면서 전체적으로 나빠지는 쪽으로 기울었습니다.",
+  "text": "어제와 비교하면 채권 변동성은 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 수집에 실패한 지표가 0개에서 7개로 늘었습니다. (기준 2026-12-31) 채권 금리 출렁임이 커지고 수집이 끊긴 지표가 늘어, 오늘은 전반적으로 나빠진 쪽이며 판단의 신뢰도도 낮아졌습니다.\n금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.90%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.35%p), S&P500(50일 평균선보다 1.7% 아래), 채권 변동성(100.29)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 지금 부담은 금리와 주가 추세, 변동성에 몰려 있고, 하이일드 신용 쪽은 아직 정상 범위에서 버티는 국면입니다.\n공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.7% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 아니면 S&P500이 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.\n신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 32/60거래일)",
+  "change": "어제와 비교하면 채권 변동성은 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 수집에 실패한 지표가 0개에서 7개로 늘었습니다. (기준 2026-12-31) 채권 금리 출렁임이 커지고 수집이 끊긴 지표가 늘어, 오늘은 전반적으로 나빠진 쪽이며 판단의 신뢰도도 낮아졌습니다.",
   "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.90%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.35%p), S&P500(50일 평균선보다 1.7% 아래), 채권 변동성(100.29)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다. 지금 부담은 금리와 주가 추세, 변동성에 몰려 있고, 하이일드 신용 쪽은 아직 정상 범위에서 버티는 국면입니다.",
   "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.7% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다. 하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 아니면 S&P500이 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다.",
   "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 32/60거래일)",
@@ -1894,13 +1505,13 @@
   "by": "claude",
   "base_d": "2026-12-31",
   "_eng": {
-   "change": "어제와 비교하면 채권 변동성은 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. (기준 2026-12-31)",
+   "change": "어제와 비교하면 채권 변동성은 '정상' 구간에서 '주의' 구간으로 나빠졌습니다. 수집에 실패한 지표가 0개에서 7개로 늘었습니다. (기준 2026-12-31)",
    "regime": "금리가 위험을 끌어올리는 조정 국면입니다. 위험 구간에 든 지표는 실질금리(2.90%)입니다. 주의 구간에 든 지표는 저등급 회사채 금리차(11.35%p), S&P500(50일 평균선보다 1.7% 아래), 채권 변동성(100.29)입니다. 주식시장 불안이 신용시장으로는 아직 번지지 않았습니다. 하이일드 스프레드가 정상 범위에 있습니다.",
    "outlook": "공포지수가 20을 넘으면 시장 불안이 '주의' 수준으로 높아집니다. 하이일드 스프레드가 4.5%를 넘으면 신용시장에 '주의' 신호가 켜지고, 5.0%를 넘으면 '위험' 신호가 켜집니다. 반대로 S&P500이 1.7% 올라 50일 평균선을 되찾으면 단기 하락 흐름에서 벗어난 것으로 봅니다. 실질금리가 2.3% 아래로 내려가면 금리 부담이 '위험'에서 '주의' 수준으로 내려옵니다. 급락 전조 신호가 실제로 맞았는지 확인을 마친 사례가 아직 1건뿐이라, 이 신호로 하락 가능성을 숫자로 말하기는 이릅니다.",
    "stance": "신규는 분할, 손절·헤지 점검, 추가 매수 보류. 조기경보가 '주의' 단계이고, 급락 전조 신호를 아직 지켜보는 중이기 때문입니다. (급락 전조 신호 추적 32/60거래일)"
   },
   "_int": {
-   "change": "오늘은 채권 변동성이 주의 쪽으로 옮겨 가면서 전체적으로 나빠지는 쪽으로 기울었습니다.",
+   "change": "채권 금리 출렁임이 커지고 수집이 끊긴 지표가 늘어, 오늘은 전반적으로 나빠진 쪽이며 판단의 신뢰도도 낮아졌습니다.",
    "regime": "지금 부담은 금리와 주가 추세, 변동성에 몰려 있고, 하이일드 신용 쪽은 아직 정상 범위에서 버티는 국면입니다.",
    "outlook": "하이일드 스프레드가 주의선을 넘어 신용시장으로 번지는지, 아니면 S&P500이 평균선을 되찾는지가 가장 먼저 확인할 갈림길입니다."
   },
@@ -2110,10 +1721,11 @@
     ]
    }
   },
-  "_delta_key": "a1e61803ee",
+  "_delta_key": "98deb25306",
   "_regime_key": "7b4a554ae9",
   "_deltas": [
-   "MOVE 밴드 정상→주의"
+   "MOVE 밴드 정상→주의",
+   "입력 결측 0→7종"
   ],
   "_src": {
    "change": "claude",
@@ -2121,7 +1733,9 @@
    "stance": "engine",
    "outlook": "claude"
   },
-  "_val": {},
+  "_val": {
+   "change": null
+  },
   "_pv": 7,
   "_llm": {
    "model": "claude-haiku-5-5",
@@ -2129,7 +1743,7 @@
    "err": null
   },
   "_tries": {
-   "k": "a1e61803ee|7b4a554ae9",
+   "k": "98deb25306|7b4a554ae9",
    "n": 1
   },
   "_val_last": {
@@ -2156,8 +1770,16 @@
   "risk": false,
   "inputs": {
    "total": 22,
-   "ok": 22,
-   "missing": [],
+   "ok": 15,
+   "missing": [
+    "ES=F",
+    "GLD",
+    "NQ=F",
+    "차트:bizd",
+    "차트:rsp_spy",
+    "차트:vix",
+    "차트:xlf_spy"
+   ],
    "cov": {
     "사모대출": "7/7",
     "AI체인": "6/6그룹·35/35종"
@@ -3197,52 +2819,10 @@
    "dday": 12
   },
   {
-   "date": "2027-01-14",
-   "name": "TSM 실적",
-   "at": "2027-01-14T13:30:00+00:00",
-   "dday": 13
-  },
-  {
-   "date": "2027-01-27",
-   "name": "005930 실적(예상)",
-   "at": "2027-01-27T10:00:00+00:00",
-   "dday": 26
-  },
-  {
-   "date": "2027-01-27",
-   "name": "000660 실적(예상)",
-   "at": "2027-01-27T10:00:00+00:00",
-   "dday": 26
-  },
-  {
    "date": "2027-01-27",
    "name": "FOMC 금리결정",
    "at": "2027-01-27T19:00:00+00:00",
    "dday": 26
-  },
-  {
-   "date": "2027-01-28",
-   "name": "MSFT 실적(예상)",
-   "at": "2027-01-27T21:00:00+00:00",
-   "dday": 26
-  },
-  {
-   "date": "2027-01-28",
-   "name": "META 실적(예상)",
-   "at": "2027-01-27T21:00:00+00:00",
-   "dday": 26
-  },
-  {
-   "date": "2027-02-04",
-   "name": "GOOGL 실적(예상)",
-   "at": "2027-02-03T21:00:00+00:00",
-   "dday": 33
-  },
-  {
-   "date": "2027-02-05",
-   "name": "AMZN 실적(예상)",
-   "at": "2027-02-04T21:00:00+00:00",
-   "dday": 34
   },
   {
    "date": "2027-02-05",
@@ -3267,6 +2847,48 @@
    "name": "미 CPI(2월)",
    "at": "2027-03-10T13:30:00+00:00",
    "dday": 68
+  },
+  {
+   "date": "2027-03-17",
+   "name": "FOMC 금리결정",
+   "at": "2027-03-17T18:00:00+00:00",
+   "dday": 75
+  },
+  {
+   "date": "2027-04-02",
+   "name": "미 고용보고서",
+   "at": "2027-04-02T12:30:00+00:00",
+   "dday": 91
+  },
+  {
+   "date": "2027-04-13",
+   "name": "미 CPI(3월)",
+   "at": "2027-04-13T12:30:00+00:00",
+   "dday": 102
+  },
+  {
+   "date": "2027-04-28",
+   "name": "FOMC 금리결정",
+   "at": "2027-04-28T18:00:00+00:00",
+   "dday": 117
+  },
+  {
+   "date": "2027-05-07",
+   "name": "미 고용보고서",
+   "at": "2027-05-07T12:30:00+00:00",
+   "dday": 126
+  },
+  {
+   "date": "2027-05-12",
+   "name": "미 CPI(4월)",
+   "at": "2027-05-12T12:30:00+00:00",
+   "dday": 131
+  },
+  {
+   "date": "2027-06-04",
+   "name": "미 고용보고서",
+   "at": "2027-06-04T12:30:00+00:00",
+   "dday": 154
   }
  ],
  "gpu": {
@@ -3497,8 +3119,21 @@
   28
  ],
  "feed": {
-  "fail": 0,
-  "failed": [],
+  "fail": 16,
+  "failed": [
+   "^KQ11",
+   "GLD",
+   "BTC-USD",
+   "USO",
+   "JPY=X",
+   "KRW=X",
+   "^OVX",
+   "ES=F",
+   "NQ=F",
+   "YM=F",
+   "GC=F",
+   "CL=F"
+  ],
   "core_dead": []
  },
  "breadth": {
@@ -3506,17 +3141,9 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2027-01-01T09:51:54+00:00",
-  "openai": {
-   "found": false
-  },
-  "anthropic": {
-   "found": true,
-   "ticker": "ANT",
-   "name": "Anthropic, PBC",
-   "quoteType": "EQUITY",
-   "exchange": "NMS"
-  },
+  "checked": "2027-01-01T10:02:47+00:00",
+  "openai": null,
+  "anthropic": null,
   "candidates": [
    {
     "ticker": "ANT",
@@ -3649,26 +3276,36 @@
    "real": "Sahm ≥0.5 (신규실업 4주평균은 참고)"
   },
   "energy": {
-   "brent": 90.26,
-   "brent_chg20": -5.32,
-   "ovx": 44.85,
+   "brent": null,
+   "brent_chg20": null,
+   "ovx": null,
    "hit": false,
-   "missing": []
+   "missing": [
+    "brent",
+    "brent_chg20",
+    "ovx"
+   ]
   },
   "carry": {
-   "usdjpy": 162.55,
-   "usdjpy_chg20": 1.23,
+   "usdjpy": null,
+   "usdjpy_chg20": null,
    "vix_chg5": 12.82,
    "hit": false,
-   "missing": []
+   "missing": [
+    "usdjpy",
+    "usdjpy_chg20"
+   ]
   },
   "dollar": {
    "dxy": 107.45,
    "dxy_chg20": 2.49,
-   "usdkrw": 1326.8,
-   "usdkrw_chg20": 0.09,
+   "usdkrw": null,
+   "usdkrw_chg20": null,
    "hit": false,
-   "missing": []
+   "missing": [
+    "usdkrw",
+    "usdkrw_chg20"
+   ]
   },
   "plumbing": {
    "dw_bn": 13.05,
@@ -3688,7 +3325,7 @@
    "missing": []
   },
   "hits": [],
-  "missing_n": 0
+  "missing_n": 7
  },
  "comp": {
   "cur": "주의",
@@ -4402,11 +4039,13 @@
    "nvda_mcap_bn": 3236,
    "gdp_bn": 33067.806,
    "nvda_gdp_pct": 9.8,
-   "rsp_spy": 0.2949,
-   "rsp_spy_chg_pct": 7.8,
+   "rsp_spy": null,
+   "rsp_spy_chg_pct": null,
    "margin_gdp_pct": 4.38,
    "hit": false,
-   "missing": [],
+   "missing": [
+    "rsp_spy"
+   ],
    "lv": "a",
    "why": "ECY -0.35%p ≤ +1 · NVDA 시총/GDP 9.8% ≥ 7%"
   },
@@ -4499,7 +4138,7 @@
    "rule": "위험 = 발화(④⑤) 위험 ∧ 연료(①~③) 주의+ 2칸 이상, 또는 위험 3칸+ · 주의 = 발화 주의+ 1칸, 또는 연료 위험 2칸 · 연료만 쌓이면 안정(누적 표시) · 판정 가능 칸 3 미만 = 대기"
   },
   "hits": [],
-  "missing_n": 1,
+  "missing_n": 2,
   "errors": []
  }
 }

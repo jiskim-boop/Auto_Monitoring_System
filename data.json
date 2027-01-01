@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:41:58+00:00",
+ "updated": "2027-01-01T02:52:23+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -88,21 +88,8 @@
    "ok": true
   },
   "MRVL": {
-   "price": 155.54,
-   "chg": -1.53,
-   "chg5": -5.49,
-   "chg20": 1.05,
-   "sma20": 157.96,
-   "sma50": 165.54,
-   "sma200": 205.37,
-   "high3m": 287.01,
-   "reg": 155.54,
-   "pre": null,
-   "post": null,
-   "regClose": 155.54,
-   "sess": "reg",
-   "mt": 1798750801,
-   "ok": true
+   "ok": false,
+   "err": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
   },
   "MU": {
    "price": 680.03,
@@ -1029,20 +1016,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49221.39,
-   "chg": -1.44,
-   "chg5": -0.15,
-   "chg20": 4.88,
-   "sma20": 47336.93,
-   "sma50": 53518.73,
-   "sma200": 68520.1,
+   "price": 49236.95,
+   "chg": -1.4,
+   "chg5": -0.12,
+   "chg20": 4.91,
+   "sma20": 47337.7,
+   "sma50": 53519.04,
+   "sma200": 68520.19,
    "high3m": 80405.29,
-   "reg": 49221.39,
+   "reg": 49236.95,
    "pre": null,
    "post": null,
-   "regClose": 49221.39,
+   "regClose": 49236.95,
    "sess": "reg",
-   "mt": 1798771287,
+   "mt": 1798771913,
    "ok": true
   },
   "USO": {
@@ -1452,18 +1439,18 @@
     "geo": false
    },
    {
-    "title": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRURrSUVleFB4OUJUM1ZhcGVUdDlYaUhnVTdiQ2t5TkxtZ2NGRjZwbFRPR3gxUEVfcDU5TlIxVnkzdF9UWmtKeVdBdGRWWGtvaU5YMHJlNU0zekxaeUVXbmdNUml3cVExOFNxeUwxdjM4NGc4TUtXQWpKenp1RGQtQUxjbWQ1ZVZrb216bGJoU3hQeFdiZWc?oc=5",
-    "pub": "Thu, 31 Dec 2026 21:57:00 GMT",
-    "src": "Nasdaq",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "S&P stock index ends year on four-month losing streak for first time since 1941 - NBC News",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
     "pub": "Thu, 31 Dec 2026 21:36:31 GMT",
     "src": "NBC News",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "USD/JPY Price Forecast — USD/JPY (162.52) 163.99 Upside Target on 85% Fed Hike Odds and Zero Intervention - TradingNEWS",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2lTRUc3Q2JzeHdmVThSVEJRLWdpbTIzLXY2d19QM1VnNnk3SV8tTjJJdExLbE9qUFN2eWlSU0o5TVo0c0pMeFE3UWdwMHRnVW5HVTAydk92dmNYQ3lKX0hrZ2xKREcwR2M5T1hzdUtuVkZBYkJDb3dKSXI2dXZlLTJybTJ2Z0Qwdi1XTzRlMUlaWHFWQmJmOERlWFJQZ2loUUlSMw?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:28:57 GMT",
+    "src": "TradingNEWS",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1752,7 @@
    52760.89,
    46876.63,
    44772.54,
-   49227.2
+   49240.35
   ],
   "vixts": [
    0.879,
@@ -2160,7 +2147,7 @@
    "missing": [],
    "cov": {
     "사모대출": "7/7",
-    "AI체인": "6/6그룹·35/35종"
+    "AI체인": "6/6그룹·34/35종"
    }
   }
  },
@@ -3497,16 +3484,18 @@
   28
  ],
  "feed": {
-  "fail": 0,
-  "failed": [],
+  "fail": 1,
+  "failed": [
+   "MRVL"
+  ],
   "core_dead": []
  },
  "breadth": {
-  "pct50": 43,
-  "n": 35
+  "pct50": 44,
+  "n": 34
  },
  "ipo_watch": {
-  "checked": "2027-01-01T02:41:51+00:00",
+  "checked": "2027-01-01T02:52:15+00:00",
   "openai": {
    "found": false
   },

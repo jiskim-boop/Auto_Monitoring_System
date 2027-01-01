@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:21:53+00:00",
+ "updated": "2027-01-01T08:32:11+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -855,7 +855,7 @@
    "post": null,
    "regClose": 148.2,
    "sess": "reg",
-   "mt": 1798750800,
+   "mt": 1798754418,
    "ok": true
   },
   "^MOVE": {
@@ -876,20 +876,20 @@
    "ok": true
   },
   "DX-Y.NYB": {
-   "price": 107.44,
-   "chg": 0.41,
+   "price": 107.45,
+   "chg": 0.42,
    "chg5": 1.01,
-   "chg20": 2.48,
+   "chg20": 2.49,
    "sma20": 105.91,
    "sma50": 104.09,
    "sma200": 101.92,
    "high3m": 107.44,
-   "reg": 107.44,
+   "reg": 107.45,
    "pre": null,
    "post": null,
    "regClose": 107.44,
    "sess": "reg",
-   "mt": 1798693140,
+   "mt": 1798758003,
    "ok": true
   },
   "^IRX": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49339.11,
-   "chg": 0.03,
-   "chg5": 0.21,
-   "chg20": 3.65,
-   "sma20": 47428.87,
-   "sma50": 53080.69,
-   "sma200": 68416.97,
+   "price": 49325.96,
+   "chg": 0.01,
+   "chg5": 0.18,
+   "chg20": 3.62,
+   "sma20": 47428.21,
+   "sma50": 53080.43,
+   "sma200": 68416.9,
    "high3m": 80405.29,
-   "reg": 49339.11,
+   "reg": 49325.96,
    "pre": null,
    "post": null,
-   "regClose": 49339.11,
+   "regClose": 49325.96,
    "sess": "reg",
-   "mt": 1798791687,
+   "mt": 1798792296,
    "ok": true
   },
   "USO": {
@@ -1076,7 +1076,7 @@
    "post": null,
    "regClose": 162.55,
    "sess": "reg",
-   "mt": 1798791463,
+   "mt": 1798792093,
    "ok": true
   },
   "KRW=X": {
@@ -1093,7 +1093,7 @@
    "post": null,
    "regClose": 1326.8,
    "sess": "reg",
-   "mt": 1798790865,
+   "mt": 1798792253,
    "ok": true
   },
   "^OVX": {
@@ -1110,7 +1110,7 @@
    "post": null,
    "regClose": 44.85,
    "sess": "reg",
-   "mt": 1798750800,
+   "mt": 1798750921,
    "ok": true
   },
   "ES=F": {
@@ -1270,6 +1270,14 @@
  "news": {
   "credit": [
    {
+    "title": "Applied Digital's (NASDAQ: APLD) $329 Million Annual Interest Bill Makes CoreWeave's Credit Rating A Matter Of Survival - Foreign Policy Journal",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZGVhOGhwd0g3YXZHbGZxVG4tNGdmN2FxZE1IVF9vSEozWkJyY0d0SkdPZ25udUdlVzNKQVlCeDQ4S2dtUDBUenc0aUR3SU14ZzNSZTZMQURweTNfUmhfVGNGUkE1MUZmb2U1bmpLNGd1WkQ0OVIzX2JBbXFiX0V2eXR5ZktsQWpFOGpoNGs5cjl0N3liS1p4SGZ0d1FwNkF1SHgyS0h0ZzdNcjExMHAyRXhFb3dQMzROTjkwTmt5S3J5ZHJ5TnJSMVdZU3BLaUtQVXp6TDVxU0RRTl81MkxSWWNXX3F2YkczZTdFVUZmeTZka2dw?oc=5",
+    "pub": "Fri, 01 Jan 2027 08:18:00 GMT",
+    "src": "Foreign Policy Journal",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Microsoft may have the strongest case to buy CoreWeave's $94B in capacity - Dealroom",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0Zrb1NDb2MwR3Utb0J3cTFzNkMwV2JaZE1uTURPU1N5UkV5MU1reUcxWWVYVzNBN3c1MV9kM0NwbE1SZ2xYdXBGM1VNX0VRTmFwV2FieTZtZDNhNWNCSVRmRFBpMWFjNTYyeTIwZktQOHQ3WXRVMk1tYjYxUkFlMWFCaGtiRmxmcW5XajgzVDIyUXBJSkVmcDByLXk3Q3RkNE5RbnREMXBYUQ?oc=5",
     "pub": "Fri, 01 Jan 2027 07:15:41 GMT",
@@ -1307,14 +1315,6 @@
     "pub": "Thu, 31 Dec 2026 21:22:30 GMT",
     "src": "TIKR.com",
     "trig": false,
-    "geo": false
-   },
-   {
-    "title": "S&P Cuts Press Access to Insurers’ Holdings Data: Report - The Defiant",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjlMdU5Uc21vVTNfRFZyZElrbGI3VXU5N0ZNd1NtOG9HWHJMUUE1T0NmWUhPaWRMUnpmUUdqNkI0cEd4Z044c0F5cllTYmpIdUFHZWYxaHl1ODVqamtoUGlRcHlmWjVPbjhQWXdZX1hreWNYRDJrOWc5RHhqc19NOHNTWGhXYW1TWThxNl85RExLQQ?oc=5",
-    "pub": "Thu, 31 Dec 2026 20:13:43 GMT",
-    "src": "The Defiant",
-    "trig": true,
     "geo": false
    }
   ],
@@ -1428,6 +1428,14 @@
     "geo": false
    },
    {
+    "title": "ITC - Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlk3MnlJV0h2VEpSMFcxVVBEV0tubzRGc2RWSC1WZGhsZEVVRkRyVDIwTm04cS1wWHlWRGlhdU1FTkQzSjZxcnRRZHF4bHBKYTFIVm9hT0VRejNVbVIwSTRyZWRTMWpXdVNMRzBFeFJERDN5QzltZ0xndlJOSUNOZnU1cWNhZElSenhKblNZUnFtVDJZc29pWlhaU2FRSVRqWXVoNEJaa25mM1pJeUp5MGZWWUdHZTJYakVDalNnRm1zcUhXWmJsUlRwdGRuME1ydFVkdXpzVFZSMHdCTHBQTWdXSDJCbUxTRnY2OFNZWnFiQm5sblp5bHlGUEN2YlN3aUE?oc=5",
+    "pub": "Fri, 01 Jan 2027 06:08:43 GMT",
+    "src": "The Economic Times",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOem5VUDQ4U2JLTjd6b1JNanBOSUJEWEtiMmxJN05ibWQzYW1QaFMtTFFKeTJUVjcta1h4RFBIaERNRzR5VW1WOHN4MWMyVzFMa01FSkQtSkdRX3hPdkRJOFJPRVZDQWVIZXA1MzFKZVdoaDBRcDRPSlFZZjZWSEYzaDlrRnpqZ0paYmdwQWZVN0lJMi1pZWE2cmxYbVdhUDdCc3ZiaGEtOFBsREJNdlM1R1NIWWYxbGgyZVl6WmVYYlU5QzFobjFyTl8zNEdPcWZPTzQ4YWVmZXl5UDBDNi1nMTBObFFtOV9GRzA4VDBvTEJxTkQxcThWRVFTYVFTOENQQkJPN0lZMnQ0ZGMwdU5KWVZaWWYxSkRHUW9Gbg?oc=5",
     "pub": "Fri, 01 Jan 2027 05:55:10 GMT",
@@ -1455,14 +1463,6 @@
     "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
     "pub": "Fri, 01 Jan 2027 00:52:33 GMT",
-    "src": "Mining.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Gold price dip spurs buying in India and China - Mining.com",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
-    "pub": "Fri, 01 Jan 2027 00:49:50 GMT",
     "src": "Mining.com",
     "trig": false,
     "geo": false
@@ -1765,7 +1765,7 @@
    45358.29,
    46930.45,
    45702.83,
-   49349.56
+   49333.31
   ],
   "vixts": [
    0.882,
@@ -3506,7 +3506,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2027-01-01T08:21:45+00:00",
+  "checked": "2027-01-01T08:31:59+00:00",
   "openai": {
    "found": false
   },
@@ -3663,8 +3663,8 @@
    "missing": []
   },
   "dollar": {
-   "dxy": 107.44,
-   "dxy_chg20": 2.48,
+   "dxy": 107.45,
+   "dxy_chg20": 2.49,
    "usdkrw": 1326.8,
    "usdkrw_chg20": 0.09,
    "hit": false,

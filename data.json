@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:02:28+00:00",
+ "updated": "2027-01-01T11:12:09+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49545.01,
-   "chg": 0.45,
-   "chg5": 0.63,
-   "chg20": 4.08,
-   "sma20": 47439.16,
-   "sma50": 53084.81,
-   "sma200": 68418.09,
+   "price": 49576.28,
+   "chg": 0.51,
+   "chg5": 0.69,
+   "chg20": 4.15,
+   "sma20": 47440.73,
+   "sma50": 53085.43,
+   "sma200": 68418.26,
    "high3m": 80405.29,
-   "reg": 49545.01,
+   "reg": 49576.28,
    "pre": null,
    "post": null,
-   "regClose": 49545.01,
+   "regClose": 49576.28,
    "sess": "reg",
-   "mt": 1798801316,
+   "mt": 1798801894,
    "ok": true
   },
   "USO": {
@@ -1076,7 +1076,7 @@
    "post": null,
    "regClose": 162.55,
    "sess": "reg",
-   "mt": 1798801063,
+   "mt": 1798801693,
    "ok": true
   },
   "KRW=X": {
@@ -1320,10 +1320,26 @@
   ],
   "fundamental": [
    {
+    "title": "Grok 5's Manhattan arrives in the browser, and we tried it - Pasquale Pillitteri",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0FQTGFzck5OdGk1b1QwbTZvcXE3aEdNeHNhM3NyVUtQbWNXT0R1azVfQ0Y1S08zMnMxLXhsM3FPT1FmeVFRRmhONVREVDN1bzZ5Sjd0UFNlbDdkR1ZWRm44S2I1dWp4WEhYY1pPcDBMWVhEOWhrYWFoQm90TG5JSFdNYk16bDIwS3JyLXdn?oc=5",
+    "pub": "Fri, 01 Jan 2027 11:03:54 GMT",
+    "src": "Pasquale Pillitteri",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Grok 5 launches in beta, who can try it and what it costs - Pasquale Pillitteri",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWktems4Uk85NURhZGxfWTF1NkNCTHl0REdodEFDQTRNdWtSVkx2ckhyeG5GUGZPcWhkR1A3cXRwdWl6VTd3aDlJLUMxQ1J0cWJ3VDhVMHVWSjU3Y05BdG0yNjFtRTFTa2xzRl9renBTT3lpOFlSTHdOczlVdTNJWWJB?oc=5",
     "pub": "Fri, 01 Jan 2027 10:37:35 GMT",
     "src": "Pasquale Pillitteri",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years - The Hacker News",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdXR3ZvaERKek5hYkRmLTlkeHhxakdIaldnNGY0eERzeDN6d09vU2JGQzZqUkpZY0xDVy1rMFdaSHg2VGtGNUR2MDhVRnNiUFRobXNBZEU3THVweFRqMWFfR28zbFB0YllwcDhxVjlBcXpqSTlfaVBzajdCbF9qRA?oc=5",
+    "pub": "Fri, 01 Jan 2027 10:32:00 GMT",
+    "src": "The Hacker News",
     "trig": false,
     "geo": false
    },
@@ -1350,38 +1366,22 @@
     "src": "KarloBag.eu",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "SpaceX’s $240–$300 Billion AI Capex Could Make Bloom Energy the Decade’s Biggest Energy Winner - NAI500",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNnYzSzBEUXBMMk1RZ1gtX2Q0ZVRkc0ItcDhZeC0zRW90ZC16UmFBaElNOFctcWUyWnFtRG8yelhBWkdhYXZBUDh6V0lfY0lnamNEWEZUdUVVVm1wSk5qUGdOOE93TXAzc3l0aEgzYVYwczJLTEVOc0kwT25aWVdralhJcmk3X3gzNDVzSUpJTGNpdHFnWkF1TERRRmpFQ2RvTDJtTDdzaEZ3NVYyVkJ3S2N2TWJKTHA1WTF4blYyeTI?oc=5",
-    "pub": "Fri, 01 Jan 2027 06:40:08 GMT",
-    "src": "NAI500",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
-    "pub": "Fri, 01 Jan 2027 05:05:12 GMT",
-    "src": "Forbes",
-    "trig": false,
-    "geo": false
    }
   ],
   "macro": [
+   {
+    "title": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch - BeInCrypto",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYUhEbjFtVTFJY3dKdnBCZzN0QklsWjV1R0tMejBtS3Y0c0hKUzFzT245elNjZjhfVy0yMEpfS01UR0R4Tm5tTU5UR3pkVGJkZ1Y1Z1R1bUlIYkhKbnJzRTlzdG42WXZ5VmJv?oc=5",
+    "pub": "Fri, 01 Jan 2027 08:15:24 GMT",
+    "src": "BeInCrypto",
+    "trig": false,
+    "geo": false
+   },
    {
     "title": "Iranian minister ready for new strikes, oil price surges - www.mojkraj.hr",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGRoZUVVUzFPS1N0aWotZlNqZThIaHJfOUR6OTFzSjVKNDlOdWJfNEFabk9ZTng3Q0NPbXpBYThwZTdyWWNBRUk0MElLT1VFTEFIdnhsYkxMeUE3bnlYZEJ4azBCNU1ETG9WNkNLSW9uOWZxQWxwYUlidXRHVUtoNjZiMGRrU2RBNnFZZE1qdG5SeG41?oc=5",
     "pub": "Fri, 01 Jan 2027 05:04:25 GMT",
     "src": "www.mojkraj.hr",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch - BeInCrypto",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYUhEbjFtVTFJY3dKdnBCZzN0QklsWjV1R0tMejBtS3Y0c0hKUzFzT245elNjZjhfVy0yMEpfS01UR0R4Tm5tTU5UR3pkVGJkZ1Y1Z1R1bUlIYkhKbnJzRTlzdG42WXZ5VmJv?oc=5",
-    "pub": "Fri, 01 Jan 2027 04:47:16 GMT",
-    "src": "BeInCrypto",
     "trig": false,
     "geo": false
    },
@@ -1766,7 +1766,7 @@
    45358.29,
    46930.45,
    45702.83,
-   49557.07
+   49557.94
   ],
   "vixts": [
    0.882,
@@ -3507,7 +3507,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2027-01-01T11:02:20+00:00",
+  "checked": "2027-01-01T11:11:58+00:00",
   "openai": {
    "found": false
   },

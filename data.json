@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:33:01+00:00",
+ "updated": "2027-01-01T02:41:58+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -702,12 +702,12 @@
   "OBDC": {
    "price": 10.28,
    "chg": -1.72,
-   "chg5": -2.19,
-   "chg20": -5.6,
-   "sma20": 10.48,
-   "sma50": 10.59,
-   "sma200": 10.63,
-   "high3m": 11.16,
+   "chg5": 0.8,
+   "chg20": -2.72,
+   "sma20": 10.19,
+   "sma50": 10.28,
+   "sma200": 10.32,
+   "high3m": 10.83,
    "reg": 10.28,
    "pre": null,
    "post": null,
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49171.9,
-   "chg": -1.53,
-   "chg5": -0.26,
-   "chg20": 4.78,
-   "sma20": 47334.45,
-   "sma50": 53517.74,
-   "sma200": 68519.83,
+   "price": 49221.39,
+   "chg": -1.44,
+   "chg5": -0.15,
+   "chg20": 4.88,
+   "sma20": 47336.93,
+   "sma50": 53518.73,
+   "sma200": 68520.1,
    "high3m": 80405.29,
-   "reg": 49171.9,
+   "reg": 49221.39,
    "pre": null,
    "post": null,
-   "regClose": 49171.9,
+   "regClose": 49221.39,
    "sess": "reg",
-   "mt": 1798770719,
+   "mt": 1798771287,
    "ok": true
   },
   "USO": {
@@ -1320,6 +1320,14 @@
   ],
   "fundamental": [
    {
+    "title": "Who makes Grok 5? SpaceX's AI arm, once xAI and now called SpaceX Super Intelligence - Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGtjMk41M0VXRGwzZU1IM3VOVnVKMW14RnVVejlyaGx4QzFPUnRZb2xVS3Zra1NmVU82ZWhncDlnelRNUU9SZjN1d0YtS0xLUmFkWHctV3hfNDcwSWljTEhnalFEM2o0UjkzQmpZRnpSZndhSERPRFo5UE0zUGZGR3R6RWJxSkJuNWU3dDFIdmxSeXZFNWFlSjhIVjhpU1hZbm53?oc=5",
+    "pub": "Fri, 01 Jan 2027 02:30:03 GMT",
+    "src": "Nacionale",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV2kxaHJvczNmYnlmamNRbGIwZHBGZW56T0ZQR1hHVG5oWTVoVV96WkdQa1BZVzE3VUFfeHJ2SE5qQkNJdEtsVTRaTDVSbF9pSTZEVGctSFE0Mjh4aFk2Vm4xM2JnMmh1dXJpa2pXemUwT3BQZkxUOUFSaktCbm84QzB0SXZUZnFDR2dJc18wRlNTbVhkaTN6VHdlUzVpa2hMXzQxbnZ5VWJYNEw1QnBWb0duVFFTQjAtM3llQ0hKSk9uSVZ0SWZ2UFJnZDdDTnNsZmlqdVk3dDU?oc=5",
     "pub": "Fri, 01 Jan 2027 01:00:12 GMT",
@@ -1356,14 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczhha0U3bERxNTk3SEdQS2dYMDV5cVNKRm9MYm8zZ2V6b19BMmxKRzlFcEtEVXhhT0JLVjRaV0kxSUJfQndKdzNNdGdpVGVkMHg0VnU4dElEVWVjQ3lHQmJpREhiYUtGMkpEMHVXNHhhckJoeEluM2dtUzRaRDJnN0xpcnduUzNyWk1Baw?oc=5",
     "pub": "Thu, 31 Dec 2026 21:38:20 GMT",
     "src": "NextBigFuture.com",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability - Payload Space",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
-    "pub": "Thu, 31 Dec 2026 20:12:00 GMT",
-    "src": "Payload Space",
     "trig": false,
     "geo": false
    }
@@ -1420,14 +1420,6 @@
   ],
   "flow": [
    {
-    "title": "Trump announces 15 percent tariff on copper imports to US - Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
-    "pub": "Fri, 01 Jan 2027 01:52:54 GMT",
-    "src": "Al Jazeera",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
     "pub": "Fri, 01 Jan 2027 00:52:33 GMT",
@@ -1452,18 +1444,26 @@
     "geo": false
    },
    {
-    "title": "Capstone Copper (TSX:CS) Stock Looks Close To Fair Value Today - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzBNS0FsWGFGR29yeUZQYXdKS1gtelpxTE0zQ0xkSGh3Vzg5V2hMdU1jczVDSWdiVGFtaWRmYXRfRTQ0NXd0dVZ6R2VtX3ZjakFUVnQ2VWZSSjYyV3BMcFJvWlBPN01Tay01WXFCSmZGb3F2Z1RxNkdKMjROeUdIYjlTaFVqT1dOMTFDYXJqLTRKdlpsNmtPbQ?oc=5",
-    "pub": "Thu, 31 Dec 2026 23:13:23 GMT",
-    "src": "Yahoo Finance",
+    "title": "Copper price surges on Trump tariffs as more metal due to move to US - Mining.com.au",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 23:03:45 GMT",
+    "src": "Mining.com.au",
     "trig": false,
     "geo": false
    },
    {
-    "title": "Trekor Metals (TSX:TKO) Stock May Be Above Fair Value Following Copper Tariff News - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZHdvSWR2SDF6ZEtIbEhNang0ak96WFpUejdqNWZ4eEY0TXRtMnVSQlZIa0dLRlF1YUhPS1RPNlVWVEhJNlJnQURhbFRzd05DRjBzb3JzdjNaTWdiQXEyekVmZ2pTUEZ6VDh6WkpWWm9PRXNDaEpQaWdVOGNGeVVXN3Q3V1JYMWEtSEVPNjE0UngwTGpGQzlV?oc=5",
-    "pub": "Thu, 31 Dec 2026 23:13:23 GMT",
-    "src": "Yahoo Finance",
+    "title": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields - Nasdaq",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRURrSUVleFB4OUJUM1ZhcGVUdDlYaUhnVTdiQ2t5TkxtZ2NGRjZwbFRPR3gxUEVfcDU5TlIxVnkzdF9UWmtKeVdBdGRWWGtvaU5YMHJlNU0zekxaeUVXbmdNUml3cVExOFNxeUwxdjM4NGc4TUtXQWpKenp1RGQtQUxjbWQ1ZVZrb216bGJoU3hQeFdiZWc?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:57:00 GMT",
+    "src": "Nasdaq",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "S&P stock index ends year on four-month losing streak for first time since 1941 - NBC News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:36:31 GMT",
+    "src": "NBC News",
     "trig": false,
     "geo": false
    }
@@ -1765,7 +1765,7 @@
    52760.89,
    46876.63,
    44772.54,
-   49170.0
+   49227.2
   ],
   "vixts": [
    0.879,
@@ -3506,7 +3506,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2027-01-01T02:32:23+00:00",
+  "checked": "2027-01-01T02:41:51+00:00",
   "openai": {
    "found": false
   },
@@ -3537,7 +3537,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 23,
   "curve_inverted": false,

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:12:37+00:00",
+ "updated": "2027-01-01T01:21:59+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49184.21,
-   "chg": -1.51,
-   "chg5": -0.23,
-   "chg20": 4.8,
-   "sma20": 47335.07,
-   "sma50": 53517.99,
-   "sma200": 68519.9,
+   "price": 49141.53,
+   "chg": -1.6,
+   "chg5": -0.32,
+   "chg20": 4.71,
+   "sma20": 47332.93,
+   "sma50": 53517.13,
+   "sma200": 68519.67,
    "high3m": 80405.29,
-   "reg": 49184.21,
+   "reg": 49141.53,
    "pre": null,
    "post": null,
-   "regClose": 49184.21,
+   "regClose": 49141.53,
    "sess": "reg",
-   "mt": 1798765901,
+   "mt": 1798766491,
    "ok": true
   },
   "USO": {
@@ -1320,14 +1320,6 @@
   ],
   "fundamental": [
    {
-    "title": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMEhSTDdzSDBzRkF6enAyb1BvVGZHa3ZRalRjMFkyQnFqc0hDcFZWbXNBbzVLMkxmLUNSQWhJaGw3b25oZWZhZktORmwweDF2NzhVU2o1ZE1WYUd4Tm5oRUdETzZzbV91RW5pQWYwVEtLUy1pWGpFeHFvN2lfc3MyWFAzMlFaV0s4Sk01Ujd6RG5wRXVNMVBMU1dLSnZIbHlXT3d4QU5acWxfWWFsWXczZmRwbUFzQWNpbXJhQ3RGd3VSU09LdmhUbUxVXzdhUFpzYkIwZmR5RWRZcVBJQVlnVjBWTE52TENUUFlTUW85YjQ?oc=5",
-    "pub": "Fri, 01 Jan 2027 01:00:12 GMT",
-    "src": "South China Morning Post",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "What SpaceX Starship launches do to nearby homes - FOX 35 Orlando",
     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RdDQ2ZjJUWFpqSkhqQ2JPVDBuemFhckREbVJHSVdWdTJSRURQSVIzeGxhNWs0TzBtTEtHMDZYNjF2dVRsUTdYWTUyUTNyQng5aGkySUpTb1NkTTBLZk5HaWtyV29FZ9IBa0FVX3lxTE1WOGEyODN3c2RNaXpWSmsxQ01iMDFnTjYyeXpfeElfTDNiVDVJbzA3dHhfS3FzdjNtbVJkaC0yTUhYbVVRd0FDTnVqNzYyS01tdGJNejVqNUc3RGNqV0hBWjdNOC1Jdlo4WHdN?oc=5",
     "pub": "Thu, 31 Dec 2026 22:57:24 GMT",
@@ -1348,6 +1340,14 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5",
     "pub": "Thu, 31 Dec 2026 20:12:00 GMT",
     "src": "Payload Space",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "China Telecom claims to have trained a competitive 285B AI model on 8,192 Huawei chips instead of NVIDIA GPUs - TweakTown",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQdGQyZ2w2Wm9XSzdWM2ZKSnNSNVZmTVlQRjlIQ0N0ZTRnS1FqYndxd3AyT1NnLTBVNmEzT3FqMXRxbnRxeUNWNkxSLUtoS0ZldzlRN1NHNHh0bi1uSFRWbzRrNGF5Y1hUTXlaSlJYN1lMajU0d3AzdG01NWdfcVNtT21XclJhOW9RVnl6VklsZUFWbGVUN3dOYjA0c3JmdnJCOHEtc0RCQl9HUEZBa2NmbEgwODBiSzhSbUc3aUJ1SUliOGE3czh2bWpNenJyRnhFSW5LdVV5bkFZNXRFN1RRbEhab1l6dWRPSzB0eWh3?oc=5",
+    "pub": "Thu, 31 Dec 2026 19:17:13 GMT",
+    "src": "TweakTown",
     "trig": false,
     "geo": false
    },
@@ -1765,7 +1765,7 @@
    52760.89,
    46876.63,
    44772.54,
-   49185.21
+   49134.88
   ],
   "vixts": [
    0.879,
@@ -3506,7 +3506,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2027-01-01T01:12:00+00:00",
+  "checked": "2027-01-01T01:21:52+00:00",
   "openai": {
    "found": false
   },
@@ -3537,7 +3537,7 @@
  "fragility": {
   "margin_mn": 1448360,
   "margin_asof": "Oct-26",
-  "margin_src": "prev",
+  "margin_src": "archive",
   "margin_gdp_pct": 4.38,
   "curve_bp": 23,
   "curve_inverted": false,

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:02:30+00:00",
+ "updated": "2027-01-01T04:12:03+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -798,12 +798,12 @@
    "post": null,
    "regClose": 17.69,
    "sess": "reg",
-   "mt": 1798751701,
+   "mt": 1798751700,
    "ok": true,
    "ts": {
     "r": 0.8934343434343435,
     "sync": true,
-    "mt": 1798751701,
+    "mt": 1798751700,
     "lr": 0.8934343434343435
    }
   },
@@ -821,7 +821,7 @@
    "post": null,
    "regClose": 19.8,
    "sess": "reg",
-   "mt": 1798751701,
+   "mt": 1798750800,
    "ok": true
   },
   "^VVIX": {
@@ -838,7 +838,7 @@
    "post": null,
    "regClose": 88.19,
    "sess": "reg",
-   "mt": 1798751701,
+   "mt": 1798750800,
    "ok": true
   },
   "^SKEW": {
@@ -855,14 +855,14 @@
    "post": null,
    "regClose": 148.2,
    "sess": "reg",
-   "mt": 1798754418,
+   "mt": 1798750800,
    "ok": true
   },
   "^MOVE": {
    "price": 100.29,
-   "chg": 13.15,
+   "chg": 13.14,
    "chg5": 17.92,
-   "chg20": 12.15,
+   "chg20": 12.14,
    "sma20": 89.4,
    "sma50": 94.31,
    "sma200": 86.6,
@@ -872,7 +872,7 @@
    "post": null,
    "regClose": 100.29,
    "sess": "reg",
-   "mt": 1798744635,
+   "mt": 1798750800,
    "ok": true
   },
   "DX-Y.NYB": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49161.16,
-   "chg": -1.56,
-   "chg5": -0.28,
-   "chg20": 4.75,
-   "sma20": 47333.91,
-   "sma50": 53517.53,
-   "sma200": 68519.78,
+   "price": 49147.56,
+   "chg": -1.58,
+   "chg5": -0.3,
+   "chg20": 4.72,
+   "sma20": 47333.23,
+   "sma50": 53517.25,
+   "sma200": 68519.7,
    "high3m": 80405.29,
-   "reg": 49161.16,
+   "reg": 49147.56,
    "pre": null,
    "post": null,
-   "regClose": 49161.16,
+   "regClose": 49147.56,
    "sess": "reg",
-   "mt": 1798776116,
+   "mt": 1798776694,
    "ok": true
   },
   "USO": {
@@ -1110,7 +1110,7 @@
    "post": null,
    "regClose": 44.85,
    "sess": "reg",
-   "mt": 1798750921,
+   "mt": 1798750800,
    "ok": true
   },
   "ES=F": {
@@ -1278,6 +1278,14 @@
     "geo": false
    },
    {
+    "title": "Virginia joins four other US states in intensified cyberattack fight - ABS-CBN",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQME9xOGk5dTFjYk1Pb29fOC1KRnRBWS1LTzdwU1JvS3pjZDh5bXJwS1RlaVZUSDh6YnJidDFjd1VUTmJ2TXFaUlZaUm9acmJXdUwtYVR3VHVhNzJWVXlma2Z0WkhqSktSSDc1SkYtWUxOUVlxT3pJdnVCNzBtOE9uQkotZ0lLcjVBZG1ibC1pbDNXeHduWlo0b1hUejFmTnhNR1REc3VHVlc1SVZmb2JNRkl4cWpRNE5xVUluOXRWMA?oc=5",
+    "pub": "Fri, 01 Jan 2027 00:15:50 GMT",
+    "src": "ABS-CBN",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "Source Capital Announces a Deemed Distribution as a Result of Retained Capital Gains - Finviz",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLURPYW9xNzFNcE5saGIxTW1Hcy1uNmJTU0hSUmk0Q3h1bVlRZEZaOURCbjE5N3I0dFVhU2FDdFYtS0owNVhvaGpSZzlDTzVlLWRJWWhSR1l3YlFyeG9zNmw0ZFU0SFkxN3pLWTNzV0s0aV95YlRVcHBKRmxiM3lQTkJCWC1fSWJqR3VJUkptVzZRcVBfN2IycW5mWEZfMWg1R3E0anhraEl0dVdJVkhHTWVJWmt3QQ?oc=5",
     "pub": "Thu, 31 Dec 2026 22:05:07 GMT",
@@ -1308,14 +1316,6 @@
     "src": "Livemint",
     "trig": false,
     "geo": false
-   },
-   {
-    "title": "'Big Short' Investor Steve Eisman Warned CoreWeave Could Go Bankrupt. Today the Stock Is Sliding 4%, Deepening Its 28% Loss for 2026 - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNm4zWEdtV29QOHZvTlZlc3RyZFdZajQzZXlpeUVjQk51bndVWG8xODFqdHpZaDdTZnVPTHE4cXJKSWl6YTQ2QUtKR3BUb3pDZjY5cUVhREtaZGJxYm9kZklqbFFuUTh0aFBkNlo1ZE54RDM3OHlGaDBad1VXZFFsd2RUenBadEVLRjJpaTd4MGhSdHZWSTJ5dFkwUWh5VEFlT08zcnA0eXpSeGNYbGlnUHRaZ2trT0tka0tzYV9BN3VWX0dzZkFUQUpZa2ZkR1plSUF2a3J4Rmo5ZWxQVjNGZTUxNGpvcjdQOEVoM0k4UDV5UzFmRHFua0t5MzhWeFE?oc=5",
-    "pub": "Thu, 31 Dec 2026 16:51:00 GMT",
-    "src": "24/7 Wall St.",
-    "trig": true,
-    "geo": false
    }
   ],
   "fundamental": [
@@ -1336,14 +1336,6 @@
     "geo": false
    },
    {
-    "title": "OpenAI’s $20B Raise: $11B In, $9B Due by Year-End - shattered.io",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BDN0U2eXA4X0RFaFVfNnA5dDZKYVVVTW8yRDh5MloyZEhvX2xjR1FGeGMxRjZ3VDlZMVJ3cEdBOUh1MU5hdG5mT1FsOGkyRW1kekwydEFIX24xY0JqU1p5bHFzSENWWEViTlJQNEh2YnQ1ZG1yWGh0YUwxRzhEVlZzZGpkdk1IN2t4bmtQRTFvdVlrNHNYd1MyT2lNSi1BOWdvbS1R?oc=5",
-    "pub": "Fri, 01 Jan 2027 02:20:18 GMT",
-    "src": "shattered.io",
-    "trig": false,
-    "geo": false
-   },
-   {
     "title": "Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2V9IByAFBVV95cUxPMGp6X0RZdzhSTERveUtFTXVXQVo4dGh3UWE3S3pPRHp5WjhlYThEanJWMFBIcVZnRDE1Y29ZSWV3VlZnTGF5YUFmcVdfYkZTdDd6bFRKTlNTOHBhZGZrMk9YUUxsSnp4S0UtXzJJRFFiSjV1TWREUFBlX09IN3Jwem9YXzVQa3JvMHJaMi1NbUxGbmdpclRqSGVjNVlPSjJZNlItM0JTdzRkcndUV3RuTW5vbENDd09tbXVXX1dNZ0ota3AxOFVWQg?oc=5",
     "pub": "Fri, 01 Jan 2027 01:00:12 GMT",
@@ -1360,10 +1352,18 @@
     "geo": false
    },
    {
-    "title": "OpenAI, Tesla Run Out of Time on Year-End Deadlines - The Information",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONmwyREFVWDdKQi02VFg0aDk0OEgtOGo3T2QzVlNqRTNaVWFZZ2dlYU9ORkhIU0VoQWFZVmJGd2tjazh2NU51dGxTeEQ4a3EtYVpzQzIzS1Q5a2c0SW1Yc1h4NEhxbXVqNWxJd3lDdmRmRUFhRWFmMThPci1XSk9oT0FBdmN4N05vNy1uZ0ItRUs5TTV3QjZOUC04UUU?oc=5",
-    "pub": "Fri, 01 Jan 2027 00:02:00 GMT",
-    "src": "The Information",
+    "title": "What SpaceX Starship launches do to nearby homes - FOX 35 Orlando",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RdDQ2ZjJUWFpqSkhqQ2JPVDBuemFhckREbVJHSVdWdTJSRURQSVIzeGxhNWs0TzBtTEtHMDZYNjF2dVRsUTdYWTUyUTNyQng5aGkySUpTb1NkTTBLZk5HaWtyV29FZ9IBa0FVX3lxTE1WOGEyODN3c2RNaXpWSmsxQ01iMDFnTjYyeXpfeElfTDNiVDVJbzA3dHhfS3FzdjNtbVJkaC0yTUhYbVVRd0FDTnVqNzYyS01tdGJNejVqNUc3RGNqV0hBWjdNOC1Jdlo4WHdN?oc=5",
+    "pub": "Thu, 31 Dec 2026 22:57:24 GMT",
+    "src": "FOX 35 Orlando",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "SpaceX's Grok 5 enters beta, trained on 220,000 Nvidia GPUs in 11 days - MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa2ZhVDVrb014THRNdllEdG5oQm5heEMyaVJha1JxYURoRFBYY3d6Z1pmeEVpV0RiVXVaNWlpWUxENE1jRF9sZHIzLWRPa3F2TGlsS21sVTJob21mMlc2QmZ6TWpiNHpoSzRKbF9qWlNGU1J3Smx4cTZwXzIwelBXQkpuMFNZdkU4YUJEd3RDRnRrQQ?oc=5",
+    "pub": "Thu, 31 Dec 2026 22:37:00 GMT",
+    "src": "MLQ.ai",
     "trig": false,
     "geo": false
    }
@@ -1410,10 +1410,10 @@
     "geo": false
    },
    {
-    "title": "Dow Leads Broad Market Selloff On Year's Final Trading Day - TalkMarkets - Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5aaEFlVUFHOGItT0FrVmV6YUd6ZUM5TDhhN2lZUFBDcTVGeXJEc0g1dlBjSnFfQ3IwbjhV?oc=5",
-    "pub": "Thu, 31 Dec 2026 21:52:00 GMT",
-    "src": "Howl.Link",
+    "title": "Wars, cyberattacks, AI race top investors’ 2027 risk watchlist - Chronicle NG",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85TFhCVVdIN2ZjM1l1czJIS202TzE1N3BQVVRTWDdLTzhLNkpQRlNLTkJYTzJKNmdCWE93anh4Z05ES2ZGZUtiSXNvYjlhLW9WTVAxWU1DZW1hTjJFSEtaaGhJX0YyR2JJUTRWUkcyeXo2eEhpNDJGOHlXVWI?oc=5",
+    "pub": "Thu, 31 Dec 2026 21:59:09 GMT",
+    "src": "Chronicle NG",
     "trig": false,
     "geo": false
    }
@@ -1660,7 +1660,7 @@
    105.04,
    105.67,
    106.05,
-   107.45
+   107.44
   ],
   "bizd": [
    12.46,
@@ -1765,7 +1765,7 @@
    52760.89,
    46876.63,
    44772.54,
-   49155.1
+   49149.57
   ],
   "vixts": [
    0.879,
@@ -2039,7 +2039,7 @@
     "vix_band": "정상",
     "vixts": 0.89,
     "move": 100.29,
-    "move_chg1": 13.15,
+    "move_chg1": 13.14,
     "move_band": "주의",
     "tnx": 5.2,
     "curve": 0.78,
@@ -3506,7 +3506,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2027-01-01T04:02:22+00:00",
+  "checked": "2027-01-01T04:11:54+00:00",
   "openai": {
    "found": false
   },

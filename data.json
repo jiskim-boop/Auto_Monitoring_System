@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:42:00+00:00",
+ "updated": "2027-01-01T13:52:03+00:00",
  "version": "2.26.9",
  "prices": {
   "NVDA": {
@@ -1029,20 +1029,20 @@
    "ok": true
   },
   "BTC-USD": {
-   "price": 49487.46,
-   "chg": 0.33,
-   "chg5": 0.51,
-   "chg20": 3.96,
-   "sma20": 47436.29,
-   "sma50": 53083.66,
-   "sma200": 68417.78,
+   "price": 49502.39,
+   "chg": 0.36,
+   "chg5": 0.54,
+   "chg20": 3.99,
+   "sma20": 47437.03,
+   "sma50": 53083.96,
+   "sma200": 68417.86,
    "high3m": 80405.29,
-   "reg": 49487.46,
+   "reg": 49502.39,
    "pre": null,
    "post": null,
-   "regClose": 49487.46,
+   "regClose": 49502.39,
    "sess": "reg",
-   "mt": 1798810890,
+   "mt": 1798811492,
    "ok": true
   },
   "USO": {
@@ -1076,7 +1076,7 @@
    "post": null,
    "regClose": 162.55,
    "sess": "reg",
-   "mt": 1798810813,
+   "mt": 1798811443,
    "ok": true
   },
   "KRW=X": {
@@ -1320,6 +1320,22 @@
   ],
   "fundamental": [
    {
+    "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The \"Safe\" Giant Might Crack First - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmZUdU8tdmZjM2l5eTVaYUNLeHhSU296aFhYVE9yNlNMcmo5alBwWm5sNDk0b3BuRjF1WXpoQzlmem9lS3JFM0tpTTdhbmwwSlFjbHZMOUs4TVBqY1FKeTNXMnF5bjZtTFBLNDRidXk3UEZhSHRHcmg0YkJsczdleVlrZzVYYUFZX2ZZS3F5NlNHY0RFN3dBYnY4NUxseDdkRXdrNzFSelVkQm5fSklBN3pHSDF4bFE3U1VZbEN6M0txNEJzT19Sby1fNVEtb3E3UkZ4aS1R?oc=5",
+    "pub": "Fri, 01 Jan 2027 13:45:00 GMT",
+    "src": "24/7 Wall St.",
+    "trig": false,
+    "geo": false
+   },
+   {
+    "title": "Is there a launch today? NASA, SpaceX launch schedule at Cape Canaveral - Bradenton Herald",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vQ2NRcURscHdsZUhpaUpOVHVaUVVGcFBmTmlNc25TM0Ria1ZOOGx4VTRiZGZyM1Z1dlprdUtBbDRNcU9MMUQxRlByZl9JVlgzN21MZzVaeWtKT2puMlFpTWc0bDhsQWpOUnBYTTh0T1JGM2ly?oc=5",
+    "pub": "Fri, 01 Jan 2027 13:19:00 GMT",
+    "src": "Bradenton Herald",
+    "trig": false,
+    "geo": false
+   },
+   {
     "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets - TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYm0zYzJ1WXRWdU1UYjREQzZFa1drV0lod2VoVmszUFZEeUtzbmh4UWswVnloQVdYM3Y4Y2kwTHZyWHpLUHkyRElkcVIxSWw1LURsRG9uZHFwVUVibDF3b05DdXRkcmZhNEY4Y2V6aUtVSVl0ZU5WMXk3RmdaZlBla2o0aXFnR3dJYkFQakplaWNEbjRUM0VrTzBSajdTcUtITnI1Z0ZINDdVcldMd25sRXdTaWVNb3pOWTFEaXF6U0ZTZ2JtdXMwMVpsOA?oc=5",
     "pub": "Fri, 01 Jan 2027 12:56:15 GMT",
@@ -1348,22 +1364,6 @@
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlZSWmlMbVF1TnRPNzlNNTBoWHU3SDl5SVZrd3ZETTVDcURDV2VyT1dNNS1ZVGF6SE1fM2IwR0E0S0FORzV2Rkk1V2ZoRTRpbGFDU0o4TExkSTRzd1owb2llVGFsVWxtVGtFb2NyLXZRbHY1QUJ5VXVSX0g3ekxjc2ZZN08xaVN2dEFnVw?oc=5",
     "pub": "Fri, 01 Jan 2027 11:23:48 GMT",
     "src": "The Next Web",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Grok 5's Manhattan arrives in the browser, and we tried it - Pasquale Pillitteri",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0FQTGFzck5OdGk1b1QwbTZvcXE3aEdNeHNhM3NyVUtQbWNXT0R1azVfQ0Y1S08zMnMxLXhsM3FPT1FmeVFRRmhONVREVDN1bzZ5Sjd0UFNlbDdkR1ZWRm44S2I1dWp4WEhYY1pPcDBMWVhEOWhrYWFoQm90TG5JSFdNYk16bDIwS3JyLXdn?oc=5",
-    "pub": "Fri, 01 Jan 2027 11:03:54 GMT",
-    "src": "Pasquale Pillitteri",
-    "trig": false,
-    "geo": false
-   },
-   {
-    "title": "Grok 5 launches in beta, who can try it and what it costs - Pasquale Pillitteri",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWktems4Uk85NURhZGxfWTF1NkNCTHl0REdodEFDQTRNdWtSVkx2ckhyeG5GUGZPcWhkR1A3cXRwdWl6VTd3aDlJLUMxQ1J0cWJ3VDhVMHVWSjU3Y05BdG0yNjFtRTFTa2xzRl9renBTT3lpOFlSTHdOczlVdTNJWWJB?oc=5",
-    "pub": "Fri, 01 Jan 2027 10:37:35 GMT",
-    "src": "Pasquale Pillitteri",
     "trig": false,
     "geo": false
    }
@@ -1767,7 +1767,7 @@
    45358.29,
    46930.45,
    45702.83,
-   49501.96
+   49503.63
   ],
   "vixts": [
    0.882,
@@ -3508,7 +3508,7 @@
   "n": 35
  },
  "ipo_watch": {
-  "checked": "2027-01-01T13:41:52+00:00",
+  "checked": "2027-01-01T13:51:55+00:00",
   "openai": {
    "found": false
   },
